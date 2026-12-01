@@ -150,5 +150,19 @@
     });
   });
 
+  // Yaşam alanlarını koruma gerekçesini geri dönüşümle karıştıran tek soruyu düzelt.
+  const habitatTest = tests.find(test => test.slug === '3-sinif-hayat-bilgisi-doga-ve-cevre-orta-test-1');
+  if (!habitatTest || habitatTest.questions.length !== 10) throw new Error('Yaşam alanı testi bulunamadı');
+  Object.assign(habitatTest.questions[5], {
+    question: 'Canlıların yaşam alanlarını bozmamaya neden özen göstermeliyiz?',
+    choices: [
+      'Canlıların su, besin ve barınak bulmasına yardımcı olmak için',
+      'Bütün canlıların aynı besinle beslenmesini sağlamak için',
+      'Her canlının yalnızca aynı yerde yaşamasını sağlamak için',
+      'Doğadaki bütün bitkileri tek türe dönüştürmek için'
+    ],
+    correctAnswer: 0,
+    explanation: 'Yaşam alanları canlılara su, besin ve barınak sağlayabilir. Bu alanları korumak, canlıların ihtiyaçlarını karşılamasına yardımcı olur.'
+  });
   window.TESTCOZ_TESTS = (window.TESTCOZ_TESTS || []).concat(tests);
 })();
