@@ -1155,15 +1155,15 @@
     },
     {
       "id": "3-sinif-hayat-bilgisi-doga-ve-cevre-orta-test-1-soru-5",
-      "content_sha256": "7f63887768f6ec1bd7ea7c71f5dd773498139eb6fecd33e74d307b35d6806a8b",
-      "status": "NEEDS_REVISION",
-      "evidence": "Codex ikinci incelemesi, 14 Kasım 2026: Bilinmeyen sıvıya dokunmadan yetişkine haber verme güvenli; ancak güvenlik odaklı durumun doğa ve çevre kazanımıyla ilişkisi açık değil. Görsel yok. Konu kapsamı: https://tymm.meb.gov.tr/hayat-bilgisi-dersi/unite/324"
+      "content_sha256": "245ee74207432a52b5d74a2a0ffece088f119c2bb1f4eb8245a189f49feaa41a",
+      "status": "NOT_REVIEWED",
+      "evidence": ""
     },
     {
       "id": "3-sinif-hayat-bilgisi-doga-ve-cevre-orta-test-1-soru-6",
-      "content_sha256": "d3ed815df50f1d0582213221828a525429368b44c0e25c55527b2891946ad648",
-      "status": "NEEDS_REVISION",
-      "evidence": "Bağımsız Codex incelemesi, 14 Kasım 2026: Yaşam alanı seçeneği tek doğru ve açıklama uyumlu; ancak hiçbir ve her ifadeleri çeldiricileri kolaylaştırdığı için orta düzeyde iyileştirme adayı olarak kalıyor. Görsel yok. Konu kapsamı: https://tymm.meb.gov.tr/hayat-bilgisi-dersi/unite/324"
+      "content_sha256": "65cf1d0b4640f277eb7dac86079a2c4d98b065832e0cc25e2c6331f568c933e1",
+      "status": "NOT_REVIEWED",
+      "evidence": ""
     },
     {
       "id": "3-sinif-hayat-bilgisi-doga-ve-cevre-orta-test-1-soru-7",

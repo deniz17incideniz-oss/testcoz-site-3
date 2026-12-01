@@ -13744,23 +13744,23 @@
         ]
       },
       "after": {
-        "question": "Bir çocuk parkta tanımadığı bir sıvının yere döküldüğünü görüyor. Ne yapmalıdır?",
+        "question": "Aşağıdakilerden hangisi olası bir depremden önce aileyle birlikte yapılabilecek bir hazırlıktır?",
         "choices": [
-          "Sıvının ne olduğunu anlamak için koklamalıdır",
-          "Sıvıya dokunmadan güvenilir bir yetişkine veya görevliye haber vermelidir",
-          "Sıvıyı eliyle temizlemelidir"
+          "Depremden sonra hasarlı binaya geri dönmek",
+          "Acil durum çantası hazırlamak",
+          "Sarsıntı sırasında merdivenlere koşmak"
         ],
         "correctAnswer": 1,
-        "explanation": "Tanımadığı bir maddeye dokunmamak ve durumu yetişkine bildirmek, olası bir tehlikeden uzak durmaya yardımcı olur.",
+        "explanation": "Acil durum çantası önceden hazırlanabilir. Diğer seçenekler deprem öncesi hazırlık değildir ve tehlikelidir.",
         "id": "3-sinif-hayat-bilgisi-doga-ve-cevre-orta-test-1-soru-5",
         "options": [
-          "Sıvının ne olduğunu anlamak için koklamalıdır",
-          "Sıvıya dokunmadan güvenilir bir yetişkine veya görevliye haber vermelidir",
-          "Sıvıyı eliyle temizlemelidir"
+          "Depremden sonra hasarlı binaya geri dönmek",
+          "Acil durum çantası hazırlamak",
+          "Sarsıntı sırasında merdivenlere koşmak"
         ],
         "difficulty": "orta",
         "skill": "Doğa ve Çevre",
-        "subSkill": "Güvenli yardım isteme",
+        "subSkill": "Afet öncesi hazırlık",
         "questionType": "cikarim",
         "cognitiveLevel": "uygulama",
         "estimatedTimeSeconds": 85,
@@ -13811,25 +13811,25 @@
         ]
       },
       "after": {
-        "question": "Göletin çevresindeki bitkiler ve canlılar hakkında hangisi doğrudur?",
+        "question": "Bir öğrenci gölette kurbağa ve su böcekleri gözlemliyor. Yalnız bu gözleme dayanarak hangi sonuca ulaşabilir?",
         "choices": [
-          "Sudaki canlıların çevredeki bitkilerle hiçbir ilişkisi yoktur",
-          "Gölet çevresinde yaşayan her canlı aynı besinle beslenir",
-          "Gölet ve çevresi farklı canlılara yaşam alanı sağlayabilir"
+          "Göletteki canlıların hepsi aynı besini yer",
+          "Göletteki canlıların hepsi aynı zamanda uyur",
+          "Gölet birden fazla canlı türüne yaşam alanı sağlar"
         ],
         "correctAnswer": 2,
-        "explanation": "Gölet ve çevresi farklı canlılara su, besin veya barınak sağlayabilir. Canlıların ihtiyaçları aynı olmak zorunda değildir ve çevrelerindeki diğer canlılarla ilişkileri olabilir.",
+        "explanation": "Kurbağa ve su böceklerinin görülmesi, göletin en az iki canlı türüne yaşam alanı sağladığını gösterir. Gözlem, beslenme veya uyuma zamanları hakkında bilgi vermez.",
         "image": null,
         "visual": null,
         "id": "3-sinif-hayat-bilgisi-doga-ve-cevre-orta-test-1-soru-6",
         "options": [
-          "Sudaki canlıların çevredeki bitkilerle hiçbir ilişkisi yoktur",
-          "Gölet çevresinde yaşayan her canlı aynı besinle beslenir",
-          "Gölet ve çevresi farklı canlılara yaşam alanı sağlayabilir"
+          "Göletteki canlıların hepsi aynı besini yer",
+          "Göletteki canlıların hepsi aynı zamanda uyur",
+          "Gölet birden fazla canlı türüne yaşam alanı sağlar"
         ],
         "difficulty": "orta",
         "skill": "Doğa ve Çevre",
-        "subSkill": "Yaşam alanlarını koruma",
+        "subSkill": "Yaşam alanlarını gözlemleme",
         "questionType": "cikarim",
         "cognitiveLevel": "uygulama",
         "estimatedTimeSeconds": 85,
