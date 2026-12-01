@@ -2,6 +2,11 @@ import { renderFinalVisual } from "./render-final-visual.mjs";
 // Explicit renderers for source-defined diagrams; never infer answer labels.
 export function renderLearningVisual(type, data, esc, shape) {
  if(type==='finalDiagram') return renderFinalVisual(data,esc);
+ if(type==='dailyBookTable') {
+  let art='<rect x="24" y="94" width="312" height="56" rx="9" fill="#dbeafe"/><text x="45" y="130" style="font:700 21px Arial;fill:#1e3a8a">Gün</text><text x="265" y="130" text-anchor="middle" style="font:700 21px Arial;fill:#1e3a8a">Kitap</text>';
+  data.rows.forEach((row,index)=>{const y=160+index*54;art+=`<rect x="24" y="${y}" width="312" height="46" rx="8" fill="${index%2?'#f0fdfa':'#f1f5f9'}"/><text x="45" y="${y+30}" style="font:600 21px Arial;fill:#334155">${esc(row.day)}</text><text x="265" y="${y+30}" text-anchor="middle" style="font:700 22px Arial;fill:#1e293b">${esc(row.value)}</text>`;});
+  return {art,width:360,height:340};
+ }
  if(type==='readingGoalPictograph') {
   let art=`<text x="180" y="102" text-anchor="middle" style="font:600 19px Arial;fill:#334155">Her kitap resmi</text><text x="180" y="125" text-anchor="middle" style="font:600 19px Arial;fill:#334155">${esc(data.unit)} kitabı gösterir.</text>`;
   data.groups.forEach((group,row)=>{
