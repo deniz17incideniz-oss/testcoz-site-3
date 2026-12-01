@@ -173,5 +173,13 @@
     correctAnswer: 3,
     explanation: "I. cümle soru bildirdiği için soru işareti, II. cümle üzüntü bildirdiği için ünlem işaretiyle bitmiştir. İkisi de doğrudur."
   });
+  // The question refers to a table; supply the actual values and a worked sum.
+  const dataEasy = tests.find(test => test.slug === '4-sinif-matematik-veri-kolay-test-1');
+  Object.assign(dataEasy.questions[0], {
+    question:'Tabloda bir öğrencinin okuduğu kitap sayıları gösteriliyor. Öğrenci üç günde toplam kaç kitap okumuştur?',
+    explanation:'Üç günün kitap sayıları toplanır: 6 + 9 + 7 = 22 kitap.',
+    visual:{type:'dailyBookTable',title:'Okunan kitaplar',data:{rows:[{day:'Pazartesi',value:6},{day:'Salı',value:9},{day:'Çarşamba',value:7}]}},
+    imageAlt:'Okunan kitap sayıları: Pazartesi 6, salı 9, çarşamba 7.'
+  });
   window.TESTCOZ_TESTS=(window.TESTCOZ_TESTS||[]).concat(tests);
 })();
