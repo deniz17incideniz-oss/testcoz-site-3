@@ -36,9 +36,9 @@ test('sınıf ve ders sayfalarında navigasyon açıklamalardan önce gelir', as
  await expect(page.locator('.topic-list a').first()).toBeVisible();
 });
 
-test('JavaScript kapalıyken sınıf bağlantıları kullanılabilir', async ({browser}) => {
+test('JavaScript kapalıyken sınıf bağlantıları kullanılabilir', async ({browser, baseURL}) => {
  const context=await browser.newContext({javaScriptEnabled:false,viewport:{width:375,height:667}});
- const page=await context.newPage(); await page.goto('http://127.0.0.1:4173/');
+ const page=await context.newPage(); await page.goto(baseURL);
  await expect(page.getByRole('link',{name:/1\. Sınıf/}).first()).toHaveAttribute('href','sinif-1.html');
  await page.getByRole('link',{name:/1\. Sınıf/}).first().click(); await expect(page).toHaveURL(/sinif-1\.html/);
  await expect(page.getByRole('link',{name:'Konuları İncele'}).first()).toBeVisible(); await context.close();
