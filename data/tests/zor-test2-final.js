@@ -6358,14 +6358,14 @@
     "questions": [
       {
         "id": "T2-G2-MATE-NESNEL-01",
-        "question": "20 tane cevizi 4 çocuğa eşit olarak paylaştırırsak, her çocuğa kaç ceviz düşer?",
+        "question": "Ayşe dikdörtgen bir kartın çevresini kalemle kâğıda çiziyor. Kartı çevirip yeniden çizdiğinde hangi özellik aynı kalır?",
         "choices": [
-          "4",
-          "5",
-          "6"
+          "Uzun kenarın kâğıttaki yönü",
+          "Şeklin kenar ve köşe sayısı",
+          "Kartın kâğıt üzerindeki yeri"
         ],
         "correctAnswer": 1,
-        "explanation": "20 / 4 = 5",
+        "explanation": "Kartı çevirmek uzun kenarın yönünü değiştirebilir. Çizilen iki dikdörtgenin de dört kenarı ve dört köşesi vardır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu4_bolme_1",
@@ -6373,14 +6373,14 @@
       },
       {
         "id": "T2-G2-MATE-NESNEL-02",
-        "question": "\"12 - 3 = 9\"\n\"9 - 3 = 6\"\n\"6 - 3 = 3\"\n\"3 - 3 = 0\"\nYukarıda ardışık çıkarma işlemi şeklinde verilen işlemin \"bölme\" işlemi olarak yazılışı aşağıdakilerden hangisidir?",
+        "question": "Bir küpün bir yüzü ve yuvarlak bir kapağın düz yüzü kâğıda çiziliyor. Hangi iki şekil oluşur?",
         "choices": [
-          "12 / 3 = 4",
-          "12 / 4 = 3",
-          "12 - 3 = 9"
+          "Kare ve çember",
+          "Kare ve üçgen",
+          "Dikdörtgen ve üçgen"
         ],
         "correctAnswer": 0,
-        "explanation": "12'den 3 sayısı dört kez çıkarıldığında sıfıra ulaşılır. Bu nedenle 12 ÷ 3 = 4'tür; bölüm çıkarma sayısını gösterir.",
+        "explanation": "Küpün bir yüzünde dört eş kenar vardır ve çizilen şekil karedir. Yuvarlak kapağın çevresinden çember çizilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu4_bolme_2",
@@ -6388,14 +6388,14 @@
       },
       {
         "id": "T2-G2-MATE-NESNEL-03",
-        "question": "Bölünenin 15, bölenin 3 olduğu bir bölme işleminde bölüm (sonuç) kaçtır?",
+        "question": "Bir kutunun kapağı kare, ön yüzü uzun bir dikdörtgendir. Hangisi her iki düz yüzde de vardır?",
         "choices": [
-          "3",
-          "5",
-          "4"
+          "Dört eş uzunlukta kenar",
+          "Dört köşe",
+          "Bir eğri kenar"
         ],
         "correctAnswer": 1,
-        "explanation": "15 / 3 = 5",
+        "explanation": "Karede ve dikdörtgende dört köşe vardır. Dikdörtgenin uzun kenarları kısa kenarlarından farklı uzunluktadır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu4_bolme_3",
@@ -6403,14 +6403,14 @@
       },
       {
         "id": "T2-G2-MATE-NESNEL-04",
-        "question": "Öğretmen, sınıfındaki 18 öğrenciyi 2'şerli sıralara oturtmak istiyor. Sınıfta kaç adet sıraya ihtiyaç vardır?",
+        "question": "Zeynep bir şekil çiziyor. Şeklin üç köşesi var ve iki kenarı aynı uzunlukta. Çizdiği şekil hangisidir?",
         "choices": [
-          "9",
-          "8",
-          "10"
+          "Üçgen",
+          "Kare",
+          "Çember"
         ],
         "correctAnswer": 0,
-        "explanation": "18 / 2 = 9",
+        "explanation": "Üçgenin üç kenarı ve üç köşesi vardır. Kenarlarının ikisi eşit olsa da üç köşeli olduğu için kare olamaz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu4_bolme_4",
@@ -6418,14 +6418,14 @@
       },
       {
         "id": "T2-G2-MATE-NESNEL-05",
-        "question": "Aşağıdaki nesnelerden hangisi gruplara \"eşit olarak\" **paylaştırılamaz**? (Sayının yarısı tam sayı çıkmaz).",
+        "question": "Mert kare bir kâğıdı bir köşesinden karşı köşesine doğru düz kesiyor. Hangi iki parça oluşur?",
         "choices": [
-          "10 adet elma",
-          "12 adet muz",
-          "7 adet armut"
+          "İki dikdörtgen",
+          "Bir kare ve bir üçgen",
+          "İki üçgen"
         ],
         "correctAnswer": 2,
-        "explanation": "7 sayısı 2'ye tam bölünmez, tek sayıdır.",
+        "explanation": "Kesim çizgisi, karenin karşılıklı iki köşesini birleştirir. Bu çizgi ve karenin iki kenarı her parçada üçgenin üç kenarını oluşturur.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu4_bolme_5",
@@ -6433,14 +6433,14 @@
       },
       {
         "id": "T2-G2-MATE-NESNEL-06",
-        "question": "Günde 3 kitap okuyan Elif, 21 kitabı kaç günde okuyup bitirir?",
+        "question": "Ece dikdörtgen bir kâğıdı iki kısa kenarı üst üste gelecek şekilde katlıyor. Kat çizgisi kâğıdın iki uzun kenarına değiyor. Kat izinden keserse ne elde eder?",
         "choices": [
-          "6",
-          "7",
-          "8"
+          "Bir dikdörtgen ve bir üçgen",
+          "Aynı boyda iki dört köşeli parça",
+          "Her biri üç köşeli iki parça"
         ],
         "correctAnswer": 1,
-        "explanation": "21 / 3 = 7",
+        "explanation": "Kısa kenarlar üst üste gelince kat çizgisi iki uzun kenarı ortadan böler. Oluşan iki parça aynı boydadır ve her birinin dört köşesi vardır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu4_bolme_6",
@@ -6448,14 +6448,14 @@
       },
       {
         "id": "T2-G2-MATE-NESNEL-07",
-        "question": "Tanesi 5 TL olan silgilerden bir miktar alan Can, satıcıya 25 TL ödemiştir. Can kaç tane silgi almıştır?",
+        "question": "Bir pulun çevresi çiziliyor. Çizgide köşe yok ve merkezden çevreye olan uzaklık her yönde aynı. Çizilen şekil hangisidir?",
         "choices": [
-          "5",
-          "4",
-          "6"
+          "Çember",
+          "Üçgen",
+          "Kare"
         ],
         "correctAnswer": 0,
-        "explanation": "25 / 5 = 5",
+        "explanation": "Çemberin köşesi yoktur. Merkezinden çember üzerindeki her noktaya olan uzaklık aynıdır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu4_bolme_7",
@@ -6463,14 +6463,14 @@
       },
       {
         "id": "T2-G2-MATE-NESNEL-08",
-        "question": "Hangi bölme işleminin sonucu **yanlıştır**?",
+        "question": "Elif bir kare ile bir eşkenar üçgeni, aynı uzunluktaki birer kenarı tam çakışacak biçimde yan yana koyuyor. Ortak kenar içeride kalıyor. Dış sınırda kaç kenar sayar?",
         "choices": [
-          "16 / 4 = 4",
-          "10 / 2 = 5",
-          "18 / 3 = 5"
+          "7",
+          "6",
+          "5"
         ],
         "correctAnswer": 2,
-        "explanation": "18 / 3 = 6 olmalıdır.",
+        "explanation": "Karenin dört, üçgenin üç kenarı vardır. Birer kenar birleşme yerinde içeride kaldığı için dış sınırda 3 + 2 = 5 kenar sayılır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu4_bolme_8",
@@ -6478,14 +6478,14 @@
       },
       {
         "id": "T2-G2-MATE-NESNEL-09",
-        "question": "Bir fırıncı 24 tane simidi, her poşete 4 simit gelecek şekilde paketliyor. Fırıncı bu işlem için kaç poşet kullanmıştır?",
+        "question": "Öğretmen bir şekli tarif ediyor: Dört köşesi var, karşılıklı kenarları eşit ve bir kenarı komşu kenarından daha uzun. Hangi şekli tarif ediyor?",
         "choices": [
-          "8",
-          "7",
-          "6"
+          "Kare",
+          "Üçgen",
+          "Dikdörtgen"
         ],
         "correctAnswer": 2,
-        "explanation": "24 / 4 = 6",
+        "explanation": "Dikdörtgenin karşılıklı kenarları eşittir. Bir kenarı komşusundan uzunsa dört kenarın eşit olması gereken kareye uymaz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu4_bolme_9",
@@ -6493,14 +6493,14 @@
       },
       {
         "id": "T2-G2-MATE-NESNEL-10",
-        "question": "Yarısı 8 olan sayının tamamı kaçtır?",
+        "question": "Deniz bir karenin karşılıklı iki kenarının orta noktalarını birleştiriyor ve bu çizgiden kesiyor. Parçalar için hangisi doğrudur?",
         "choices": [
-          "12",
-          "4",
-          "16"
+          "İki parça da üçgendir.",
+          "Bir parça diğerinden büyüktür.",
+          "İki parça da dikdörtgendir."
         ],
         "correctAnswer": 2,
-        "explanation": "8 x 2 = 16 veya 8 + 8 = 16",
+        "explanation": "Kesim ortadan ve karenin iki kenarına paralel geçer. Oluşan iki eş parçada karşılıklı kenarlar eşittir ve dört köşe vardır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu4_bolme_10",
@@ -14300,14 +14300,14 @@
     "questions": [
       {
         "id": "T2-G3-INGI-LIFEIN-01",
-        "question": "What is the correct translation for 'Silgi' in an English story?",
+        "question": "I need bread and medicine. First I visit the bakery. Where should I go next?",
         "choices": [
-          "Dictionary",
-          "Sun",
-          "Eraser"
+          "To the pharmacy.",
+          "To the bakery again.",
+          "To the playground."
         ],
-        "correctAnswer": 2,
-        "explanation": "“Silgi” sözcüğünün İngilizce karşılığı “Eraser”dır.",
+        "correctAnswer": 0,
+        "explanation": "Bread ekmek, medicine ilaçtır. Ekmek fırından alındıktan sonra ilaç için pharmacy yani eczaneye gidilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -14330,14 +14330,14 @@
       },
       {
         "id": "T2-G3-INGI-LIFEIN-03",
-        "question": "What is the correct translation for 'Çanta' in an English story?",
+        "question": "The bus goes to the library. The train goes to the airport. I want to borrow books. Which vehicle should I take?",
         "choices": [
-          "Bag",
-          "Door",
-          "Dictionary"
+          "The train.",
+          "Either vehicle.",
+          "The bus."
         ],
-        "correctAnswer": 0,
-        "explanation": "“Çanta” sözcüğünün İngilizce karşılığı “Bag”dır.",
+        "correctAnswer": 2,
+        "explanation": "Borrow books kitap ödünç almak demektir. Bu amaç için library gerekir; kütüphaneye giden araç otobüstür.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -14375,14 +14375,14 @@
       },
       {
         "id": "T2-G3-INGI-LIFEIN-06",
-        "question": "What is the correct translation for 'Pencere' in an English story?",
+        "question": "We want to see old objects and learn about the past. Which city place fits our plan?",
         "choices": [
-          "Bag",
-          "Window",
-          "Dictionary"
+          "A supermarket.",
+          "A bus stop.",
+          "A museum."
         ],
-        "correctAnswer": 1,
-        "explanation": "“Pencere” sözcüğünün İngilizce karşılığı “Window”dır.",
+        "correctAnswer": 2,
+        "explanation": "Old objects eski nesneler, the past geçmiş demektir. Bunları inceleyip geçmişi öğrenebileceğimiz yer museum yani müzedir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -14390,14 +14390,14 @@
       },
       {
         "id": "T2-G3-INGI-LIFEIN-07",
-        "question": "What is the correct translation for 'Hava' in an English story?",
+        "question": "A visitor asks, \"Where is the station?\" Which answer gives a place instead of a time?",
         "choices": [
-          "Dictionary",
-          "Soil",
-          "Air"
+          "Next to the hospital.",
+          "At eight o’clock.",
+          "On Monday morning."
         ],
-        "correctAnswer": 2,
-        "explanation": "“Hava” sözcüğünün İngilizce karşılığı “Air”dır.",
+        "correctAnswer": 0,
+        "explanation": "Where yer sorar. Next to the hospital hastanenin yanında demektir; diğer iki cevap zaman bildirir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -16559,15 +16559,15 @@
     "questions": [
       {
         "id": "T2-G4-MATE-UZUNLU-01",
-        "question": "8 metrelik kumaşın 245 cm ve 3 m 15 cm'si kesiliyor. Kalan kumaş kaç milimetredir?",
+        "question": "Bir sergide aynı duvara yan yana 3 pano asılacak. Her pano 65 cm genişliğinde ve komşu panolar arasında 120 mm boşluk olacak. İlk panonun sol kenarından son panonun sağ kenarına kadar kaç santimetre gerekir?",
         "choices": [
-          "2300",
-          "2600",
-          "2500",
-          "2400"
+          "207",
+          "231",
+          "2190",
+          "219"
         ],
         "correctAnswer": 3,
-        "explanation": "8 m = 800 cm, 3 m 15 cm = 315 cm’dir. Kalan 800 − 245 − 315 = 240 cm olur. 240 cm = 2.400 mm’dir.",
+        "explanation": "120 mm = 12 cm. Üç pano 3 × 65 = 195 cm yer kaplar. Aralarında iki boşluk vardır: 195 + 2 × 12 = 219 cm.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_10_1",
@@ -16639,15 +16639,15 @@
       },
       {
         "id": "T2-G4-MATE-UZUNLU-06",
-        "question": "Ahmet 1m 42cm. Kerem Ahmet'ten 180mm uzun. Can Kerem'den 5cm kısa. Can kaç cm'dir?",
+        "question": "3 m uzunluğundaki bir masa kenarına önce 125 cm, sonra 980 mm koruyucu şerit takılıyor. Şeritler birbirine değiyor ama üst üste binmiyor. Kenarın örtülmeyen kısmı kaç santimetredir?",
         "choices": [
-          "155",
-          "150",
-          "160",
-          "165"
+          "77",
+          "223",
+          "23",
+          "175"
         ],
         "correctAnswer": 0,
-        "explanation": "Ahmet 142 cm’dir. 180 mm = 18 cm olduğundan Kerem 160 cm, Can ise 160 − 5 = 155 cm’dir.",
+        "explanation": "3 m = 300 cm ve 980 mm = 98 cm. Şeritler toplam 125 + 98 = 223 cm örter. Kalan kısım 300 − 223 = 77 cm’dir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_10_6",

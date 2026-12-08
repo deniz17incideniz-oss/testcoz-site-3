@@ -20,6 +20,8 @@ import {repairSocial4} from '../data/imports/zor-test2-social4.mjs';
 import {repairScience3Topics} from '../data/imports/zor-test2-science3-topics.mjs';
 import {repairScience4Topics} from '../data/imports/zor-test2-science4-topics.mjs';
 import {repairPunctuation4} from '../data/imports/zor-test2-punctuation4.mjs';
+import cityEnglish from '../data/imports/zor-test2-city-english.json' with { type: 'json' };
+import {repairGeometryAndLength} from '../data/imports/zor-test2-geometry-length.mjs';
 const raw=fs.readFileSync('data/imports/zor-test2-final.md','utf8').replace(/\r/g,'');
 const records=raw.split(/^final_id: /m).slice(1).map(part=>{
  const chunk=part.split(/^---$/m)[0],r={final_id:chunk.split('\n')[0].trim()};
@@ -61,6 +63,10 @@ for(const r of records){
  if(repairMathPrecision(q)) reasons.push('verified_math_answer_or_ambiguity');
  if(repairTurkce1(t,q,t.questions.length)) reasons.push('turkish_topic_and_explanation_repair');
  if(specificExplanations[q.id]) { q.explanation=specificExplanations[q.id]; reasons.push('specific_explanation_repair'); }
+ if(cityEnglish[q.id]) {
+  Object.assign(q,cityEnglish[q.id]);
+  reasons.push('city_vocabulary_in_context');
+ }
  if(reasons.length)changes.push({id:r.final_id,reasons,before:original,after:structuredClone(q)});
  t.questions.push(q);
 }
@@ -75,6 +81,7 @@ repairSocial4([...bank.values()],ctx.window.TESTCOZ_CATALOG,changes);
 repairScience3Topics([...bank.values()],ctx.window.TESTCOZ_CATALOG,changes);
 repairScience4Topics([...bank.values()],ctx.window.TESTCOZ_CATALOG,changes);
 repairPunctuation4([...bank.values()],changes);
+repairGeometryAndLength([...bank.values()],changes);
 let templateCount=0;
 for(const t of bank.values()) {
  const rows=templateRepairs[t.slug];if(!rows)continue;
