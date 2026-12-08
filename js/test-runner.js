@@ -2,6 +2,7 @@
   const utils = window.TestCozUtils;
   const catalog = window.TESTCOZ_CATALOG;
   const params = utils.getParams();
+  const learningMode = params.mod === "ogrenme";
   const classLevel = Number(params.sinif);
   const testNumber = Number(params.test || 1);
   const difficulty = params.zorluk || "kolay";
@@ -44,7 +45,9 @@
     const box = document.getElementById("testPurposeBox");
     if (!box || !grade || !subject || !topic) return;
     const label = labelDifficulty();
-    box.innerHTML = '<details><summary>Bu test hakkında</summary><p>' + utils.escapeHtml(topic.name) + ' konusunu ' + utils.escapeHtml(label.toLocaleLowerCase("tr-TR")) + ' seviyede çalış. 10 soruyu kendi hızında çöz; sonunda yanlış ve boş soruların açıklamalarını incele.</p></details>';
+    box.innerHTML = learningMode
+      ? '<details><summary>Öğrenme modu hakkında</summary><p>Bir cevap seçtiğinde geri bildirim ve çözümü görürsün. İstersen yeniden deneyebilirsin. Bu çalışma normal test sonuçlarına kaydedilmez.</p></details>'
+      : '<details><summary>Bu test hakkında</summary><p>' + utils.escapeHtml(topic.name) + ' konusunu ' + utils.escapeHtml(label.toLocaleLowerCase("tr-TR")) + ' seviyede çalış. 10 soruyu kendi hızında çöz; sonunda yanlış ve boş soruların açıklamalarını incele.</p></details>';
   }
 
   function showUnavailable() {
@@ -80,11 +83,13 @@
 
     document.getElementById("questionArea").innerHTML = '<div class="question-card">' + image +
       '<p class="question-text" tabindex="-1">' + formatQuestionText(question.question) + '</p><div class="options-grid">' + choices + '</div>' +
+      (learningMode ? '<div id="learningFeedback" role="status" aria-live="polite"></div>' : '') +
       '<a class="report-question" href="mailto:iletisim@testcoz.pro?subject=' + encodeURIComponent('Soruda hata bildirimi') + '&amp;body=' + encodeURIComponent('Sınıf: '+classLevel+'\nDers: '+subject.name+'\nKonu: '+topic.name+'\nZorluk: '+difficulty+'\nTest: '+testNumber+'\nSoru: '+(currentIndex+1)+'\nSoru kimliği: '+question.id+'\nHata açıklaması: ') + '">Soruda hata mı var?</a>' +
       '<div class="test-nav"><button type="button" class="btn btn-outline btn-sm" id="previousQuestion"' + (currentIndex === 0 ? " disabled" : "") + '>← Önceki</button>' +
       '<button type="button" class="btn btn-ghost btn-sm" id="skipQuestion">Geç</button>' +
       '<button type="button" class="btn btn-primary btn-sm" id="nextQuestion">' + (currentIndex === test.questions.length - 1 ? "Testi Bitir" : "Sonraki Soru →") + '</button></div></div>';
     updateProgress();
+    if (learningMode && selected !== null) showLearningFeedback(question, selected);
     if (focusQuestion) document.querySelector(".question-text").focus({preventScroll:true});
 
     document.querySelectorAll("[data-choice]").forEach(function (button) {
@@ -96,6 +101,7 @@
           option.setAttribute("aria-pressed", String(active));
         });
         updateProgress();
+        if (learningMode) showLearningFeedback(question, answers[currentIndex]);
       });
     });
     document.getElementById("previousQuestion").addEventListener("click", function () {
@@ -108,12 +114,41 @@
     document.getElementById("nextQuestion").addEventListener("click", function(event) { if(event.detail <= 1)goNext(); });
   }
 
+  function showLearningFeedback(question, selected) {
+    const feedback = document.getElementById("learningFeedback");
+    const correct = selected === question.correctAnswer;
+    feedback.className = "explanation-box";
+    feedback.innerHTML = '<strong>' + (correct ? 'Doğru, güzel ilerliyorsun!' : 'Bu cevap doğru değil. Bir kez daha deneyebilirsin.') + '</strong><p><strong>Çözüm:</strong> ' + formatQuestionText(question.explanation) + '</p>';
+  }
+
+  function showLearningResult() {
+    document.getElementById("questionArea").style.display = "none";
+    document.getElementById("testBarFill").style.width = "100%";
+    document.querySelector("[role=progressbar]").setAttribute("aria-valuenow", "100");
+    document.querySelector(".test-counter").textContent = "Çalışma tamamlandı";
+    document.querySelector(".test-score").textContent = "Öğrenme modu";
+    const resultArea = document.getElementById("resultArea");
+    resultArea.style.display = "";
+    resultArea.setAttribute("tabindex", "-1");
+    resultArea.innerHTML = '<div class="result-card"><h2>Çalışmanı tamamladın</h2><p>Çözümleri inceleyerek tekrar yapabilirsin. Bu çalışma normal test sonuçlarına kaydedilmez.</p><div class="result-actions"><button type="button" class="btn btn-primary" id="restartLearning">Yeniden Çalış</button>' + continuationLinks() + '</div></div>';
+    document.getElementById("restartLearning").addEventListener("click", function () {
+      answers = new Array(test.questions.length).fill(null);
+      currentIndex = 0;
+      resultArea.style.display = "none";
+      document.getElementById("questionArea").style.display = "";
+      renderQuestion();
+    });
+    resultArea.focus({preventScroll:true});
+    window.scrollTo({top:0, behavior:"smooth"});
+  }
+
   function goNext() {
     if (currentIndex < test.questions.length - 1) {
       currentIndex += 1;
       renderQuestion();
     } else {
-      showResult();
+      if (learningMode) showLearningResult();
+      else showResult();
     }
   }
 
@@ -234,6 +269,16 @@
     const back = document.getElementById("testBackLink");
     if (back) back.href = topicUrl();
     renderPurpose();
+    const modeBox = document.createElement("p");
+    modeBox.className = "test-mode-choice";
+    const modeLink = document.createElement("a");
+    const modeParams = new URLSearchParams(location.search);
+    if (learningMode) modeParams.delete("mod");
+    else modeParams.set("mod", "ogrenme");
+    modeLink.href = "test.html?" + modeParams.toString();
+    modeLink.textContent = learningMode ? "Normal test moduna geç" : "Öğrenme moduna geç";
+    modeBox.append(document.createTextNode(learningMode ? "Öğrenme modu açık. " : "Normal test modu açık. "), modeLink, document.createTextNode(" · Mod değişince bu çalışma baştan başlar."));
+    document.getElementById("testPurposeBox").after(modeBox);
     renderQuestion();
   }
   if(document.readyState === "loading")document.addEventListener("DOMContentLoaded", initialize);
