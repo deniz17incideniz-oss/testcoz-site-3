@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <title>Çalışma Kâğıdı Hazırla | TestÇöz</title>
+  <meta name="description" content="TestÇöz testlerinden yazdırılabilir çalışma kâğıdı hazırla.">
+  <link rel="stylesheet" href="css/worksheet.css">
+</head>
+<body><a class="skip-link" href="#sheet">İçeriğe geç</a>
+  <header class="toolbar">
+    <div class="toolbar-inner">
+      <a class="brand" href="index.html">TestÇöz</a>
+      <h1>Çalışma kâğıdı hazırla</h1>
+      <p>Bir test seç; istersen cevap anahtarını ve açıklamaları ayrı sayfalara ekle.</p>
+      <form id="selector" class="selector">
+        <label>Sınıf<select name="sinif" id="grade" required=""></select></label>
+        <label>Ders<select name="ders" id="subject" required=""></select></label>
+        <label>Konu<select name="konu" id="topic" required=""></select></label>
+        <label>Seviye<select name="zorluk" id="difficulty" required=""></select></label>
+        <label>Test<select name="test" id="testNumber" required=""></select></label>
+        <button type="submit">Testi göster</button>
+      </form>
+      <div class="print-controls">
+        <label><input type="checkbox" id="includeAnswers"> Cevap anahtarını ekle</label>
+        <label><input type="checkbox" id="includeExplanations"> Açıklamaları ekle</label>
+        <button type="button" id="printButton" disabled="">Yazdır / PDF olarak kaydet</button>
+      </div>
+      <p class="help">PDF için açılan yazdırma penceresinde hedef olarak “PDF olarak kaydet” seçeneğini belirle.</p>
+      <p id="status" role="status" aria-live="polite"></p>
+    </div>
+  </header>
+  <main id="sheet" class="sheet" hidden="">
+    <header class="sheet-header">
+      <p class="sheet-brand">TestÇöz · Çalışma kâğıdı</p>
+      <h2 id="testTitle">Test yükleniyor</h2>
+      <p id="testSubtitle"></p>
+      <div class="student-fields"><span>Adı Soyadı: ............................................................</span><span>Tarih: ............................</span></div>
+    </header>
+    <ol id="questions" class="questions"></ol>
+    <section id="answers" class="appendix" hidden=""><h2>Cevap anahtarı</h2><ol id="answerList"></ol></section>
+    <section id="explanations" class="appendix" hidden=""><h2>Çözümler ve açıklamalar</h2><ol id="explanationList"></ol></section>
+  </main>
+  <script src="js/utils.js"></script>
+  <script src="data/catalog.js"></script>
+  <script src="data/quick-test-manifest.js"></script>
+  <script src="data/test-normalizer.js"></script>
+  <script src="js/test-loader.js" data-worksheet="true"></script>
+
+</body></html>
