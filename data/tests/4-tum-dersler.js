@@ -526,7 +526,26 @@
       9: areaVisual("paint", "Altı sıra ve her sırada altı birim kare var. Sol üç sütunun tamamı çizgili. Sağ üç sütunun yalnız üst üç sırası noktalı. Diğer kareler beyaz.", "Panoda çizgili ve noktalı bölümler boyanıyor. Boyasız kalan alan kaç birimkaredir?", ["6 birimkare", "9 birimkare", "12 birimkare", "18 birimkare"], "9 birimkare", "Sol yarı bütünden 18 kareyi kaplar. Sağ yarının üstünde 3 × 3 = 9 kare daha boyalıdır. Geriye sağ alttaki 3 × 3 = 9 boyasız kare kalır.")
     }
   };
-  function math(topic,difficulty){if(topic==="dogal-sayilar"&&difficulty==="orta")return naturalNumbersMedium;if(topic==="cevre-olcme"&&difficulty==="zor")return perimeterHard;const k={kolay:1,orta:2,zor:3}[difficulty], out=[];for(let i=1;i<=10;i++){
+  function perimeterVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-perimeter-" + name + ".svg", imageAlt: alt };
+  }
+  const perimeterVisuals = {
+    kolay: {
+      1: perimeterVisual("square-grid", "Dikdörtgende üç sıra ve her sırada dört birim kare var. Dış sınır kalın çizgiyle işaretlenmiş.", "Her küçük karenin bir kenarı 1 birimdir. Dikdörtgenin kalın çizgiyle gösterilen çevresi kaç birimdir?", ["7 birim", "12 birim", "14 birim", "16 birim"], "14 birim", "Yalnız dış kenarları izleriz. Üst ve alt dörder, sol ve sağ üçer birimdir. 4 + 3 + 4 + 3 = 14 birim. İçerideki 12 kareyi saymak alanı verir, çevreyi vermez."),
+      3: perimeterVisual("triangle", "Üçgen çerçevenin iki eğik kenarı 5’er cm, yatay kenarı 6 cm olarak etiketlenmiş.", "Üçgen çerçevenin tüm kenarlarını bir kez dolaşan bir ipin uzunluğu kaç santimetredir?", ["11 cm", "15 cm", "16 cm", "18 cm"], "16 cm", "İp üç kenarın tamamını dolaşır. Uzunlukları 5 + 5 + 6 = 16 cm’dir."),
+      5: perimeterVisual("compare", "A, iki sıra ve her sırada altı birim kareden; B, üç sıra ve her sırada dört birim kareden oluşuyor.", "Her küçük karenin bir kenarı 1 birimdir. A ve B’nin dış sınırları karşılaştırıldığında hangisi doğrudur?", ["Çevreleri eşittir.", "A’nın çevresi 2 birim daha uzundur.", "B’nin çevresi 2 birim daha uzundur.", "A’nın çevresi 4 birim daha uzundur."], "A’nın çevresi 2 birim daha uzundur.", "A’nın çevresi 2 × (6 + 2) = 16, B’nin çevresi 2 × (4 + 3) = 14 birimdir. İkisi de 12 kare kaplasa da çevreleri eşit değildir. Fark 16 − 14 = 2 birimdir.")
+    },
+    orta: {
+      1: perimeterVisual("missing-turns", "Basamak biçimli bahçede üst kenar 8 m, sol kenar 6 m. Sağ üstteki dikey kenar 3 m ve iç yatay kenar 3 m. İç dikey kenar ile en alttaki yatay kenar etiketsiz.", "Bahçenin çizilen dış sınırının tamamına bir sıra çit çekilecek. Kaç metre çit gerekir?", ["20 m", "25 m", "28 m", "34 m"], "28 m", "Üstteki 8 m, alttaki yatay parçaların toplamıdır: eksik yatay kenar 8 − 3 = 5 m. Sol kenar 6 m olduğundan eksik dikey kenar 6 − 3 = 3 m’dir. Dış kenarların toplamı 8 + 3 + 3 + 3 + 5 + 6 = 28 m."),
+      4: perimeterVisual("plus", "Ortada bir kare, bu karenin dört kenarına da birer eş kare bitişik. Her karenin kenarı 2 cm. İçteki ortak kenarlar ince, dış sınır kalın çizilmiş.", "Beş eş kareyle yapılan şeklin kalın çizilen dış sınırına ip geçirilecek. Kaç santimetre ip gerekir?", ["16 cm", "20 cm", "24 cm", "40 cm"], "24 cm", "Ortadaki karenin hiçbir kenarı dışarıda değildir. Dört yan karenin de ortadaki kareye değen birer kenarı içeride kalır; her birinin 3 kenarı dışarıdadır. 4 × 3 × 2 = 24 cm."),
+      6: perimeterVisual("missing-side", "Dikdörtgenin üst kenarı 11 cm. İçinde çevre 34 cm yazıyor. Sol kenarda soru işareti var.", "Dikdörtgen çerçevenin soru işaretiyle gösterilen kenarı kaç santimetredir?", ["6 cm", "11 cm", "12 cm", "17 cm"], "6 cm", "11 cm’lik karşılıklı iki kenar 22 cm eder. Diğer iki kenara 34 − 22 = 12 cm kalır. Bu iki kenar eşit olduğundan biri 12 ÷ 2 = 6 cm’dir.")
+    },
+    zor: {
+      5: perimeterVisual("gate", "Bahçe dikdörtgeni 12 m’ye 8 m. Alt kenarda 3 m genişliğinde kesikli çizgiyle gösterilen bir giriş var.", "Görseldeki bahçenin etrafına iki sıra ip çekilecek. Girişe iki sırada da ip çekilmiyor. Kaç metre ip kullanılır?", ["37 m", "74 m", "77 m", "80 m"], "74 m", "Tam çevre 2 × (12 + 8) = 40 m. Her sırada 3 m’lik giriş boş kalır: 40 − 3 = 37 m. İki sıra için 2 × 37 = 74 m gerekir."),
+      9: perimeterVisual("corner-cut", "Önce: bir kenarı 10 cm olan karenin sağ üst köşesinde kenarı 3 cm olan çıkarılacak küçük kare işaretli. Sonra: aynı köşe kare biçiminde oyuk.", "Görselde işaretli küçük kare kesilip çıkarılıyor. Kalan şeklin çevresi, ilk karenin çevresine göre nasıl değişir?", ["6 cm azalır.", "3 cm azalır.", "Değişmez.", "6 cm artar."], "Değişmez.", "Dıştan iki tane 3 cm’lik parça kaybolur. Oyuğun içinde aynı uzunlukta iki yeni kenar oluşur. Çevreden 3 + 3 = 6 cm çıkar, 6 cm geri eklenir: çevre yine 40 cm’dir.")
+    }
+  };
+  function math(topic,difficulty){if(topic==="dogal-sayilar"&&difficulty==="orta")return naturalNumbersMedium;if(topic==="cevre-olcme"&&difficulty==="zor")return perimeterHard.map((row,i)=>perimeterVisuals.zor[i+1]||row);const k={kolay:1,orta:2,zor:3}[difficulty], out=[];for(let i=1;i<=10;i++){
     if(topic==="dogal-sayilar"){const n=12000+k*7000+i*431, ans=Math.floor(n/100)%10*100;out.push(numQ(n+" sayısının yüzler basamağındaki rakamın basamak değeri kaçtır?",ans,100,"Yüzler basamağındaki rakam 100 ile çarpılır."));}
     else if(topic==="toplama"){const a=1200*k+i*137,b=600*k+i*83;out.push(numQ(a+" + "+b+" işleminin sonucu kaçtır?",a+b,10,"Toplananlar basamaklarına göre toplanır."));}
     else if(topic==="cikarma"){const b=350*k+i*47,a=b+900*k+i*61;out.push(numQ(a+" − "+b+" işleminin sonucu kaçtır?",a-b,10,"Eksilen sayıdan çıkan sayı çıkarılır."));}
@@ -535,6 +554,7 @@
     else if(topic==="kesirler"&&fractionVisuals[difficulty]?.[i]){out.push(fractionVisuals[difficulty][i]);}
     else if(topic==="kesirler"){const den=4+(i%3),whole=den*(3*k+i),pay=1+(i%(den-1)),ans=whole/den*pay;out.push(numQ(whole+" sayısının "+pay+"/"+den+"'ü kaçtır?",ans,whole/den,"Önce sayı paydaya bölünür, sonra pay ile çarpılır."));}
     else if(topic==="uzunluk-olcme"){const m=3*k+i,cm=25*(i%4);out.push(numQ(m+" m "+cm+" cm kaç santimetredir?",m*100+cm,25,"1 metre 100 santimetredir."));}
+    else if(topic==="cevre-olcme"&&perimeterVisuals[difficulty]?.[i]){out.push(perimeterVisuals[difficulty][i]);}
     else if(topic==="cevre-olcme"){const a=4*k+i,b=3*k+(i%5)+1;out.push(numQ("Kenarları "+a+" cm ve "+b+" cm olan dikdörtgenin çevresi kaç santimetredir?",2*(a+b),2,"Dikdörtgenin çevresi 2 × (uzun kenar + kısa kenar)dır."));}
     else if(topic==="alan-olcme"&&areaVisuals[difficulty]?.[i]){out.push(areaVisuals[difficulty][i]);}
     else if(topic==="alan-olcme"&&difficulty==="zor"&&i>=5){out.push(areaHardTail[i-5]);}

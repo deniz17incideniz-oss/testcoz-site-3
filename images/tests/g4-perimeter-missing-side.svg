@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="194" viewBox="0 0 480 194">
+<defs><pattern id="removed" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#fceabc"/><path d="M0 0 V12" stroke="#987744" stroke-width="2"/></pattern></defs>
+<rect x="1" y="1" width="478" height="192" rx="16" fill="#f4f9fc" stroke="#dce8ef" stroke-width="2"/>
+<rect x="108" y="45" width="264" height="144" fill="#d1ebf5" stroke="#183653" stroke-width="3"/><text x="240" y="23" dominant-baseline="central" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700" font-size="25" fill="#183653">11 cm</text><text x="240" y="115" dominant-baseline="central" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700" font-size="25" fill="#183653">Çevre: 34 cm</text><text x="80" y="117" dominant-baseline="central" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700" font-size="28" fill="#183653">?</text>
+</svg>
