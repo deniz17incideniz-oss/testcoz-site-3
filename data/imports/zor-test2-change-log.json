@@ -53388,6 +53388,366 @@
       }
     },
     {
+      "id": "T2-G3-TÜRK-ATATÜR-01",
+      "reasons": [
+        "theme_alignment_and_reading_reasoning"
+      ],
+      "before": {
+        "id": "T2-G3-TÜRK-ATATÜR-01",
+        "question": "Aşağıdaki cümlelerin hangisinde \"sebep-sonuç\" ilişkisi bulunmaktadır?",
+        "choices": [
+          "Çok fazla kar yağdığı için okullar tatil edildi.",
+          "Yarın kütüphaneye gidip yeni kitaplar alacağım.",
+          "Oyun oynamayı çok seviyorum."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Yargının gerçekleşmesi bir gerekçeye (nedene) dayandırıldığı için 'Çok fazla kar yağdığı için okullar tatil edildi.' cümlesi doğrudur.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_3_sinif_turkce_konu2_cumlede_anlam_1",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G3-TÜRK-ATATÜR-01",
+        "question": "“Öğretmen, öğrencilerin Atatürk’ün hayatıyla ilgili sorularını duyunca sınıfta bir okuma köşesi hazırladı.”\nKöşenin hazırlanmasının nedeni nedir?",
+        "choices": [
+          "Sınıfta yer kalmaması",
+          "Öğrencilerin Atatürk’ün hayatını merak etmesi",
+          "Öğrencilerin kitapları başka sınıfa götürmesi"
+        ],
+        "correctAnswer": 1,
+        "explanation": "“Sorularını duyunca” sözü öğretmenin neden harekete geçtiğini açıklar. Öğrenciler Atatürk’ün hayatını merak ettiği için bir okuma köşesi hazırlanır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_3_sinif_turkce_konu2_cumlede_anlam_1",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G3-TÜRK-ATATÜR-02",
+      "reasons": [
+        "theme_alignment_and_reading_reasoning"
+      ],
+      "before": {
+        "id": "T2-G3-TÜRK-ATATÜR-02",
+        "question": "\"Tavşan, ormandaki bütün hayvanlardan daha hızlı koşuyordu.\" cümlesinde hangi anlam özelliği vardır?",
+        "choices": [
+          "Neden - Sonuç",
+          "Karşılaştırma",
+          "Hayal ürünü"
+        ],
+        "correctAnswer": 1,
+        "explanation": "‘Daha hızlı’ ifadesi tavşanın hızını diğer hayvanların hızıyla karşılaştırır. Cümlede bu hızın nedeni açıklanmamıştır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_3_sinif_turkce_konu2_cumlede_anlam_2",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G3-TÜRK-ATATÜR-02",
+        "question": "“Atatürk’ü tanıtan iki kitabı karşılaştırdık. İlk kitapta daha çok fotoğraf, ikincisinde daha kısa yazılar vardı.”\nİlk kitap hakkında hangisi söylenebilir?",
+        "choices": [
+          "İkinci kitaptan daha çok fotoğraf içerir.",
+          "Yazıları ikinci kitaptan daha kısadır.",
+          "İkinci kitaptan daha az fotoğraf içerir."
+        ],
+        "correctAnswer": 0,
+        "explanation": "“İlk kitapta daha çok fotoğraf” ifadesi karşılaştırmanın ilk bölümüdür. Daha kısa yazılar ise ikinci kitabın özelliğidir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_3_sinif_turkce_konu2_cumlede_anlam_2",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G3-TÜRK-ATATÜR-03",
+      "reasons": [
+        "theme_alignment_and_reading_reasoning"
+      ],
+      "before": {
+        "id": "T2-G3-TÜRK-ATATÜR-03",
+        "question": "Hangi seçenekteki olay tamamen **hayal ürünüdür** (gerçek hayatta yaşanması imkansızdır)?",
+        "choices": [
+          "Kedi, ağacın dalına tırmanıp kuşları izledi.",
+          "Rüzgarın şiddetiyle evin çatısındaki kiremitler uçtu.",
+          "Bulutlar kendi aralarında konuşup kimin daha pofuduk olduğunu tartıştı."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Bulutların konuşup tartışması insana ait davranışların bulutlara verilmesidir. Diğer olaylar gerçek yaşamda olabilir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_3_sinif_turkce_konu2_cumlede_anlam_3",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G3-TÜRK-ATATÜR-03",
+        "question": "“Selin, müzede gördüğü Atatürk fotoğrafını çok beğendi. Evde bununla ilgili bir masal yazdı.”\nMasalın hangi cümlesi hayal ürünüdür?",
+        "choices": [
+          "Fotoğrafın altında bir tarih yazıyordu.",
+          "Müze görevlisi ziyaretçilere bilgi verdi.",
+          "Fotoğraf çerçevesi konuşup Selin’e hikâye anlattı."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Bir çerçeve konuşamaz. Fotoğrafın altında bir tarih bulunması ve bir görevlinin bilgi vermesi ise gerçekleşebilir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_3_sinif_turkce_konu2_cumlede_anlam_3",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G3-TÜRK-ATATÜR-04",
+      "reasons": [
+        "theme_alignment_and_reading_reasoning"
+      ],
+      "before": {
+        "id": "T2-G3-TÜRK-ATATÜR-04",
+        "question": "(I) Annem sabah erkenden kalktı. (II) Tavaya biraz yağ koyup yumurtaları kırdı. (III) Yumurtalar pişince sofrayı hazırladı. (IV) Biz hep birlikte afiyetle kahvaltı yaptık.\nYukarıdaki metinde anlatılan olayların oluş sırasına göre **ilk** gerçekleşen eylem hangisidir?",
+        "choices": [
+          "Sofranın hazırlanması",
+          "Annemin uyanması",
+          "Yumurtaların tavaya kırılması"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Olayların oluş sırası (kronolojik veya mantıksal akış) takip edildiğinde doğru dizilim 'Annemin uyanması' şeklindedir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_3_sinif_turkce_konu2_cumlede_anlam_4",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G3-TÜRK-ATATÜR-04",
+        "question": "Ankara’da Türkiye Büyük Millet Meclisi 23 Nisan 1920’de açıldı. Cumhuriyet 29 Ekim 1923’te ilan edildi.\nZaman şeridine bu iki olay eskiden yeniye nasıl yazılır?",
+        "choices": [
+          "Cumhuriyetin ilanı → Meclisin açılması",
+          "Meclisin açılması → Cumhuriyetin ilanı",
+          "İki olay aynı yıla yazılır."
+        ],
+        "correctAnswer": 1,
+        "explanation": "1920, 1923’ten önce gelir. Bu yüzden önce Meclisin açılışı, sonra Cumhuriyetin ilanı yazılır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_3_sinif_turkce_konu2_cumlede_anlam_4",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G3-TÜRK-ATATÜR-05",
+      "reasons": [
+        "theme_alignment_and_reading_reasoning"
+      ],
+      "before": {
+        "id": "T2-G3-TÜRK-ATATÜR-05",
+        "question": "\"Kerem, dün öğleden sonra parkta arkadaşlarıyla doyasıya maç yaptı.\"\nBu cümlede aşağıdaki 5N 1K sorularından hangisinin cevabı **yoktur**?",
+        "choices": [
+          "Neden?",
+          "Kim?",
+          "Nerede?"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Kerem (Kim), dün öğleden sonra (Ne zaman), parkta (Nerede) maç yaptı. Ama neden yaptığı yazmıyor.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_3_sinif_turkce_konu2_cumlede_anlam_5",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G3-TÜRK-ATATÜR-05",
+        "question": "“Aslı, pazartesi sabahı okul kütüphanesinde Atatürk’ün çocukluğunu anlatan bir kitap okudu.”\nHangi sorunun cevabı cümlede yoktur?",
+        "choices": [
+          "Kitabı neden okudu?",
+          "Kitabı ne zaman okudu?",
+          "Kitabı nerede okudu?"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Cümle zamanı “pazartesi sabahı”, yeri “okul kütüphanesinde” diye bildirir. Aslı’nın kitabı niçin okuduğu söylenmez.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_3_sinif_turkce_konu2_cumlede_anlam_5",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G3-TÜRK-ATATÜR-06",
+      "reasons": [
+        "theme_alignment_and_reading_reasoning"
+      ],
+      "before": {
+        "id": "T2-G3-TÜRK-ATATÜR-06",
+        "question": "\"Bir karınca ne kadar çalışkansa, arı da en az onun kadar üretkendir.\" cümlesinde arı ile karınca hangi yönden karşılaştırılmıştır?",
+        "choices": [
+          "Büyüklükleri yönünden",
+          "Renkleri yönünden",
+          "Çalışkanlık ve üretkenlik yönünden"
+        ],
+        "correctAnswer": 2,
+        "explanation": "‘Çalışkan’ ve ‘üretken’ sözcükleri karşılaştırılan özellikleri belirtir. Cümlede büyüklük veya renk hakkında bilgi yoktur.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_3_sinif_turkce_konu2_cumlede_anlam_6",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G3-TÜRK-ATATÜR-06",
+        "question": "“Cumhuriyet sergisinde Ada eski bir mektubu, Cem eski bir gazete sayfasını inceledi. İkisi de gördükleri tarihlerden birini defterlerine yazdı.”\nAda ile Cem’in yaptıkları işin ortak yanı hangisidir?",
+        "choices": [
+          "İkisi de gazete sayfası incelemiştir.",
+          "İkisi de mektubun tamamını yazmıştır.",
+          "İkisi de bir tarihi defterine kaydetmiştir."
+        ],
+        "correctAnswer": 2,
+        "explanation": "İnceledikleri belgeler farklıdır. “İkisi de” ifadesi ortak davranışı gösterir: belgelerinde gördükleri bir tarihi not etmek.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_3_sinif_turkce_konu2_cumlede_anlam_6",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G3-TÜRK-ATATÜR-07",
+      "reasons": [
+        "theme_alignment_and_reading_reasoning"
+      ],
+      "before": {
+        "id": "T2-G3-TÜRK-ATATÜR-07",
+        "question": "\"Eyvah, ocaktaki yemeğin altını kapatmayı unuttum!\" cümlesinde hangi duygu hakimdir?",
+        "choices": [
+          "Sevinç",
+          "Pişmanlık",
+          "Telaş (Panik)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "\"Eyvah, ocaktaki yemeğin altını kapatmayı unuttum!\" cümlesinde hangi duygu ha 'Telaş (Panik)' olarak bilinir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_3_sinif_turkce_konu2_cumlede_anlam_7",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G3-TÜRK-ATATÜR-07",
+        "question": "“Mert, 23 Nisan töreninde ilk kez şiir okuyacaktı. ‘Ya dizeleri unutursam?’ diye düşündü.”\nMert’in düşüncesi hangi duyguyu gösterir?",
+        "choices": [
+          "Şaşkınlık",
+          "Kaygı",
+          "Pişmanlık"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Mert henüz şiiri okumamıştır. Dizeleri unutma olasılığı onu kaygılandırıyor; geçmişte yaptığı bir işe pişman değildir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_3_sinif_turkce_konu2_cumlede_anlam_7",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G3-TÜRK-ATATÜR-08",
+      "reasons": [
+        "theme_alignment_and_reading_reasoning"
+      ],
+      "before": {
+        "id": "T2-G3-TÜRK-ATATÜR-08",
+        "question": "Metin: \"Köpek, ormanda tek başına kalmıştı. Karnı çok açtı ve üşüyordu. Tam o sırada yaşlı bir adam yaklaşıp ona sıcak bir tas çorba ve ekmek verdi. Köpek, adama minnetle baktı.\"\nBu metnin ana fikri (bize verdiği ders) aşağıdakilerden hangisidir?",
+        "choices": [
+          "Ormanlar çok tehlikeli yerlerdir.",
+          "Zor durumda olan canlılara yardım etmek güzel ve önemli bir davranıştır.",
+          "Köpekler çorba içmeyi çok severler."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Metnin geneli değerlendirildiğinde yazarın okuyucuya vermek istediği asıl mesaj 'Zor durumda olan canlılara yardım etmek güzel ve önemli bir davranıştır.' yargısıdır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_3_sinif_turkce_konu2_cumlede_anlam_8",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G3-TÜRK-ATATÜR-08",
+        "question": "“Sınıf, Atatürk ve Kahramanlarımız sergisine hazırlanıyordu. Ece, resim getiremeyen arkadaşına kendi resimlerinden birini verdi. Arkadaşı da iki resmin açıklamasını yazdı.”\nMetnin ana düşüncesi hangisidir?",
+        "choices": [
+          "Yardımlaşınca herkes ortak bir işe katkı verebilir.",
+          "Bir sergiye yalnızca resim çizenler katılabilir.",
+          "Bir sergide açıklama yazmak gereksizdir."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Ece resim paylaşır, arkadaşı açıklamaları yazar. Farklı işler üstlenerek birlikte sergiye katkıda bulunurlar.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_3_sinif_turkce_konu2_cumlede_anlam_8",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G3-TÜRK-ATATÜR-09",
+      "reasons": [
+        "theme_alignment_and_reading_reasoning"
+      ],
+      "before": {
+        "id": "T2-G3-TÜRK-ATATÜR-09",
+        "question": "Aşağıdaki cümlelerin hangisinde \"abartı\" kullanılmıştır?",
+        "choices": [
+          "Kardeşim ağlamaktan gözyaşlarıyla odayı göle çevirdi.",
+          "Havalar ısınınca kalın montlarımızı dolaba kaldırdık.",
+          "Yağmur çok şiddetli yağınca sokaklar su içinde kaldı."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Gözyaşlarının bir odayı göle çevirmesi gerçek ölçüyü aşar. Çok ağlamayı vurgulamak için abartılı anlatım kullanılmıştır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_3_sinif_turkce_konu2_cumlede_anlam_9",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G3-TÜRK-ATATÜR-09",
+        "question": "“23 Nisan törenine katılan Deniz heyecanını anlatmak istedi.”\nAşağıdaki cümlelerden hangisinde duygusunu abartarak anlatır?",
+        "choices": [
+          "Tören başlamadan önce yerime oturdum.",
+          "Sahneye çıkarken heyecanlandım.",
+          "Heyecandan kalbim göğsümden fırlayacaktı."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Deniz’in kalbi gerçekten göğsünden çıkmaz. Bu ifade heyecanın büyüklüğünü anlatmak için abartılır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_3_sinif_turkce_konu2_cumlede_anlam_9",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G3-TÜRK-ATATÜR-10",
+      "reasons": [
+        "theme_alignment_and_reading_reasoning"
+      ],
+      "before": {
+        "id": "T2-G3-TÜRK-ATATÜR-10",
+        "question": "Sözel Mantık: Aslı, Bora ve Can hafta sonu sinema, tiyatro ve müzeye gitmişlerdir.\n- Aslı müzeye gitmemiştir.\n- Can sinemaya gitmiştir.\nBu bilgilere göre Aslı ve Bora sırasıyla nerelere gitmiştir? (Herkes farklı bir yere gitmiştir).",
+        "choices": [
+          "Aslı: Sinema, Bora: Müze",
+          "Aslı: Müze, Bora: Tiyatro",
+          "Aslı: Tiyatro, Bora: Müze"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Can sinemaya gittiyse Aslı ve Bora'ya müze ve tiyatro kalır. Aslı müzeye gitmediyse tiyatroya gitmiştir. Bora da müzeye gitmiştir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_3_sinif_turkce_konu2_cumlede_anlam_10",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G3-TÜRK-ATATÜR-10",
+        "question": "Okul sergi panosuna “Atatürk’ün Çocukluğu”, “İlk Meclis” ve “Cumhuriyet Bayramı” yazıları asılacak. İlk Meclis yazısı ortada, Cumhuriyet Bayramı yazısı sağda olacak.\nEn solda hangi yazı yer alır?",
+        "choices": [
+          "Cumhuriyet Bayramı",
+          "Atatürk’ün Çocukluğu",
+          "İlk Meclis"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Orta ve sağ yerler bellidir. Geriye sadece sol yer ve “Atatürk’ün Çocukluğu” yazısı kalır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_3_sinif_turkce_konu2_cumlede_anlam_10",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
       "id": "T2-G1-TÜRK-ÇEVREM-10",
       "reasons": [
         "repeated_noun_template_and_topic_repair"
