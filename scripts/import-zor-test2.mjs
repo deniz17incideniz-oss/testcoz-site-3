@@ -31,6 +31,7 @@ import {repairAreaHardTwo} from '../data/imports/zor-test2-area4.mjs';
 import {repairSentencesHardTwo} from '../data/imports/zor-test2-sentences4.mjs';
 import {repairVocabularyHardTwo} from '../data/imports/zor-test2-vocabulary4.mjs';
 import {repairSpellingHardTwo} from '../data/imports/zor-test2-spelling4.mjs';
+import {repairNatureTurkishHardTwo} from '../data/imports/zor-test2-nature-turkish3.mjs';
 const raw=fs.readFileSync('data/imports/zor-test2-final.md','utf8').replace(/\r/g,'');
 const records=raw.split(/^final_id: /m).slice(1).map(part=>{
  const chunk=part.split(/^---$/m)[0],r={final_id:chunk.split('\n')[0].trim()};
@@ -100,6 +101,7 @@ repairAreaHardTwo([...bank.values()],changes);
 repairSentencesHardTwo([...bank.values()],changes);
 repairVocabularyHardTwo([...bank.values()],changes);
 repairSpellingHardTwo([...bank.values()],changes);
+repairNatureTurkishHardTwo([...bank.values()],changes);
 let templateCount=0;
 for(const t of bank.values()) {
  const rows=templateRepairs[t.slug];if(!rows)continue;
