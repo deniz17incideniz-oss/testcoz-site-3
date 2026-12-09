@@ -33,6 +33,7 @@ import {repairVocabularyHardTwo} from '../data/imports/zor-test2-vocabulary4.mjs
 import {repairSpellingHardTwo} from '../data/imports/zor-test2-spelling4.mjs';
 import {repairNatureTurkishHardTwo} from '../data/imports/zor-test2-nature-turkish3.mjs';
 import {repairAtaturkTurkishHardTwo} from '../data/imports/zor-test2-ataturk-turkish3.mjs';
+import {repairValuesTurkishHardTwo} from '../data/imports/zor-test2-values-turkish3.mjs';
 const raw=fs.readFileSync('data/imports/zor-test2-final.md','utf8').replace(/\r/g,'');
 const records=raw.split(/^final_id: /m).slice(1).map(part=>{
  const chunk=part.split(/^---$/m)[0],r={final_id:chunk.split('\n')[0].trim()};
@@ -142,6 +143,7 @@ for(const t of bank.values())for(const q of t.questions){
  changes.push({id:q.id,reasons:['verified_answer_or_wording_defect'],before,after:structuredClone(q)});preciseCount++;
 }
 if(preciseCount!==Object.keys(preciseFixes).length)throw new Error(`Missing precise fix: ${preciseCount}`);
+repairValuesTurkishHardTwo([...bank.values()],changes);
 fs.writeFileSync('data/tests/zor-test2-final.js','// Imported final bank; reproducible with npm run import:zor-test2.\n(function(){ window.TESTCOZ_TESTS = window.TESTCOZ_TESTS || []; window.TESTCOZ_TESTS.push(...'+JSON.stringify([...bank.values()],null,2)+'); })();\n');
 fs.writeFileSync('data/imports/zor-test2-change-log.json',JSON.stringify({sourceSha256:crypto.createHash('sha256').update(raw).digest('hex'),changes},null,2)+'\n');
 console.log(JSON.stringify({tests:bank.size,questions:records.length,visuals:vi,duplicateCorrections:tr+en,changedQuestions:new Set(changes.map(c=>c.id)).size,changeEvents:changes.length}));
