@@ -269,6 +269,12 @@
     const back = document.getElementById("testBackLink");
     if (back) back.href = topicUrl();
     renderPurpose();
+    if (learningMode) {
+      const infoText = document.querySelector(".test-wrapper > .info-box:not(.test-purpose-box) p");
+      if (infoText && infoText.firstChild && infoText.firstChild.nodeType === Node.TEXT_NODE) {
+        infoText.firstChild.textContent = "Her cevaptan sonra çözümü inceleyebilir ve tekrar deneyebilirsin. Soru öneri ve geri bildirimlerin için ";
+      }
+    }
     const modeBox = document.createElement("p");
     modeBox.className = "test-mode-choice";
     const modeLink = document.createElement("a");

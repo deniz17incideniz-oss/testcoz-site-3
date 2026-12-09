@@ -8,6 +8,7 @@ test('öğrenme modu tekrar denetir ve sonucu normal istatistiğe göndermez', a
   await page.goto(url);
   await page.getByRole('link',{name:'Öğrenme moduna geç'}).click();
   await expect(page).toHaveURL(/mod=ogrenme/);
+  await expect(page.locator('.test-wrapper > .info-box:not(.test-purpose-box)')).toContainText('Her cevaptan sonra');
   await page.locator('[data-choice="0"]').click();
   await expect(page.locator('#learningFeedback')).toContainText('Bu cevap doğru değil');
   await expect(page.locator('#learningFeedback')).toContainText('Çözüm:');
