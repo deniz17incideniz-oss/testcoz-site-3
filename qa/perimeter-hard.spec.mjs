@@ -8,11 +8,11 @@ const expected = [
   ['en büyük ve en küçük çevreleri','50','74 − 24 = 50'],
   ['üç kenarına ikişer sıra','90','3 × 2 × 15 = 90'],
   ['birer kenarları tamamen','14','2 × 7 = 14'],
-  ['iki sırada da ip çekilmiyor','74','2 × 37 = 74'],
+  ['iki sırada da ip çekilmiyor','74 m','2 × 37 = 74'],
   ['Uzun kenarından 3 cm','44','50 − 2 × 3 = 44'],
   ['üçgen çerçevenin kenarları','11','44 ÷ 4 = 11'],
   ['ikinci bahçenin etrafında','8','2 × 4 = 8'],
-  ['bir köşesinden 3 cm','Değişmez.','iki yeni kenar oluşur'],
+  ['küçük kare kesilip çıkarılıyor','Değişmez.','iki yeni kenar oluşur'],
   ['çevre 48 cm’yi geçmeyecektir','9','18 ÷ 2 = 9'],
 ];
 test('the hard perimeter test exercises ten worked questions at 320 pixels', async ({ page }) => {
