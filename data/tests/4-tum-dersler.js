@@ -404,13 +404,33 @@
       8: forceVisual("magnet-distance", "A ve B’de kullanılan mıknatıs ve ataş türü aynı. A’da başlangıçta araları 2 cm ve ataş hareket etti. B’de 8 cm ve ataş kıpırdamadı.", "İki denemede yüzey ve kullanılan araçlar aynı. Yalnız görseldeki gözleme dayanarak hangisi söylenebilir?", ["Bu düzenekte ataş 2 cm’de hareket etti, 8 cm’de etmedi.", "Mıknatıs 8 cm uzaktaki hiçbir cisme kuvvet uygulayamaz.", "Ataşı hareket ettiren şey mıknatısa değmesidir.", "Bütün mıknatıslar ataşı en fazla 2 cm’den hareket ettirir."], "Bu düzenekte ataş 2 cm’de hareket etti, 8 cm’de etmedi.", "Görsel yalnız bu iki denemenin sonucunu gösteriyor. 8 cm’de ataşın hareket etmemesi, mıknatısın orada hiç çekim uygulamadığını kanıtlamaz.")
     }
   };
+  function lightSoundVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-light-sound-" + name + ".svg", imageAlt: alt };
+  }
+  const lightSoundVisuals = {
+    kolay: {
+      1: lightSoundVisual("desk", "A’da masa lambasının ışığı sola doğru masanın dışına yöneliyor. B’de ışık aşağı doğru defterin üzerine düşüyor.", "Deftere yazmak isteyen öğrenci, görseldeki hangi düzeni neden seçmelidir?", ["A’yı; lamba ışığı defterin üzerine düşüyor.", "A’yı; lambanın yönü aydınlatmayı etkilemez.", "B’yi; ışık doğrudan deftere yöneltilmiş.", "B’yi; defteri lambadan uzaklaştırmak gerekir."], "B’yi; ışık doğrudan deftere yöneltilmiş.", "B’de ışık defterin bulunduğu yere düşer. A’da ışık yana gider, defteri aydınlatmaz. Işığı ihtiyaç duyulan yere yöneltmek uygun aydınlatmadır."),
+      3: lightSoundVisual("speaker", "Konuşan bir kişi A mikrofonuna doğru konuşuyor. A, B ses sistemine; B, C hoparlörüne bağlı. Sesin yayıldığını anlatan çizgiler C’nin sağında.", "Okul etkinliğinde C ile gösterilen hoparlör ne işe yarar?", ["Konuşmacının sesini sisteme alır.", "Konuşmayı daha sonra dinlemek için kaydeder.", "Sistemden gelen sesi salona yayar.", "Salondaki sesi bütünüyle keser."], "Sistemden gelen sesi salona yayar.", "Mikrofon konuşmayı alır. Sistemden gelen sesi salona yayan araç C’deki hoparlördür."),
+      5: lightSoundVisual("empty-room", "İki boş sınıfta da perdeler açık ve pencereden gün ışığı geliyor. A’da lamba açık, B’de kapalı.", "Gün ışığı yeterliyken boş sınıfta hangi uygulama gereksiz elektrik tüketimini önler?", ["A’daki lambayı açık bırakmak", "B’deki gibi lambayı kapalı tutmak", "Perdeyi çekip lambayı açmak", "İkinci bir lamba daha açmak"], "B’deki gibi lambayı kapalı tutmak", "Her iki sınıf da boş ve gün ışığı alıyor. B’de lambanın kapalı olması bu durumda gereksiz elektrik tüketimini önler.")
+    },
+    orta: {
+      1: lightSoundVisual("street", "A lambasının çizgileri yürüyüş yoluna ve yukarıya doğru yayılıyor. B lambasının üstünde bir kapak var ve ışığı yalnızca aşağıdaki yürüyüş yoluna düşüyor.", "İki lambanın da yürüyüş yolunu yeterince aydınlattığı ölçülmüş. Hangisi gökyüzüne daha az gereksiz ışık gönderir ve neden?", ["A, çünkü yukarıya da ışık gönderir.", "B, çünkü kapağı ışığı yola yönlendirir.", "A, çünkü lambanın çevresi açıktır.", "İkisi eşittir, çünkü ikisi de yolu aydınlatır."], "B, çünkü kapağı ışığı yola yönlendirir.", "Yolun aydınlanması ile gökyüzüne ışık saçılması farklıdır. B’de üstteki kapak ışığın yukarı yayılmasını engeller ve ışığı yola yönlendirir."),
+      4: lightSoundVisual("door", "İki düzende hoparlör solda, ölçer aynı uzaklıkta sağda. Kapı açıkken ses ölçerin göstergesi 4 birim, kapalıyken 2 birim.", "Hoparlörün ayarı ve ölçerin yeri aynı tutuluyor. Bu ölçümlere dayanarak ne söylenebilir?", ["Kapı kapatılınca ölçere daha az ses ulaştı.", "Kapı açılınca ölçere daha az ses ulaştı.", "Kapalı kapı sesi tamamen kesti.", "Kapının açık veya kapalı olması sonucu değiştirmedi."], "Kapı kapatılınca ölçere daha az ses ulaştı.", "Değiştirilen koşul kapının durumudur. Gösterge 4’ten 2’ye düşmüştür. Ses azalmıştır ama gösterge sıfır olmadığı için tamamen kesilmemiştir."),
+      7: lightSoundVisual("power", "A ampulünün gücü 40 W, B’nin 9 W. İkisi de aynı parlaklıkta ışık verir.", "İki ampul eşit süreyle kullanılacak ve ikisi de masayı yeterince aydınlatıyor. Hangisi daha az elektrik enerjisi tüketir?", ["A, çünkü gücü daha büyük.", "A, çünkü 40 W daha parlak demektir.", "B, çünkü aynı süre boyunca daha düşük güç kullanır.", "İkisi eşit, çünkü parlaklıkları aynı."], "B, çünkü aynı süre boyunca daha düşük güç kullanır.", "B, 9 W; A ise 40 W güç kullanır. Süre aynı olduğunda daha düşük güçlü ampul daha az enerji tüketir. Aynı parlaklık, aynı enerji tüketimi demek değildir.")
+    },
+    zor: {
+      4: lightSoundVisual("sky", "A’da lambanın üstü açık ve ışık yana ve yukarıya da yayılıyor; gözlemde 2 yıldız sayılmış. B’de lamba kapaklı, ışık aşağıya yönelmiş; 5 yıldız sayılmış.", "Aynı bahçede art arda yapılan iki gözlemde de hava açık, lamba ve gözlem yeri aynı. Yalnız lambanın üstüne kapak eklenmiş. Bu gözlem hangi görüşü destekler?", ["Kapak eklenince gökyüzünde yeni yıldızlar oluşur.", "Gökyüzüne giden yapay ışığı azaltmak yıldızların görülmesini kolaylaştırabilir.", "İlk gözlemde gökyüzünde yalnız iki yıldız vardı.", "Kapak, lambanın daha fazla ışık üretmesini sağlamıştır."], "Gökyüzüne giden yapay ışığı azaltmak yıldızların görülmesini kolaylaştırabilir.", "Kapaklı düzende ışık aşağıya yöneliyor ve aynı noktadan 2 yerine 5 yıldız seçilebiliyor. Değişen yıldız sayısı değil, gözlemcinin görebildiği yıldız sayısıdır."),
+      8: lightSoundVisual("noise", "Ses göstergesi önce ve sonra: girişte 6 ve 4, teneffüste 8 ve 3, çıkışta 5 ve 4 birim.", "Okulda bir düzenleme yapılmadan önce ve yapıldıktan sonra, ölçer koridorun aynı yerinde kullanıldı. Grafiğe göre ses göstergesi en çok hangi zaman diliminde ve kaç birim azalmıştır?", ["Girişte 3 birim", "Teneffüste 5 birim", "Teneffüste 8 birim", "Çıkışta 4 birim"], "Teneffüste 5 birim", "Azalmayı bulmak için önceki değerden sonraki değeri çıkarırız. Giriş 6 − 4 = 2, teneffüs 8 − 3 = 5, çıkış 5 − 4 = 1 birim. En büyük azalma teneffüstedir.")
+    }
+  };
   Object.entries(verbalSubjects).forEach(([subject,{name,topics}])=>{
     Object.entries(topics).forEach(([topic,config])=>{
       levels.forEach(d=>{
         const authored=topic==="okuma-anlama"?readingByLevel[d]:topic==="cumle-bilgisi"?sentencesByLevel[d]:topic==="soz-varligi"?vocabularyByLevel[d]:null;
         const questionSet = authored || verbal(config,d);
         const illustrated = topic === "insanlar-yerler-ve-cevreler" ? placeVisuals[d]
-          : topic === "kuvvetin-etkileri" ? forceVisuals[d] : null;
+          : topic === "kuvvetin-etkileri" ? forceVisuals[d]
+          : topic === "aydinlatma-ve-ses-teknolojileri" ? lightSoundVisuals[d] : null;
         if (illustrated) {
           for (const [index, question] of Object.entries(illustrated)) questionSet[Number(index)-1] = question;
         }
