@@ -136,8 +136,9 @@ function pageHtml(test) {
   <main>
     <div class="container"><nav class="breadcrumb"><a href="../index.html">Ana Sayfa</a><span>›</span><a href="../sinif-${test.classLevel}.html">${test.classLevel}. Sınıf</a><span>›</span><a href="${subjectUrl}">${esc(test.subjectName)}</a><span>›</span><span>${esc(test.topicName)}</span></nav></div>
     <section class="section test-landing-section"><div class="container"><article class="study-content test-landing">
-      <span class="eyebrow">${test.classLevel}. Sınıf ${esc(test.subjectName)} • ${label} Seviye</span>
+      <span class="eyebrow">${test.classLevel}. Sınıf ${esc(test.subjectName)} • ${label} Seviye • ${test.questions.length} Soru</span>
       <h1>${test.classLevel}. Sınıf ${esc(test.subjectName)} ${esc(test.topicName)} ${label} Test ${test.testNumber}</h1>
+      <div class="test-landing-actions"><a class="btn btn-primary btn-lg" href="${runnerUrl}">Teste Başla</a><a class="btn btn-secondary btn-lg" href="${subjectUrl}">Konuya Geri Dön</a></div>
       <p>${esc(meta.description)}</p>
       <h2>Bu testte neler var?</h2>
       <ul><li>Soru sayısı: ${test.questions.length}</li><li>Seviye: ${label}</li><li>Ders: ${esc(test.subjectName)}</li><li>Konu: ${esc(test.topicName)}</li><li>Yaklaşık süre: ${minutes} dakika; bu bir süre sınırı değildir.</li></ul>
@@ -147,7 +148,6 @@ function pageHtml(test) {
       <h2>Sık yapılan hatalar</h2><ul>${meta.commonMistakes.map(mistake => `<li>${esc(mistake)}</li>`).join("")}</ul>
       <h2>Teste başlamadan önce</h2><p>${esc(meta.preparationTip)}</p>
       <details class="sample-question"><summary>Bu seviyeden örnek bir soruyu incele</summary><p>${esc(test.questions[0].question)}</p>${test.questions[0].image ? `<img src="../${esc(test.questions[0].image)}" alt="${esc(test.questions[0].imageAlt)}" width="720" height="320" loading="lazy" class="question-image">` : ""}<ul>${test.questions[0].choices.map(c=>`<li>${esc(c)}</li>`).join("")}</ul><details><summary>Çözümü gör</summary><p>${esc(test.questions[0].explanation)}</p></details></details>
-      <div class="test-landing-actions"><a class="btn btn-primary btn-lg" href="${runnerUrl}">Teste Başla</a><a class="btn btn-secondary btn-lg" href="${subjectUrl}">Konuya Geri Dön</a></div>
       <h2>Testi bitirdikten sonra ne yapmalısın?</h2><p>${esc(meta.afterTestTip)}</p><h3>Veliler için kısa öneri</h3><p>${esc(meta.parentTip)}</p><p>Sonuç ekranındaki Yanlışlarını Öğren bağlantısıyla boş ve yanlış sorularına dön. Açıklamayı okuduktan sonra çözüm yolunu kendi sözlerinle anlat.</p>
       <nav aria-label="Aynı konunun diğer seviyeleri" class="difficulty-actions">${related.map(t=>`<a class="difficulty-link" href="../${t.pageUrl}">${esc(t.difficulty)} · Test ${t.testNumber}</a>`).join("")}</nav>
       <p class="study-note">Öğrenme alanı: ${esc(test.topicName)}. Buradaki beceriler çalışma odağını anlatır; resmî MEB öğrenme çıktısı kodları değildir. testcoz.pro, Millî Eğitim Bakanlığı’nın resmî sitesi değildir.</p>
