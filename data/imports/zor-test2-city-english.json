@@ -1,0 +1,42 @@
+{
+  "T2-G3-INGI-LIFEIN-01": {
+    "question": "I need bread and medicine. First I visit the bakery. Where should I go next?",
+    "choices": [
+      "To the pharmacy.",
+      "To the bakery again.",
+      "To the playground."
+    ],
+    "correctAnswer": 0,
+    "explanation": "Bread ekmek, medicine ilaçtır. Ekmek fırından alındıktan sonra ilaç için pharmacy yani eczaneye gidilir."
+  },
+  "T2-G3-INGI-LIFEIN-03": {
+    "question": "The bus goes to the library. The train goes to the airport. I want to borrow books. Which vehicle should I take?",
+    "choices": [
+      "The train.",
+      "Either vehicle.",
+      "The bus."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Borrow books kitap ödünç almak demektir. Bu amaç için library gerekir; kütüphaneye giden araç otobüstür."
+  },
+  "T2-G3-INGI-LIFEIN-06": {
+    "question": "We want to see old objects and learn about the past. Which city place fits our plan?",
+    "choices": [
+      "A supermarket.",
+      "A bus stop.",
+      "A museum."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Old objects eski nesneler, the past geçmiş demektir. Bunları inceleyip geçmişi öğrenebileceğimiz yer museum yani müzedir."
+  },
+  "T2-G3-INGI-LIFEIN-07": {
+    "question": "A visitor asks, \"Where is the station?\" Which answer gives a place instead of a time?",
+    "choices": [
+      "Next to the hospital.",
+      "At eight o’clock.",
+      "On Monday morning."
+    ],
+    "correctAnswer": 0,
+    "explanation": "Where yer sorar. Next to the hospital hastanenin yanında demektir; diğer iki cevap zaman bildirir."
+  }
+}

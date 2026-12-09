@@ -19842,7 +19842,8 @@
     {
       "id": "T2-G3-INGI-LIFEIN-01",
       "reasons": [
-        "untranslated_answer"
+        "untranslated_answer",
+        "city_vocabulary_in_context"
       ],
       "before": {
         "id": "T2-G3-INGI-LIFEIN-01",
@@ -19861,14 +19862,14 @@
       },
       "after": {
         "id": "T2-G3-INGI-LIFEIN-01",
-        "question": "What is the correct translation for 'Silgi' in an English story?",
+        "question": "I need bread and medicine. First I visit the bakery. Where should I go next?",
         "choices": [
-          "Dictionary",
-          "Sun",
-          "Eraser"
+          "To the pharmacy.",
+          "To the bakery again.",
+          "To the playground."
         ],
-        "correctAnswer": 2,
-        "explanation": "“Silgi” sözcüğünün İngilizce karşılığı “Eraser”dır.",
+        "correctAnswer": 0,
+        "explanation": "Bread ekmek, medicine ilaçtır. Ekmek fırından alındıktan sonra ilaç için pharmacy yani eczaneye gidilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -19915,7 +19916,8 @@
     {
       "id": "T2-G3-INGI-LIFEIN-03",
       "reasons": [
-        "untranslated_answer"
+        "untranslated_answer",
+        "city_vocabulary_in_context"
       ],
       "before": {
         "id": "T2-G3-INGI-LIFEIN-03",
@@ -19934,14 +19936,14 @@
       },
       "after": {
         "id": "T2-G3-INGI-LIFEIN-03",
-        "question": "What is the correct translation for 'Çanta' in an English story?",
+        "question": "The bus goes to the library. The train goes to the airport. I want to borrow books. Which vehicle should I take?",
         "choices": [
-          "Bag",
-          "Door",
-          "Dictionary"
+          "The train.",
+          "Either vehicle.",
+          "The bus."
         ],
-        "correctAnswer": 0,
-        "explanation": "“Çanta” sözcüğünün İngilizce karşılığı “Bag”dır.",
+        "correctAnswer": 2,
+        "explanation": "Borrow books kitap ödünç almak demektir. Bu amaç için library gerekir; kütüphaneye giden araç otobüstür.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -20025,7 +20027,8 @@
     {
       "id": "T2-G3-INGI-LIFEIN-06",
       "reasons": [
-        "untranslated_answer"
+        "untranslated_answer",
+        "city_vocabulary_in_context"
       ],
       "before": {
         "id": "T2-G3-INGI-LIFEIN-06",
@@ -20044,14 +20047,14 @@
       },
       "after": {
         "id": "T2-G3-INGI-LIFEIN-06",
-        "question": "What is the correct translation for 'Pencere' in an English story?",
+        "question": "We want to see old objects and learn about the past. Which city place fits our plan?",
         "choices": [
-          "Bag",
-          "Window",
-          "Dictionary"
+          "A supermarket.",
+          "A bus stop.",
+          "A museum."
         ],
-        "correctAnswer": 1,
-        "explanation": "“Pencere” sözcüğünün İngilizce karşılığı “Window”dır.",
+        "correctAnswer": 2,
+        "explanation": "Old objects eski nesneler, the past geçmiş demektir. Bunları inceleyip geçmişi öğrenebileceğimiz yer museum yani müzedir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -20061,7 +20064,8 @@
     {
       "id": "T2-G3-INGI-LIFEIN-07",
       "reasons": [
-        "untranslated_answer"
+        "untranslated_answer",
+        "city_vocabulary_in_context"
       ],
       "before": {
         "id": "T2-G3-INGI-LIFEIN-07",
@@ -20080,14 +20084,14 @@
       },
       "after": {
         "id": "T2-G3-INGI-LIFEIN-07",
-        "question": "What is the correct translation for 'Hava' in an English story?",
+        "question": "A visitor asks, \"Where is the station?\" Which answer gives a place instead of a time?",
         "choices": [
-          "Dictionary",
-          "Soil",
-          "Air"
+          "Next to the hospital.",
+          "At eight o’clock.",
+          "On Monday morning."
         ],
-        "correctAnswer": 2,
-        "explanation": "“Hava” sözcüğünün İngilizce karşılığı “Air”dır.",
+        "correctAnswer": 0,
+        "explanation": "Where yer sorar. Next to the hospital hastanenin yanında demektir; diğer iki cevap zaman bildirir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -50192,6 +50196,3014 @@
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_turkce_konu4_okudugunu_anlama_10",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G2-MATE-NESNEL-01",
+      "reasons": [
+        "geometry_topic_alignment"
+      ],
+      "before": {
+        "id": "T2-G2-MATE-NESNEL-01",
+        "question": "20 tane cevizi 4 çocuğa eşit olarak paylaştırırsak, her çocuğa kaç ceviz düşer?",
+        "choices": [
+          "4",
+          "5",
+          "6"
+        ],
+        "correctAnswer": 1,
+        "explanation": "20 / 4 = 5",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_2_sinif_matematik_konu4_bolme_1",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G2-MATE-NESNEL-01",
+        "question": "Ayşe dikdörtgen bir kartın çevresini kalemle kâğıda çiziyor. Kartı çevirip yeniden çizdiğinde hangi özellik aynı kalır?",
+        "choices": [
+          "Uzun kenarın kâğıttaki yönü",
+          "Şeklin kenar ve köşe sayısı",
+          "Kartın kâğıt üzerindeki yeri"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Kartı çevirmek uzun kenarın yönünü değiştirebilir. Çizilen iki dikdörtgenin de dört kenarı ve dört köşesi vardır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_2_sinif_matematik_konu4_bolme_1",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G2-MATE-NESNEL-02",
+      "reasons": [
+        "geometry_topic_alignment"
+      ],
+      "before": {
+        "id": "T2-G2-MATE-NESNEL-02",
+        "question": "\"12 - 3 = 9\"\n\"9 - 3 = 6\"\n\"6 - 3 = 3\"\n\"3 - 3 = 0\"\nYukarıda ardışık çıkarma işlemi şeklinde verilen işlemin \"bölme\" işlemi olarak yazılışı aşağıdakilerden hangisidir?",
+        "choices": [
+          "12 / 3 = 4",
+          "12 / 4 = 3",
+          "12 - 3 = 9"
+        ],
+        "correctAnswer": 0,
+        "explanation": "12'den 3 sayısı dört kez çıkarıldığında sıfıra ulaşılır. Bu nedenle 12 ÷ 3 = 4'tür; bölüm çıkarma sayısını gösterir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_2_sinif_matematik_konu4_bolme_2",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G2-MATE-NESNEL-02",
+        "question": "Bir küpün bir yüzü ve yuvarlak bir kapağın düz yüzü kâğıda çiziliyor. Hangi iki şekil oluşur?",
+        "choices": [
+          "Kare ve çember",
+          "Kare ve üçgen",
+          "Dikdörtgen ve üçgen"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Küpün bir yüzünde dört eş kenar vardır ve çizilen şekil karedir. Yuvarlak kapağın çevresinden çember çizilir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_2_sinif_matematik_konu4_bolme_2",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G2-MATE-NESNEL-03",
+      "reasons": [
+        "geometry_topic_alignment"
+      ],
+      "before": {
+        "id": "T2-G2-MATE-NESNEL-03",
+        "question": "Bölünenin 15, bölenin 3 olduğu bir bölme işleminde bölüm (sonuç) kaçtır?",
+        "choices": [
+          "3",
+          "5",
+          "4"
+        ],
+        "correctAnswer": 1,
+        "explanation": "15 / 3 = 5",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_2_sinif_matematik_konu4_bolme_3",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G2-MATE-NESNEL-03",
+        "question": "Bir kutunun kapağı kare, ön yüzü uzun bir dikdörtgendir. Hangisi her iki düz yüzde de vardır?",
+        "choices": [
+          "Dört eş uzunlukta kenar",
+          "Dört köşe",
+          "Bir eğri kenar"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Karede ve dikdörtgende dört köşe vardır. Dikdörtgenin uzun kenarları kısa kenarlarından farklı uzunluktadır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_2_sinif_matematik_konu4_bolme_3",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G2-MATE-NESNEL-04",
+      "reasons": [
+        "geometry_topic_alignment"
+      ],
+      "before": {
+        "id": "T2-G2-MATE-NESNEL-04",
+        "question": "Öğretmen, sınıfındaki 18 öğrenciyi 2'şerli sıralara oturtmak istiyor. Sınıfta kaç adet sıraya ihtiyaç vardır?",
+        "choices": [
+          "9",
+          "8",
+          "10"
+        ],
+        "correctAnswer": 0,
+        "explanation": "18 / 2 = 9",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_2_sinif_matematik_konu4_bolme_4",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G2-MATE-NESNEL-04",
+        "question": "Zeynep bir şekil çiziyor. Şeklin üç köşesi var ve iki kenarı aynı uzunlukta. Çizdiği şekil hangisidir?",
+        "choices": [
+          "Üçgen",
+          "Kare",
+          "Çember"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Üçgenin üç kenarı ve üç köşesi vardır. Kenarlarının ikisi eşit olsa da üç köşeli olduğu için kare olamaz.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_2_sinif_matematik_konu4_bolme_4",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G2-MATE-NESNEL-05",
+      "reasons": [
+        "geometry_topic_alignment"
+      ],
+      "before": {
+        "id": "T2-G2-MATE-NESNEL-05",
+        "question": "Aşağıdaki nesnelerden hangisi gruplara \"eşit olarak\" **paylaştırılamaz**? (Sayının yarısı tam sayı çıkmaz).",
+        "choices": [
+          "10 adet elma",
+          "12 adet muz",
+          "7 adet armut"
+        ],
+        "correctAnswer": 2,
+        "explanation": "7 sayısı 2'ye tam bölünmez, tek sayıdır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_2_sinif_matematik_konu4_bolme_5",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G2-MATE-NESNEL-05",
+        "question": "Mert kare bir kâğıdı bir köşesinden karşı köşesine doğru düz kesiyor. Hangi iki parça oluşur?",
+        "choices": [
+          "İki dikdörtgen",
+          "Bir kare ve bir üçgen",
+          "İki üçgen"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Kesim çizgisi, karenin karşılıklı iki köşesini birleştirir. Bu çizgi ve karenin iki kenarı her parçada üçgenin üç kenarını oluşturur.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_2_sinif_matematik_konu4_bolme_5",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G2-MATE-NESNEL-06",
+      "reasons": [
+        "geometry_topic_alignment"
+      ],
+      "before": {
+        "id": "T2-G2-MATE-NESNEL-06",
+        "question": "Günde 3 kitap okuyan Elif, 21 kitabı kaç günde okuyup bitirir?",
+        "choices": [
+          "6",
+          "7",
+          "8"
+        ],
+        "correctAnswer": 1,
+        "explanation": "21 / 3 = 7",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_2_sinif_matematik_konu4_bolme_6",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G2-MATE-NESNEL-06",
+        "question": "Ece dikdörtgen bir kâğıdı iki kısa kenarı üst üste gelecek şekilde katlıyor. Kat çizgisi kâğıdın iki uzun kenarına değiyor. Kat izinden keserse ne elde eder?",
+        "choices": [
+          "Bir dikdörtgen ve bir üçgen",
+          "Aynı boyda iki dört köşeli parça",
+          "Her biri üç köşeli iki parça"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Kısa kenarlar üst üste gelince kat çizgisi iki uzun kenarı ortadan böler. Oluşan iki parça aynı boydadır ve her birinin dört köşesi vardır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_2_sinif_matematik_konu4_bolme_6",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G2-MATE-NESNEL-07",
+      "reasons": [
+        "geometry_topic_alignment"
+      ],
+      "before": {
+        "id": "T2-G2-MATE-NESNEL-07",
+        "question": "Tanesi 5 TL olan silgilerden bir miktar alan Can, satıcıya 25 TL ödemiştir. Can kaç tane silgi almıştır?",
+        "choices": [
+          "5",
+          "4",
+          "6"
+        ],
+        "correctAnswer": 0,
+        "explanation": "25 / 5 = 5",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_2_sinif_matematik_konu4_bolme_7",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G2-MATE-NESNEL-07",
+        "question": "Bir pulun çevresi çiziliyor. Çizgide köşe yok ve merkezden çevreye olan uzaklık her yönde aynı. Çizilen şekil hangisidir?",
+        "choices": [
+          "Çember",
+          "Üçgen",
+          "Kare"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Çemberin köşesi yoktur. Merkezinden çember üzerindeki her noktaya olan uzaklık aynıdır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_2_sinif_matematik_konu4_bolme_7",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G2-MATE-NESNEL-08",
+      "reasons": [
+        "geometry_topic_alignment"
+      ],
+      "before": {
+        "id": "T2-G2-MATE-NESNEL-08",
+        "question": "Hangi bölme işleminin sonucu **yanlıştır**?",
+        "choices": [
+          "16 / 4 = 4",
+          "10 / 2 = 5",
+          "18 / 3 = 5"
+        ],
+        "correctAnswer": 2,
+        "explanation": "18 / 3 = 6 olmalıdır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_2_sinif_matematik_konu4_bolme_8",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G2-MATE-NESNEL-08",
+        "question": "Elif bir kare ile bir eşkenar üçgeni, aynı uzunluktaki birer kenarı tam çakışacak biçimde yan yana koyuyor. Ortak kenar içeride kalıyor. Dış sınırda kaç kenar sayar?",
+        "choices": [
+          "7",
+          "6",
+          "5"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Karenin dört, üçgenin üç kenarı vardır. Birer kenar birleşme yerinde içeride kaldığı için dış sınırda 3 + 2 = 5 kenar sayılır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_2_sinif_matematik_konu4_bolme_8",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G2-MATE-NESNEL-09",
+      "reasons": [
+        "geometry_topic_alignment"
+      ],
+      "before": {
+        "id": "T2-G2-MATE-NESNEL-09",
+        "question": "Bir fırıncı 24 tane simidi, her poşete 4 simit gelecek şekilde paketliyor. Fırıncı bu işlem için kaç poşet kullanmıştır?",
+        "choices": [
+          "8",
+          "7",
+          "6"
+        ],
+        "correctAnswer": 2,
+        "explanation": "24 / 4 = 6",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_2_sinif_matematik_konu4_bolme_9",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G2-MATE-NESNEL-09",
+        "question": "Öğretmen bir şekli tarif ediyor: Dört köşesi var, karşılıklı kenarları eşit ve bir kenarı komşu kenarından daha uzun. Hangi şekli tarif ediyor?",
+        "choices": [
+          "Kare",
+          "Üçgen",
+          "Dikdörtgen"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Dikdörtgenin karşılıklı kenarları eşittir. Bir kenarı komşusundan uzunsa dört kenarın eşit olması gereken kareye uymaz.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_2_sinif_matematik_konu4_bolme_9",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G2-MATE-NESNEL-10",
+      "reasons": [
+        "geometry_topic_alignment"
+      ],
+      "before": {
+        "id": "T2-G2-MATE-NESNEL-10",
+        "question": "Yarısı 8 olan sayının tamamı kaçtır?",
+        "choices": [
+          "12",
+          "4",
+          "16"
+        ],
+        "correctAnswer": 2,
+        "explanation": "8 x 2 = 16 veya 8 + 8 = 16",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_2_sinif_matematik_konu4_bolme_10",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G2-MATE-NESNEL-10",
+        "question": "Deniz bir karenin karşılıklı iki kenarının orta noktalarını birleştiriyor ve bu çizgiden kesiyor. Parçalar için hangisi doğrudur?",
+        "choices": [
+          "İki parça da üçgendir.",
+          "Bir parça diğerinden büyüktür.",
+          "İki parça da dikdörtgendir."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Kesim ortadan ve karenin iki kenarına paralel geçer. Oluşan iki eş parçada karşılıklı kenarlar eşittir ve dört köşe vardır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_2_sinif_matematik_konu4_bolme_10",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-UZUNLU-01",
+      "reasons": [
+        "cross_test_duplicate_replacement"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-UZUNLU-01",
+        "question": "8 metrelik kumaşın 245 cm ve 3 m 15 cm'si kesiliyor. Kalan kumaş kaç milimetredir?",
+        "choices": [
+          "2300",
+          "2600",
+          "2500",
+          "2400"
+        ],
+        "correctAnswer": 3,
+        "explanation": "8 m = 800 cm, 3 m 15 cm = 315 cm’dir. Kalan 800 − 245 − 315 = 240 cm olur. 240 cm = 2.400 mm’dir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_10_1",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-UZUNLU-01",
+        "question": "Bir sergide aynı duvara yan yana 3 pano asılacak. Her pano 65 cm genişliğinde ve komşu panolar arasında 120 mm boşluk olacak. İlk panonun sol kenarından son panonun sağ kenarına kadar kaç santimetre gerekir?",
+        "choices": [
+          "207",
+          "231",
+          "2190",
+          "219"
+        ],
+        "correctAnswer": 3,
+        "explanation": "120 mm = 12 cm. Üç pano 3 × 65 = 195 cm yer kaplar. Aralarında iki boşluk vardır: 195 + 2 × 12 = 219 cm.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_10_1",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-UZUNLU-06",
+      "reasons": [
+        "cross_test_duplicate_replacement"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-UZUNLU-06",
+        "question": "Ahmet 1m 42cm. Kerem Ahmet'ten 180mm uzun. Can Kerem'den 5cm kısa. Can kaç cm'dir?",
+        "choices": [
+          "155",
+          "150",
+          "160",
+          "165"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Ahmet 142 cm’dir. 180 mm = 18 cm olduğundan Kerem 160 cm, Can ise 160 − 5 = 155 cm’dir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_10_6",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-UZUNLU-06",
+        "question": "3 m uzunluğundaki bir masa kenarına önce 125 cm, sonra 980 mm koruyucu şerit takılıyor. Şeritler birbirine değiyor ama üst üste binmiyor. Kenarın örtülmeyen kısmı kaç santimetredir?",
+        "choices": [
+          "77",
+          "223",
+          "23",
+          "175"
+        ],
+        "correctAnswer": 0,
+        "explanation": "3 m = 300 cm ve 980 mm = 98 cm. Şeritler toplam 125 + 98 = 223 cm örter. Kalan kısım 300 − 223 = 77 cm’dir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_10_6",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G1-MATE-TOPLAM-01",
+      "reasons": [
+        "early_math_reasoning_and_variety"
+      ],
+      "before": {
+        "id": "T2-G1-MATE-TOPLAM-01",
+        "question": "Dalda duran 12 kuşun 5 tanesi uçup gitti. Dalda kaç kuş kaldı?",
+        "choices": [
+          "5",
+          "7",
+          "8"
+        ],
+        "correctAnswer": 1,
+        "explanation": "12 - 5 = 7",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_1_sinif_matematik_konu4_cikarma_1",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G1-MATE-TOPLAM-01",
+        "question": "Bora bir kutuya 8 kırmızı, 4 mavi ve 3 sarı boncuk koyuyor. Kutuda toplam kaç boncuk olur?",
+        "choices": [
+          "12",
+          "15",
+          "16"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Önce kırmızı ve mavi boncukları topla: 8 + 4 = 12. 3 sarı boncuğu da ekleyince 12 + 3 = 15 olur.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_1_sinif_matematik_konu4_cikarma_1",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G1-MATE-TOPLAM-03",
+      "reasons": [
+        "early_math_reasoning_and_variety"
+      ],
+      "before": {
+        "id": "T2-G1-MATE-TOPLAM-03",
+        "question": "\"Eksilen: 16, Çıkan: 7\"\nBu çıkarma işleminde fark (kalan) kaçtır?",
+        "choices": [
+          "8",
+          "9",
+          "10"
+        ],
+        "correctAnswer": 1,
+        "explanation": "16 - 7 = 9",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_1_sinif_matematik_konu4_cikarma_3",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G1-MATE-TOPLAM-03",
+        "question": "Oyun başında Eda’nın 11 taşı var. Önce 6 taş kazanıyor, sonra 4 taş veriyor. Sonunda kaç taşı kalır?",
+        "choices": [
+          "12",
+          "13",
+          "17"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Taş kazanınca sayı artar: 11 + 6 = 17. 4 taşı verince sayı azalır: 17 − 4 = 13.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_1_sinif_matematik_konu4_cikarma_3",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G1-MATE-TOPLAM-05",
+      "reasons": [
+        "early_math_reasoning_and_variety"
+      ],
+      "before": {
+        "id": "T2-G1-MATE-TOPLAM-05",
+        "question": "\" 15 - 0 = ? \" işleminin sonucu kaçtır?",
+        "choices": [
+          "0",
+          "10",
+          "15"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Bir sayıdan 0 çıkarsa sonuç değişmez.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_1_sinif_matematik_konu4_cikarma_5",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G1-MATE-TOPLAM-05",
+        "question": "Bir rafta 9 kitap var. Rafın üzerinde 14 kitap olması için rafa kaç kitap daha konmalı?",
+        "choices": [
+          "4",
+          "6",
+          "5"
+        ],
+        "correctAnswer": 2,
+        "explanation": "9’dan 14’e kadar 5 adım ilerlersin. Kontrol etmek için 9 + 5 = 14 yazabilirsin.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_1_sinif_matematik_konu4_cikarma_5",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G1-MATE-TOPLAM-10",
+      "reasons": [
+        "early_math_reasoning_and_variety"
+      ],
+      "before": {
+        "id": "T2-G1-MATE-TOPLAM-10",
+        "question": "Cem'in 20 lirası vardı. Kırtasiyeden 8 liraya kalem aldı. Cem'in geriye ne kadar parası kaldı?",
+        "choices": [
+          "11 lira",
+          "13 lira",
+          "12 lira"
+        ],
+        "correctAnswer": 2,
+        "explanation": "20 - 8 = 12",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_1_sinif_matematik_konu4_cikarma_10",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G1-MATE-TOPLAM-10",
+        "question": "Ece 8 + 7 işlemini 10’a tamamlayarak yapmak istiyor. Ece nasıl düşünebilir?",
+        "choices": [
+          "8’e 1 ekler, sonra 5 ekler.",
+          "8’e 2 ekler, sonra 7 ekler.",
+          "8’e 2 ekler, sonra 5 ekler."
+        ],
+        "correctAnswer": 2,
+        "explanation": "8’e 2 ekleyince 10 olur. 7’nin 2’sini kullandığımız için 5 kalır. 10 + 5 = 15, yani 8 + 7 = 15.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_1_sinif_matematik_konu4_cikarma_10",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G2-MATE-IŞLEML-04",
+      "reasons": [
+        "early_math_reasoning_and_variety"
+      ],
+      "before": {
+        "id": "T2-G2-MATE-IŞLEML-04",
+        "question": "Günde 2 litre süt içen bir çocuk, bir haftada (7 günde) toplam kaç litre süt içer?",
+        "choices": [
+          "14",
+          "12",
+          "10"
+        ],
+        "correctAnswer": 0,
+        "explanation": "7 x 2 = 14",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_2_sinif_matematik_konu3_carpma_4",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G2-MATE-IŞLEML-04",
+        "question": "Bir panoda 4 sıra var. Her sıraya 5 kart konacak. Panoda şimdiden 13 kart varsa kaç kart daha konmalı?",
+        "choices": [
+          "7",
+          "5",
+          "8"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Pano dolunca 4 × 5 = 20 kart olur. 13 kart zaten konmuş. Eksik kart sayısı 20 − 13 = 7’dir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_2_sinif_matematik_konu3_carpma_4",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G2-MATE-IŞLEML-10",
+      "reasons": [
+        "early_math_reasoning_and_variety"
+      ],
+      "before": {
+        "id": "T2-G2-MATE-IŞLEML-10",
+        "question": "Bir otoparkta 3 sıra vardır ve her sırada 8 araba park etmiştir. Otoparktaki toplam araba sayısını veren işlem aşağıdakilerden hangisidir?",
+        "choices": [
+          "3 + 8 = 11",
+          "8 - 3 = 5",
+          "8 x 3 = 24"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Üç sıranın her birinde 8 araba vardır. 8 + 8 + 8 = 24 olduğundan 8 × 3 = 24 işlemi toplamı verir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_2_sinif_matematik_konu3_carpma_10",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G2-MATE-IŞLEML-10",
+        "question": "Dört tabakta beşer çilek var. Aynı sayıdaki çilekleri beş tabağa eşit paylaştırırsak her tabağa kaç çilek düşer?",
+        "choices": [
+          "5",
+          "10",
+          "4"
+        ],
+        "correctAnswer": 2,
+        "explanation": "İlk düzende toplam 4 × 5 = 20 çilek var. 20 çileği 5 tabağa eşit dağıtınca her tabağa 4 çilek düşer: 5 × 4 = 20.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_2_sinif_matematik_konu3_carpma_10",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-ZAMANÖ-01",
+      "reasons": [
+        "distinct_hard_natural_numbers_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-ZAMANÖ-01",
+        "question": "Bir müzenin özel koleksiyon odasına girmek için 6 basamaklı bir şifre paneli bulunmaktadır. Şifreyle ilgili şu ipuçları verilmiştir:\n- Yüz binler basamağındaki rakam, en büyük çift rakamdır.\n- On binler basamağının basamak değeri 40.000'dir.\n- Binler ve birler basamağındaki rakamlar aynıdır ve bu iki rakamın toplamı 14'tür.\n- Yüzler basamağındaki rakam, on binler basamağındaki rakamın yarısıdır.\n- Onlar basamağındaki sayı, rakamları birbirinden farklı en küçük iki basamaklı doğal sayının rakamları toplamıdır.\nBuna göre müze kasasının şifresini oluşturan sayının okunuşu aşağıdakilerden hangisidir?",
+        "choices": [
+          "Sekiz yüz kırk yedi bin iki yüz on yedi",
+          "Altı yüz kırk yedi bin iki yüz on yedi",
+          "Sekiz yüz elli yedi bin iki yüz on yedi",
+          "Sekiz yüz kırk yedi bin dört yüz on yedi"
+        ],
+        "correctAnswer": 0,
+        "explanation": "İpuçları sırayla 8, 4, 7, 2, 1 ve 7 rakamlarını verir. Oluşan sayı 847.217’dir; sekiz yüz kırk yedi bin iki yüz on yedi diye okunur.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_1_1",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-ZAMANÖ-01",
+        "question": "Bir kütüphanede iki kayıt numarası 306.430 ve 360.403’tür. Bu iki numaradaki 6 rakamının basamak değerleri arasındaki fark kaçtır?",
+        "choices": [
+          "54.000",
+          "6.000",
+          "60.000",
+          "66.000"
+        ],
+        "correctAnswer": 0,
+        "explanation": "306.430’da 6 binler basamağındadır ve değeri 6.000’dir. 360.403’te 6 on binler basamağındadır ve değeri 60.000’dir. Fark 60.000 − 6.000 = 54.000’dir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_1_1",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-ZAMANÖ-02",
+      "reasons": [
+        "distinct_hard_natural_numbers_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-ZAMANÖ-02",
+        "question": "Bir oyun parkurunda öğrencilere üzerinde rakamlar yazılı olan 6 adet top (3, 0, 8, 5, 1, 9) verilmiştir. Öğrencilerden bu topların tamamını kullanarak şartlara uygun doğal sayılar oluşturmaları istenmektedir. Ali, bu rakamlarla yazılabilecek en büyük 6 basamaklı çift sayıyı; Ayşe ise yazılabilecek en küçük 6 basamaklı tek sayıyı oluşturmuştur.\nAli ve Ayşe'nin oluşturduğu sayıların binler bölüğündeki rakamların toplamı kaçtır?",
+        "choices": [
+          "22",
+          "24",
+          "26",
+          "28"
+        ],
+        "correctAnswer": 2,
+        "explanation": "En büyük çift sayı 985.310, en küçük tek sayı 103.589’dur. Binler bölükleri 985 ve 103’tür. Rakamlar toplamı 9 + 8 + 5 + 1 + 0 + 3 = 26 olur.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_1_2",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-ZAMANÖ-02",
+        "question": "Hangi sayı 275.000’den büyüktür ve en yakın binliğe yuvarlandığında 275.000 olur?",
+        "choices": [
+          "274.499",
+          "274.500",
+          "275.499",
+          "275.500"
+        ],
+        "correctAnswer": 2,
+        "explanation": "275.001 ile 275.499 arasındaki sayılar iki koşulu da sağlar. 274.500 de 275.000’e yuvarlanır ama 275.000’den küçüktür. 275.500 ise 276.000’e yuvarlanır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_1_2",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-ZAMANÖ-03",
+      "reasons": [
+        "distinct_hard_natural_numbers_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-ZAMANÖ-03",
+        "question": "Bir coğrafya dergisinde dört farklı ülkenin nüfusları şu şekilde çözümlenmiştir:\n- K Ülkesi: (4 x 100.000) + (5 x 10.000) + (8 x 100) + (2 x 1)\n- L Ülkesi: Dört yüz elli bin seksen iki\n- M Ülkesi: (4 x 100.000) + (5 x 1000) + (8 x 100) + (2 x 10)\n- N Ülkesi: 400.000 + 50.000 + 8000 + 20\nBuna göre bu ülkelerin nüfuslarının büyükten küçüğe doğru sıralanışı hangi seçenekte doğru verilmiştir?",
+        "choices": [
+          "N > K > L > M",
+          "N > L > K > M",
+          "K > N > L > M",
+          "K > L > N > M"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Çözümlemeler K = 450.802, L = 450.082, M = 405.820 ve N = 458.020 sayılarını verir. Büyükten küçüğe N > K > L > M sıralanır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_1_3",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-ZAMANÖ-03",
+        "question": "0, 0, 4, 5, 8 ve 9 yazılı altı kartın her biri bir kez kullanılıyor. Yazılabilecek 480.000’den büyük en küçük sayı hangisidir?",
+        "choices": [
+          "480.059",
+          "480.095",
+          "480.509",
+          "485.009"
+        ],
+        "correctAnswer": 0,
+        "explanation": "En küçük uygun başlangıç 480’dir. Sondaki üç basamak için geriye 0, 5 ve 9 kalır. Bunları küçükten büyüğe dizince 480.059 elde edilir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_1_3",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-ZAMANÖ-04",
+      "reasons": [
+        "distinct_hard_natural_numbers_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-ZAMANÖ-04",
+        "question": "Bir kütüphanedeki kitaplar numaralandırılırken belirli bir örüntü kullanılmıştır. İlk kitap 10.450, ikinci kitap 10.550, üçüncü kitap 10.650 numaralarını almıştır. Bu örüntüye göre devam edildiğinde, numarası 11.250 olan kitap kütüphanenin kaçıncı kitabıdır?",
+        "choices": [
+          "7. kitap",
+          "8. kitap",
+          "9. kitap",
+          "10. kitap"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Numaralar 100 artıyor. 11.250 − 10.450 = 800 farkı için 8 artış gerekir. Başlangıç birinci kitap olduğundan aranan kitap dokuzuncudur.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_1_4",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-ZAMANÖ-04",
+        "question": "Bir sayaç 87.650’den başlıyor ve her adımda 250 artıyor. Bir öğrenci ilk beş değeri 87.650, 87.900, 88.150, 88.450, 88.650 olarak yazdı. Hangi değeri yanlış yazdı?",
+        "choices": [
+          "87.900",
+          "88.150",
+          "88.450",
+          "88.650"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Üçüncü değer 88.150’dir. Dördüncü değer 88.150 + 250 = 88.400 olmalıydı. Ona bir kez daha 250 eklenince beşinci değer 88.650 olur.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_1_4",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-ZAMANÖ-05",
+      "reasons": [
+        "distinct_hard_natural_numbers_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-ZAMANÖ-05",
+        "question": "Bir fabrikada üretilen ürünlere 5 basamaklı barkod numaraları verilmektedir. Barkod numarasının kuralları şöyledir:\n- Rakamları birbirinden farklıdır.\n- On binler basamağındaki rakam tek, birler basamağındaki rakam çifttir.\n- Sayı değerleri toplamı 25'tir.\nBu kurallara uygun olarak üretilebilecek en büyük barkod numarasının yüzler basamağındaki rakamın basamak değeri kaçtır?",
+        "choices": [
+          "70",
+          "700",
+          "800",
+          "7000"
+        ],
+        "correctAnswer": 1,
+        "explanation": "En büyük uygun sayı 98.710’dur: rakamları farklı, toplamları 25, ilk rakam tek ve son rakam çifttir. Yüzler basamağındaki 7’nin basamak değeri 700’dür.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_1_5",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-ZAMANÖ-05",
+        "question": "52A.4B6 sayısında A ile B’nin toplamı 10’dur. A, B’den 4 büyüktür. Bu sayı hangisidir?",
+        "choices": [
+          "523.476",
+          "527.436",
+          "526.446",
+          "528.426"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A’nın B’den fazla olan 4’ünü toplamdan çıkar: 10 − 4 = 6. Geriye iki eş parça kalır. B = 3 ve A = 7 olduğundan sayı 527.436’dır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_1_5",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-ZAMANÖ-06",
+      "reasons": [
+        "distinct_hard_natural_numbers_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-ZAMANÖ-06",
+        "question": "Bir bilgisayar algoritması, girilen 6 basamaklı bir sayının bölüklerini yer değiştirmekte, daha sonra elde edilen yeni sayının on binler ve onlar basamağındaki rakamların basamak değerlerini toplayarak ekrana yansıtmaktadır. Sisteme \"248.517\" sayısı girildiğinde ekranda yazacak olan sonuç kaçtır?",
+        "choices": [
+          "10.400",
+          "14.000",
+          "40.010",
+          "10.040"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Bölükler yer değiştirince 517.248 elde edilir. On binler basamağının değeri 10.000, onlar basamağının değeri 40’tır. Toplamları 10.040’tır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_1_6",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-ZAMANÖ-06",
+        "question": "Bir hedef panosunun sayacı 300.000’e en yakın sayıyı arıyor. Bu dört değerden hangisini seçmelidir?",
+        "choices": [
+          "299.820",
+          "300.205",
+          "299.795",
+          "300.170"
+        ],
+        "correctAnswer": 3,
+        "explanation": "300.170’in hedefe uzaklığı 170, 299.820’ninki 180’dir. 300.205 ve 299.795 hedefe 205 uzaktadır. En küçük uzaklık 170’tir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_1_6",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-ZAMANÖ-07",
+      "reasons": [
+        "distinct_hard_natural_numbers_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-ZAMANÖ-07",
+        "question": "Elif, abaküsünde 6 basamaklı bir sayı modellemek için 24 adet boncuk kullanacaktır. Abaküsün hiçbir çubuğu boş kalmayacak şekilde boncukları dizmiştir. Elif'in modelleyebileceği en küçük sayının okunuşu nedir?",
+        "choices": [
+          "Yüz on iki bin iki yüz doksan dokuz",
+          "Yüz on bir bin dokuz yüz otuz dokuz",
+          "İki yüz on bir bin dokuz yüz dokuz",
+          "Yüz on bir bin üç yüz doksan dokuz"
+        ],
+        "correctAnswer": 3,
+        "explanation": "En küçük sayıyı elde etmek için soldaki basamaklar küçük tutulur. Her çubuk en az bir boncuk alırken 24 boncukla en küçük düzen 1, 1, 1, 3, 9, 9 olur; sayı 111.399’dur.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_1_7",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-ZAMANÖ-07",
+        "question": "404.040 sayısındaki üç tane 4 rakamının basamak değerlerini bul. Bunlardan en küçük ikisinin toplamı kaçtır?",
+        "choices": [
+          "440",
+          "40.040",
+          "404.000",
+          "4.040"
+        ],
+        "correctAnswer": 3,
+        "explanation": "4’lerin basamak değerleri soldan sağa 400.000, 4.000 ve 40’tır. En küçük ikisi 4.000 ve 40 olduğundan toplam 4.040 eder.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_1_7",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-ZAMANÖ-08",
+      "reasons": [
+        "distinct_hard_natural_numbers_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-ZAMANÖ-08",
+        "question": "Bir basketbol maçında satılan bilet numaraları 100.000'den başlamaktadır. Satılan biletlerden numarası \"Yüz binler basamağı ile yüzler basamağı aynı olan ve binler bölüğündeki rakamların toplamı 12 olan\" şanslı bilet sahibine imzalı forma hediye edilecektir. Buna göre aşağıdakilerden hangisi şanslı bilet olamaz?",
+        "choices": [
+          "480.412",
+          "380.311",
+          "651.600",
+          "570.599"
+        ],
+        "correctAnswer": 1,
+        "explanation": "380.311 sayısında yüz binler ve yüzler basamakları 3’tür; ancak binler bölüğünün rakam toplamı 3 + 8 + 0 = 11 olur. Gerekli toplam 12 olmadığı için bu bilet uygun değildir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_1_8",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-ZAMANÖ-08",
+        "question": "Beş basamaklı bir sayaç 59.999’u gösteriyor. Sayaç bir artınca kaç basamaktaki rakam değişir?",
+        "choices": [
+          "2",
+          "5",
+          "3",
+          "4"
+        ],
+        "correctAnswer": 1,
+        "explanation": "59.999’dan sonra 60.000 gelir. Dört tane 9 sıfır olur, en soldaki 5 ise 6 olur. Beş basamağın tümündeki rakam değişir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_1_8",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-ZAMANÖ-09",
+      "reasons": [
+        "distinct_hard_natural_numbers_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-ZAMANÖ-09",
+        "question": "Bir yazar, kitabının sayfa numaralarını kontrol ederken 4 basamaklı sayfalara geçtiğini fark ediyor. Sayfa numarası yazılırken \"binler ve onlar basamağı ardışık tek sayılar\" olan sayfaların köşesine özel bir işaret koymuştur. 1000'den 1999'a kadar olan sayfalarda, en büyük numaralı özel işaretli sayfanın rakamları toplamı kaçtır?",
+        "choices": [
+          "20",
+          "26",
+          "24",
+          "22"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Binler basamağı 1 olduğu için onlarla birlikte ardışık tek rakamlar 1 ve 3 olur. En büyük uygun sayı 1.939’dur. Rakamlarının toplamı 1 + 9 + 3 + 9 = 22’dir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_1_9",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-ZAMANÖ-09",
+        "question": "386.035 < 386.0□5 < 386.065 eşitsizliğinde □ yerine yazılabilecek en büyük rakam kaçtır?",
+        "choices": [
+          "3",
+          "4",
+          "6",
+          "5"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Yalnızca onlar basamağı değişiyor. Soldaki koşul için rakam 3’ten büyük, sağdaki koşul için 6’dan küçük olmalı. 4 ve 5 uygundur; en büyük uygun rakam 5’tir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_1_9",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-OKUMAA-03",
+      "reasons": [
+        "evidence_based_reading_comprehension"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-OKUMAA-03",
+        "question": "I. Bu nedenle kış uykusuna yatan hayvanlar vücut ısılarını düşürürler.\nII. Kış aylarında doğada yiyecek bulmak birçok canlı için zorlaşır.\nIII. Kalp atışları yavaşlar ve böylece aylar boyunca aç kalmadan hayatta kalabilirler.\nIV. Enerji harcamamak, bu zorlu dönemi atlatmanın en iyi yoludur.\nYukarıdaki numaralanmış cümlelerle anlamlı bir paragraf oluşturulduğunda sıralama nasıl olmalıdır?",
+        "choices": [
+          "I - II - IV - III",
+          "II - I - IV - III",
+          "IV - II - I - III",
+          "II - IV - I - III"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Olayların oluş sırası (kronolojik veya mantıksal akış) takip edildiğinde doğru dizilim 'II - IV - I - III' şeklindedir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_turkce_3",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-OKUMAA-03",
+        "question": "I. Bu karşılaştırmayı yapabilmek için ikisini de aynı pencerenin önüne koydu.\nII. Selin, ışığın fasulye fidelerini nasıl etkilediğini merak etti.\nIII. Bir hafta boyunca iki fidenin boyunu ölçüp sonuçları defterine yazdı.\nIV. Bunun için biri şeffaf, diğeri ışık geçirmeyen iki kutuya birer fide yerleştirdi.\nBu cümleler anlamlı bir paragraf oluşturacak biçimde sıralandığında doğru sıra hangisidir?",
+        "choices": [
+          "I - IV - II - III",
+          "II - I - IV - III",
+          "IV - I - III - II",
+          "II - IV - I - III"
+        ],
+        "correctAnswer": 3,
+        "explanation": "II, Selin’in neyi merak ettiğini tanıtır. IV, karşılaştıracağı iki kutuyu anlatır. I’deki “ikisini” sözcüğü bu kutulara gönderme yapar. III, hazırlığın ardından yapılan ölçümü verir. Sıra II - IV - I - III’tür.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_turkce_3",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-OKUMAA-04",
+      "reasons": [
+        "evidence_based_reading_comprehension"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-OKUMAA-04",
+        "question": "Aşağıdaki cümlelerin hangisinde \"sıcak\" kelimesi mecaz anlamda kullanılmıştır?",
+        "choices": [
+          "Fırından yeni çıkmış sıcak ekmeğin kokusu bütün sokağı sardı.",
+          "Bizi o kadar sıcak karşıladılar ki kendimizi evimizde hissettik.",
+          "Yaz aylarında Adana'nın sıcak havasına alışmak çok zordur.",
+          "Çorba çok sıcak olduğu için biraz soğumasını bekledi."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Bu cümlede sözcük sözlük anlamından (gerçek anlamından) uzaklaşarak kullanılmış ve 'Bizi o kadar sıcak karşıladılar ki kendimizi evimizde hissettik.' doğru yanıt olmuştur.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_turkce_4",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-OKUMAA-04",
+        "question": "“Yarın sergide ilk kez resmimi anlatacağım ama biraz çekiniyorum,” dedi Ilgın. Deniz, “İstersen önce bana anlat, seni dinlerim,” diye karşılık verdi. Ilgın bu sıcak tekliften sonra derin bir nefes aldı ve resmini açtı.\nMetinde “sıcak” sözcüğü nasıl bir anlamda kullanılmıştır?",
+        "choices": [
+          "İlginç ve beklenmedik",
+          "İçten ve destekleyici",
+          "Aceleyle yapılmış",
+          "Yeni hazırlanmış"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Deniz, Ilgın’ı yargılamadan dinlemeyi öneriyor. “Sıcak” burada bir sıcaklığı değil, bu içten ve destekleyici tavrı anlatıyor.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_turkce_4",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-OKUMAA-05",
+      "reasons": [
+        "evidence_based_reading_comprehension"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-OKUMAA-05",
+        "question": "\"Büyükler her zaman her şeyi bildiklerini düşünürler oysa bazen bir çocuğun basit bakış açısı, kördüğüm olmuş sorunları bir kılıç darbesi gibi çözebilir.\"\nBu cümlede asıl anlatılmak istenen nedir?",
+        "choices": [
+          "Çocukların büyüklere göre daha zeki olduğu",
+          "Sorunların sadece çocuklar tarafından çözülebileceği",
+          "Büyüklerin çocukların fikirlerine hiçbir zaman önem vermediği",
+          "Karmaşık görünen olaylarda sade düşünmenin faydalı olabileceği"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Metnin geneli değerlendirildiğinde yazarın okuyucuya vermek istediği asıl mesaj 'Karmaşık görünen olaylarda sade düşünmenin faydalı olabileceği' yargısıdır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_turkce_5",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-OKUMAA-05",
+        "question": "Efe ve ablası, çantanın bir türlü açılmayan fermuarını çekiştiriyordu. Küçük kardeşleri “Önce sıkışan kumaşı geri itin,” dedi. Kumaşı geri çekince fermuar kolayca açıldı.\nBu olayın ana düşüncesi hangisidir?",
+        "choices": [
+          "Zor işler her zaman daha çok güç kullanmayı gerektirir.",
+          "Eşyaları sağlam tutmanın en iyi yolu onları az kullanmaktır.",
+          "Bir problemi çözmek için ilk akla gelen yöntemden vazgeçilmemelidir.",
+          "Bir sorunda küçük bir ayrıntıyı fark etmek çözümü kolaylaştırabilir."
+        ],
+        "correctAnswer": 3,
+        "explanation": "Fermuarı çekiştirmek sorunu çözmüyor. Kardeş, fermuarın kendisinden önce araya sıkışan kumaşa bakıyor. Küçük bir ayrıntıyı fark edince çözüm kolaylaşıyor.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_turkce_5",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-OKUMAA-07",
+      "reasons": [
+        "evidence_based_reading_comprehension"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-OKUMAA-07",
+        "question": "Aşağıdaki sözcük çiftlerinden hangisi arasındaki anlam ilişkisi \"barış - savaş\" sözcükleri arasındaki anlam ilişkisinden **farklıdır**?",
+        "choices": [
+          "Tutsak - Özgür",
+          "Cesur - Korkak",
+          "Cimri - Cömert",
+          "Fayda - Yarar"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Barış-savaş zıt anlamlıdır. Fayda-yarar ise yakın/eş anlamlıdır; bu yüzden ilişkisi farklıdır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_turkce_7",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-OKUMAA-07",
+        "question": "“Yağmur kesildiğinde bisikletine binen Aylin, çamurlu kestirmeye dönmedi. Bugün yolu uzatmak pahasına kuru kaldırımda ilerledi ve okula ayakkabıları temiz ulaştı.”\nBu metinde “yolu uzatmak pahasına” sözü Aylin’in hangi seçimini anlatıyor?",
+        "choices": [
+          "Kestirmede ilerlemek için daha fazla zaman harcamasını",
+          "Bisiklet sürmek yerine okula yürümeyi göze almasını",
+          "Daha çabuk varmak için ayakkabısının kirlenmesini kabul etmesini",
+          "Çamurdan uzak kalmak için daha uzun bir yoldan gitmeyi kabul etmesini"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Aylin kısa yolu kullanmayarak çamurdan kaçınıyor. “Pahasına” sözü, ayakkabılarını temiz tutmak için daha uzun yoldan gitmeyi kabul ettiğini gösteriyor.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_turkce_7",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-OKUMAA-08",
+      "reasons": [
+        "evidence_based_reading_comprehension"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-OKUMAA-08",
+        "question": "\"Küçük prenses, aynanın karşısına geçti. ( ) Saçlarını taradı, tokasını taktı ( ) Acaba bugün hangi elbisemi giysem ( ) diye mırıldandı.\"\nBu cümlede yay ayraç ( ) ile boş bırakılan yerlere sırasıyla hangi noktalama işaretleri getirilmelidir?",
+        "choices": [
+          "(;) (.) (?)",
+          "(.) (,) (?)",
+          "(.) (.) (?)",
+          "(.) (.) (,)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Cümledeki vurgu, duraklama ve anlam özelliklerine göre uygun noktalama işaretleri (.) (.) (?) olmalıdır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_turkce_8",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-OKUMAA-08",
+        "question": "Mert, arkadaşına ödünç vereceği kitabı okulda ıslanmasın diye bir poşete koydu. Mina okulda Mert’i bulamadı. Öğretmen masasındaki poşete sarılı kitabın üzerinde “Bugün seni göremezsem bunu öğretmen masasına bırakacağım,” notunu gördü.\nBu metne göre Mert kitapla ilgili hangi iki durumu önceden düşünmüştür?",
+        "choices": [
+          "Mina’nın kitabı beğenmemesini ve öğretmenin kitabı istemesini",
+          "Kitabın rafta unutulmasını ve Mina’nın kitabı geri getirmemesini",
+          "Kitabın ıslanmasını ve Mina’yla karşılaşamamasını",
+          "Mina’nın notu kaybetmesini ve poşetin yırtılmasını"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Poşet, Mert’in kitabın ıslanabileceğini düşündüğünü gösterir. Notta yazan “bugün seni göremezsem” sözü, Mina’yla karşılaşamayabileceğini de hesaba kattığını gösterir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_turkce_8",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-OKUMAA-09",
+      "reasons": [
+        "evidence_based_reading_comprehension"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-OKUMAA-09",
+        "question": "Bir kelime oyununda her harfe alfabedeki sırasına göre bir sayı değeri verilmiştir. (Örneğin A=1, B=2). Öğretmen, tahtaya \"SAYGI\" kelimesini yazmış ve öğrencilerden bu kelimenin harflerinin sayı değerlerini toplamalarını istemiştir.\nÖğrencilerin bulması gereken doğru sonuç aşağıdakilerden hangisidir? (A:1, G:8, I:11, S:22, Y:28)",
+        "choices": [
+          "65",
+          "68",
+          "70",
+          "72"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Öğrencilerin bulması gereken doğru sonuç aşağıdakilerden  (A:1, G:8, I:11, S:22, Y:28) '70' olarak bilinir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_turkce_9",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-OKUMAA-09",
+        "question": "İlk duyuru: “Cuma günkü kitap takası saat 14.00’te okul bahçesinde başlayacak. Katılmak isteyenler en fazla iki kitap getirebilir.”\nYeni duyuru: “Yağmur beklendiği için cuma günkü kitap takası bahçe yerine kütüphanede yapılacak. Saat ve kitap sınırı değişmedi.”\nİki duyuruyu birlikte okuyan bir öğrenci ne yapmalıdır?",
+        "choices": [
+          "Cuma günü saat 14.00’te bahçeye en fazla iki kitapla gelmelidir.",
+          "Cuma günü saat 14.00’te kütüphaneye üç kitapla gelmelidir.",
+          "Cuma günü saat 14.00’te kütüphaneye en fazla iki kitapla gelmelidir.",
+          "Yağmur durduğunda yeni bir saatin duyurulmasını beklemelidir."
+        ],
+        "correctAnswer": 2,
+        "explanation": "İkinci duyuru yalnızca yeri değiştiriyor: artık bahçe değil kütüphane. İlk duyurudaki cuma günü, 14.00 saati ve en fazla iki kitap sınırı geçerli.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_turkce_9",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-ÇIKARM-01",
+      "reasons": [
+        "distinct_hard_fractions_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-ÇIKARM-01",
+        "question": "Yarışmacıların bitiş çizgisine olan uzaklıkları: Ali 3/8, Veli 5/8, Can 1/8, Cem 7/8. Bitiş çizgisine en yakından en uzağa doğru sıralama nasıldır?",
+        "choices": [
+          "Cem, Veli, Ali, Can",
+          "Can, Veli, Ali, Cem",
+          "Can, Ali, Veli, Cem",
+          "Ali, Can, Veli, Cem"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Paydalar aynı olduğunda küçük pay daha küçük uzaklığı gösterir. Uzaklıklar 1/8, 3/8, 5/8, 7/8 olduğundan en yakından en uzağa Can, Ali, Veli, Cem sıralanır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_5_1",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-ÇIKARM-01",
+        "question": "Dört eş uzunluktaki kurdelenin sırasıyla 3/4’ü, 3/6’sı, 3/8’i ve 3/10’u kullanılıyor. Geriye en uzun parça hangi kurdeleden kalır?",
+        "choices": [
+          "3/4’ü kullanılan kurdeleden",
+          "3/6’sı kullanılan kurdeleden",
+          "3/10’u kullanılan kurdeleden",
+          "3/8’i kullanılan kurdeleden"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Paylar eşitken payda büyüdükçe parçalar küçülür. En küçük kullanılan miktar 3/10’dur. En az kullanılan kurdeleden en uzun parça kalır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_5_1",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-ÇIKARM-02",
+      "reasons": [
+        "distinct_hard_fractions_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-ÇIKARM-02",
+        "question": "Ayşe Teyze reçel için 17/4 kilogram çilek almıştır. Bu kesrin tam sayılı kesir olarak gösterimi ve okunuşu hangisidir?",
+        "choices": [
+          "3 tam 5/4 (Üç tam dörtte beş)",
+          "5 tam 1/4 (Beş tam dörtte bir)",
+          "4 tam 3/4 (Dört tam dörtte üç)",
+          "4 tam 1/4 (Dört tam dörtte bir)"
+        ],
+        "correctAnswer": 3,
+        "explanation": "17 ÷ 4 işleminde bölüm 4, kalan 1’dir. Bu nedenle 17/4 = 4 tam 1/4 olur ve dört tam dörtte bir diye okunur.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_5_2",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-ÇIKARM-02",
+        "question": "Ada’nın 2 tam 3/8 metre ipi var. Burak’ın ipi 19/8 metre, Cem’in ipi 21/8 metre. Hangi iki çocuğun ipi aynı uzunluktadır?",
+        "choices": [
+          "Ada ile Cem",
+          "Burak ile Cem",
+          "Hiçbirinin ipi aynı uzunlukta değildir.",
+          "Ada ile Burak"
+        ],
+        "correctAnswer": 3,
+        "explanation": "İki tam 16/8 metredir. 16/8 + 3/8 = 19/8 olduğundan Ada’nın ipi Burak’ınkiyle eşit, Cem’inkinden kısadır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_5_2",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-ÇIKARM-03",
+      "reasons": [
+        "distinct_hard_fractions_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-ÇIKARM-03",
+        "question": "Sayı doğrusunda tam sayılar arası 5 eş parçaya bölünmüştür. 'K' noktası 2 tamı geçtikten sonraki 3. çizgidedir. K'nin bileşik kesir hali nedir?",
+        "choices": [
+          "11/5",
+          "12/5",
+          "13/5",
+          "14/5"
+        ],
+        "correctAnswer": 2,
+        "explanation": "2 tam, beşlik parçalardan 10 tanesidir. Buna 3 parça eklenince K noktası 13/5 olur.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_5_3",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-ÇIKARM-03",
+        "question": "Bir sayı doğrusunda 1 ile 2 arasında dört eş aralık var. 1’den sağa doğru sayıldığında birinci işaret mavi, üçüncü işaret kırmızıdır. İki işaretin arasındaki uzaklık kaç birimdir?",
+        "choices": [
+          "1/4",
+          "3/4",
+          "2/4",
+          "4/4"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Her aralık 1/4 birimdir. Birinci işaretten üçüncüye geçmek için iki aralık ilerlenir. Uzaklık 1/4 + 1/4 = 2/4 birimdir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_5_3",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-ÇIKARM-07",
+      "reasons": [
+        "distinct_hard_fractions_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-ÇIKARM-07",
+        "question": "24 dilimlik baklavanın 5/24'ü, sonra 11/24'ü yenmiştir. Kalan dilimlerin kesri, 1/2'den ne kadar eksiktir?",
+        "choices": [
+          "2/24",
+          "4/24",
+          "3/24",
+          "5/24"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Yenen miktar 5/24 + 11/24 = 16/24, kalan 8/24’tür. Yarım 12/24 olduğundan kalan miktar yarımdan 12/24 − 8/24 = 4/24 eksiktir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_5_7",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-ÇIKARM-07",
+        "question": "12 eş bölmeli bir panonun 5 bölmesi masallara, 3 bölmesi şiirlere ayrılıyor. Masal ve şiir bölmelerinin sayısı eşit olsun diye masallardan bir bölme şiirlere veriliyor. Bu değişiklikten sonra şiirler bütün panonun kaçta kaçını kaplar?",
+        "choices": [
+          "3/12",
+          "4/12",
+          "5/12",
+          "4/8"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Şiirlerin üç bölmesine bir bölme eklenince dört bölme olur. Bütün pano hâlâ 12 eş bölmedir; payda değişmez. Şiirler panonun 4/12’sini kaplar.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_5_7",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-ÇIKARM-09",
+      "reasons": [
+        "distinct_hard_fractions_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-ÇIKARM-09",
+        "question": "120 sayfalık kitabın 1. gün 2/10'u, 2. gün 5/10'u, 3. gün kalanı okunmuştur. 3. gün kaç sayfa okunmuştur?",
+        "choices": [
+          "36",
+          "30",
+          "40",
+          "42"
+        ],
+        "correctAnswer": 0,
+        "explanation": "İlk iki gün kitabın 2/10 + 5/10 = 7/10’u okunur. Kalan 3/10’dur. 120 ÷ 10 × 3 = 36 sayfa üçüncü gün okunmuştur.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_5_9",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-ÇIKARM-09",
+        "question": "Mavi kutuda 24, yeşil kutuda 18 boncuk var. Mavi kutudaki boncukların 1/4’ü, yeşil kutudakilerin 1/3’ü bir bileklik için ayrılıyor. Hangi ifade doğrudur?",
+        "choices": [
+          "İki kutudan eşit sayıda boncuk ayrılır.",
+          "Yeşil kutudan iki boncuk fazla ayrılır.",
+          "Mavi kutudan iki boncuk fazla ayrılır.",
+          "Yeşil kutudan üç boncuk fazla ayrılır."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Mavi kutudan 24 ÷ 4 = 6, yeşil kutudan 18 ÷ 3 = 6 boncuk ayrılır. Kesirler farklı olsa da kutulardaki toplamlar da farklı olduğu için ayrılan sayılar eşittir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_5_9",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-ÇIKARM-10",
+      "reasons": [
+        "distinct_hard_fractions_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-ÇIKARM-10",
+        "question": "3, 5, 7, 8 kartlarından ikisiyle yazılabilecek en büyük bileşik kesir ile en küçük basit kesir hangileridir?",
+        "choices": [
+          "8/3 ve 3/8",
+          "8/5 ve 3/7",
+          "7/3 ve 5/8",
+          "8/3 ve 5/8"
+        ],
+        "correctAnswer": 0,
+        "explanation": "En büyük kesir için en büyük pay ve en küçük payda seçilir: 8/3. En küçük pozitif kesir için en küçük pay ve en büyük payda seçilir: 3/8.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_5_10",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-ÇIKARM-10",
+        "question": "Bir oyunda 6 eş parça bir tam oluşturuyor. Ege üç turda sırasıyla 5, 2 ve 4 parça kazandı. Kazandığı parçaları birleştirince iki tamı tamamlamak için kaç parça daha gerekir?",
+        "choices": [
+          "1 parça",
+          "2 parça",
+          "3 parça",
+          "5 parça"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Ege 5 + 2 + 4 = 11 parça kazandı. İki tam 6 + 6 = 12 parçadır. Aradaki fark 12 − 11 = 1 parçadır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_5_10",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-BÖLME-01",
+      "reasons": [
+        "distinct_hard_time_measurement_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-BÖLME-01",
+        "question": "Saat 22:45'te kalkan otobüs, 7 saat 35 dakika yol gidiyor ve iki defa 25 dakikalık mola veriyor. Trabzon'a vardığında saat kaçtır?",
+        "choices": [
+          "06:20",
+          "07:35",
+          "07:10",
+          "08:10"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Molalar 2 × 25 = 50 dakikadır. Toplam süre 7 saat 35 dakika + 50 dakika = 8 saat 25 dakikadır. 22.45’e bu süre eklenince ertesi gün 07.10 olur.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_7_1",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-BÖLME-01",
+        "question": "Bir feribot 00.25’te limana yanaştı. Yolculuk, mola vermeden 1 saat 50 dakika sürdü. Feribot ne zaman yola çıktı?",
+        "choices": [
+          "Bir önceki gün 22.25’te",
+          "Bir önceki gün 23.35’te",
+          "Bir önceki gün 22.35’te",
+          "Aynı gün 02.15’te"
+        ],
+        "correctAnswer": 2,
+        "explanation": "00.25’ten 25 dakika geri gidince gece yarısına geliriz. 1 saat 50 dakikadan 1 saat 25 dakika kalır. Gece yarısından 1 saat 25 dakika geri gidince önceki gün 22.35 olur.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_7_1",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-BÖLME-02",
+      "reasons": [
+        "distinct_hard_time_measurement_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-BÖLME-02",
+        "question": "Raf ömrü \"3 yıl 8 ay 15 gün\" olan şurup 14 Mayıs 2023'te üretilmiştir. Son kullanma tarihi nedir? (Her ay 30 gün)",
+        "choices": [
+          "29 Şubat 2027",
+          "29 Ocak 2027",
+          "14 Ocak 2027",
+          "14 Şubat 2027"
+        ],
+        "correctAnswer": 1,
+        "explanation": "14 Mayıs 2023’e 3 yıl eklenince 14 Mayıs 2026, 8 ay eklenince 14 Ocak 2027 olur. 15 gün daha eklenince 29 Ocak 2027’ye ulaşılır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_7_2",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-BÖLME-02",
+        "question": "Bir okuma yarışması 27 Şubat 2025 günü başladı. Başlangıçtan tam 10 gün sonra sonuçlar açıklandı. Şubatın 28 gün çektiği biliniyor. Sonuçlar hangi tarihte açıklandı?",
+        "choices": [
+          "8 Mart 2025",
+          "9 Mart 2025",
+          "10 Mart 2025",
+          "11 Mart 2025"
+        ],
+        "correctAnswer": 1,
+        "explanation": "27 Şubat’tan 1 Mart’a 2 gün geçer. 10 − 2 = 8 gün daha ilerleyince 9 Mart’a ulaşılır. Başlangıç günü, üzerinden bir gün geçmiş gibi sayılmaz.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_7_2",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-BÖLME-03",
+      "reasons": [
+        "distinct_hard_time_measurement_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-BÖLME-03",
+        "question": "4 dakika 20 saniyelik şarkının 135. saniyesinde elektrik kesiliyor. Şarkının bitmesine ne kadar süre kalmıştır?",
+        "choices": [
+          "1 dakika 55 saniye",
+          "2 dakika 05 saniye",
+          "2 dakika 15 saniye",
+          "2 dakika 25 saniye"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Şarkı 4 × 60 + 20 = 260 saniyedir. Kalan 260 − 135 = 125 saniye, yani 2 dakika 5 saniyedir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_7_3",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-BÖLME-03",
+        "question": "Bir gösteride arka arkaya 2 dakika 45 saniyelik, 1 dakika 38 saniyelik ve 50 saniyelik üç video oynatıldı. Videolar arasında bekleme olmadı. Üç video toplam ne kadar sürdü?",
+        "choices": [
+          "4 dakika 13 saniye",
+          "5 dakika 13 saniye",
+          "5 dakika 3 saniye",
+          "6 dakika 13 saniye"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Saniyeleri toplayalım: 45 + 38 + 50 = 133 saniye, yani 2 dakika 13 saniye. Videolarda yazılı 2 + 1 = 3 dakikayı da ekleyince 5 dakika 13 saniye olur.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_7_3",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-BÖLME-06",
+      "reasons": [
+        "distinct_hard_time_measurement_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-BÖLME-06",
+        "question": "Sabah 08:30'da başlayan mesai, 45 dakika yemek molasıyla 17:45'te bitiyor. Molalar hariç çalışma süresi nedir?",
+        "choices": [
+          "8 saat 15 dk",
+          "9 saat",
+          "8 saat 45 dk",
+          "8 saat 30 dk"
+        ],
+        "correctAnswer": 3,
+        "explanation": "08.30’dan 17.45’e 9 saat 15 dakika geçer. Yemek molası olan 45 dakika çıkarılınca çalışma süresi 8 saat 30 dakika kalır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_7_6",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-BÖLME-06",
+        "question": "Saat 08.50’de başlayan bir atölyede iki etkinlik yapıldı. İlk etkinlik 35 dakika, ara 15 dakika sürdü. Atölye 10.30’da bitti. İkinci etkinlik kaç dakika sürdü?",
+        "choices": [
+          "45 dakika",
+          "60 dakika",
+          "65 dakika",
+          "50 dakika"
+        ],
+        "correctAnswer": 3,
+        "explanation": "08.50’den 10.30’a 100 dakika geçer. Bu süreden ilk etkinliğin 35 ve aranın 15 dakikasını çıkarınca 100 − 35 − 15 = 50 dakika kalır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_7_6",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-BÖLME-07",
+      "reasons": [
+        "distinct_hard_time_measurement_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-BÖLME-07",
+        "question": "Bugün Salı 14:20. Tam 100 saat sonra günlerden ne olur ve saat kaçtır?",
+        "choices": [
+          "Cumartesi 18:20",
+          "Cumartesi 19:20",
+          "Pazar 18:20",
+          "Pazar 19:20"
+        ],
+        "correctAnswer": 0,
+        "explanation": "100 saat, 4 gün 4 saattir. Salıdan dört gün sonrası cumartesi, 14.20’den dört saat sonrası 18.20’dir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_7_7",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-BÖLME-07",
+        "question": "Kasaba otobüsü 09.10’dan başlayarak her 25 dakikada bir kalkıyor. Ece durağa 10.07’de geliyor. Bir sonraki otobüsü kaç dakika bekler?",
+        "choices": [
+          "18 dakika",
+          "7 dakika",
+          "15 dakika",
+          "25 dakika"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Kalkış saatleri 09.10, 09.35, 10.00 ve 10.25’tir. Ece 10.00’daki otobüsü kaçırır. 10.07’den 10.25’e 18 dakika kalmıştır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_7_7",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-BÖLME-08",
+      "reasons": [
+        "distinct_hard_time_measurement_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-BÖLME-08",
+        "question": "Bir dede, doğduğu yıldan 1968 yılına kadar geçen yıl sayısının torununun bugünkü yaşına eşit olduğunu söylüyor. Dede 1957 doğumlu olduğuna göre torunu kaç yaşındadır?",
+        "choices": [
+          "13",
+          "12",
+          "11",
+          "14"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Dedenin 1968 yılındaki yaşı, verilen yıl farkıyla 1968 − 1957 = 11’dir. Dede torununun şu anki yaşını anlattığı için yanıt 11 olur.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_7_8",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-BÖLME-08",
+        "question": "Bir müzede tadilat 15 Eylül 2022’de başladı. Müze tam 2 yıl 5 ay sonra açıldı. Açılış hangi tarihte oldu?",
+        "choices": [
+          "15 Ocak 2025",
+          "15 Şubat 2024",
+          "15 Şubat 2025",
+          "15 Mart 2025"
+        ],
+        "correctAnswer": 2,
+        "explanation": "15 Eylül 2022’den 2 yıl sonrası 15 Eylül 2024’tür. Ekim, kasım, aralık, ocak ve şubat olmak üzere 5 ay ilerlersek 15 Şubat 2025’e geliriz.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_7_8",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-BÖLME-09",
+      "reasons": [
+        "distinct_hard_time_measurement_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-BÖLME-09",
+        "question": "Akrebi 7-8 arası, yelkovanı 9'da olan saat öğleden sonra dijitalde kaçtır ve 45 dk sonra neyi gösterir?",
+        "choices": [
+          "18:45 / 19:30",
+          "19:45 / 20:15",
+          "20:45 / 21:30",
+          "19:45 / 20:30"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Yelkovan 9’da olduğunda dakika 45’tir; akrep 7 ile 8 arasındadır. Öğleden sonra saat 19.45’tir. 45 dakika sonra 20.30 olur.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_7_9",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-BÖLME-09",
+        "question": "Öğleden önce bir duvar saatinin kısa kolu 10 ile 11 arasında, uzun kolu 7’nin üzerindedir. Bu saat gerçek zamandan 20 dakika ileridedir. Gerçek saat kaçtır?",
+        "choices": [
+          "09.55",
+          "10.35",
+          "10.55",
+          "10.15"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Uzun kolun 7’yi göstermesi 7 × 5 = 35 dakika demektir. Kısa kol 10’u geçtiği için gösterilen saat 10.35’tir. Saat 20 dakika ileri olduğundan gerçek saat 10.15’tir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_7_9",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-GEOMET-01",
+      "reasons": [
+        "distinct_area_measurement_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-GEOMET-01",
+        "question": "Bir kenarı 12 cm olan kare ile kenarları 8 cm ve 15 cm olan dikdörtgen, iç bölgeleri örtüşmeden kenarları boyunca birleştiriliyor. Ortak sınır uzunluğu olabildiğince büyük seçilirse oluşan şeklin çevresi en az kaç santimetredir?",
+        "choices": [
+          "64",
+          "70",
+          "74",
+          "78"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Karenin çevresi 48, dikdörtgenin çevresi 46 santimetredir. En uzun ortak sınır 12 santimetredir. Bu sınır toplam çevrede iki kez sayıldığından 48 + 46 − 24 = 70 santimetre kalır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_9_1",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-GEOMET-01",
+        "question": "8 m × 6 m ölçülerindeki bir bahçenin ortasına 4 m × 2 m ölçülerinde bir havuz yapılıyor. Havuzun kaplamadığı alan kaç metrekaredir?",
+        "choices": [
+          "8",
+          "40",
+          "44",
+          "56"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Bahçenin alanı 8 × 6 = 48, havuzun alanı 4 × 2 = 8 metrekaredir. Kalan alan 48 − 8 = 40 metrekaredir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_9_1",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-GEOMET-02",
+      "reasons": [
+        "distinct_area_measurement_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-GEOMET-02",
+        "question": "45x25 metrelik bahçeye 3 sıra tel çekiliyor, 4 metre kapı boşluğu bırakılıyor (tüm 3 sıra için de boşluk). Telin metresi 12 TL. Kaç TL ödenir?",
+        "choices": [
+          "5.040",
+          "4.800",
+          "4.896",
+          "4.752"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Bahçenin çevresi 140 metredir. Kapı boşluğu çıkarılınca bir sırada 136 metre, üç sırada 408 metre tel gerekir. 408 × 12 = 4.896 TL ödenir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_9_2",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-GEOMET-02",
+        "question": "Kenarları 9 m ve 4 m olan bir sebze yatağı genişletiliyor. Uzun kenar değişmeden kısa kenar 2 m artırılırsa alan ne kadar artar?",
+        "choices": [
+          "8 metrekare",
+          "11 metrekare",
+          "18 metrekare",
+          "54 metrekare"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Eklenen bölüm 9 m uzunluğunda ve 2 m genişliğinde bir şerittir. Alanı 9 × 2 = 18 metrekaredir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_9_2",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-GEOMET-03",
+      "reasons": [
+        "distinct_area_measurement_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-GEOMET-03",
+        "question": "Alanı 64 metrekare kare salona, 2x4 metrelik halılardan kaç adet serilir?",
+        "choices": [
+          "8",
+          "6",
+          "10",
+          "12"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Karenin bir kenarı 8 metredir; alanı 64 metrekaredir. Her halı 2 × 4 = 8 metrekaredir. 64 ÷ 8 = 8 halı, kenarlar boyunca boşluksuz yerleştirilebilir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_9_3",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-GEOMET-03",
+        "question": "6 sıra ve her sırada 8 eş kareden oluşan bir panoda 15 kare yeşil, 11 kare sarı, kalanlar beyazdır. Kaç beyaz kare vardır?",
+        "choices": [
+          "22",
+          "18",
+          "26",
+          "32"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Panoda 6 × 8 = 48 kare vardır. 15 + 11 = 26 kare renklidir. Beyaz karelerin sayısı 48 − 26 = 22’dir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_9_3",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-GEOMET-04",
+      "reasons": [
+        "distinct_area_measurement_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-GEOMET-04",
+        "question": "Aynı uzunluktaki telle 16 cm'lik kare veya 10 cm kısa kenarlı dikdörtgen yapılıyor. Alanları farkı kaçtır?",
+        "choices": [
+          "48",
+          "42",
+          "36",
+          "64"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Karenin çevresi 4 × 16 = 64 santimetre, alanı 256 santimetrekaredir. Dikdörtgende kenarların toplamı 32 olduğundan uzun kenar 22’dir. Alanı 220, alan farkı 36 santimetrekaredir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_9_4",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-GEOMET-04",
+        "question": "Bir dikdörtgen 6 cm × 8 cm’dir. Onunla aynı alana sahip başka bir dikdörtgenin bir kenarı 4 cm ise diğer kenarı kaç santimetredir?",
+        "choices": [
+          "8",
+          "10",
+          "12",
+          "16"
+        ],
+        "correctAnswer": 2,
+        "explanation": "İki dikdörtgenin alanı da 6 × 8 = 48 santimetrekaredir. İkinci dikdörtgenin bilinmeyen kenarı 48 ÷ 4 = 12 santimetredir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_9_4",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-GEOMET-05",
+      "reasons": [
+        "distinct_area_measurement_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-GEOMET-05",
+        "question": "Alanı 36 olan doğal sayı kenarlı dikdörtgenlerde en büyük ile en küçük çevre farkı kaçtır?",
+        "choices": [
+          "50",
+          "45",
+          "42",
+          "55"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Alanı 36 olan dikdörtgenler içinde en büyük çevre 1 ve 36 kenarlarıyla 74’tür. En küçük çevre 6 ve 6 kenarlarıyla 24’tür. Fark 74 − 24 = 50 birimdir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_9_5",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-GEOMET-05",
+        "question": "12 cm × 10 cm ölçülerindeki kartonun bir köşesinden 4 cm × 6 cm ölçülerinde bir dikdörtgen kesilip çıkarılıyor. Kalan karton, alanları eşit dört etikete ayrılıyor. Her etiket kaç santimetrekaredir?",
+        "choices": [
+          "24",
+          "20",
+          "26",
+          "30"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Başlangıçta 12 × 10 = 120 santimetrekare, kesilen parçada 4 × 6 = 24 santimetrekare vardır. Kalan 120 − 24 = 96 santimetrekare dört etikete bölününce her biri 96 ÷ 4 = 24 santimetrekare olur.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_9_5",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-GEOMET-06",
+      "reasons": [
+        "distinct_area_measurement_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-GEOMET-06",
+        "question": "3x5 duvar, 1x1 kare pencere ve 2 metrekare kapı. Boyanacak alan kaçtır?",
+        "choices": [
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Duvarın alanı 3 × 5 = 15 metrekaredir. Pencere 1, kapı 2 metrekare yer kaplar. Boyanacak alan 15 − 1 − 2 = 12 metrekaredir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_9_6",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-GEOMET-06",
+        "question": "Bir sahnenin önü 7 m × 3 m, arkası 5 m × 4 m ölçülerindeki örtüşmeyen iki dikdörtgenden oluşuyor. Her 1 metrekare için bir koruyucu mat gerekiyorsa sahnenin tamamı için kaç mat gerekir?",
+        "choices": [
+          "19",
+          "35",
+          "41",
+          "48"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Ön bölüm 7 × 3 = 21, arka bölüm 5 × 4 = 20 metrekaredir. Bölümler örtüşmediği için 21 + 20 = 41 mat gerekir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_9_6",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-GEOMET-07",
+      "reasons": [
+        "distinct_area_measurement_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-GEOMET-07",
+        "question": "Bir kenarı 20 cm olan karenin dört kenarının her birinin ortasından, içeri doğru uzanan 4 cm kenarlı bir kare kesiliyor. Birbirine değmeyen dört çentik oluştuğunda çevre nasıl değişir?",
+        "choices": [
+          "Değişmez",
+          "32 cm artar",
+          "16 cm artar",
+          "32 cm azalır"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Her çentikte 4 santimetrelik düz kenar çıkar; yerine toplam 12 santimetrelik üç kenar gelir. Artış her çentikte 8, dört çentikte 32 santimetredir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_9_7",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-GEOMET-07",
+        "question": "Oyun odasında 5 m × 5 m’lik kare bir alan ve 9 m × 3 m’lik dikdörtgen bir alan var. Hangi alan daha büyüktür ve aradaki fark nedir?",
+        "choices": [
+          "Kare alan 2 metrekare daha büyüktür.",
+          "Dikdörtgen alan 2 metrekare daha büyüktür.",
+          "Dikdörtgen alan 4 metrekare daha büyüktür.",
+          "İki alan eşittir."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Kare alan 5 × 5 = 25, dikdörtgen alan 9 × 3 = 27 metrekaredir. Dikdörtgen alanın farkı 27 − 25 = 2 metrekaredir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_9_7",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-GEOMET-08",
+      "reasons": [
+        "distinct_area_measurement_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-GEOMET-08",
+        "question": "24x16 dikdörtgenden alanı 64 olan kare kesiliyor. Kalan alan kaçtır ve karenin bir kenarı, dikdörtgenin kısa kenarından kaç eksiktir?",
+        "choices": [
+          "280 alan / 4 eksik",
+          "300 alan / 6 eksik",
+          "320 alan / 8 eksik",
+          "250 alan / 8 eksik"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Dikdörtgenin alanı 24 × 16 = 384, kesilen karenin alanı 64’tür. Kalan alan 320 santimetrekaredir. Karenin kenarı 8 olduğundan kısa kenardan 16 − 8 = 8 santimetre eksiktir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_9_8",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-GEOMET-08",
+        "question": "6 × 6 eş kareye bölünmüş bir kâğıdın her kenarındaki dış sıra boyanıyor. Köşedeki kareler yalnızca bir kez boyandığına göre boyasız alan kaç birimkaredir? Her küçük kare 1 birimkaredir.",
+        "choices": [
+          "12",
+          "20",
+          "16",
+          "24"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Her yandan dıştaki bir sıra çıkarılınca ortada 4 × 4 kare kalır. Boyasız alan 16 birimkaredir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_9_8",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-GEOMET-09",
+      "reasons": [
+        "distinct_area_measurement_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-GEOMET-09",
+        "question": "Çevresi 48 olan karenin alanı ile kısa kenarı 8 olan dikdörtgenin alanı eşitse uzun kenar kaçtır?",
+        "choices": [
+          "14",
+          "16",
+          "20",
+          "18"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Çevresi 48 olan karenin kenarı 12, alanı 144’tür. Dikdörtgenin uzun kenarı 144 ÷ 8 = 18 birimdir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_9_9",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-GEOMET-09",
+        "question": "Bir dikdörtgenin kısa kenarı 3 birim, uzun kenarı 8 birimdir. İki kenar uzunluğu da iki katına çıkarılırsa yeni alan eski alanın kaç katı olur?",
+        "choices": [
+          "2",
+          "3",
+          "8",
+          "4"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Eski alan 3 × 8 = 24, yeni alan 6 × 16 = 96 birimkaredir. 96 ÷ 24 = 4. İki kenar da iki katına çıktığında alan dört katına çıkar.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_9_9",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-MATE-GEOMET-10",
+      "reasons": [
+        "distinct_area_measurement_practice"
+      ],
+      "before": {
+        "id": "T2-G4-MATE-GEOMET-10",
+        "question": "Çevreleri sırasıyla 16, 32 ve 16 birim olan üç kare, tabanları aynı doğru üzerinde olacak şekilde küçük-büyük-küçük sırasında yan yana konuyor. Her küçük karenin bir kenarının tamamı büyük kareye değiyor. Birleşik şeklin çevresi kaç birimdir?",
+        "choices": [
+          "52",
+          "44",
+          "48",
+          "40"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Karelerin kenarları 4, 8 ve 4 birimdir. Ayrı çevreler toplamı 64’tür. İki ortak sınırın her biri 4 birimdir; iki kez sayılan toplam 16 birim çıkarılınca 48 birim kalır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_9_10",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-MATE-GEOMET-10",
+        "question": "Bir sınıfın iki dikdörtgen panosunda kare biçimli eş kâğıtlar kullanılacak. Birinci panoda 5 sıra ve her sırada 7 kâğıt, ikinci panoda 4 sıra ve her sırada 6 kâğıt gerekiyor. Toplam 64 kâğıt varsa iki pano dolduğunda kaç kâğıt artar?",
+        "choices": [
+          "4",
+          "6",
+          "5",
+          "9"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Birinci pano için 5 × 7 = 35, ikinci pano için 4 × 6 = 24 kâğıt gerekir. Toplam 59 kâğıt kullanılır, 64 − 59 = 5 kâğıt artar.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_web_test_konu_9_10",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-CÜMLEB-03",
+      "reasons": [
+        "sentence_topic_alignment_and_clarity"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-CÜMLEB-03",
+        "question": "Eyvah( ) Çorbanın altını kapatmayı unuttum( )\nBu cümlede yay ayraçla ( ) belirtilen yerlere sırasıyla hangi noktalama işaretleri gelmelidir?",
+        "choices": [
+          "(,) (!)",
+          "(!) (.)",
+          "(,) (.)",
+          "(!) (...)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Cümledeki vurgu, duraklama ve anlam özelliklerine göre uygun noktalama işaretleri (,) (!) olmalıdır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu2_paragraf_ve_cumle_3",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-CÜMLEB-03",
+        "question": "“Çizimlerimizi yağmurda ıslanmasın diye dosyaya koyduk.”\nBu cümlede dosyaya koyma işinin amacı hangisidir?",
+        "choices": [
+          "Çizimlerin yağmurdan korunması",
+          "Yağmurun başlaması",
+          "Çizimlerin tamamlanması",
+          "Dosyanın kurutulması"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Dosyaya koyma işi yapılmıştır. “Islanmasın diye” ifadesi bu işle neyin amaçlandığını söyler: çizimleri yağmurdan korumak.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu2_paragraf_ve_cumle_3",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-CÜMLEB-05",
+      "reasons": [
+        "sentence_topic_alignment_and_clarity"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-CÜMLEB-05",
+        "question": "\"Pazardan elma, armut, muz ( ) marketten ise süt, peynir, yumurta aldım.\" cümlesinde yay ayraç ( ) içine hangi noktalama işareti konulmalıdır?",
+        "choices": [
+          "Virgül (,)",
+          "İki nokta (:)",
+          "Noktalı virgül (;)",
+          "Nokta (.)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Cümledeki vurgu, duraklama ve anlam özelliklerine göre uygun noktalama işaretleri Noktalı virgül (;) olmalıdır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu2_paragraf_ve_cumle_5",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-CÜMLEB-05",
+        "question": "“Kitapları rafına yerleştirirsen masada çalışacak yer açılır.”\nBu cümlede masada yer açılması neye bağlanmıştır?",
+        "choices": [
+          "Yeni bir masa alınmasına",
+          "Kitapların yeniden okunmasına",
+          "Kitapların rafa yerleştirilmesine",
+          "Rafın yerinin değiştirilmesine"
+        ],
+        "correctAnswer": 2,
+        "explanation": "“Yerleştirirsen” sözcüğündeki “-se” eki bir koşul bildirir. Masada yer açılması, kitapların rafa konmasına bağlanmıştır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu2_paragraf_ve_cumle_5",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-CÜMLEB-07",
+      "reasons": [
+        "sentence_topic_alignment_and_clarity"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-CÜMLEB-07",
+        "question": "\"Güneş yavaş yavaş dağların ardında kaybolurken, köyün üzerine derin bir sessizlik çöktü.\" cümlesinde hangi sorunun cevabı **yoktur**?",
+        "choices": [
+          "Ne zaman?",
+          "Nereye?",
+          "Ne?",
+          "Nasıl?"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Sessizliğin nasıl çöktüğü değil, ne zaman çöktüğü anlatılmıştır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu2_paragraf_ve_cumle_7",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-CÜMLEB-07",
+        "question": "“Pazar sabahı Eylül, salondaki kutuları acele etmeden taşıdı.”\nBu cümlede aşağıdaki sorulardan hangisinin cevabı yoktur?",
+        "choices": [
+          "Ne zaman taşıdı?",
+          "Neyi taşıdı?",
+          "Nasıl taşıdı?",
+          "Nereye taşıdı?"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Pazar sabahı zamanı, salondaki kutular taşınan şeyi, acele etmeden taşıma biçimini anlatıyor. “Salondaki” kutuların bulunduğu yeri gösterir; kutuların nereye taşındığı söylenmez.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu2_paragraf_ve_cumle_7",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-CÜMLEB-08",
+      "reasons": [
+        "sentence_topic_alignment_and_clarity"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-CÜMLEB-08",
+        "question": "Aşağıdaki cümlelerin hangisinde büyük harflerin yazımıyla ilgili bir yanlışlık yapılmıştır?",
+        "choices": [
+          "Kardeşim 23 Nisan Çocuk bayramında şiir okuyacak.",
+          "Dayım İstanbul Üniversitesi'nde okuyor.",
+          "Kedimiz Pamuk bütün gün uyudu.",
+          "Tatilde Van Gölü'nü ziyaret ettik."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Çocuk Bayramı büyük yazılmalıdır",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu2_paragraf_ve_cumle_8",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-CÜMLEB-08",
+        "question": "“Melis, sergiye götürmek için yaptığı resmi tamamladı.”\nYüklemi sona getirmeden, cümlenin yargısını ve amacını koruyan seçenek hangisidir?",
+        "choices": [
+          "Tamamladı Melis, sergiye götürmek için yaptığı resmi.",
+          "Melis sergiye götürmek için yeni bir resme başladı.",
+          "Melis, sergide gördüğü resmi tamamladı.",
+          "Sergiye götürmedi Melis, tamamladığı resmi."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Birinci seçenekte “tamamladı” başa alınmış ama tamamlanan resim ve sergiye götürme amacı değişmemiştir. Diğer seçenekler işe, resme ya da sergiye ilişkin bilgiyi değiştirir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu2_paragraf_ve_cumle_8",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-CÜMLEB-09",
+      "reasons": [
+        "sentence_topic_alignment_and_clarity"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-CÜMLEB-09",
+        "question": "(I) Kitap okumak insanın hayal gücünü geliştirir. (II) Ancak teknoloji bağımlılığı kitap okuma oranını düşürüyor. (III) Bu durum gençlerin kelime hazinesini olumsuz etkiliyor. (IV) Yeni nesil yazarlar daha çok bilim kurgu yazmayı tercih ediyor.\nBu metinde numaralanmış cümlelerden hangisi anlatımın akışını bozmaktadır?",
+        "choices": [
+          "I",
+          "II",
+          "IV",
+          "III"
+        ],
+        "correctAnswer": 2,
+        "explanation": "İlk üç cümle kitap okuma, teknoloji ve kelime hazinesi arasında bağ kurar. IV. cümle yazarların tür seçimine geçerek akışı değiştirir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu2_paragraf_ve_cumle_9",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-CÜMLEB-09",
+        "question": "“Resim sergisine yetişmek istedim. Otobüsü kaçırdım.”\nBu iki cümleyi, istekle karşılaşılan engel arasındaki karşıtlığı koruyarak birleştiren seçenek hangisidir?",
+        "choices": [
+          "Sergiye yetişmek istediğim için otobüsü kaçırdım.",
+          "Sergiye yetişmek istedim, sonra otobüse bindim.",
+          "Sergiye yetişmek istedim ama otobüsü kaçırdım.",
+          "Sergiye yetişmek istemedim çünkü otobüsü kaçırdım."
+        ],
+        "correctAnswer": 2,
+        "explanation": "“Ama” sözcüğü bir istek ile onun önündeki engeli birbirine bağlar. Diğer seçenekler, nedeni değiştiriyor, kişinin otobüse bindiğini söylüyor ya da aslında sergiye gitmek istemediğini belirtiyor.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu2_paragraf_ve_cumle_9",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-CÜMLEB-10",
+      "reasons": [
+        "sentence_topic_alignment_and_clarity"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-CÜMLEB-10",
+        "question": "\"Babamın doğum gününde ona ne alacağımı uzun süre düşündüm sonunda ona çok sevdiği bir yazarın kitabını aldım.\"\nBu cümlede eksik olan noktalama işareti aşağıdakilerden hangisidir?",
+        "choices": [
+          "Soru işareti (?)",
+          "Nokta (.)",
+          "Virgül (,)",
+          "Ünlem (!)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "düşündüm kelimesinden sonra virgül gelmelidir",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu2_paragraf_ve_cumle_10",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-CÜMLEB-10",
+        "question": "“Üşüyünce pencereyi kapattım.”\nAşağıdaki cümlelerden hangisi bu cümledeki nedeni değiştirir ama yapılan işi değiştirmez?",
+        "choices": [
+          "Üşüyünce battaniyeye sarıldım.",
+          "Pencereyi kapattıktan sonra üşüdüm.",
+          "Dışarıdan gürültü geldiği için pencereyi kapattım.",
+          "Üşüdüğüm için pencereyi kapattım."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Yapılan iş “pencereyi kapatmak”tır. Gürültüden dolayı pencereyi kapatma bu işi korur fakat üşümek yerine farklı bir neden gösterir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu2_paragraf_ve_cumle_10",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-CÜMLEB-04",
+      "reasons": [
+        "explanation_matches_negative_question"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-CÜMLEB-04",
+        "question": "Aşağıdaki cümlelerin hangisinde benzetme (teşbih) **yoktur**?",
+        "choices": [
+          "Bebek melekler gibi mışıl mışıl uyuyordu.",
+          "Kar gibi beyaz çamaşırları ipe serdi.",
+          "Buz gibi havada dışarı çıkmak zorunda kaldık.",
+          "Dün akşam okuduğum kitap çok sürükleyiciydi."
+        ],
+        "correctAnswer": 3,
+        "explanation": "Bir kavramın daha güçlü veya farklı bir kavrama benzetilmesi sanatı 'Dün akşam okuduğum kitap çok sürükleyiciydi.' seçeneğinde yer alır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu2_paragraf_ve_cumle_4",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-CÜMLEB-04",
+        "question": "Aşağıdaki cümlelerin hangisinde benzetme (teşbih) **yoktur**?",
+        "choices": [
+          "Bebek melekler gibi mışıl mışıl uyuyordu.",
+          "Kar gibi beyaz çamaşırları ipe serdi.",
+          "Buz gibi havada dışarı çıkmak zorunda kaldık.",
+          "Dün akşam okuduğum kitap çok sürükleyiciydi."
+        ],
+        "correctAnswer": 3,
+        "explanation": "İlk üç cümlede “gibi” sözcüğüyle bir benzetme kurulmuştur: melekler, kar ve buz örnek gösterilmiştir. “Kitap çok sürükleyiciydi” cümlesinde ise kitap başka bir şeye benzetilmemiştir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu2_paragraf_ve_cumle_4",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-SÖZVAR-01",
+      "reasons": [
+        "vocabulary_meaning_in_context_and_explanation"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-SÖZVAR-01",
+        "question": "\"Ağır\" kelimesi aşağıdaki cümlelerin hangisinde mecaz anlamda kullanılmıştır?",
+        "choices": [
+          "Hastanın durumu giderek ağırlaşıyordu.",
+          "İşçiler sabahtan beri ağır çuvalları taşıyorlardı.",
+          "Bu masanın ne kadar ağır olduğunu tahmin edemezsin.",
+          "Pazardan aldığımız karpuz beklediğimden ağır çıktı."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Bu cümlede sözcük sözlük anlamından (gerçek anlamından) uzaklaşarak kullanılmış ve 'Hastanın durumu giderek ağırlaşıyordu.' doğru yanıt olmuştur.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu1_sozcukte_anlam_1",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-SÖZVAR-01",
+        "question": "“Ağır” sözcüğü hangi cümlede bir şeyin ağırlığını değil, kırıcı ve incitici olduğunu anlatır?",
+        "choices": [
+          "Öfkelenince arkadaşına ağır sözler söyledi.",
+          "İşçiler ağır kutuları sırayla depoya taşıdı.",
+          "Dolu sepet boş sepetten daha ağırdı.",
+          "Mutfaktaki ağır masayı iki kişi kaldırdı."
+        ],
+        "correctAnswer": 0,
+        "explanation": "“Ağır sözler” bir tartıyla ölçülemez. Burada “ağır”, sözlerin karşıdaki kişiyi incitecek kadar sert olduğunu anlatır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu1_sozcukte_anlam_1",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-SÖZVAR-02",
+      "reasons": [
+        "vocabulary_meaning_in_context_and_explanation"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-SÖZVAR-02",
+        "question": "Aşağıdaki cümlelerde geçen altı çizili kelimelerden hangisi terim anlamlıdır?",
+        "choices": [
+          "Kardeşim **oyun** oynamayı çok seviyor.",
+          "Bugün derste **hücre** yapısını inceledik.",
+          "Yemeğin **tuzu** biraz fazla olmuş.",
+          "Güneş doğarken **ufukta** harika renkler oluştu."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Hücre, fen bilimlerinde canlıların temel yapı birimi için kullanılan özel terimdir. Oyun ve tuz günlük anlamlarıyla verilmiştir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu1_sozcukte_anlam_2",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-SÖZVAR-02",
+        "question": "“Hücre” sözcüğü hangi cümlede fen bilimlerine ait bir terim olarak kullanılmıştır?",
+        "choices": [
+          "Tablodaki boş hücreye bir sayı yazdım.",
+          "Mikroskopla soğan zarındaki hücreleri gördük.",
+          "Bulmacanın ilk hücresine bir harf yazdık.",
+          "Müzedeki eski hapishane hücresini gezdik."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Soğan zarındaki hücreler canlının yapı birimleridir. Tabloda ve bulmacada “hücre” bir kutuyu, hapishanede ise küçük bir odayı anlatır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu1_sozcukte_anlam_2",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-SÖZVAR-03",
+      "reasons": [
+        "vocabulary_meaning_in_context_and_explanation"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-SÖZVAR-03",
+        "question": "\"Kara\" kelimesi aşağıdakilerin hangisinde eş sesli (sesteş) özelliğiyle **kullanılmamıştır**?",
+        "choices": [
+          "Kara kış kapıya dayanmadan hazırlıkları bitirmeliyiz.",
+          "Kara gün dostu olmak çok önemlidir.",
+          "Gemiler haftalar sonra karaya yaklaştı.",
+          "Kömür karası gözleriyle etrafa bakıyordu."
+        ],
+        "correctAnswer": 2,
+        "explanation": "A şıkkında toprak parçası anlamında, diğerlerinde siyah/kötü anlamında kullanılmıştır",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu1_sozcukte_anlam_3",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-SÖZVAR-03",
+        "question": "“Gemiler kıyıyı görünce karaya yaklaştı.” cümlesindeki “kara” ile eş sesli olan “kara” hangi cümlede kullanılmıştır?",
+        "choices": [
+          "Fırtınadan önce kıyıya çıkan balıkçılar karada bekledi.",
+          "Deniz kaplumbağası yumurtalarını bırakmak için karaya çıktı.",
+          "Kara mürekkeple çizilen çizgiler sayfada hemen belli oldu.",
+          "Yüzücüler yarışın sonunda karaya döndü."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Örnek cümlede ve diğer seçeneklerde “kara”, denizin karşıtı olan toprak parçasıdır. “Kara mürekkep”te ise “siyah” demektir. Yazılışları aynı, anlamları birbirinden farklıdır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu1_sozcukte_anlam_3",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-SÖZVAR-05",
+      "reasons": [
+        "vocabulary_meaning_in_context_and_explanation"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-SÖZVAR-05",
+        "question": "\"Ağzında bakla ıslanmamak\" deyiminin cümleye kattığı anlam aşağıdakilerden hangisidir?",
+        "choices": [
+          "Çok fazla yalan söylemek ve insanları kandırmak.",
+          "Yemek yerken çok konuşup etrafı rahatsız etmek.",
+          "Sır saklamayı becerememek, her şeyi çabucak başkalarına anlatmak.",
+          "Söylenenleri hiç dinlememek ve kendi bildiğini okumak."
+        ],
+        "correctAnswer": 2,
+        "explanation": "\"Ağzında bakla ıslanmamak\" deyiminin cümleye kattığı anlam aşağıdakilerden 'Sır saklamayı becerememek, her şeyi çabucak başkalarına anlatmak.' olarak bilinir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu1_sozcukte_anlam_5",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-SÖZVAR-05",
+        "question": "Aslı, Defne’nin sürprizini saklamaya söz verdi ama daha ilk teneffüste arkadaşlarına anlattı.\nAslı’nın bu davranışını hangi deyim anlatır?",
+        "choices": [
+          "Ağzı kulaklarına varmak",
+          "Ağzını bıçak açmamak",
+          "Ağzında bakla ıslanmamak",
+          "Ağzından bal damlamak"
+        ],
+        "correctAnswer": 2,
+        "explanation": "“Ağzında bakla ıslanmamak” sır saklayamamak demektir. Aslı daha ilk teneffüste sırrı paylaşmıştır; hiç konuşmadığını anlatan “ağzını bıçak açmamak” bu duruma uymaz.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu1_sozcukte_anlam_5",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-SÖZVAR-07",
+      "reasons": [
+        "vocabulary_meaning_in_context_and_explanation"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-SÖZVAR-07",
+        "question": "(I) Pencereyi açınca içeri serin bir rüzgar doldu. (II) Sonbaharın soğuk nefesi yüzüme çarptı. (III) Ağaçların sararmış yaprakları bir bir dökülüyordu. (IV) Rüzgarın etkisiyle perdeler havalandı.\nYukarıdaki numaralanmış cümlelerin hangisinde mecaz anlamlı bir kelime kullanılmıştır?",
+        "choices": [
+          "I",
+          "II",
+          "III",
+          "IV"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Bu cümlede sözcük sözlük anlamından (gerçek anlamından) uzaklaşarak kullanılmış ve 'II' doğru yanıt olmuştur.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu1_sozcukte_anlam_7",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-SÖZVAR-07",
+        "question": "“Sonbaharın soğuk nefesi yüzüme çarptı.” cümlesi aşağıdakilerden hangisiyle aynı durumu mecaz kullanmadan anlatır?",
+        "choices": [
+          "Soğuk sonbahar rüzgârı yüzüme vurdu.",
+          "Sonbaharda ağaçların yaprakları döküldü.",
+          "Rüzgâr kesilince yüzüm ısındı.",
+          "Sonbaharda nefesim soğuk havada buhar oldu."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Sonbahar bir canlı gibi nefes almaz. “Soğuk nefes” burada sonbahar rüzgârını anlatır. Birinci seçenek aynı durumu mevsime canlı özelliği vermeden söyler.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu1_sozcukte_anlam_7",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-SÖZVAR-08",
+      "reasons": [
+        "vocabulary_meaning_in_context_and_explanation"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-SÖZVAR-08",
+        "question": "\"Kesmek\" kelimesi aşağıdaki cümlelerin hangisinde \"ilişkisini koparmak, son vermek\" anlamında kullanılmıştır?",
+        "choices": [
+          "Eski dostuyla görüşmeyi çoktan kesmişti.",
+          "Rüzgar aniden esmeyi kesti.",
+          "Annem pastayı dilimlere kesti.",
+          "Yolumuzu kesen adam bize adres sordu."
+        ],
+        "correctAnswer": 0,
+        "explanation": "‘Görüşmeyi kesmek’ dostuyla iletişime son vermektir. Pastayı kesmek fiziksel bölme anlamındadır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu1_sozcukte_anlam_8",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-SÖZVAR-08",
+        "question": "“Kesmek” hangi cümlede “biriyle görüşmeye son vermek” anlamında kullanılmıştır?",
+        "choices": [
+          "Tartışmadan sonra eski arkadaşıyla görüşmeyi kesti.",
+          "Rüzgâr aniden esmeyi kesti.",
+          "Annem pastayı eşit dilimlere kesti.",
+          "Yolumuzu kesen adam bize adres sordu."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Birinci cümlede biten şey iki kişinin görüşmesidir. Rüzgârın kesilmesi esintinin durması, pastayı kesmek bölmek, yol kesmek ise geçişi engellemek anlamına gelir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu1_sozcukte_anlam_8",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-SÖZVAR-10",
+      "reasons": [
+        "vocabulary_meaning_in_context_and_explanation"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-SÖZVAR-10",
+        "question": "Sözlük sıralaması yapılırken harflerin alfabedeki yerine bakılır. Buna göre \"Kitap, Kıta, Kutu, Kedi\" kelimeleri sözlük sırasına göre dizildiğinde baştan üçüncü kelime hangisi olur?",
+        "choices": [
+          "Kedi",
+          "Kıta",
+          "Kutu",
+          "Kitap"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Olayların oluş sırası (kronolojik veya mantıksal akış) takip edildiğinde doğru dizilim 'Kitap' şeklindedir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu1_sozcukte_anlam_10",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-SÖZVAR-10",
+        "question": "Kedi, kitap, kıta ve kutu sözcüklerini Türk alfabesine göre sözlük sırasına koyduğunda üçüncü sözcük hangisi olur?",
+        "choices": [
+          "Kedi",
+          "Kıta",
+          "Kutu",
+          "Kitap"
+        ],
+        "correctAnswer": 3,
+        "explanation": "İlk harfleri “k” olduğu için ikinci harfleri karşılaştırırız. Türk alfabesinde bunlar e, ı, i, u sırasındadır. Bu yüzden sıra “kedi, kıta, kitap, kutu” olur.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu1_sozcukte_anlam_10",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-YAZIMK-01",
+      "reasons": [
+        "topic_alignment_spelling_rules"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-YAZIMK-01",
+        "question": "\"Dev dalgalar o kadar büyüdü ki gökyüzündeki bulutları ıslattı.\" cümlesinde hangi söz sanatı / ifade türü ağır basmaktadır?",
+        "choices": [
+          "Karşılaştırma",
+          "Abartılı (Mübalağa) ifade",
+          "Duygu belirten ifade",
+          "Neden-sonuç ilişkisi"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Dalgaların bulutları ıslatması gerçek ölçünün ötesindedir. Büyüklüğü vurgulamak için abartı kullanılmıştır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_1",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-YAZIMK-01",
+        "question": "“Sergi salonu___ iki resim vardı. Seda___ sergiyi gezdi.”\nBoşlukların ikisi de doğru tamamlandığında cümleler nasıl yazılır?",
+        "choices": [
+          "Sergi salonun da iki resim vardı. Seda da sergiyi gezdi.",
+          "Sergi salonunda iki resim vardı. Seda da sergiyi gezdi.",
+          "Sergi salonunda iki resim vardı. Sedada sergiyi gezdi.",
+          "Sergi salonun da iki resim vardı. Sedada sergiyi gezdi."
+        ],
+        "correctAnswer": 1,
+        "explanation": "“Salonunda” resimlerin nerede olduğunu anlatır; yer bildiren ek bitişiktir. “Seda da” ise Seda’nın başkaları gibi sergiyi gezdiğini anlatır; bağlaç ayrı yazılır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_1",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-YAZIMK-02",
+      "reasons": [
+        "topic_alignment_spelling_rules"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-YAZIMK-02",
+        "question": "Aşağıdaki cümlelerin hangisinde hayal ürünü (kurgusal) bir öge **bulunmamaktadır**?",
+        "choices": [
+          "Minik kuş, pencereye konup bana en güzel şarkılarını söyledi.",
+          "Ormanın derinliklerindeki ağaçlar kendi aralarında fısıldaşıyordu.",
+          "Bulutların üzerine zıplayıp oradan Güneş'e el salladım.",
+          "Sabahın erken saatlerinde yağan kar, tüm sokakları beyaza bürüdü."
+        ],
+        "correctAnswer": 3,
+        "explanation": "Karın sokağı beyaza büründürebilmesi gerçek bir olaydır. Konuşan ağaçlar ve buluta zıplamak hayal ürünüdür.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_2",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-YAZIMK-02",
+        "question": "“Sınıfta___ haritayı taşıdık. Duydum___ yarın coğrafya dersi varmış.”\nCümleleri doğru tamamlayan yazım hangisidir?",
+        "choices": [
+          "sınıfta ki / duydumki",
+          "sınıftaki / duydumki",
+          "sınıfta ki / duydum ki",
+          "sınıftaki / duydum ki"
+        ],
+        "correctAnswer": 3,
+        "explanation": "“Sınıftaki” hangi haritadan söz edildiğini belirtir; buradaki -ki ektir. “Duydum ki”deki ki iki yargıyı bağlar ve ayrı yazılır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_2",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-YAZIMK-03",
+      "reasons": [
+        "topic_alignment_spelling_rules"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-YAZIMK-03",
+        "question": "(I) Yarınki sınavdan düşük alacağım diye içim içimi yiyor. (II) Kalbim yerinden fırlayacakmış gibi hızlı atıyor. (III) Keşke konulara dün akşamdan çalışmaya başlasaydım. (IV) Tüm bunları düşünürken uyuya kalmışım.\nBu metinde numaralanmış cümlelerin hangilerinde \"kaygı ve pişmanlık\" duyguları sırasıyla verilmiştir?",
+        "choices": [
+          "I ve II",
+          "III ve IV",
+          "II ve IV",
+          "I ve III"
+        ],
+        "correctAnswer": 3,
+        "explanation": "I. cümle kaygı (içi içini yemek), III. cümle pişmanlık (keşke).",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_3",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-YAZIMK-03",
+        "question": "“Kalemlerini topladınmı? Defterinide çantana koydun mu?”\nHangi seçenekte yalnızca yazım yanlışları düzeltilmiştir?",
+        "choices": [
+          "Kalemlerini topladın mı? Defterini de çantana koydun mu?",
+          "Kalemlerini topladınmı? Defterini de çantana koydun mu?",
+          "Kalemlerini topladın mı? Defterinide çantana koydun mu?",
+          "Kalemlerini topladın mı? Defterini de çantana koydunmu?"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Soru eki mı/mu önceki sözcükten ayrı yazılır. “Defterini de” ifadesinde de, defterin öteki eşyalara eklendiğini anlatan ayrı bir bağlaçtır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_3",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-YAZIMK-04",
+      "reasons": [
+        "topic_alignment_spelling_rules"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-YAZIMK-04",
+        "question": "Aşağıdaki cümlelerden hangisi \"endişe\" (merakla karışık korku) bildiren bir cümledir?",
+        "choices": [
+          "Bu kitabı okumaktan çok keyif alıyorum.",
+          "Dünkü maçta bizim takımın oynaması muazzamdı!",
+          "Hava çok soğuk, umarım kardeşim yolda üşümez.",
+          "Eyvah, ocaktaki yemeği unuttum!"
+        ],
+        "correctAnswer": 2,
+        "explanation": "D şıkkı telaş/panik, A şıkkı ise olacak bir şey için duyulan endişedir",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_4",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-YAZIMK-04",
+        "question": "Bir duyuruda hem törenin yapılacağı belirli gün hem okul kulübünün olağan toplanma ayı belirtiliyor. Hangi yazım doğrudur?",
+        "choices": [
+          "Tören 29 ekim günü. Kulüp her Mayıs ayında toplanır.",
+          "Tören 29 ekim günü. Kulüp her mayıs ayında toplanır.",
+          "Tören 29 Ekim günü. Kulüp her mayıs ayında toplanır.",
+          "Tören 29 Ekim günü. Kulüp her Mayıs ayında toplanır."
+        ],
+        "correctAnswer": 2,
+        "explanation": "“29 Ekim” belirli bir tarihtir; ay adı büyük harfle başlar. “Her mayıs” belirli bir tarih değildir; burada ay adı küçük harfle başlar.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_4",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-YAZIMK-05",
+      "reasons": [
+        "topic_alignment_spelling_rules"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-YAZIMK-05",
+        "question": "\"Dağ gibi bulaşığı tek başıma yıkadım.\" diyen biri bu cümleyi kurarken neyi amaçlamıştır?",
+        "choices": [
+          "İşin ne kadar çok ve yorucu olduğunu abartarak anlatmayı",
+          "Bulaşıkların gerçekten dağ şeklinde olduğunu kanıtlamayı",
+          "Doğa ile ev işlerini karşılaştırmayı",
+          "Bulaşıkları yıkamaktan mutlu olduğunu göstermeyi"
+        ],
+        "correctAnswer": 0,
+        "explanation": "‘Dağ gibi bulaşık’ sözü miktarı olduğundan çok büyük gösterir; işin fazlalığını ve zorluğunu abartır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_5",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-YAZIMK-05",
+        "question": "“Dayım bursa’dan bize türkçe bir kitap gönderdi.”\nBüyük harfler düzeltilince cümle nasıl yazılır?",
+        "choices": [
+          "Dayım bursa’dan bize Türkçe bir kitap gönderdi.",
+          "Dayım Bursa’dan bize Türkçe bir kitap gönderdi.",
+          "Dayım Bursa’dan bize türkçe bir kitap gönderdi.",
+          "Dayım bursa’dan bize türkçe bir kitap gönderdi."
+        ],
+        "correctAnswer": 1,
+        "explanation": "“Bursa” bir şehir adı, “Türkçe” bir dil adıdır. Şehir ve dil adları büyük harfle başlar.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_5",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-YAZIMK-06",
+      "reasons": [
+        "topic_alignment_spelling_rules"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-YAZIMK-06",
+        "question": "Hangi seçenekteki olayın gerçek hayatta yaşanması **mümkündür**?",
+        "choices": [
+          "Yıldızlar gece boyunca bize göz kırpıp gülümsediler.",
+          "Fare, aslana yardım etmek için sihirli bir iksir hazırladı.",
+          "Rüzgarın şiddetinden devrilen ağaç, yolu trafiğe kapattı.",
+          "Güneş yorulduğu için bugün erken batmaya karar verdi."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Şiddetli rüzgâr ağacı devirebilir ve yol kapanabilir. Konuşan yıldızlar veya sihirli iksir gerçek olay değildir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_6",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-YAZIMK-06",
+        "question": "“Kutuda (bir kaç) pastel boya vardı ama çantamda (hiç bir) boya yoktu.”\nParantez içindeki sözlerin doğru yazımı sırasıyla hangisidir?",
+        "choices": [
+          "bir kaç ve hiç bir",
+          "birkaç ve hiç bir",
+          "bir kaç ve hiçbir",
+          "birkaç ve hiçbir"
+        ],
+        "correctAnswer": 3,
+        "explanation": "“Birkaç” ve “hiçbir” tek sözcük olarak bitişik yazılır. Bu yüzden her iki örnekte de aradaki boşluk kaldırılır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_6",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-YAZIMK-07",
+      "reasons": [
+        "topic_alignment_spelling_rules"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-YAZIMK-07",
+        "question": "\"O kadar acıktım ki önüme ne koysalar bir oturuşta dünyaları yerim.\" cümlesindeki altı çizili ifade, metne hangi anlam özelliğini katmıştır?",
+        "choices": [
+          "Gerçeklik",
+          "Abartı",
+          "Merhamet",
+          "Koşul"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Bir kişi dünyaları bir oturuşta yiyemez. Bu imkânsız miktar açlığı abartarak vurgular.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_7",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-YAZIMK-07",
+        "question": "“Gezide herşey yolundaydı. Fotoğrafları birazdan göndereceğim.”\nHangi değişiklik ilk cümleyi düzeltir ve ikinci cümledeki doğru yazımı korur?",
+        "choices": [
+          "her şey / birazdan",
+          "herşey / birazdan",
+          "her şey / bir azdan",
+          "herşey / bir azdan"
+        ],
+        "correctAnswer": 0,
+        "explanation": "“Şey” ayrı yazılır: “her şey”. “Biraz” ise bitişiktir; ek aldığında da “birazdan” biçiminde yazılır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_7",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-YAZIMK-08",
+      "reasons": [
+        "topic_alignment_spelling_rules"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-YAZIMK-08",
+        "question": "\"Canım sıkıldığında kelimelerin kanatlarına tutunur, uzak diyarlardaki masal kahramanlarıyla çay içerim.\"\nBu cümleyi kuran kişi aslında ne yapmaktadır?",
+        "choices": [
+          "Gerçekten uzak ülkelere seyahat etmektedir.",
+          "Kanatlı hayvanlarla vakit geçirmektedir.",
+          "Masal kahramanlarının gerçek olduğuna inanmaktadır.",
+          "Hayal gücünü kullanarak kitap okumaktadır."
+        ],
+        "correctAnswer": 3,
+        "explanation": "Kelimelere kanat verilmesi ve masal kahramanlarıyla çay içilmesi hayal gücüyle kurulan okuma dünyasını anlatır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_8",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-YAZIMK-08",
+        "question": "“Defteri getirecek misiniz?” sorusunun yazımıyla ilgili hangi açıklama doğrudur?",
+        "choices": [
+          "Soru eki önceki sözcüğe bitişir: getirecekmişsiniz.",
+          "Soru eki ve kişi eki ayrı ayrı yazılır: mi siniz.",
+          "Soru eki önceki sözcükten ayrı, kişi eki soru ekine bitişik yazılır.",
+          "Soru eki yalnızca cümlenin başında ayrı yazılır."
+        ],
+        "correctAnswer": 2,
+        "explanation": "“Mi” soru eki “getirecek”ten ayrı yazılır. Ardından gelen “-siniz” kişi eki mi’ye bitişir. Bu yüzden doğru biçim “getirecek misiniz?” olur.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_8",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-YAZIMK-09",
+      "reasons": [
+        "topic_alignment_spelling_rules"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-YAZIMK-09",
+        "question": "Aşağıdaki ifadelerden hangisinde \"şaşırma\" duygusu ağır basmaktadır?",
+        "choices": [
+          "Zavallı köpekçik bütün gece dışarıda soğuktan titremiş.",
+          "Bir an önce ziller çalsa da bahçeye çıkıp top oynasak.",
+          "Ne yani, bunca yolu sadece bana bir mektup vermek için mi geldin!",
+          "Keşke o sözleri söylerken biraz daha dikkatli olsaydım."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Uzun yolu yalnız bir mektup için gelmiş olmasına inanamayarak sormak şaşkınlığı gösterir. ‘Keşke’ ise pişmanlık bildirir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_9",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-YAZIMK-09",
+        "question": "Puanın rakamla, yarışan takım sayısının yazıyla belirtildiği bir haber yazıyorsun. Hangi cümle doğru yazılmıştır?",
+        "choices": [
+          "Takım 24 puanla oniki takım arasında birinci oldu.",
+          "Takım 24 puanla on iki takım arasında birinci oldu.",
+          "Takım 2 4 puanla on iki takım arasında birinci oldu.",
+          "Takım 24 puanla on-iki takım arasında birinci oldu."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Rakamla yazılan 24’ün basamakları ayrılmaz. Yazıyla gösterilen birden fazla sözcüklü sayı ise ayrı yazılır: “on iki”.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_9",
+        "sourceType": "EXISTING_V4B"
+      }
+    },
+    {
+      "id": "T2-G4-TÜRK-YAZIMK-10",
+      "reasons": [
+        "topic_alignment_spelling_rules"
+      ],
+      "before": {
+        "id": "T2-G4-TÜRK-YAZIMK-10",
+        "question": "(I) Küçük Prens yıldızından ayrılıp Dünya'ya geldi. (II) Burada bir tilkiyle tanıştı ve tilki ona dostluğun sırrını verdi. (III) Sahra Çölü'nde bozulan uçağını tamir etmeye çalışan bir pilot gördü. (IV) Pilot, uçağın motorundaki arızayı bir anahtarla sıkmaya çalışıyordu.\nYukarıdaki metinde numaralanmış cümlelerden hangisi tamamen **gerçeklik** unsuru taşır?",
+        "choices": [
+          "IV",
+          "II",
+          "III",
+          "I"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Uçak motorundaki arızayı aletle gidermeye çalışmak gerçek hayatta mümkündür. Diğer cümleler öykünün kurgu olaylarını anlatır.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_10",
+        "sourceType": "EXISTING_V4B"
+      },
+      "after": {
+        "id": "T2-G4-TÜRK-YAZIMK-10",
+        "question": "Editör, “O sabah bende evdeydim.” cümlesini “O sabah ben de evdeydim.” olarak düzeltti. Hangi açıklama bu düzeltmeyi doğru anlatır?",
+        "choices": [
+          "Yer bildiren iki ek de ayrı yazılmıştır.",
+          "Her iki “de” bağlaç olduğu için ayrı yazılmıştır.",
+          "İkinci de “ev”den ayrı yazılmalıdır.",
+          "İlk de “ben de” sözüne katılma anlamı katar; ikincisi “evde” sözcüğünde yer bildirir."
+        ],
+        "correctAnswer": 3,
+        "explanation": "“Ben de” başkalarına ek olarak beni belirtir; bağlaç ayrı yazılır. “Evdeydim”de -de nerede olduğumu bildirir ve sözcüğe bitişir.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_10",
         "sourceType": "EXISTING_V4B"
       }
     },
