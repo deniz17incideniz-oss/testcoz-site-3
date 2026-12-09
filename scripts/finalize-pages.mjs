@@ -20,6 +20,19 @@ for(const file of walk('.')) {
  }
  if($('.site-footer').length&&!$('.footer-note').length)$('.site-footer .container').first().append('<p class="footer-note">1–4. sınıf öğrencileri için seviyeli ve açıklamalı ilkokul testleri. testcoz.pro, Millî Eğitim Bakanlığı’nın resmî sitesi değildir.</p>');
  $('.main-nav, .mobile-nav').each((_,e)=>{if(!$(e).find('a[href$="giris.html"]').length)$(e).append('<a class="nav-account" href="/giris.html">Giriş Yap</a>');});
+ // Keep the main learning destinations consistent on pages with a mobile menu.
+ if ($('#mobileMenuBtn').length && $('#mobileMenu').length && $('.main-nav').length) {
+  const primary=[['/index.html#siniflar','Test Çöz'],['/ogren/index.html','Öğrenme Atölyesi'],['/calisma-kagitlari.html','Çalışma Kâğıtları'],['/panel.html','Gelişimim'],['/rehber/index.html','Rehberler'],['/giris.html','Giriş Yap']];
+  const navHtml=primary.map(([href,label])=>`<a href="${href}"${href==='/giris.html'?' class="nav-account"':''}>${label}</a>`).join('');
+  $('.main-nav').attr('aria-label','Ana menü').html(navHtml);
+  $('#mobileMenu').find('a').each((_,e)=>{
+   const href=$(e).attr('href');
+   if (!href) return;
+   const resolved=new URL(href,'https://testcoz.pro/'+key);
+   if (primary.some(([target])=>new URL(target,'https://testcoz.pro').href===resolved.href)) $(e).remove();
+  });
+  $('#mobileMenu').attr('aria-label','Mobil menü').prepend(navHtml);
+ }
  $('.logo[aria-label]').removeAttr('aria-label');
  $('.footer-col h4').each((_,e)=>$(e).replaceWith(`<h2>${$(e).html()}</h2>`));
  $('script[src]').each((_,e)=>{if(/(?:^|\/)js\/main\.js(?:\?|$)/.test($(e).attr('src')))$(e).attr('defer','');});

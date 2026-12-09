@@ -1932,6 +1932,11 @@ summary { cursor:pointer; font-weight:600; min-height:44px; padding:8px 0; }
 
 .study-access-links { display: flex; flex-wrap: wrap; gap: 4px 24px; margin: 8px 0 18px; }
 .study-access-links a { display: inline-flex; align-items: center; min-height: 44px; color: #1d4ed8; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.mobile-nav.open { max-height: calc(100vh - var(--header-height)); max-height: calc(100dvh - var(--header-height)); overflow-y: auto; }
+@media (min-width: 769px) and (max-width: 1050px) {
+  .header-inner:has(.mobile-menu-btn) .main-nav { display: none; }
+  .header-inner .mobile-menu-btn { display: flex; }
+}
 
 .quick-section { padding: 28px 0 38px; background: #fff; }
 .quick-section h2 { margin: 0 0 4px; color: #172b4d; }
