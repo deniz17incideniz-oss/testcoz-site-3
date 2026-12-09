@@ -9176,14 +9176,14 @@
       },
       {
         "id": "T2-G3-TÜRK-DOĞAYI-02",
-        "question": "( ) Aman Allah'ım, bu ne kadar büyük bir köpek ( )\nYukarıdaki cümlede yay ayraç ( ) ile belirtilen yerlere sırasıyla hangi noktalama işaretleri gelmelidir?",
+        "question": "“Yaşasın( ) Yağmur dindi( )”\nİlk boşluk sevinç sözünü, ikinci boşluk bir haber cümlesini bitirecek. Hangi işaretler sırasıyla gelmelidir?",
         "choices": [
-          "(,) (,) (.)",
-          "(.) (,) (!)",
-          "(,) (;) (.)"
+          "Ünlem ve nokta",
+          "Nokta ve soru işareti",
+          "Virgül ve ünlem"
         ],
         "correctAnswer": 0,
-        "explanation": "Cümledeki vurgu, duraklama ve anlam özelliklerine göre uygun noktalama işaretleri (,) (,) (.) olmalıdır.",
+        "explanation": "“Yaşasın!” sevinç bildiren bir sözdür ve ünlemle biter. “Yağmur dindi.” ise bir haber verir ve noktayla tamamlanır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_turkce_konu3_dil_bilgisi_2",
@@ -9206,14 +9206,14 @@
       },
       {
         "id": "T2-G3-TÜRK-DOĞAYI-04",
-        "question": "Özel isimlere getirilen çekim ekleri kesme işareti (') ile ayrılır.\nAşağıdaki cümlelerin hangisinde kesme işareti **yanlış** kullanılmıştır?",
+        "question": "Doğa gezisiyle ilgili hangi cümlede kesme işareti yanlış kullanılmıştır?",
         "choices": [
-          "Ali'nin kalemi bende kalmış.",
-          "Türkiye'nin başkenti Ankara'dır.",
-          "Atatürk'ler bu ülkeyi kurtardı."
+          "Ece’nin dürbünü çantasında kaldı.",
+          "İzmir’e dönerken leylekleri gördük.",
+          "Pikniğe Deniz’ler de geldi."
         ],
         "correctAnswer": 2,
-        "explanation": "Özel isimlere gelen \"-ler, -lar\" çoğul ekleri kesme işareti ile ayrılmaz.",
+        "explanation": "Kişi adına gelen çoğul eki -ler kesmeyle ayrılmaz. Bu nedenle “Denizler” bitişik yazılır. Ece’nin ve İzmir’e sözcüklerindeki ekler ise kesmeyle ayrılır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_turkce_konu3_dil_bilgisi_4",
@@ -9221,14 +9221,14 @@
       },
       {
         "id": "T2-G3-TÜRK-DOĞAYI-05",
-        "question": "Satır sonuna sığmayan kelimeler hecelerinden bölünerek kısa çizgi (-) ile ayrılır.\nAşağıdaki kelimelerden hangisi satır sonunda **yanlış** ayrılmıştır?",
+        "question": "Doğa günlüğünü yazarken “kelebek” sözcüğü satıra sığmadı. Hangi seçenekte kısa çizgi doğru yerde kullanılmıştır?",
         "choices": [
-          "kalem-",
-          "kitap-",
-          "i-"
+          "kel- / ebek",
+          "kele- / bek",
+          "k- / elebek"
         ],
-        "correctAnswer": 2,
-        "explanation": "Satır sonunda veya başında tek harf bırakılmaz, ayrıca heceleme \"il-ko-kul\" şeklindedir.",
+        "correctAnswer": 1,
+        "explanation": "“Kelebek” sözcüğünün heceleri “ke-le-bek”tir. “Kele- / bek” yazımı heceyi bölmez. Öbür seçenekler ilk ya da ikinci hecenin ortasından ayırıyor.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_turkce_konu3_dil_bilgisi_5",
@@ -9266,14 +9266,14 @@
       },
       {
         "id": "T2-G3-TÜRK-DOĞAYI-08",
-        "question": "\"de/da\" bağlacı her zaman ayrı yazılırken, bulunma anlamı katan \"-de/-da\" eki kelimeye bitişik yazılır.\nAşağıdaki cümlelerin hangisinde \"de\"nin yazımı **doğrudur**?",
+        "question": "“De/da” yazımına dikkat et. Doğa gözlemiyle ilgili hangi cümle doğru yazılmıştır?",
         "choices": [
-          "Kitabım Ali de kalmış.",
-          "Evde hiç ekmek kalmamış.",
-          "Sende bizimle sinemaya gel."
+          "Bahçe de bir serçe gördüm.",
+          "Biz de bahçedeki kuşları saydık.",
+          "Ece bahçe de çiçekleri suladı."
         ],
         "correctAnswer": 1,
-        "explanation": "A'da \"Ali'de\" olmalı, B'de \"Sen de\" ayrı olmalı. C'de bulunma eki bitişik yazılmış, doğrudur.",
+        "explanation": "“Biz de” gözleme bizim de katıldığımızı anlatır; bağlaç ayrı yazılır. Diğer iki cümlede “bahçede” yer bildirir, bu yüzden bitişik yazılmalıdır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_turkce_konu3_dil_bilgisi_8",
@@ -9281,14 +9281,14 @@
       },
       {
         "id": "T2-G3-TÜRK-DOĞAYI-09",
-        "question": "Aşağıdaki aylardan hangisinin ilk harfi cümle içinde kullanıldığında her zaman **büyük** yazılmaz? (Sadece belirli bir tarih bildiriyorsa büyük yazılır).",
+        "question": "Ali, bültene hem belirli bir gözlem tarihi hem de bahçeyi gezmek için genel bir ay yazacak. Hangisi doğru yazılmıştır?",
         "choices": [
-          "Tatilimiz 15 Haziran'da başlayacak.",
-          "Kardeşim ekim ayında doğdu.",
-          "Kutlamalar 29 Ekim'de yapılacak."
+          "Kuş gözlemi 12 nisan günü yapılacak. Bahçe her Mayıs ayında açılır.",
+          "Kuş gözlemi 12 Nisan günü yapılacak. Bahçe her mayıs ayında açılır.",
+          "Kuş gözlemi 12 Nisan günü yapılacak. Bahçe her Mayıs ayında açılır."
         ],
         "correctAnswer": 1,
-        "explanation": "Belirli tarih bildiren 15 Haziran ve 29 Ekim'de ay adları büyük yazılır. Gün belirtilmeyen ‘ekim ayında’ ifadesinde küçük harf kullanılır.",
+        "explanation": "“12 Nisan” belirli bir tarihtir; “Nisan” büyük harfle başlar. “Her mayıs” belirli bir tarih olmadığından ay adı küçük harfle yazılır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_turkce_konu3_dil_bilgisi_9",
