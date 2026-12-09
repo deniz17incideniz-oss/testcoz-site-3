@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+<title id="title">Ölçüleri verilen kutu</title><desc id="desc">Ön ve arka uçlar 3 cm’ye 3 cm kare. Kutunun önden arkaya uzunluğu 7 cm.</desc>
+<rect x="8" y="8" width="464" height="304" rx="18" fill="#f8fbff" stroke="#bfdbfe" stroke-width="2"/>
+<text x="240" y="51" text-anchor="middle" fill="#17375e" font-family="Arial,sans-serif" font-size="27" font-weight="700">Ölçüleri verilen kutu</text>
+<polygon points="113,156 269,82 371,82 215,156" fill="#fff1df" stroke="#17375e" stroke-width="3" stroke-linejoin="round"/><polygon points="215,156 371,82 371,184 215,258" fill="#fde5c8" stroke="#17375e" stroke-width="3" stroke-linejoin="round"/><polygon points="113,156 215,156 215,258 113,258" fill="#dbeafe" stroke="#17375e" stroke-width="3" stroke-linejoin="round"/><text x="167" y="286" text-anchor="middle" fill="#17375e" font-family="Arial,sans-serif" font-size="25" font-weight="700">3 cm</text><text x="69" y="213" text-anchor="middle" fill="#17375e" font-family="Arial,sans-serif" font-size="25" font-weight="700">3 cm</text><text x="297" y="161" text-anchor="middle" fill="#a44b13" font-family="Arial,sans-serif" font-size="25" font-weight="700">7 cm</text>
+</svg>

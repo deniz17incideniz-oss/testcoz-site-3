@@ -1,4 +1,4 @@
-/* 4. sınıf ders testleri — görselsiz, genişletilebilir ortak veri üreticisi. */
+/* 4. sınıf ders testleri — genişletilebilir ortak veri üreticisi. */
 (function () {
   const levels=["kolay","orta","zor"], tests=[];
   function q(text,choices,correct,explanation){
@@ -377,13 +377,16 @@
 
   function numQ(text,answer,step,explanation){const a=Number(answer), choices=[a,a+step,a-step,a+2*step].map(String);return q(text,choices,String(a),explanation||("Doğru sonuç "+a+"dır."));}
   const mathNames={"dogal-sayilar":"Doğal Sayılar",toplama:"Toplama",cikarma:"Çıkarma",carpma:"Çarpma",bolme:"Bölme",kesirler:"Kesirler","geometrik-cisimler":"Geometrik Cisimler","uzunluk-olcme":"Uzunluk Ölçme","cevre-olcme":"Çevre Ölçme","alan-olcme":"Alan Ölçme",tartma:"Tartma","sivi-olcme":"Sıvı Ölçme",veri:"Veri"};
+  function solidVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-solid-" + name + ".svg", imageAlt: alt };
+  }
   // Her düzeyde farklı beceri: tanıma, özellikleri kullanma ve çok adımlı çıkarım.
   const geometry={
     kolay:[
-      q("Altı yüzü de eş kare olan cisim hangisidir?",["Küp","Üçgen prizma","Küre","Silindir"],"Küp","Küpün altı yüzünün her biri aynı büyüklükte bir karedir."),
+      solidVisual("equal-edges", "Kutunun bir köşesinde buluşan yatay, dikey ve derinlik ayrıtlarının üçü de 4 cm.", "Görselde kutunun bir köşesinden çıkan üç ayrıt ölçülmüştür. Bu kutu hangi cisimdir?", ["Küp", "Üçgen prizma", "Küre", "Silindir"], "Küp", "Üç yöndeki ayrıt da 4 cm. Kutunun her yüzü 4 cm’ye 4 cm’lik bir karedir. Altı eş kare yüzlü bu cisim küptür."),
       q("Bir küpün kaç köşesi vardır?",["6","8","10","12"],"8","Küpün üst yüzünde 4, alt yüzünde 4 köşe vardır: 4 + 4 = 8."),
       q("Bir küpün kaç ayrıtı vardır?",["6","8","12","16"],"12","Üstte 4, altta 4 ve bu yüzleri birleştiren 4 ayrıt vardır: 4 + 4 + 4 = 12."),
-      q("İki yüzü üçgen olan prizma hangisidir?",["Kare prizma","Üçgen prizma","Küp","Dikdörtgenler prizması"],"Üçgen prizma","Üçgen prizmanın iki üçgen yüzü ve üç dikdörtgen yan yüzü bulunur."),
+      solidVisual("triangular-end", "Kutunun öndeki yüzü mavi bir üçgendir. Arkada ona eş bir üçgen ve aralarında üç dikdörtgen yüz vardır.", "Kutunun mavi yüzünü ve onun karşısındaki eş yüzü incele. Bu kutu hangi cisimdir?", ["Kare prizma", "Üçgen prizma", "Küp", "Dikdörtgenler prizması"], "Üçgen prizma", "Mavi yüzün üç kenarı var. Karşıdaki eş yüz de üçgendir. İki üçgen yüz, üç dikdörtgenle birleştiğinde üçgen prizma oluşur."),
       q("Bir üçgen prizmanın toplam kaç yüzü vardır?",["3","5","6","8"],"5","İki üçgen yüz ile üç dikdörtgen yüzü toplarız: 2 + 3 = 5."),
       q("Bir dikdörtgenler prizmasının kaç köşesi vardır?",["6","8","12","4"],"8","Karşılıklı iki dikdörtgen yüzün her birinde dört köşe vardır; toplam 8 köşedir."),
       q("Üçgen prizmanın bir üçgen yüzünde kaç köşe vardır?",["2","3","5","6"],"3","Üçgenin üç köşesi vardır. Yalnız bir yüz sorulduğu için diğer yüzün köşelerini eklemeyiz."),
@@ -393,24 +396,24 @@
     ],
     orta:[
       numQ("Bir küpün her yüzüne bir çıkartma yapıştırılıyor. İki küp için kaç çıkartma gerekir?",12,2,"Bir küpte 6 yüz vardır. İki küp için 2 × 6 = 12 çıkartma gerekir."),
-      numQ("Bir üçgen prizmanın tüm ayrıtları için birer çubuk kullanılacak. Kaç çubuk gerekir?",9,3,"İki üçgende 3 + 3 ayrıt ve aralarında 3 birleştirici ayrıt bulunur: toplam 9."),
+      solidVisual("prism-net", "Yan yana üç dikdörtgen vardır. Ortadaki dikdörtgenin üst kenarına ve alt kenarına birer eş üçgen bağlıdır.", "Kesikli çizgilerden katlandığında görseldeki açınım kapalı bir kutu oluyor. Hangi cisim oluşur?", ["Küp", "Dikdörtgenler prizması", "Üçgen prizma", "Silindir"], "Üçgen prizma", "İki üçgen, kutunun karşılıklı uçlarını kapatır. Yan yana üç dikdörtgen de yan yüzleri oluşturur. Bu beş yüz bir üçgen prizma oluşturur."),
       numQ("Bir küpün 12 ayrıtının her biri 4 cm telden yapılıyor. Toplam kaç cm tel gerekir?",48,4,"Her ayrıt için 4 cm tel kullanılır: 12 × 4 = 48 cm."),
       q("Bir modelin 6 köşesi ve 5 yüzü var. Model hangisidir?",["Küp","Kare prizma","Üçgen prizma","Dikdörtgenler prizması"],"Üçgen prizma","Üçgen prizmanın iki üçgen yüzünde toplam 6 köşe; iki üçgen ve üç dikdörtgen olmak üzere 5 yüz vardır."),
       numQ("Bir üçgen prizmanın her köşesine bir boncuk konuyor. 10 boncuktan kaçı artar?",4,1,"Üçgen prizmanın 6 köşesi vardır. Artan boncuk: 10 − 6 = 4."),
       numQ("Bir küpün 6 yüzünden 2'si boyandı. Kaç yüzü henüz boyanmadı?",4,1,"Toplam 6 yüzden boyanan 2 yüzü çıkarırız: 6 − 2 = 4."),
       q("Küp ve üçgen prizma için hangi karşılaştırma doğrudur?",["Küpün köşesi daha fazladır.","Üçgen prizmanın yüzü daha fazladır.","Ayrıt sayıları eşittir.","Küpün yüzü daha azdır."],"Küpün köşesi daha fazladır.","Küpün 8, üçgen prizmanın 6 köşesi vardır. Bu yüzden küpün köşe sayısı daha fazladır."),
       numQ("Bir küp ile bir üçgen prizmanın toplam yüz sayısı kaçtır?",11,1,"Küpün 6 ve üçgen prizmanın 5 yüzü vardır: 6 + 5 = 11."),
-      q("Bir kutunun karşılıklı iki yüzü kare, diğer dört yüzü kare olmayan dikdörtgendir. Bu kutu hangi cisimdir?",["Küp","Kare prizma","Üçgen prizma","Küre"],"Kare prizma","Kare prizmanın iki kare tabanı ve dört dikdörtgen yan yüzü vardır. Diğer yüzler kare olmadığı için bu cisim küp değildir."),
+      solidVisual("square-ends", "Kutunun ön ve arka yüzü 3 cm’ye 3 cm karedir. Önden arkaya bağlayan ayrıt 7 cm’dir.", "Görseldeki kutunun ölçülerine göre cismin en özel adı hangisidir?", ["Küp", "Kare prizma", "Üçgen prizma", "Küre"], "Kare prizma", "3 cm’ye 3 cm olan iki uç karedir. Yan yüzler 3 cm’ye 7 cm olduğundan kare değildir. İki kare tabanlı bu kutu kare prizmadır, küp değildir."),
       numQ("Bir dikdörtgenler prizmasının 8 köşesinin yarısına etiket kondu. Etiketsiz kaç köşe kaldı?",4,1,"8'in yarısı 4'tür. Etiketlenen 4 köşeyi çıkarırız: 8 − 4 = 4.")
     ],
     zor:[
       numQ("Bir küp iskeleti için 60 cm telin tamamı kullanılıyor. On iki eş ayrıtın her biri kaç cm olur?",5,1,"Küpün 12 eş ayrıtı vardır. 60 cm teli 12 eş parçaya böleriz: 60 ÷ 12 = 5 cm."),
-      numQ("İki küp birer yüzlerinden tamamen yapıştırılıyor. Yapışan yüzler görünmediğine göre toplam kaç kare yüz dışarıda kalır?",10,2,"İki ayrı küpte 12 yüz vardır. İçeride kalan iki yüzü çıkarırız: 12 − 2 = 10 kare yüz."),
+      solidVisual("joined-cubes", "İki eş küp yan yana durur. Her küpün komşusuna değen bir kare yüzü tamamen yapışıktır.", "Görseldeki iki küp birer yüzünden yapıştırılmıştır. Arkada ve altta kalanlar da sayılırsa kaç küçük kare yüz dışarıda kalır?", ["6", "8", "10", "12"], "10", "İki ayrı küpte 2 × 6 = 12 kare yüz vardır. Yapışan yerde her küpün bir yüzü içeride kalır. Dışta 12 − 2 = 10 küçük kare yüz kalır."),
       numQ("Üç küp düz bir sıra halinde birer yüzlerinden yapıştırılıyor. Dışarıda kaç küçük kare yüz kalır?",14,2,"Başta 3 × 6 = 18 yüz vardır. İki birleşme yerinde toplam 4 yüz kapanır: 18 − 4 = 14."),
       numQ("Küp iskeleti yapmak için 12 çubuk ve 8 bağlantı parçası gerekiyor. 30 çubuk ve 20 bağlantı parçasıyla en fazla kaç tam küp yapılır?",2,1,"İki küp 24 çubuk ve 16 bağlantı ister. Üç küp için 36 çubuk ve 24 bağlantı gerekir; malzeme yetmez. En fazla 2 küp yapılır."),
       numQ("Bir küpün ayrıtları 3 cm'dir. 40 cm telden iskeleti yapıldığında kaç cm tel artar?",4,1,"12 ayrıt için 12 × 3 = 36 cm tel kullanılır. 40 − 36 = 4 cm tel artar."),
       q("Ece '6 yüzü olan her cisim küptür.' diyor. Hangi örnek bu yargının her zaman doğru olmadığını gösterir?",["Ayrıtları 2, 3 ve 4 cm olan dikdörtgenler prizması","Bir oyun zarı","Ayrıtları eşit bir küp","Kare biçimindeki tek bir kâğıt"],"Ayrıtları 2, 3 ve 4 cm olan dikdörtgenler prizması","Dikdörtgenler prizmasının da 6 yüzü vardır; verilen uzunluklar farklı olduğu için yüzlerinin tümü eş kare değildir ve cisim küp değildir."),
-      numQ("Bir üçgen prizma iskeletinin üçgen yüzlerinin her kenarı 4 cm, bu yüzleri birleştiren üç ayrıtın her biri 7 cm'dir. Toplam kaç cm tel gerekir?",45,3,"İki üçgende toplam 6 ayrıt vardır: 6 × 4 = 24 cm. Birleştiriciler 3 × 7 = 21 cm'dir. Toplam 24 + 21 = 45 cm."),
+      solidVisual("wire-prism", "İki eş üçgenin her ayrıtı 4 cm. Karşılıklı köşeleri birleştiren üç ayrıtın her biri 7 cm; gizli olanı kesikli çizilmiştir.", "İskelette görünen ve kesikli ayrıtların her biri için bir tel kesilecek. Görseldeki ölçülere göre kaç santimetre tel gerekir?", ["24 cm", "38 cm", "45 cm", "51 cm"], "45 cm", "İki üçgenin 6 ayrıtı 6 × 4 = 24 cm tel ister. Kesikli çizgi de dahil üç birleştiren ayrıt 3 × 7 = 21 cm ister. Toplam 24 + 21 = 45 cm gerekir."),
       numQ("İki küp ile bir üçgen prizmanın ayrı ayrı duran modellerinde toplam kaç köşe vardır?",22,2,"İki küpte 2 × 8 = 16 köşe, üçgen prizmada 6 köşe bulunur: 16 + 6 = 22."),
       q("Bir modelin yüzleri sayılırken 2 üçgen ve 3 dikdörtgen bulunuyor. Model için hangisi doğrudur?",["6 köşesi ve 9 ayrıtı vardır.","8 köşesi ve 12 ayrıtı vardır.","5 köşesi ve 6 ayrıtı vardır.","9 köşesi ve 6 ayrıtı vardır."],"6 köşesi ve 9 ayrıtı vardır.","Model üçgen prizmadır. İki üçgende 6 köşe ve 6 ayrıt, aralarında da 3 ayrıt vardır; toplam 9 ayrıt eder."),
       numQ("Bir küpün her yüzüne 2, bir üçgen prizmanın her yüzüne 3 çıkartma konuyor. Toplam kaç çıkartma kullanılır?",27,3,"Küp için 6 × 2 = 12, üçgen prizma için 5 × 3 = 15 çıkartma gerekir. Toplam 12 + 15 = 27.")

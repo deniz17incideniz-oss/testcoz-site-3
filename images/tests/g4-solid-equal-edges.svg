@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+<title id="title">Kutunun ayrıtları</title><desc id="desc">Bir köşede buluşan yatay, dikey ve derinlik ayrıtlarının her biri 4 cm.</desc>
+<rect x="8" y="8" width="464" height="304" rx="18" fill="#f8fbff" stroke="#bfdbfe" stroke-width="2"/>
+<text x="240" y="51" text-anchor="middle" fill="#17375e" font-family="Arial,sans-serif" font-size="27" font-weight="700">Kutunun ayrıtları</text>
+<polygon points="136,129 212,81 342,81 266,129" fill="#eff6ff" stroke="#17375e" stroke-width="3" stroke-linejoin="round"/><polygon points="266,129 342,81 342,211 266,259" fill="#bfdbfe" stroke="#17375e" stroke-width="3" stroke-linejoin="round"/><polygon points="136,129 266,129 266,259 136,259" fill="#dbeafe" stroke="#17375e" stroke-width="3" stroke-linejoin="round"/><text x="200" y="286" text-anchor="middle" fill="#17375e" font-family="Arial,sans-serif" font-size="25" font-weight="700">4 cm</text><text x="92" y="201" text-anchor="middle" fill="#17375e" font-family="Arial,sans-serif" font-size="25" font-weight="700">4 cm</text><line x1="304" y1="105" x2="340" y2="86" stroke="#2563b5" stroke-width="2" stroke-linecap="round"/><text x="375" y="88" text-anchor="middle" fill="#17375e" font-family="Arial,sans-serif" font-size="25" font-weight="700">4 cm</text>
+</svg>
