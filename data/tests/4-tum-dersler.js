@@ -366,11 +366,34 @@
   const vocabularyByLevel={kolay:vocabularyEasy,orta:vocabularyMedium,zor:vocabularyHard};
   const readingByLevel={kolay:readingEasy,orta:readingMedium,zor:readingHard};
   const sentencesByLevel={kolay:sentenceEasy,orta:sentenceMedium,zor:sentenceHard};
+  function mapVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-map-" + name + ".svg", imageAlt: alt };
+  }
+  const placeVisuals = {
+    kolay: {
+      1: mapVisual("direction", "Kuzey oku yukarıyı gösteriyor. Park ortada, okul üstünde, spor alanı altında, market solunda, kütüphane sağında.", "Krokiye göre parkın batısındaki yer hangisidir?", ["Okul", "Spor alanı", "Market", "Kütüphane"], "Market", "Kuzey oku yukarıyı gösteriyorsa krokinin solu batıdır. Parkın solundaki yer markettir. Kütüphane ise doğudadır."),
+      3: mapVisual("legend", "A ve D işaretlerinde üçgen, B’de artı, C’de daire var. İşaretler bölümünde daire parkı, artı sağlık ocağını, üçgen okulu gösteriyor.", "Krokideki işaretler bölümüne göre sağlık ocağı hangi harfle gösterilmiş?", ["A", "B", "C", "D"], "B", "Önce işaretler bölümüne bakarız. Sağlık ocağı artı işaretiyle gösterilir. Kroki üzerinde artı işaretinin yanındaki harf B’dir."),
+      5: mapVisual("natural", "Görselde kıvrımlı bir dere, derenin üzerinden geçen köprü, okul binası ve yol gösteriliyor.", "Bu krokideki hangi unsur insanlar tarafından yapılmamıştır?", ["Okul", "Yol", "Köprü", "Dere"], "Dere", "Dere doğada oluşur, bu yüzden doğal unsurdur. İnsanların yaptığı köprü, okul ve yol ise beşerî unsurlardır.")
+    },
+    orta: {
+      1: mapVisual("rotated", "Kuzey oku sayfanın sağına dönük. Park ortada; fırın görselde üstünde, eczane altında, okul solunda, kütüphane sağında.", "Kuzey oku bu krokide sağa dönük. Buna göre parkın doğusunda hangi yer bulunur?", ["Fırın", "Eczane", "Okul", "Kütüphane"], "Eczane", "Önce kuzey okunu buluruz; burada kuzey krokinin sağıdır. Kuzeye bakarken sağ kolumuz doğuyu gösterir. Bu yüzden doğu krokide aşağıya denk gelir. Parkın aşağısındaki yer eczanedir."),
+      4: mapVisual("walk", "Kuzey oku yukarıyı gösteriyor. Oklar başlangıçtan sağa, köşeden yukarı, son köşeden sola gidip bitişe ulaşıyor.", "Başlangıçtan bitişe doğru oklarla çizilen yolun yönleri hangi sırayla izlenir?", ["Doğu, güney, batı", "Batı, kuzey, doğu", "Doğu, kuzey, batı", "Kuzey, doğu, güney"], "Doğu, kuzey, batı", "Kuzey oku yukarı olduğu için sağ doğu, sol batıdır. Başlangıçtan sağa gidilir, ilk köşede kuzeye dönülür ve son bölümde sola, yani batıya gidilir."),
+      7: mapVisual("classroom", "Kuzey oku yukarı. Pencere kuzey duvarının ortasında, kapı güney duvarında solda. A kuzeybatı, B kuzeydoğu köşesinde ve ikisi de kuzey duvarının yanında. C güneyde kapının sağında; D güneydoğu köşesinde.", "Okuma köşesi, pencerenin doğusunda ve pencereyle aynı duvarın yanında olacak. Hangi yer uygundur?", ["A", "B", "C", "D"], "B", "Pencerenin olduğu duvar kuzey duvarıdır. A ve B bu duvarın yanında, fakat pencerenin doğusunda yalnız B vardır. D de doğuda kalır ama aynı duvarın yanında değildir.")
+    },
+    zor: {
+      4: mapVisual("routes", "E ev, O okul. Göletin üstünden giden kesintisiz A yolunun parçaları 2, 4 ve 2 birim. Göletin altından giden kesikli B yolunun parçaları 3, 4 ve 3 birim.", "Evden (E) okula (O) göletin çevresinden yalnız çizili yollardan gidiliyor. Hangi yol kaç birim daha kısadır?", ["A yolu 1 birim", "A yolu 2 birim", "B yolu 1 birim", "B yolu 2 birim"], "A yolu 2 birim", "Her yolun üç parçasını toplarız. A yolu 2 + 4 + 2 = 8, B yolu 3 + 4 + 3 = 10 birimdir. 10 − 8 = 2, yani A yolu 2 birim daha kısadır."),
+      8: mapVisual("elevation", "Yükselti anahtarında açık yeşil 0–200 m, sarı 201–600 m, kahverengi 601–1.000 m. A açık yeşilde, B sarıda, C kahverengi alanda.", "Fiziki haritadaki yükselti anahtarına göre durakları alçaktan yükseğe nasıl sıralarız?", ["A, C, B", "B, A, C", "C, B, A", "A, B, C"], "A, B, C", "Anahtar renklerin anlamını verir. A’nın aralığı 0–200 m, B’ninki 201–600 m, C’ninki 601–1.000 m. Bu aralıklar küçükten büyüğe A, B, C sıralanır; harita durakların tam yüksekliğini vermez.")
+    }
+  };
   Object.entries(verbalSubjects).forEach(([subject,{name,topics}])=>{
     Object.entries(topics).forEach(([topic,config])=>{
       levels.forEach(d=>{
         const authored=topic==="okuma-anlama"?readingByLevel[d]:topic==="cumle-bilgisi"?sentencesByLevel[d]:topic==="soz-varligi"?vocabularyByLevel[d]:null;
-        add(subject,name,topic,config.name,d,authored||verbal(config,d));
+        const questionSet = authored || verbal(config,d);
+        if (topic === "insanlar-yerler-ve-cevreler") {
+          for (const [index, question] of Object.entries(placeVisuals[d])) questionSet[Number(index)-1] = question;
+        }
+        add(subject,name,topic,config.name,d,questionSet);
       });
     });
   });
