@@ -385,13 +385,34 @@
       8: mapVisual("elevation", "Yükselti anahtarında açık yeşil 0–200 m, sarı 201–600 m, kahverengi 601–1.000 m. A açık yeşilde, B sarıda, C kahverengi alanda.", "Fiziki haritadaki yükselti anahtarına göre durakları alçaktan yükseğe nasıl sıralarız?", ["A, C, B", "B, A, C", "C, B, A", "A, B, C"], "A, B, C", "Anahtar renklerin anlamını verir. A’nın aralığı 0–200 m, B’ninki 201–600 m, C’ninki 601–1.000 m. Bu aralıklar küçükten büyüğe A, B, C sıralanır; harita durakların tam yüksekliğini vermez.")
     }
   };
+  function forceVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-force-" + name + ".svg", imageAlt: alt };
+  }
+  const forceVisuals = {
+    kolay: {
+      1: forceVisual("pull", "Sol tarafta oyuncak araba, sağ tarafta ipi tutan el var. İp arabaya bağlı. Elin hareket oku sağa, arabadan uzağa bakıyor.", "El, ipi ok yönünde hareket ettiriyor. İp oyuncak arabaya nasıl bir kuvvet uygular?", ["Çekme kuvveti", "İtme kuvveti", "Mıknatıs kuvveti", "Arabaya kuvvet uygulamaz."], "Çekme kuvveti", "El sağa gidince ip gerilir. Gergin ip de arabayı ele doğru çeker; araba elle itilmez."),
+      3: forceVisual("clay", "Aynı oyun hamuru önce yuvarlak top, elle bastırıldıktan sonra yassı bir parça olarak çizilmiş.", "Oyun hamuruna elle bastırıldığında, görselde kuvvetin hangi etkisi görülüyor?", ["Yön değiştirme", "Yavaşlatma", "Şekil değiştirme", "Hızlandırma"], "Şekil değiştirme", "Hamur önce top biçimindeydi. Bastırılınca yassılaştı. Değişen şey cismin biçimi, yani şeklidir."),
+      5: forceVisual("stop", "İlk çizimde oyuncak araba sağa doğru süngere yaklaşıyor. İkinci ve üçüncü çizimlerde araba süngere değiyor ve ikisinde de aynı yerde.", "Sünger, kendisine doğru ilerleyen oyuncak arabanın hareketini nasıl etkilemiştir?", ["Hızlandırmıştır.", "Yönünü tersine çevirmiştir.", "Aynı süratle ilerletmiştir.", "Durdurmuştur."], "Durdurmuştur.", "Araba ilk anda hareket ediyor. Süngere değdiği ikinci anda ve üçüncü anda yeri aynı. Süngerin uyguladığı kuvvet arabayı durdurmuştur.")
+    },
+    orta: {
+      1: forceVisual("surfaces", "Aynı başlangıç çizgisinden ölçülen durma uzaklıkları: tahta zeminde 80 cm, halıda 30 cm.", "Aynı oyuncak araba tahta ve halıda eşit başlangıç süratiyle bırakılıyor. Sonuçlara göre hangi yorum yapılabilir?", ["Halıda araba daha kısa yolda durmuştur.", "Tahtada araba daha kısa yolda durmuştur.", "İki zeminde sürtünme aynı etkiyi göstermiştir.", "Araba halıda daha uzun yol almıştır."], "Halıda araba daha kısa yolda durmuştur.", "Başlangıç sürati ve araba aynı. Halıda 30 cm, tahtada 80 cm yol almıştır. Araba halıda daha kısa yolda durmuş; halı hareketi daha çok zorlaştırmıştır."),
+      4: forceVisual("restore", "Sünger ve hamur başlangıçta kabarık. İkisi de bastırılınca yassı. Bırakılınca sünger kabarık, hamur yassı kalıyor.", "Kuvvet kaldırıldıktan sonra eski şekline dönen cisim hangisidir?", ["Yalnız sünger", "Yalnız oyun hamuru", "Sünger ve oyun hamuru", "İkisi de dönmez."], "Yalnız sünger", "Son sütunu ilk sütunla karşılaştır: sünger yeniden ilk kalınlığına gelir. Hamur yassı kalır. Süngerde şekil değişimi geçicidir."),
+      7: forceVisual("through-glass", "Mıknatıs solda, ataş sağda. Aralarında dik duran cam var. Ataşın hareket oku camın üzerinden mıknatıs tarafını, yani solu gösteriyor.", "Görselde cam, mıknatısla ataşın birbirine değmesini engelliyor. Okla gösterilen hareket bize neyi gösterir?", ["Mıknatıs yalnızca değdiği cisimleri çeker.", "Ataşın hareketi için önce cama değmesi gerekir.", "Mıknatıs temas etmeden çekme kuvveti uygulayabilir.", "Camın kendisi ataşı çekmiştir."], "Mıknatıs temas etmeden çekme kuvveti uygulayabilir.", "Mıknatıs camın öte tarafında, ataşa değmiyor. Ataş yine de mıknatıs yönünde hareket ediyor; bu, çekmenin temas etmeden gerçekleşebildiğini gösterir.")
+    },
+    zor: {
+      4: forceVisual("direction", "İlk anda topun hareket oku sağa, ikinci anda yukarı bakıyor. İki okun uzunluğu tam olarak eşit.", "Okun yönü topun hareket yönünü, uzunluğu süratini gösteriyor. Topa uygulanan kuvvetten önce ve sonraki çizime göre ne değişmiştir?", ["Yalnız hareket yönü", "Yalnız sürati", "Hem sürati hem hareket yönü", "Hiçbiri"], "Yalnız hareket yönü", "Top önce sağa, sonra yukarı gidiyor; yön değişti. İki ok eşit uzunlukta olduğundan gösterilen iki anda topun sürati aynıdır."),
+      8: forceVisual("magnet-distance", "A ve B’de kullanılan mıknatıs ve ataş türü aynı. A’da başlangıçta araları 2 cm ve ataş hareket etti. B’de 8 cm ve ataş kıpırdamadı.", "İki denemede yüzey ve kullanılan araçlar aynı. Yalnız görseldeki gözleme dayanarak hangisi söylenebilir?", ["Bu düzenekte ataş 2 cm’de hareket etti, 8 cm’de etmedi.", "Mıknatıs 8 cm uzaktaki hiçbir cisme kuvvet uygulayamaz.", "Ataşı hareket ettiren şey mıknatısa değmesidir.", "Bütün mıknatıslar ataşı en fazla 2 cm’den hareket ettirir."], "Bu düzenekte ataş 2 cm’de hareket etti, 8 cm’de etmedi.", "Görsel yalnız bu iki denemenin sonucunu gösteriyor. 8 cm’de ataşın hareket etmemesi, mıknatısın orada hiç çekim uygulamadığını kanıtlamaz.")
+    }
+  };
   Object.entries(verbalSubjects).forEach(([subject,{name,topics}])=>{
     Object.entries(topics).forEach(([topic,config])=>{
       levels.forEach(d=>{
         const authored=topic==="okuma-anlama"?readingByLevel[d]:topic==="cumle-bilgisi"?sentencesByLevel[d]:topic==="soz-varligi"?vocabularyByLevel[d]:null;
         const questionSet = authored || verbal(config,d);
-        if (topic === "insanlar-yerler-ve-cevreler") {
-          for (const [index, question] of Object.entries(placeVisuals[d])) questionSet[Number(index)-1] = question;
+        const illustrated = topic === "insanlar-yerler-ve-cevreler" ? placeVisuals[d]
+          : topic === "kuvvetin-etkileri" ? forceVisuals[d] : null;
+        if (illustrated) {
+          for (const [index, question] of Object.entries(illustrated)) questionSet[Number(index)-1] = question;
         }
         add(subject,name,topic,config.name,d,questionSet);
       });
