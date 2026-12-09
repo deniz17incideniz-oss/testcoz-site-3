@@ -14990,15 +14990,15 @@
     "questions": [
       {
         "id": "T2-G4-TÜRK-YAZIMK-01",
-        "question": "\"Dev dalgalar o kadar büyüdü ki gökyüzündeki bulutları ıslattı.\" cümlesinde hangi söz sanatı / ifade türü ağır basmaktadır?",
+        "question": "“Sergi salonu___ iki resim vardı. Seda___ sergiyi gezdi.”\nBoşlukların ikisi de doğru tamamlandığında cümleler nasıl yazılır?",
         "choices": [
-          "Karşılaştırma",
-          "Abartılı (Mübalağa) ifade",
-          "Duygu belirten ifade",
-          "Neden-sonuç ilişkisi"
+          "Sergi salonun da iki resim vardı. Seda da sergiyi gezdi.",
+          "Sergi salonunda iki resim vardı. Seda da sergiyi gezdi.",
+          "Sergi salonunda iki resim vardı. Sedada sergiyi gezdi.",
+          "Sergi salonun da iki resim vardı. Sedada sergiyi gezdi."
         ],
         "correctAnswer": 1,
-        "explanation": "Dalgaların bulutları ıslatması gerçek ölçünün ötesindedir. Büyüklüğü vurgulamak için abartı kullanılmıştır.",
+        "explanation": "“Salonunda” resimlerin nerede olduğunu anlatır; yer bildiren ek bitişiktir. “Seda da” ise Seda’nın başkaları gibi sergiyi gezdiğini anlatır; bağlaç ayrı yazılır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_1",
@@ -15006,15 +15006,15 @@
       },
       {
         "id": "T2-G4-TÜRK-YAZIMK-02",
-        "question": "Aşağıdaki cümlelerin hangisinde hayal ürünü (kurgusal) bir öge **bulunmamaktadır**?",
+        "question": "“Sınıfta___ haritayı taşıdık. Duydum___ yarın coğrafya dersi varmış.”\nCümleleri doğru tamamlayan yazım hangisidir?",
         "choices": [
-          "Minik kuş, pencereye konup bana en güzel şarkılarını söyledi.",
-          "Ormanın derinliklerindeki ağaçlar kendi aralarında fısıldaşıyordu.",
-          "Bulutların üzerine zıplayıp oradan Güneş'e el salladım.",
-          "Sabahın erken saatlerinde yağan kar, tüm sokakları beyaza bürüdü."
+          "sınıfta ki / duydumki",
+          "sınıftaki / duydumki",
+          "sınıfta ki / duydum ki",
+          "sınıftaki / duydum ki"
         ],
         "correctAnswer": 3,
-        "explanation": "Karın sokağı beyaza büründürebilmesi gerçek bir olaydır. Konuşan ağaçlar ve buluta zıplamak hayal ürünüdür.",
+        "explanation": "“Sınıftaki” hangi haritadan söz edildiğini belirtir; buradaki -ki ektir. “Duydum ki”deki ki iki yargıyı bağlar ve ayrı yazılır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_2",
@@ -15022,15 +15022,15 @@
       },
       {
         "id": "T2-G4-TÜRK-YAZIMK-03",
-        "question": "(I) Yarınki sınavdan düşük alacağım diye içim içimi yiyor. (II) Kalbim yerinden fırlayacakmış gibi hızlı atıyor. (III) Keşke konulara dün akşamdan çalışmaya başlasaydım. (IV) Tüm bunları düşünürken uyuya kalmışım.\nBu metinde numaralanmış cümlelerin hangilerinde \"kaygı ve pişmanlık\" duyguları sırasıyla verilmiştir?",
+        "question": "“Kalemlerini topladınmı? Defterinide çantana koydun mu?”\nHangi seçenekte yalnızca yazım yanlışları düzeltilmiştir?",
         "choices": [
-          "I ve II",
-          "III ve IV",
-          "II ve IV",
-          "I ve III"
+          "Kalemlerini topladın mı? Defterini de çantana koydun mu?",
+          "Kalemlerini topladınmı? Defterini de çantana koydun mu?",
+          "Kalemlerini topladın mı? Defterinide çantana koydun mu?",
+          "Kalemlerini topladın mı? Defterini de çantana koydunmu?"
         ],
-        "correctAnswer": 3,
-        "explanation": "I. cümle kaygı (içi içini yemek), III. cümle pişmanlık (keşke).",
+        "correctAnswer": 0,
+        "explanation": "Soru eki mı/mu önceki sözcükten ayrı yazılır. “Defterini de” ifadesinde de, defterin öteki eşyalara eklendiğini anlatan ayrı bir bağlaçtır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_3",
@@ -15038,15 +15038,15 @@
       },
       {
         "id": "T2-G4-TÜRK-YAZIMK-04",
-        "question": "Aşağıdaki cümlelerden hangisi \"endişe\" (merakla karışık korku) bildiren bir cümledir?",
+        "question": "Bir duyuruda hem törenin yapılacağı belirli gün hem okul kulübünün olağan toplanma ayı belirtiliyor. Hangi yazım doğrudur?",
         "choices": [
-          "Bu kitabı okumaktan çok keyif alıyorum.",
-          "Dünkü maçta bizim takımın oynaması muazzamdı!",
-          "Hava çok soğuk, umarım kardeşim yolda üşümez.",
-          "Eyvah, ocaktaki yemeği unuttum!"
+          "Tören 29 ekim günü. Kulüp her Mayıs ayında toplanır.",
+          "Tören 29 ekim günü. Kulüp her mayıs ayında toplanır.",
+          "Tören 29 Ekim günü. Kulüp her mayıs ayında toplanır.",
+          "Tören 29 Ekim günü. Kulüp her Mayıs ayında toplanır."
         ],
         "correctAnswer": 2,
-        "explanation": "D şıkkı telaş/panik, A şıkkı ise olacak bir şey için duyulan endişedir",
+        "explanation": "“29 Ekim” belirli bir tarihtir; ay adı büyük harfle başlar. “Her mayıs” belirli bir tarih değildir; burada ay adı küçük harfle başlar.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_4",
@@ -15054,15 +15054,15 @@
       },
       {
         "id": "T2-G4-TÜRK-YAZIMK-05",
-        "question": "\"Dağ gibi bulaşığı tek başıma yıkadım.\" diyen biri bu cümleyi kurarken neyi amaçlamıştır?",
+        "question": "“Dayım bursa’dan bize türkçe bir kitap gönderdi.”\nBüyük harfler düzeltilince cümle nasıl yazılır?",
         "choices": [
-          "İşin ne kadar çok ve yorucu olduğunu abartarak anlatmayı",
-          "Bulaşıkların gerçekten dağ şeklinde olduğunu kanıtlamayı",
-          "Doğa ile ev işlerini karşılaştırmayı",
-          "Bulaşıkları yıkamaktan mutlu olduğunu göstermeyi"
+          "Dayım bursa’dan bize Türkçe bir kitap gönderdi.",
+          "Dayım Bursa’dan bize Türkçe bir kitap gönderdi.",
+          "Dayım Bursa’dan bize türkçe bir kitap gönderdi.",
+          "Dayım bursa’dan bize türkçe bir kitap gönderdi."
         ],
-        "correctAnswer": 0,
-        "explanation": "‘Dağ gibi bulaşık’ sözü miktarı olduğundan çok büyük gösterir; işin fazlalığını ve zorluğunu abartır.",
+        "correctAnswer": 1,
+        "explanation": "“Bursa” bir şehir adı, “Türkçe” bir dil adıdır. Şehir ve dil adları büyük harfle başlar.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_5",
@@ -15070,15 +15070,15 @@
       },
       {
         "id": "T2-G4-TÜRK-YAZIMK-06",
-        "question": "Hangi seçenekteki olayın gerçek hayatta yaşanması **mümkündür**?",
+        "question": "“Kutuda (bir kaç) pastel boya vardı ama çantamda (hiç bir) boya yoktu.”\nParantez içindeki sözlerin doğru yazımı sırasıyla hangisidir?",
         "choices": [
-          "Yıldızlar gece boyunca bize göz kırpıp gülümsediler.",
-          "Fare, aslana yardım etmek için sihirli bir iksir hazırladı.",
-          "Rüzgarın şiddetinden devrilen ağaç, yolu trafiğe kapattı.",
-          "Güneş yorulduğu için bugün erken batmaya karar verdi."
+          "bir kaç ve hiç bir",
+          "birkaç ve hiç bir",
+          "bir kaç ve hiçbir",
+          "birkaç ve hiçbir"
         ],
-        "correctAnswer": 2,
-        "explanation": "Şiddetli rüzgâr ağacı devirebilir ve yol kapanabilir. Konuşan yıldızlar veya sihirli iksir gerçek olay değildir.",
+        "correctAnswer": 3,
+        "explanation": "“Birkaç” ve “hiçbir” tek sözcük olarak bitişik yazılır. Bu yüzden her iki örnekte de aradaki boşluk kaldırılır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_6",
@@ -15086,15 +15086,15 @@
       },
       {
         "id": "T2-G4-TÜRK-YAZIMK-07",
-        "question": "\"O kadar acıktım ki önüme ne koysalar bir oturuşta dünyaları yerim.\" cümlesindeki altı çizili ifade, metne hangi anlam özelliğini katmıştır?",
+        "question": "“Gezide herşey yolundaydı. Fotoğrafları birazdan göndereceğim.”\nHangi değişiklik ilk cümleyi düzeltir ve ikinci cümledeki doğru yazımı korur?",
         "choices": [
-          "Gerçeklik",
-          "Abartı",
-          "Merhamet",
-          "Koşul"
+          "her şey / birazdan",
+          "herşey / birazdan",
+          "her şey / bir azdan",
+          "herşey / bir azdan"
         ],
-        "correctAnswer": 1,
-        "explanation": "Bir kişi dünyaları bir oturuşta yiyemez. Bu imkânsız miktar açlığı abartarak vurgular.",
+        "correctAnswer": 0,
+        "explanation": "“Şey” ayrı yazılır: “her şey”. “Biraz” ise bitişiktir; ek aldığında da “birazdan” biçiminde yazılır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_7",
@@ -15102,15 +15102,15 @@
       },
       {
         "id": "T2-G4-TÜRK-YAZIMK-08",
-        "question": "\"Canım sıkıldığında kelimelerin kanatlarına tutunur, uzak diyarlardaki masal kahramanlarıyla çay içerim.\"\nBu cümleyi kuran kişi aslında ne yapmaktadır?",
+        "question": "“Defteri getirecek misiniz?” sorusunun yazımıyla ilgili hangi açıklama doğrudur?",
         "choices": [
-          "Gerçekten uzak ülkelere seyahat etmektedir.",
-          "Kanatlı hayvanlarla vakit geçirmektedir.",
-          "Masal kahramanlarının gerçek olduğuna inanmaktadır.",
-          "Hayal gücünü kullanarak kitap okumaktadır."
+          "Soru eki önceki sözcüğe bitişir: getirecekmişsiniz.",
+          "Soru eki ve kişi eki ayrı ayrı yazılır: mi siniz.",
+          "Soru eki önceki sözcükten ayrı, kişi eki soru ekine bitişik yazılır.",
+          "Soru eki yalnızca cümlenin başında ayrı yazılır."
         ],
-        "correctAnswer": 3,
-        "explanation": "Kelimelere kanat verilmesi ve masal kahramanlarıyla çay içilmesi hayal gücüyle kurulan okuma dünyasını anlatır.",
+        "correctAnswer": 2,
+        "explanation": "“Mi” soru eki “getirecek”ten ayrı yazılır. Ardından gelen “-siniz” kişi eki mi’ye bitişir. Bu yüzden doğru biçim “getirecek misiniz?” olur.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_8",
@@ -15118,15 +15118,15 @@
       },
       {
         "id": "T2-G4-TÜRK-YAZIMK-09",
-        "question": "Aşağıdaki ifadelerden hangisinde \"şaşırma\" duygusu ağır basmaktadır?",
+        "question": "Puanın rakamla, yarışan takım sayısının yazıyla belirtildiği bir haber yazıyorsun. Hangi cümle doğru yazılmıştır?",
         "choices": [
-          "Zavallı köpekçik bütün gece dışarıda soğuktan titremiş.",
-          "Bir an önce ziller çalsa da bahçeye çıkıp top oynasak.",
-          "Ne yani, bunca yolu sadece bana bir mektup vermek için mi geldin!",
-          "Keşke o sözleri söylerken biraz daha dikkatli olsaydım."
+          "Takım 24 puanla oniki takım arasında birinci oldu.",
+          "Takım 24 puanla on iki takım arasında birinci oldu.",
+          "Takım 2 4 puanla on iki takım arasında birinci oldu.",
+          "Takım 24 puanla on-iki takım arasında birinci oldu."
         ],
-        "correctAnswer": 2,
-        "explanation": "Uzun yolu yalnız bir mektup için gelmiş olmasına inanamayarak sormak şaşkınlığı gösterir. ‘Keşke’ ise pişmanlık bildirir.",
+        "correctAnswer": 1,
+        "explanation": "Rakamla yazılan 24’ün basamakları ayrılmaz. Yazıyla gösterilen birden fazla sözcüklü sayı ise ayrı yazılır: “on iki”.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_9",
@@ -15134,15 +15134,15 @@
       },
       {
         "id": "T2-G4-TÜRK-YAZIMK-10",
-        "question": "(I) Küçük Prens yıldızından ayrılıp Dünya'ya geldi. (II) Burada bir tilkiyle tanıştı ve tilki ona dostluğun sırrını verdi. (III) Sahra Çölü'nde bozulan uçağını tamir etmeye çalışan bir pilot gördü. (IV) Pilot, uçağın motorundaki arızayı bir anahtarla sıkmaya çalışıyordu.\nYukarıdaki metinde numaralanmış cümlelerden hangisi tamamen **gerçeklik** unsuru taşır?",
+        "question": "Editör, “O sabah bende evdeydim.” cümlesini “O sabah ben de evdeydim.” olarak düzeltti. Hangi açıklama bu düzeltmeyi doğru anlatır?",
         "choices": [
-          "IV",
-          "II",
-          "III",
-          "I"
+          "Yer bildiren iki ek de ayrı yazılmıştır.",
+          "Her iki “de” bağlaç olduğu için ayrı yazılmıştır.",
+          "İkinci de “ev”den ayrı yazılmalıdır.",
+          "İlk de “ben de” sözüne katılma anlamı katar; ikincisi “evde” sözcüğünde yer bildirir."
         ],
-        "correctAnswer": 0,
-        "explanation": "Uçak motorundaki arızayı aletle gidermeye çalışmak gerçek hayatta mümkündür. Diğer cümleler öykünün kurgu olaylarını anlatır.",
+        "correctAnswer": 3,
+        "explanation": "“Ben de” başkalarına ek olarak beni belirtir; bağlaç ayrı yazılır. “Evdeydim”de -de nerede olduğumu bildirir ve sözcüğe bitişir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_turkce_konu3_hayal_duygu_abarti_10",
