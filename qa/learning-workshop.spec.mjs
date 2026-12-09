@@ -36,6 +36,25 @@ test('fraction models clamp input, show equivalent parts and hide the answer in 
   await expect(page.locator('#feedback')).toContainText('doğru');
 });
 
+test('exploration controls preserve keyboard focus without trapping Tab', async ({page}) => {
+  const whole=page.locator('#whole');
+  await whole.focus();
+  await page.keyboard.press('ArrowUp');
+  await expect(page.locator('.summary')).toContainText('3/5');
+  await expect(page.locator('#whole')).toBeFocused();
+  await page.keyboard.press('ArrowUp');
+  await expect(page.locator('.summary')).toContainText('3/6');
+  await expect(page.locator('#whole')).toHaveValue('6');
+  await page.locator('#whole').fill('7');
+  await page.keyboard.press('Tab');
+  await expect(page.locator('.summary')).toContainText('3/7');
+  await expect(page.locator('#part')).toBeFocused();
+  await page.locator('#fraction-model').focus();
+  await page.locator('#fraction-model').selectOption('circle');
+  await expect(page.locator('.visual svg path')).toHaveCount(7);
+  await expect(page.locator('#fraction-model')).toBeFocused();
+});
+
 test('clock hands move accurately using inputs and dragging', async ({page}) => {
   await page.locator('[data-tool=clock]').click();
   await page.locator('#minute').fill('45');
