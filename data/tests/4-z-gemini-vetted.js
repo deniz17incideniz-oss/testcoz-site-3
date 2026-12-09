@@ -82,10 +82,6 @@
       question("Bir dede torununa '1968 yılında doğum günümü kutladığım gün, senin şimdiki yaşındaydım.' diyor. Dede 1957 doğumluysa torunu şimdi kaç yaşındadır?", ["11", "12", "13", "14"], "11", "Dede 1968'de doğum gününü kutladığı için yaşı 1968 − 1957 = 11'di. Torunu da şimdi 11 yaşındadır.", "7.8"),
       question("Saatin akrebi 7 ile 8 arasında, yelkovanı 9 üzerindedir. Öğleden sonraki dijital gösterim ve 45 dakika sonrası hangisidir?", ["19.45 → 20.30", "19.45 → 20.15", "20.45 → 21.30", "18.45 → 19.30"], "19.45 → 20.30", "Yelkovanın 9'da olması 45 dakikayı gösterir; öğleden sonra saat 19.45'tir. 45 dakika eklenince 20.30 olur.", "7.9")
     ],
-    "cevre-olcme": [
-      question("Aynı uzunluktaki telle kenarı 16 cm olan bir kare veya kısa kenarı 10 cm olan bir dikdörtgen yapılıyor. İki şeklin alanları arasındaki fark kaç santimetrekaredir?", ["36", "42", "48", "64"], "36", "Karenin çevresi 64 cm'dir. Dikdörtgen için 2 × (10 + uzun kenar) = 64 olduğundan uzun kenar 22 cm'dir. Alanlar 256 ve 220; fark 36'dır.", "9.4"),
-      question("Alanı 36 santimetrekare olan ve kenar uzunlukları doğal sayı olan dikdörtgenlerin en büyük ve en küçük çevreleri arasındaki fark kaç santimetredir?", ["42", "45", "50", "55"], "50", "En büyük çevre 1 × 36 dikdörtgeninde 74 cm, en küçük çevre 6 × 6 karesinde 24 cm'dir. Fark 74 − 24 = 50 cm'dir.", "9.5")
-    ],
     "alan-olcme": [
       question("Alanı 64 metrekare olan kare bir salon, her biri 2 × 4 metre olan eş halılarla boşluk kalmadan kaplanacaktır. Kaç halı gerekir?", ["6", "8", "10", "12"], "8", "Bir halının alanı 2 × 4 = 8 metrekaredir. 64 ÷ 8 = 8 halı gerekir.", "9.3"),
       question("3 × 5 metre ölçülerindeki bir duvarda 1 metrekarelik pencere ve 2 metrekarelik kapı vardır. Boyanacak alan kaç metrekaredir?", ["10", "11", "12", "13"], "12", "Duvarın alanı 3 × 5 = 15 metrekaredir. Pencere ve kapının 3 metrekarelik alanı çıkarılır: 15 − 3 = 12.", "9.6"),

@@ -22,6 +22,14 @@ import {repairScience4Topics} from '../data/imports/zor-test2-science4-topics.mj
 import {repairPunctuation4} from '../data/imports/zor-test2-punctuation4.mjs';
 import cityEnglish from '../data/imports/zor-test2-city-english.json' with { type: 'json' };
 import {repairGeometryAndLength} from '../data/imports/zor-test2-geometry-length.mjs';
+import {repairEarlyMathReasoning} from '../data/imports/zor-test2-math-reasoning.mjs';
+import {repairNaturalNumbersHardTwo} from '../data/imports/zor-test2-natural-numbers.mjs';
+import {repairReadingHardTwo} from '../data/imports/zor-test2-reading4.mjs';
+import {repairFractionsHardTwo} from '../data/imports/zor-test2-fractions.mjs';
+import {repairTimeHardTwo} from '../data/imports/zor-test2-time4.mjs';
+import {repairAreaHardTwo} from '../data/imports/zor-test2-area4.mjs';
+import {repairSentencesHardTwo} from '../data/imports/zor-test2-sentences4.mjs';
+import {repairVocabularyHardTwo} from '../data/imports/zor-test2-vocabulary4.mjs';
 const raw=fs.readFileSync('data/imports/zor-test2-final.md','utf8').replace(/\r/g,'');
 const records=raw.split(/^final_id: /m).slice(1).map(part=>{
  const chunk=part.split(/^---$/m)[0],r={final_id:chunk.split('\n')[0].trim()};
@@ -82,6 +90,14 @@ repairScience3Topics([...bank.values()],ctx.window.TESTCOZ_CATALOG,changes);
 repairScience4Topics([...bank.values()],ctx.window.TESTCOZ_CATALOG,changes);
 repairPunctuation4([...bank.values()],changes);
 repairGeometryAndLength([...bank.values()],changes);
+repairEarlyMathReasoning([...bank.values()],changes);
+repairNaturalNumbersHardTwo([...bank.values()],changes);
+repairReadingHardTwo([...bank.values()],changes);
+repairFractionsHardTwo([...bank.values()],changes);
+repairTimeHardTwo([...bank.values()],changes);
+repairAreaHardTwo([...bank.values()],changes);
+repairSentencesHardTwo([...bank.values()],changes);
+repairVocabularyHardTwo([...bank.values()],changes);
 let templateCount=0;
 for(const t of bank.values()) {
  const rows=templateRepairs[t.slug];if(!rows)continue;
