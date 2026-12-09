@@ -334,6 +334,7 @@ const coreUrls = [
   "gizlilik-politikasi.html",
   "kullanim-sartlari.html",
   "veli.html",
+  "ogren/index.html",
   ...[1, 2, 3, 4].map((level) => `sinif-${level}.html`),
 ].map((url) => `${SITE}/${url}`);
 const testUrls = tests.filter((test) => test.pageUrl).map((test) => `${SITE}/${test.pageUrl}`);
