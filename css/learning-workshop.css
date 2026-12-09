@@ -3,3 +3,7 @@
 .control select{font:inherit;min-height:44px;padding:6px;border:1px solid #8a91a8;border-radius:9px;background:#fff;color:#1e293b;max-width:100%}
 .visual svg{width:100%}
 .visual svg{max-width:360px}
+
+.workshop-guide{background:#fff;border:1px solid #e0e5f4;border-radius:20px;padding:clamp(18px,3vw,28px);line-height:1.6;color:#39445e}
+.workshop-guide h2{margin:0 0 12px;color:#27304a;font-size:1.35rem}
+.workshop-guide p{margin:10px 0}.workshop-guide ul{padding-left:22px}.workshop-guide li{margin:8px 0}
