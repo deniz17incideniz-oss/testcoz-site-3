@@ -1,5 +1,5 @@
 /* Downloads'taki Gemini paketinden matematiksel olarak yeniden doğrulanmış sorular.
-   Kaynak görseller pakette bulunmadığı için yalnız metni kendi başına yeterli sorular kullanılır. */
+   Kaynak görsellerin yerine gerektiğinde doğrulanmış özgün çizimler kullanılır. */
 (function () {
   const tests = window.TESTCOZ_TESTS || [];
 
@@ -80,7 +80,11 @@
       question("08.30'da başlayan çalışma 17.45'te bitiyor ve arada 45 dakikalık mola veriliyor. Mola hariç çalışma süresi nedir?", ["8 saat 15 dakika", "8 saat 30 dakika", "8 saat 45 dakika", "9 saat"], "8 saat 30 dakika", "08.30 ile 17.45 arası 9 saat 15 dakikadır. 45 dakikalık mola çıkarılınca 8 saat 30 dakika kalır.", "7.6"),
       question("Salı günü saat 14.20'den tam 100 saat sonra gün ve saat ne olur?", ["Cumartesi 18.20", "Cumartesi 19.20", "Pazar 18.20", "Pazar 19.20"], "Cumartesi 18.20", "100 saat, 4 gün 4 saattir. Salıdan 4 gün sonrası cumartesi; 14.20'ye 4 saat eklenince 18.20 olur.", "7.7"),
       question("Bir dede torununa '1968 yılında doğum günümü kutladığım gün, senin şimdiki yaşındaydım.' diyor. Dede 1957 doğumluysa torunu şimdi kaç yaşındadır?", ["11", "12", "13", "14"], "11", "Dede 1968'de doğum gününü kutladığı için yaşı 1968 − 1957 = 11'di. Torunu da şimdi 11 yaşındadır.", "7.8"),
-      question("Saatin akrebi 7 ile 8 arasında, yelkovanı 9 üzerindedir. Öğleden sonraki dijital gösterim ve 45 dakika sonrası hangisidir?", ["19.45 → 20.30", "19.45 → 20.15", "20.45 → 21.30", "18.45 → 19.30"], "19.45 → 20.30", "Yelkovanın 9'da olması 45 dakikayı gösterir; öğleden sonra saat 19.45'tir. 45 dakika eklenince 20.30 olur.", "7.9")
+      {
+        ...question("Akşam bahçede film gösterimi başlamadan önce duvar saati görseldeki gibidir. Film 45 dakika sonra başlayacak. Görseldeki saat ve filmin başlangıç saati dijital olarak nasıl yazılır?", ["19.45 → 20.30", "19.45 → 20.15", "20.45 → 21.30", "18.45 → 19.30"], "19.45 → 20.30", "Yelkovan 9’un üzerindedir: 9 × 5 = 45 dakika. Akrep 8’e yaklaşsa da henüz 8’i geçmemiştir; akşam saat 19.45’tir. 15 dakika sonra 20.00, kalan 30 dakika sonra 20.30 olur.", "7.9"),
+        image: "images/tests/g4-time-evening.svg",
+        imageAlt: "Saatin kısa kolu 7 ile 8 arasında, 8’e daha yakın; uzun kolu 9’un üzerindedir."
+      }
     ],
     "alan-olcme": [
       question("Alanı 64 metrekare olan kare bir salon, her biri 2 × 4 metre olan eş halılarla boşluk kalmadan kaplanacaktır. Kaç halı gerekir?", ["6", "8", "10", "12"], "8", "Bir halının alanı 2 × 4 = 8 metrekaredir. 64 ÷ 8 = 8 halı gerekir.", "9.3"),
