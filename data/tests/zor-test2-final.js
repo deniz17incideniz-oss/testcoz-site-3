@@ -8835,14 +8835,14 @@
     "questions": [
       {
         "id": "T2-G3-TÜRK-DEĞERL-01",
-        "question": "Bir kelime oyununda öğrencilerden verilen kelimelerin zıt (karşıt) anlamlılarını bulmaları istenmiştir.\nKelimeler: \"Cimri\", \"Taze\", \"Fayda\"\nÖğrencilerin sırasıyla bulması gereken kelimeler hangi seçenekte doğru verilmiştir?",
+        "question": "“Ata, boya kalemlerini arkadaşlarıyla seve seve paylaştı. Arkadaşları ona cömert davrandığını söyledi.”\n“Cömert” sözcüğünün karşıt anlamlısı hangisidir?",
         "choices": [
-          "Zengin - Çürük - Kötü",
-          "Pinti - Eski - Yarar",
-          "Cömert - Bayat - Zarar"
+          "Cimri",
+          "Cesur",
+          "Sabırlı"
         ],
-        "correctAnswer": 2,
-        "explanation": "Sözcüğün anlamca tam tersini (zıttını) ifade eden sözcük 'Cömert - Bayat - Zarar' dir.",
+        "correctAnswer": 0,
+        "explanation": "Cömert kişi elindekini paylaşmaya isteklidir. Cimri kişi ise paylaşmak ya da harcamak istemez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_turkce_konu1_sozcukte_anlam_1",
@@ -8850,14 +8850,14 @@
       },
       {
         "id": "T2-G3-TÜRK-DEĞERL-02",
-        "question": "Aşağıdaki cümlelerde geçen altı çizili kelimelerden hangisinin eş seslisi (sesteşi) **yoktur**?",
+        "question": "“Komşumuza çay ikram ettik.”\nHangi cümlede “çay” aynı biçimde yazılmış, fakat başka bir anlamda kullanılmıştır?",
         "choices": [
-          "Çekmecedeki kırmızı **kalem** kaybolmuş.",
-          "Misafirlere sıcak **çay** ikram ettik.",
-          "Bugün derste **yüz** sayfa kitap okudum."
+          "Komşular bardaklarına çay koydu.",
+          "Köyün yakınındaki çay taşınca köprü kapandı.",
+          "Sıcak çayın yanında kurabiye yedik."
         ],
-        "correctAnswer": 0,
-        "explanation": "\"Kalem\" kelimesinin eş seslisi yoktur. \"Yüz\" ve \"Çay\" eş seslidir.",
+        "correctAnswer": 1,
+        "explanation": "İlk cümlede ve içecekle ilgili seçeneklerde çay içilir. Köprüyle ilgili cümlede “çay” küçük bir akarsuyun adıdır. Böyle sözcüklere eş sesli denir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_turkce_konu1_sozcukte_anlam_2",
@@ -8865,14 +8865,14 @@
       },
       {
         "id": "T2-G3-TÜRK-DEĞERL-03",
-        "question": "\"Acı\" kelimesi aşağıdaki cümlelerin hangisinde mecaz (gerçek dışı) anlamda kullanılmıştır?",
+        "question": "“Arkadaşının üzüldüğünü gören Zeynep ona içini ısıtan sözler söyledi.”\n“İçini ısıtan” ifadesi burada ne anlama gelir?",
         "choices": [
-          "Yemeğe çok fazla acı biber doğramışlar.",
-          "Çorbanın acısı o kadar fazlaydı ki suyu bir dikişte içtim.",
-          "Arkadaşımın söylediği acı sözler beni çok üzdü."
+          "Sözler havayı ısıtmıştır.",
+          "Sözler çok yüksek sesle söylenmiştir.",
+          "Sözler arkadaşını duygulandırıp ona iyi gelmiştir."
         ],
         "correctAnswer": 2,
-        "explanation": "Bu cümlede sözcük sözlük anlamından (gerçek anlamından) uzaklaşarak kullanılmış ve 'Arkadaşımın söylediği acı sözler beni çok üzdü.' doğru yanıt olmuştur.",
+        "explanation": "Burada ölçülen bir sıcaklık yoktur. Zeynep’in sözleri arkadaşına iyi geldiği için “içini ısıtan” sözü mecaz anlamda kullanılır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_turkce_konu1_sozcukte_anlam_3",
@@ -8880,14 +8880,14 @@
       },
       {
         "id": "T2-G3-TÜRK-DEĞERL-04",
-        "question": "Ayşe, kütüphanedeki kitapları isimlerine göre sözlük sırasına dizecektir. Kitap isimleri: \"Orman\", \"Oyun\", \"Okyanus\".\nAyşe'nin kitapları dizme sırası aşağıdakilerden hangisi olmalıdır?",
+        "question": "Sınıf panosuna üç başlık yazıldı: “Paylaşma”, “Sabır”, “Saygı”.\nBu başlıklar sözlük sırasına göre nasıl dizilir?",
         "choices": [
-          "Okyanus - Orman - Oyun",
-          "Orman - Oyun - Okyanus",
-          "Oyun - Okyanus - Orman"
+          "Paylaşma → Sabır → Saygı",
+          "Paylaşma → Saygı → Sabır",
+          "Saygı → Sabır → Paylaşma"
         ],
         "correctAnswer": 0,
-        "explanation": "İkinci harflere bakılır: K, R, Y. Alfabetik sıra: K, R, Y",
+        "explanation": "P, S’den önce gelir. “Sabır” ve “Saygı” aynı iki harfle başlar; üçüncü harf olan b, y’den önce geldiği için Sabır öndedir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_turkce_konu1_sozcukte_anlam_4",
@@ -8895,14 +8895,14 @@
       },
       {
         "id": "T2-G3-TÜRK-DEĞERL-05",
-        "question": "\"Yıl - Sene\" kelimeleri arasındaki anlam ilişkisinin aynısı (eş anlamlılık) aşağıdaki kelime çiftlerinin hangisinde vardır?",
+        "question": "“Öğretmen, birbirimizi anlamaya çalışmanın büyük yararı olduğunu söyledi.”\n“Yarar” yerine hangisi yazılırsa cümlenin anlamı korunur?",
         "choices": [
-          "Uzak - Yakın",
-          "Gül - Ağla",
-          "Fayda - Yarar"
+          "Zarar",
+          "Fayda",
+          "Neden"
         ],
-        "correctAnswer": 2,
-        "explanation": "Sözcüğün aynı anlama gelen eş anlamlısı (anlamdaşı) 'Fayda - Yarar' olarak kabul edilir.",
+        "correctAnswer": 1,
+        "explanation": "Yarar ve fayda eş anlamlıdır. Zarar bunun karşıtıdır; neden ise bir olayın niçin gerçekleştiğini anlatır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_turkce_konu1_sozcukte_anlam_5",
@@ -8910,14 +8910,14 @@
       },
       {
         "id": "T2-G3-TÜRK-DEĞERL-06",
-        "question": "\"Soğuk\" kelimesi aşağıdaki cümlelerin hangisinde \"ilgisiz, sevgisiz\" anlamında (mecaz) kullanılmıştır?",
+        "question": "“Berk, oyunda yanlışlıkla arkadaşının sırasını aldı. Bunu fark edince bir adım geri çekildi ve ‘Kusura bakma,’ dedi.”\nBerk’in sözü hangi amaçla söylenmiştir?",
         "choices": [
-          "Kışın buraların havası çok soğuk olur.",
-          "Yeni gelen öğrenci bize çok soğuk davrandı.",
-          "Dolaptan çıkardığım soğuk suyu hemen içmedim."
+          "Oyunun kurallarını yeniden anlatmak",
+          "Oyun sırasını kendine almak",
+          "Yaptığı hata için özür dilemek"
         ],
-        "correctAnswer": 1,
-        "explanation": "Bu cümlede sözcük sözlük anlamından (gerçek anlamından) uzaklaşarak kullanılmış ve 'Yeni gelen öğrenci bize çok soğuk davrandı.' doğru yanıt olmuştur.",
+        "correctAnswer": 2,
+        "explanation": "Berk yanlışlıkla arkadaşının sırasını aldığını fark eder. “Kusura bakma” diyerek hatası için özür diler.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_turkce_konu1_sozcukte_anlam_6",
@@ -8925,14 +8925,14 @@
       },
       {
         "id": "T2-G3-TÜRK-DEĞERL-07",
-        "question": "- 1. Cümle: Babam **dolu** yağınca arabayı garaja çekti.\n- 2. Cümle: Bardağın **dolu** tarafına bakmalısın.\nYukarıdaki cümlelerde koyu yazılan kelimeler için aşağıdakilerden hangisi söylenebilir?",
+        "question": "“Sena, arkadaşının sözünü kesmeden onu dinledi, sonra da onun fikrini kendi sözleriyle anlattı.”\nSena’nın neyi önemsediğini gösteren en güçlü ipucu hangisidir?",
         "choices": [
-          "Eş sesli (sesteş) kelimelerdir.",
-          "Zıt anlamlı kelimelerdir.",
-          "Eş anlamlı kelimelerdir."
+          "Arkadaşının fikrini dinleyip anladığını göstermesi",
+          "Arkadaşından önce konuşmaya başlaması",
+          "Arkadaşını kendi fikrine razı etmesi"
         ],
         "correctAnswer": 0,
-        "explanation": "Birinci cümlede dolu bir yağış türüdür; ikincide boş olmayan anlamındadır. Yazılışı aynı, anlamları farklı olan bu kullanımlar sesteştir.",
+        "explanation": "Arkadaşının sözünü kesmeden dinlemesi arkadaşına söz hakkı tanıdığını, fikri yeniden anlatması ise onu anlamaya çalıştığını gösterir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_turkce_konu1_sozcukte_anlam_7",
@@ -8940,14 +8940,14 @@
       },
       {
         "id": "T2-G3-TÜRK-DEĞERL-08",
-        "question": "\"İhtiyar, hediye, doktor\" kelimelerinin eş anlamlıları bulunup bir cümle kurulacaktır. Hangi seçenekteki cümle bu kurala uygundur?",
+        "question": "“Can, hasta komşusuna bir armağan götürdü.”\n“Armağan” sözcüğü bu cümlede ne anlama gelir?",
         "choices": [
-          "Genç kadın, paketini hemşireye uzattı.",
-          "Yaşlı adam, armağanını hekime verdi.",
-          "Yaşlı kadın, ödülünü hastaya gösterdi."
+          "Ödünç alınan eşya",
+          "Hediye",
+          "Emanet"
         ],
         "correctAnswer": 1,
-        "explanation": "İhtiyar=Yaşlı, Hediye=Armağan, Doktor=Hekim",
+        "explanation": "Can, komşusuna vermek için bir hediye götürmüştür. “Armağan” ve “hediye” eş anlamlıdır. Emanet ise bir süre korunması için bırakılan eşyadır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_turkce_konu1_sozcukte_anlam_8",
@@ -8955,14 +8955,14 @@
       },
       {
         "id": "T2-G3-TÜRK-DEĞERL-09",
-        "question": "Ağaç sözcüğüne hangi ek getirilirse sözcük yalnızca çoğul olur, yeni bir kavram adı türemez?",
+        "question": "“Sınıftaki öğrenciler yardım kutusuna kitaplar bıraktı.”\n“Kitaplar” sözcüğündeki “-lar” eki hangi bilgiyi verir?",
         "choices": [
-          "-lar (Ağaçlar)",
-          "-lık (Ağaçlık)",
-          "-sız (Ağaçsız)"
+          "Kitapların kime ait olduğunu",
+          "Kitapların ne zaman bırakıldığını",
+          "Birden fazla kitap bırakıldığını"
         ],
-        "correctAnswer": 0,
-        "explanation": "Ağaçlar sözcüğündeki -lar yalnız sayıca çokluk bildirir; yeni bir kavram adı türetmez. Ağaçlık ve ağaçsız ise yapım eki alır.",
+        "correctAnswer": 2,
+        "explanation": "“-Lar” çoğul ekidir. Bırakılan kitabın birden fazla olduğunu söyler ama tam sayıyı, sahibini ya da zamanı belirtmez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_turkce_konu1_sozcukte_anlam_9",
@@ -8970,14 +8970,14 @@
       },
       {
         "id": "T2-G3-TÜRK-DEĞERL-10",
-        "question": "Sözel mantık şifreleme: \"KAR\" kelimesi 123, \"ÇAN\" kelimesi 425 sayılarıyla şifrelenmiştir.\nBuna göre \"ÇARK\" kelimesinin şifresi aşağıdakilerden hangisidir? (Harf ve rakam eşleşmesine dikkat ediniz).",
+        "question": "“Eylül, öğretmenin masasında bir kalem buldu. Kalemin kimin olduğunu bilmiyordu. Öğle arasında arkadaşlarına sorup sahibini buldu ve kalemi geri verdi.”\nEylül’ün dürüst davrandığını en açık gösteren olay hangisidir?",
         "choices": [
-          "4321",
-          "4123",
-          "4231"
+          "Sahibini bulup kalemi geri vermesi",
+          "Kalemi öğretmenin masasında bulması",
+          "Öğle arasına çıkması"
         ],
-        "correctAnswer": 2,
-        "explanation": "K=1, A=2, R=3. Ç=4, A=2, N=5. Ç(4)-A(2)-R(3)-K(1) = 4231",
+        "correctAnswer": 0,
+        "explanation": "Bir eşyayı tesadüfen bulmak tek başına dürüstlük göstergesi değildir. Eylül, kendisine ait olmadığını bildiği kalemin sahibini arayıp geri vermiştir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_turkce_konu1_sozcukte_anlam_10",
