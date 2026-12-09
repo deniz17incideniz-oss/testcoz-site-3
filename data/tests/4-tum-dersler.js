@@ -491,12 +491,29 @@
     q("Bir mutfağın zemini 8 sıra, her sırada 6 eş kare karoyla kaplanacak. Dörder karoluk 10 paket var. Mutfağın tamamını kaplamak için kaç paket daha gerekir?",
       ["2","1","4","8"],"2","Zemin için 8 × 6 = 48 karo gerekir. Eldeki 10 × 4 = 40 karo yetmez; 8 karo daha gerekir. 8 ÷ 4 = 2 paket alınmalıdır.")
   ];
+  function fractionVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-fraction-" + name + ".svg", imageAlt: alt };
+  }
+  const fractionVisuals = {
+    kolay: {
+      1: fractionVisual("read-strip", "Şerit sekiz eş parçaya ayrılmış. Soldaki üç parça taralı.", "Şeridin taralı kısmı bütünün kaçta kaçıdır?", ["3/8", "5/8", "3/5", "8/3"], "3/8", "Bütün şerit 8 eş parçadan oluşur; 8 paydaya yazılır. Bu parçaların 3’ü taralıdır; 3 paya yazılır: 3/8."),
+      2: fractionVisual("beads", "Yan yana altı kutu var. Her kutuda üç boncuk var. Soldaki iki kutu taralı.", "Bir bileklik için boncukların 2/6’sı ayrılıyor. Görselde taranan kutulardaki toplam kaç boncuk bileklik için ayrılmıştır?", ["2 boncuk", "3 boncuk", "6 boncuk", "9 boncuk"], "6 boncuk", "Payda 6, bütün boncukların 6 eş kutuya ayrıldığını gösterir. Pay 2 olduğu için iki kutu alınır. Her kutuda 3 boncuk olduğundan 2 × 3 = 6 boncuk ayrılır."),
+      4: fractionVisual("equal-parts", "A: dört eş bölüm, ilki taralı. B: üç eş bölüm, ilki taralı. C: soldan sağa genişleyen dört farklı bölüm, en dar olan ilki taralı. D: dört eş bölüm, ilk ikisi taralı.", "Hangi şerit taralı kısmıyla 1/4’ü gösterir?", ["A", "B", "C", "D"], "A", "1/4 için bütün, dört eş parçaya ayrılmalı ve bir parçası taranmalı. A bunu gösterir. C’de de dört parça var ama bunlar eş değil; bu yüzden C’deki ilk parça 1/4 değildir."),
+      6: fractionVisual("unit-line", "0 ile 1 arası beş eş aralığa ayrılmış. P, 0’dan sonraki üçüncü işarette.", "Sayı doğrusunda P noktasına karşılık gelen kesir hangisidir?", ["2/5", "3/4", "3/5", "4/5"], "3/5", "0 ile 1 arasında beş eş aralık var. Her aralık 1/5’tir. 0’dan P’ye üç aralık ilerlediğimiz için P, 3/5’tir. Burada çizgileri değil aralıkları sayarız.")
+    },
+    orta: {
+      1: fractionVisual("compare-strips", "A ve B şeritleri aynı uzunlukta. A dört, B altı eş bölüme ayrılmış. İkisinde de soldaki ilk üç bölüm taralı.", "A ve B şeritlerinin taralı kısımları karşılaştırılıyor. Hangisi doğrudur?", ["A’nın taralı kısmı daha uzundur.", "B’nin taralı kısmı daha uzundur.", "Taralı uzunluklar eşittir.", "Şeritlerin boyları karşılaştırmaya yetmez."], "A’nın taralı kısmı daha uzundur.", "İki bütün eş uzunlukta. A’da bütün dört, B’de altı parçaya bölündüğü için A’nın her parçası daha büyüktür. İkisinden de üç parça alındığında 3/4, 3/6’dan büyük olur."),
+      3: fractionVisual("find-whole", "Şerit beş eş kutudan oluşuyor. Soldaki üç kutu taralı ve bunların altında 12 pul yazıyor.", "Pul koleksiyonunun taralı kısmında 12 pul var. Kutuların her birinde aynı sayıda pul olduğuna göre koleksiyonda toplam kaç pul var?", ["15 pul", "16 pul", "20 pul", "24 pul"], "20 pul", "12 pul üç eş kutuya dağılmıştır: her kutuda 12 ÷ 3 = 4 pul bulunur. Beş kutunun tamamı 5 × 4 = 20 pul eder."),
+      6: fractionVisual("mixed-strips", "Aynı boydaki iki şeridin her biri beş eş bölüme ayrılmıştır. Üst şeridin tüm bölümleri, alt şeridin soldan üç bölümü taralıdır.", "Her şerit bir bütündür. İki şeritteki taralı toplam miktar hangi tam sayılı kesirle gösterilir?", ["1 tam 2/5", "1 tam 3/5", "1 tam 3/10", "2 tam 3/5"], "1 tam 3/5", "Üst şeridin tamamı taralı: 1 tam. Alt şeritte 5 eş parçanın 3’ü taralı: 3/5. Birleştirince 1 tam 3/5 olur. Bir bütün 5 parçadır, iki şeritteki toplam 10 parça değildir.")
+    }
+  };
   function math(topic,difficulty){if(topic==="dogal-sayilar"&&difficulty==="orta")return naturalNumbersMedium;if(topic==="cevre-olcme"&&difficulty==="zor")return perimeterHard;const k={kolay:1,orta:2,zor:3}[difficulty], out=[];for(let i=1;i<=10;i++){
     if(topic==="dogal-sayilar"){const n=12000+k*7000+i*431, ans=Math.floor(n/100)%10*100;out.push(numQ(n+" sayısının yüzler basamağındaki rakamın basamak değeri kaçtır?",ans,100,"Yüzler basamağındaki rakam 100 ile çarpılır."));}
     else if(topic==="toplama"){const a=1200*k+i*137,b=600*k+i*83;out.push(numQ(a+" + "+b+" işleminin sonucu kaçtır?",a+b,10,"Toplananlar basamaklarına göre toplanır."));}
     else if(topic==="cikarma"){const b=350*k+i*47,a=b+900*k+i*61;out.push(numQ(a+" − "+b+" işleminin sonucu kaçtır?",a-b,10,"Eksilen sayıdan çıkan sayı çıkarılır."));}
     else if(topic==="carpma"){const a=12*k+i,b=3+k+(i%4);out.push(numQ(a+" × "+b+" işleminin sonucu kaçtır?",a*b,b,"Çarpma, eşit grupların toplamını kısa yoldan bulur."));}
     else if(topic==="bolme"){const b=2+k+(i%4),ans=8*k+i,a=b*ans;out.push(numQ(a+" ÷ "+b+" işleminin sonucu kaçtır?",ans,1,"Bölüm "+ans+"dir; çünkü "+ans+" × "+b+" = "+a+"."));}
+    else if(topic==="kesirler"&&fractionVisuals[difficulty]?.[i]){out.push(fractionVisuals[difficulty][i]);}
     else if(topic==="kesirler"){const den=4+(i%3),whole=den*(3*k+i),pay=1+(i%(den-1)),ans=whole/den*pay;out.push(numQ(whole+" sayısının "+pay+"/"+den+"'ü kaçtır?",ans,whole/den,"Önce sayı paydaya bölünür, sonra pay ile çarpılır."));}
     else if(topic==="uzunluk-olcme"){const m=3*k+i,cm=25*(i%4);out.push(numQ(m+" m "+cm+" cm kaç santimetredir?",m*100+cm,25,"1 metre 100 santimetredir."));}
     else if(topic==="cevre-olcme"){const a=4*k+i,b=3*k+(i%5)+1;out.push(numQ("Kenarları "+a+" cm ve "+b+" cm olan dikdörtgenin çevresi kaç santimetredir?",2*(a+b),2,"Dikdörtgenin çevresi 2 × (uzun kenar + kısa kenar)dır."));}
