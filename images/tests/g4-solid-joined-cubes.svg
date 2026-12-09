@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+<title id="title">Birleşen iki küp</title><desc id="desc">İki eş küp yan yana ve aralarındaki birer kare yüz tamamen birbirine yapışık. Dıştaki ölçüler bir veya iki küp ayrıtı.</desc>
+<rect x="8" y="8" width="464" height="304" rx="18" fill="#f8fbff" stroke="#bfdbfe" stroke-width="2"/>
+<text x="240" y="51" text-anchor="middle" fill="#17375e" font-family="Arial,sans-serif" font-size="27" font-weight="700">Birleşen iki küp</text>
+<polygon points="83,144 160,95 384,95 307,144" fill="#eff6ff" stroke="#17375e" stroke-width="3" stroke-linejoin="round"/><polygon points="307,144 384,95 384,207 307,256" fill="#bfdbfe" stroke="#17375e" stroke-width="3" stroke-linejoin="round"/><polygon points="83,144 307,144 307,256 83,256" fill="#dbeafe" stroke="#17375e" stroke-width="3" stroke-linejoin="round"/><line x1="195" y1="144" x2="195" y2="256" stroke="#2563b5" stroke-width="3" stroke-linecap="round"/><line x1="195" y1="144" x2="272" y2="95" stroke="#2563b5" stroke-width="3" stroke-linecap="round"/><text x="137" y="206" text-anchor="middle" fill="#17375e" font-family="Arial,sans-serif" font-size="21" font-weight="700">1. küp</text><text x="251" y="206" text-anchor="middle" fill="#17375e" font-family="Arial,sans-serif" font-size="21" font-weight="700">2. küp</text>
+</svg>
