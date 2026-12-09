@@ -1930,6 +1930,9 @@ summary { cursor:pointer; font-weight:600; min-height:44px; padding:8px 0; }
 }
 @media (prefers-reduced-motion: reduce) { #siniflar .class-card { transition: none; } }
 
+.study-access-links { display: flex; flex-wrap: wrap; gap: 4px 24px; margin: 8px 0 18px; }
+.study-access-links a { display: inline-flex; align-items: center; min-height: 44px; color: #1d4ed8; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+
 .quick-section { padding: 28px 0 38px; background: #fff; }
 .quick-section h2 { margin: 0 0 4px; color: #172b4d; }
 .quick-section p { margin: 0 0 16px; color: #40536d; }
