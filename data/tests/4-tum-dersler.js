@@ -423,6 +423,25 @@
       8: lightSoundVisual("noise", "Ses göstergesi önce ve sonra: girişte 6 ve 4, teneffüste 8 ve 3, çıkışta 5 ve 4 birim.", "Okulda bir düzenleme yapılmadan önce ve yapıldıktan sonra, ölçer koridorun aynı yerinde kullanıldı. Grafiğe göre ses göstergesi en çok hangi zaman diliminde ve kaç birim azalmıştır?", ["Girişte 3 birim", "Teneffüste 5 birim", "Teneffüste 8 birim", "Çıkışta 4 birim"], "Teneffüste 5 birim", "Azalmayı bulmak için önceki değerden sonraki değeri çıkarırız. Giriş 6 − 4 = 2, teneffüs 8 − 3 = 5, çıkış 5 − 4 = 1 birim. En büyük azalma teneffüstedir.")
     }
   };
+  function earthVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-earth-" + name + ".svg", imageAlt: alt };
+  }
+  const earthVisuals = {
+    kolay: {
+      1: earthVisual("day-night", "Güneş solda. Işık okları Dünya’nın açık renkli sol yarısına doğru. A bu yarıda, B sağdaki koyu yarıda.", "Dünya’nın bu çiziminde A ve B’de sırasıyla gündüz mü, gece mi yaşanır?", ["Gece, gündüz", "Gündüz, gece", "Her ikisinde gündüz", "Her ikisinde gece"], "Gündüz, gece", "Güneş’e bakan A ışık aldığı için gündüz, ışığın ulaşmadığı taraftaki B ise gece yaşar. Dünya döndükçe aydınlık ve karanlıkta kalan yerler değişir."),
+      3: earthVisual("crust", "İç içe üç katmanlı Dünya kesiti. A oku en dıştaki ince katmanı, B onun altındaki kalın katmanı, C merkezdeki katmanı gösteriyor.", "Bu basitleştirilmiş Dünya modelinde yer kabuğu hangi harfle gösterilmiştir?", ["A", "B", "C", "Üçü de"], "A", "Yer kabuğu Dünya’nın en dıştaki katmanıdır. A bu ince dış katmanı, B ve C daha derindeki katmanları gösterir."),
+      5: earthVisual("weathering", "İlk çizimde çatlağı bulunan tek bir kayaç, sonraki çizimde ise farklı büyüklükte birkaç kayaç parçası var.", "Zamanla su ve sıcaklık değişimlerinden etkilenen kayaçta hangi değişim çizilmiştir?", ["Birden fazla parça birleşmiş.", "Kayaç eriyip su olmuş.", "Kayaç daha küçük parçalara ayrılmış.", "Kayaç toprağın altında büyümüş."], "Kayaç daha küçük parçalara ayrılmış.", "Önce çatlaklı tek kayaç, sonra birden fazla küçük parça görüyoruz. Çatlaklar zamanla büyüyebilir ve kayaç parçalanabilir.")
+    },
+    orta: {
+      1: earthVisual("shadows", "Aynı dik çubuk, aynı yerde iki kez gözleniyor. İlk çizimde Güneş ufka daha yakın ve gölge daha uzun. İkinci çizimde Güneş daha yüksekte ve gölge daha kısa.", "Çubuğun boyu ve konumu değişmedi. Bu iki gözleme göre gölge neden kısalmış olabilir?", ["Güneş gökyüzünde daha yüksekte göründü.", "Çubuğun boyu uzadı.", "Güneş gökyüzünde ufka yaklaştı.", "Çubuğun bulunduğu yer değişti."], "Güneş gökyüzünde daha yüksekte göründü.", "İkinci çizimde ışık daha dik bir açıyla geliyor. Çubuk aynı olmasına rağmen gölge kısalıyor. Dünya döndükçe Güneş gün içinde gökyüzünde farklı yüksekliklerde görünür."),
+      4: earthVisual("orbit", "Güneş ortada, Dünya yörüngesi üzerinde eşit süre aralıklı K, L, M ve N noktaları var. K ve M yörüngenin karşılıklı noktalarıdır. Oklar yörünge boyunca ilerlemeyi gösterir.", "Modelde Dünya her iki komşu konum arasında yaklaşık 3 ay ilerliyor. K’den başlayıp ok yönünde M’ye ulaşması yaklaşık kaç ay sürer?", ["3 ay", "6 ay", "9 ay", "12 ay"], "6 ay", "K’den M’ye yörüngenin yarısı kadar yol alınır. İki komşu konum aralığı geçilir: 3 + 3 = 6 ay. K’ye tekrar dönmek ise dört aralık, yaklaşık bir yıl sürer."),
+      7: earthVisual("fossil-model", "Solda bir yaprak killi yüzeye bastırılmış. Sağda yaprak kaldırılmış ve yaprağın biçiminde bir iz kalmış.", "Bu çalışma gerçek bir fosil üretmez. Model, fosiller hakkında hangi düşünceyi örnekler?", ["Bir canlının kendisi olmasa da geride bıraktığı iz bulunabilir.", "Bütün fosiller yalnız yapraklardan oluşur.", "Toprakta görülen her iz mutlaka bir fosildir.", "Fosiller birkaç dakika içinde oluşur."], "Bir canlının kendisi olmasa da geride bıraktığı iz bulunabilir.", "Yaprak kaldırılınca kendisi gitmiş, biçiminin izi kalmıştır. Geçmişte yaşamış bir canlının korunmuş izi de onun hakkında bilgi verebilir. Gerçek fosilleşme bu sınıf modeli kadar hızlı değildir.")
+    },
+    zor: {
+      4: earthVisual("tilt", "Güneş, iki Dünya konumunun ortasında. Her iki yerde eksen aynı yöne eğik; K kuzey, G güney ucunu gösteriyor. A’da kuzey ucu Güneş’e doğru, B’de Güneş’ten uzağa eğik.", "Modelde A ve B, Dünya’nın Güneş’e eşit uzaklıktaki iki konumudur. Kuzey Yarım Küre hangi konumda yaz koşullarına daha yakındır ve neden?", ["A’da; kuzey ucu Güneş’e doğru eğiktir.", "B’de; kuzey ucu Güneş’ten uzağa eğiktir.", "A’da; Dünya’nın Güneş’e daha yakın olmasından dolayı.", "İkisinde aynı; Dünya’nın eksen eğikliği önemli değildir."], "A’da; kuzey ucu Güneş’e doğru eğiktir.", "A’da Kuzey Yarım Küre Güneş’e doğru eğildiği için Güneş ışınlarını daha dik alır ve gündüzler uzar. Çizimde uzaklıklar eşit; bu fark eksenin eğikliği ile ilgilidir."),
+      8: earthVisual("rock-test", "Başlangıçta aynı koşullardaki su dolu iki kapta ikişer kayaç parçası vardı. Bekletilen A kabında sonunda 2 parça, hareket ettirilen B kabında 7 parça sayıldı.", "Eş kayaç parçaları ve eş miktarda su kullanılan iki kap aynı süre gözlendi. Görselde yalnız B kabı hareket ettirildi. Gözleme dayanarak hangi sonuca varılabilir?", ["Su her kayaç türünü aynı sürede yedi parçaya ayırır.", "Hareket ettirilen kapta daha çok parçalanma gözlenmiştir.", "A kabında hareket olmadan bütün kayaçlar erimiştir.", "B kabındaki taşların sayısı deney başlamadan önce daha fazlaydı."], "Hareket ettirilen kapta daha çok parçalanma gözlenmiştir.", "Başlangıçta iki kapta da parça sayısı 2’dir. A’da sayı değişmemiş, B’de 7 olmuştur. Bu sonuç B’de parçalanma gözlendiğini destekler; bütün kayaçların aynı şekilde parçalanacağını göstermez.")
+    }
+  };
   Object.entries(verbalSubjects).forEach(([subject,{name,topics}])=>{
     Object.entries(topics).forEach(([topic,config])=>{
       levels.forEach(d=>{
@@ -430,7 +449,8 @@
         const questionSet = authored || verbal(config,d);
         const illustrated = topic === "insanlar-yerler-ve-cevreler" ? placeVisuals[d]
           : topic === "kuvvetin-etkileri" ? forceVisuals[d]
-          : topic === "aydinlatma-ve-ses-teknolojileri" ? lightSoundVisuals[d] : null;
+          : topic === "aydinlatma-ve-ses-teknolojileri" ? lightSoundVisuals[d]
+          : topic === "yer-kabugu-ve-dunyanin-hareketleri" ? earthVisuals[d] : null;
         if (illustrated) {
           for (const [index, question] of Object.entries(illustrated)) questionSet[Number(index)-1] = question;
         }
