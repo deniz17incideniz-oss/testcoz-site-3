@@ -114,11 +114,19 @@
       question("Bir ankette kırmızıyı 45, maviyi 60, sarıyı 35 öğrenci seçmiştir. Toplam 180 öğrenci olduğuna göre yeşili seçenler sarıyı seçenlerden kaç fazladır?", ["3", "4", "5", "6"], "5", "İlk üç rengin toplamı 140'tır; yeşili 40 öğrenci seçmiştir. 40 − 35 = 5 öğrenci fazladır.", "11.1"),
       question("Aylık üretim Ocak'ta 120, Şubat'ta Ocak'ın yarısı, Mart'ta Şubat'tan 40 fazla ve Nisan'da ilk üç ayın toplamıdır. Nisan üretimi Mart üretiminin kaç katıdır?", ["2,4", "2,6", "2,8", "3,0"], "2,8", "Şubat 60, Mart 100, Nisan 120 + 60 + 100 = 280'dir. 280 ÷ 100 = 2,8 olur.", "11.2"),
       question("Bir çiftlikte 40 inek, 75 koyun ve 90 tavuk vardır. Her türün sayısı 75 olacak şekilde tavuk satılıp inek alınırsa satılan hayvan sayısı alınan hayvan sayısından kaç eksiktir?", ["10", "15", "20", "25"], "20", "15 tavuk satılır ve 35 inek alınır. Satılan sayı alınan sayıdan 35 − 15 = 20 eksiktir.", "11.4"),
-      question("Bir sütun grafiğinde her kare 30 ürünü gösteriyor. Simit 180, açma 90 adet satıldıysa iki sütunda toplam kaç kare bulunur?", ["8", "9", "10", "11"], "9", "Simit sütunu 180 ÷ 30 = 6, açma sütunu 90 ÷ 30 = 3 karedir. Toplam 9 kare olur.", "11.5"),
+      {
+        ...question("Fırın, görseldeki grafiğe göre 180 simit sattı. Her kare eşit sayıda ürünü gösterdiğine göre simit ve açma toplam kaç adet satılmıştır?", ["210 adet", "240 adet", "270 adet", "360 adet"], "270 adet", "Simit sütununda 6 kare var: bir kare 180 ÷ 6 = 30 ürünü gösterir. Açma sütununda 3 kare olduğu için 3 × 30 = 90 açma satılmıştır. Toplam 180 + 90 = 270 üründür.", "11.5"),
+        image: "images/tests/g4-data-bakery.svg",
+        imageAlt: "Simit sütunu üst üste 6 eş kareden, açma sütunu 3 eş kareden oluşuyor. İki sütun aynı çizgiden başlıyor."
+      },
       question("Otoparkta beyaz araç sayısı siyahların iki katı, gri araç sayısı siyahlardan 15 fazla, kırmızı araç sayısı 25'tir. Toplam 160 araç varsa siyah ve gri araçların toplamı kaçtır?", ["70", "75", "80", "85"], "75", "Siyah sayısına x dersek 2x + x + (x + 15) + 25 = 160 olur. 4x = 120, x = 30 ve gri 45'tir; toplam 75'tir.", "11.6"),
       question("Dört günde sırasıyla 45, 60, 30 ve 85 kitap bağışlanıyor. 20 yıpranmış kitap ayrıldıktan sonra kalanlar 10 rafa eşit dizilirse her rafta kaç kitap olur?", ["18", "20", "22", "24"], "20", "Bağış toplamı 220'dir. 20 kitap ayrılınca 200 kalır; 200 ÷ 10 = 20 kitap düşer.", "11.7"),
       question("Bir sınıfta 12 öğrenci günde 1 saat, 15 öğrenci 2 saat, 8 öğrenci hiç video izlemiyor. Sınıf 40 kişiyse kalanlar 3 saat izliyor. Toplam izleme süresi kaç saattir?", ["51", "55", "57", "60"], "57", "Kalan öğrenci sayısı 40 − 12 − 15 − 8 = 5'tir. Toplam süre 12 × 1 + 15 × 2 + 5 × 3 = 57 saattir.", "11.8"),
-      question("Üç ayda A mağazası 450, 380 ve 500; B mağazası 320, 410 ve 550 ürün satıyor. B hangi aylarda daha başarılıdır ve toplamda A kaç ürün fazladır?", ["2. ve 3. aylar / A 50 fazla", "2. ve 3. aylar / A 40 fazla", "yalnız 3. ay / A 50 fazla", "yalnız 2. ay / B 40 fazla"], "2. ve 3. aylar / A 50 fazla", "B ikinci ve üçüncü ayda A'dan fazladır. A toplamı 1.330, B toplamı 1.280'dir; A toplamda 50 ürün fazladır.", "11.10")
+      {
+        ...question("Tabloya göre B mağazası hangi aylarda A’dan fazla ürün satmıştır? Üç ayın toplamında hangi mağaza kaç ürün fazla satmıştır?", ["Şubat ve Mart / A 50 ürün fazla", "Şubat ve Mart / B 50 ürün fazla", "Yalnız Mart / A 50 ürün fazla", "Ocak ve Şubat / A 40 ürün fazla"], "Şubat ve Mart / A 50 ürün fazla", "B, Şubat’ta 410 > 380 ve Mart’ta 550 > 500 ile öndedir. A’nın üç aylık toplamı 1.330, B’ninki 1.280 üründür. Toplamda A, 1.330 − 1.280 = 50 ürün fazla satmıştır.", "11.10"),
+        image: "images/tests/g4-data-shops.svg",
+        imageAlt: "Tabloda A ve B mağazaları için sırasıyla Ocak 450 ve 320, Şubat 380 ve 410, Mart 500 ve 550 ürün yazıyor."
+      }
     ]
   };
 

@@ -545,6 +545,21 @@
       9: perimeterVisual("corner-cut", "Önce: bir kenarı 10 cm olan karenin sağ üst köşesinde kenarı 3 cm olan çıkarılacak küçük kare işaretli. Sonra: aynı köşe kare biçiminde oyuk.", "Görselde işaretli küçük kare kesilip çıkarılıyor. Kalan şeklin çevresi, ilk karenin çevresine göre nasıl değişir?", ["6 cm azalır.", "3 cm azalır.", "Değişmez.", "6 cm artar."], "Değişmez.", "Dıştan iki tane 3 cm’lik parça kaybolur. Oyuğun içinde aynı uzunlukta iki yeni kenar oluşur. Çevreden 3 + 3 = 6 cm çıkar, 6 cm geri eklenir: çevre yine 40 cm’dir.")
     }
   };
+  function dataVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-data-" + name + ".svg", imageAlt: alt };
+  }
+  const dataVisuals = {
+    kolay: {
+      2: dataVisual("clubs", "Grafik, kulübü seçen öğrenci sayısını gösteriyor: Resim 6, Müzik 10, Satranç 8.", "Sütun grafiğine göre en çok seçilen kulüp hangisidir?", ["Resim", "Müzik", "Satranç", "Müzik ile Satranç eşit"], "Müzik", "En yüksek sütun Müzik’e aittir ve sayı ekseninde 10’a ulaşır. Satranç 8, Resim 6 öğrencide kalır."),
+      4: dataVisual("pictogram", "Mangala satırında 5, Satranç satırında 3 daire var. Anahtarda bir daire 2 öğrenciyi gösteriyor.", "Nesne grafiğine göre Mangala’yı seçenlerin sayısı Satranç’ı seçenlerden kaç fazladır?", ["2 öğrenci", "4 öğrenci", "6 öğrenci", "8 öğrenci"], "4 öğrenci", "Mangala’nın satırında 5, Satranç’ın satırında 3 daire var. Fark 2 daire. Her daire 2 öğrenciyi gösterdiğinden 2 × 2 = 4 öğrenci fark vardır."),
+      6: dataVisual("threshold", "Toplanan kâğıt: 4-A 18 kg, 4-B 20 kg, 4-C 24 kg, 4-D 16 kg.", "En az 20 kg kâğıt toplayan sınıflar teşekkür belgesi alacak. Tabloya göre hangi sınıflar belge alır?", ["Yalnız 4-B", "Yalnız 4-C", "4-A ve 4-C", "4-B ve 4-C"], "4-B ve 4-C", "4-B tam 20 kg, 4-C 24 kg toplamıştır. “En az 20 kg”, 20 kg’ı da kapsar. 4-A ve 4-D 20 kg’ın altında kalır.")
+    },
+    orta: {
+      1: dataVisual("seeds", "Dikey eksende etiketler 0, 4, 8, 12 ve 16. A sütunu 4 ile 8’in, B 8 ile 12’nin, C 12 ile 16’nın tam ortasına kadar yükseliyor.", "Grafikte en çok ve en az tohum çimlenen kaplar arasında kaç tohum fark vardır?", ["2 tohum", "4 tohum", "8 tohum", "10 tohum"], "8 tohum", "Etiketli çizgiler arasında 4 tohum fark var. Bir aralığın ortası, alt etiketten 2 fazladır. A’da 4 + 2 = 6, C’de 12 + 2 = 14 tohum çimlenmiştir. Fark 14 − 6 = 8 tohumdur."),
+      3: dataVisual("two-times", "Atölye katılım tablosu, sabah ve öğleden sonra sırasıyla: Seramik 6 ve 9, Baskı 5 ve 8, Maket 9 ve 7 öğrenci.", "Her öğrenci yalnız bir atölyeye katıldı. Tablodaki üç atölyede öğleden sonra, sabaha göre toplam kaç öğrenci fazla vardı?", ["2 öğrenci", "4 öğrenci", "6 öğrenci", "8 öğrenci"], "4 öğrenci", "Sabah sütununu toplarız: 6 + 5 + 9 = 20. Öğleden sonra sütununu toplarız: 9 + 8 + 7 = 24. 24 − 20 = 4 öğrenci fark vardır."),
+      6: dataVisual("bottles", "Şişe sayısı grafiğinin dikey ekseni 0’dan 24’e dörder artıyor. Pazartesi sütunu üçüncü, Salı beşinci, Çarşamba ikinci çizgiye ulaşıyor; 0 başlangıç çizgisidir.", "Sütun grafiği tabloya aktarılacak. Pazartesi, Salı ve Çarşamba sütunlarına sırasıyla hangi değerler yazılmalıdır?", ["3, 5, 2", "12, 8, 20", "8, 20, 12", "12, 20, 8"], "12, 20, 8", "Dikey eksende her aralık 4 şişe demektir. İlk sütun 3 × 4 = 12, ikinci 5 × 4 = 20 ve üçüncü 2 × 4 = 8 şişeyi gösterir.")
+    }
+  };
   function math(topic,difficulty){if(topic==="dogal-sayilar"&&difficulty==="orta")return naturalNumbersMedium;if(topic==="cevre-olcme"&&difficulty==="zor")return perimeterHard.map((row,i)=>perimeterVisuals.zor[i+1]||row);const k={kolay:1,orta:2,zor:3}[difficulty], out=[];for(let i=1;i<=10;i++){
     if(topic==="dogal-sayilar"){const n=12000+k*7000+i*431, ans=Math.floor(n/100)%10*100;out.push(numQ(n+" sayısının yüzler basamağındaki rakamın basamak değeri kaçtır?",ans,100,"Yüzler basamağındaki rakam 100 ile çarpılır."));}
     else if(topic==="toplama"){const a=1200*k+i*137,b=600*k+i*83;out.push(numQ(a+" + "+b+" işleminin sonucu kaçtır?",a+b,10,"Toplananlar basamaklarına göre toplanır."));}
@@ -561,6 +576,7 @@
     else if(topic==="alan-olcme"){const a=3*k+i,b=2+k+(i%4);out.push(numQ("Kenarları "+a+" birim ve "+b+" birim olan dikdörtgen kaç birimkaredir?",a*b,b,"Alan, iki kenar uzunluğunun çarpımıdır."));}
     else if(topic==="tartma"){const kg=2*k+i,g=250*(i%4);out.push(numQ(kg+" kg "+g+" g kaç gramdır?",kg*1000+g,250,"1 kilogram 1000 gramdır."));}
     else if(topic==="sivi-olcme"){const l=2*k+i,ml=250*(i%4);out.push(numQ(l+" L "+ml+" mL kaç mililitredir?",l*1000+ml,250,"1 litre 1000 mililitredir."));}
+    else if(topic==="veri"&&dataVisuals[difficulty]?.[i]){out.push(dataVisuals[difficulty][i]);}
     else if(topic==="veri"){const a=5*k+i,b=7*k+2*i,c=4*k+3*i;out.push(numQ("Bir tabloda pazartesi "+a+", salı "+b+", çarşamba "+c+" kitap okunmuştur. Toplam kaç kitap okunmuştur?",a+b+c,2,"Üç güne ait veriler toplanır."));}
     else if(topic==="geometrik-cisimler"){out.push(geometry[difficulty][i-1]);}
   }return out;}
