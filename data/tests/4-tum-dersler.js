@@ -507,6 +507,25 @@
       6: fractionVisual("mixed-strips", "Aynı boydaki iki şeridin her biri beş eş bölüme ayrılmıştır. Üst şeridin tüm bölümleri, alt şeridin soldan üç bölümü taralıdır.", "Her şerit bir bütündür. İki şeritteki taralı toplam miktar hangi tam sayılı kesirle gösterilir?", ["1 tam 2/5", "1 tam 3/5", "1 tam 3/10", "2 tam 3/5"], "1 tam 3/5", "Üst şeridin tamamı taralı: 1 tam. Alt şeritte 5 eş parçanın 3’ü taralı: 3/5. Birleştirince 1 tam 3/5 olur. Bir bütün 5 parçadır, iki şeritteki toplam 10 parça değildir.")
     }
   };
+  function areaVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-area-" + name + ".svg", imageAlt: alt };
+  }
+  const areaVisuals = {
+    kolay: {
+      1: areaVisual("count", "Dikdörtgen üç yatay sıradan oluşuyor. Her sırada altı taralı birim kare var.", "Taralı dikdörtgenin alanı kaç birimkaredir?", ["9 birimkare", "15 birimkare", "18 birimkare", "24 birimkare"], "18 birimkare", "Alan, şeklin kapladığı birim kare sayısıdır. Üç sıranın her birinde 6 kare var: 6 + 6 + 6 = 18 birimkare."),
+      2: areaVisual("compare", "A dikdörtgeninde iki sıra ve her sırada altı birim kare var. B dikdörtgeninde üç sıra ve her sırada dört birim kare var.", "Birim karelerden oluşan A ve B dikdörtgenlerinin alanları için hangisi doğrudur?", ["A’nın alanı 2 birimkare daha büyüktür.", "B’nin alanı 2 birimkare daha büyüktür.", "A’nın alanı B’nin alanının iki katıdır.", "İkisinin alanı eşittir."], "İkisinin alanı eşittir.", "A’da 2 × 6 = 12, B’de 3 × 4 = 12 birim kare var. Şekiller farklı görünse de eşit alan kaplar."),
+      4: areaVisual("tiles", "Panoda dört sıra ve her sırada beş birim kare var. Üst sırada soldaki üç kare, ikinci ve üçüncü sıralarda yalnızca soldaki kare işaretli.", "Panodaki taralı karelerin her birine bir çıkartma yapıştırıldı. Boş bırakılan alan kaç birimkaredir?", ["5 birimkare", "13 birimkare", "15 birimkare", "20 birimkare"], "15 birimkare", "Panoda 4 × 5 = 20 kare var. Taralı kareleri sayarsak 3 + 1 + 1 = 5 eder. Boş bölüm 20 − 5 = 15 birimkaredir.")
+    },
+    orta: {
+      1: areaVisual("l-shape", "L biçiminde birim karelerden oluşan şekil. Üst iki sırada altışar, sol alttaki üç sırada üçer taralı kare var.", "Görseldeki L biçimli zeminin taralı alanı kaç birimkaredir?", ["18 birimkare", "21 birimkare", "24 birimkare", "30 birimkare"], "21 birimkare", "Şekli örtüşmeyen iki dikdörtgene ayır: üstte 2 × 6 = 12 kare ve altta 3 × 3 = 9 kare. Toplam 12 + 9 = 21 birimkaredir. 5 × 6 hesabı, sağ alttaki eksik kareleri de sayardı."),
+      3: areaVisual("tile-scale", "Dikdörtgende iki sıra, her sırada dört eş kare karo var. Bir karonun üst kenarı 2 cm olarak işaretlenmiş.", "Görseldeki dikdörtgen eş kare karolarla kaplıdır. Kaplanan alan kaç santimetrekaredir?", ["8 cm²", "16 cm²", "24 cm²", "32 cm²"], "32 cm²", "Bir karonun bir kenarı 2 cm olduğundan kapladığı alan 2 × 2 = 4 cm²’dir. Dikdörtgende 2 × 4 = 8 karo var. Toplam alan 8 × 4 = 32 cm² olur."),
+      5: areaVisual("missing-width", "Dikdörtgenin içinde 42 m², alt kenarında 7 m yazıyor. Sol kenarında soru işareti var.", "Bahçenin görselde soru işaretiyle gösterilen kenarı kaç metredir?", ["5 m", "6 m", "7 m", "35 m"], "6 m", "Dikdörtgenin alanı iki komşu kenarın çarpımıdır. Bir kenar 7 m olduğuna göre 7 × ? = 42 olur. Eksik kenar 42 ÷ 7 = 6 metredir.")
+    },
+    zor: {
+      7: areaVisual("overlap", "Eş iki dikdörtgen kâğıt yatay olarak birbirinin üstüne geliyor. İlk kâğıdın yatay kenarı 8 cm, yükseklik 3 cm. Taralı ortak şeridin yatay kenarı 2 cm.", "Eş iki kâğıt masaya görseldeki gibi kondu. İki kâğıdın masada birlikte kapladığı toplam alan kaç santimetrekaredir?", ["36 cm²", "42 cm²", "46 cm²", "48 cm²"], "42 cm²", "Her kâğıt 8 × 3 = 24 cm²’dir. 24 + 24 toplamında ortak şerit iki kez sayılır. Ortak şerit 2 × 3 = 6 cm² olduğundan gerçek alan 48 − 6 = 42 cm²’dir."),
+      9: areaVisual("paint", "Altı sıra ve her sırada altı birim kare var. Sol üç sütunun tamamı çizgili. Sağ üç sütunun yalnız üst üç sırası noktalı. Diğer kareler beyaz.", "Panoda çizgili ve noktalı bölümler boyanıyor. Boyasız kalan alan kaç birimkaredir?", ["6 birimkare", "9 birimkare", "12 birimkare", "18 birimkare"], "9 birimkare", "Sol yarı bütünden 18 kareyi kaplar. Sağ yarının üstünde 3 × 3 = 9 kare daha boyalıdır. Geriye sağ alttaki 3 × 3 = 9 boyasız kare kalır.")
+    }
+  };
   function math(topic,difficulty){if(topic==="dogal-sayilar"&&difficulty==="orta")return naturalNumbersMedium;if(topic==="cevre-olcme"&&difficulty==="zor")return perimeterHard;const k={kolay:1,orta:2,zor:3}[difficulty], out=[];for(let i=1;i<=10;i++){
     if(topic==="dogal-sayilar"){const n=12000+k*7000+i*431, ans=Math.floor(n/100)%10*100;out.push(numQ(n+" sayısının yüzler basamağındaki rakamın basamak değeri kaçtır?",ans,100,"Yüzler basamağındaki rakam 100 ile çarpılır."));}
     else if(topic==="toplama"){const a=1200*k+i*137,b=600*k+i*83;out.push(numQ(a+" + "+b+" işleminin sonucu kaçtır?",a+b,10,"Toplananlar basamaklarına göre toplanır."));}
@@ -517,6 +536,7 @@
     else if(topic==="kesirler"){const den=4+(i%3),whole=den*(3*k+i),pay=1+(i%(den-1)),ans=whole/den*pay;out.push(numQ(whole+" sayısının "+pay+"/"+den+"'ü kaçtır?",ans,whole/den,"Önce sayı paydaya bölünür, sonra pay ile çarpılır."));}
     else if(topic==="uzunluk-olcme"){const m=3*k+i,cm=25*(i%4);out.push(numQ(m+" m "+cm+" cm kaç santimetredir?",m*100+cm,25,"1 metre 100 santimetredir."));}
     else if(topic==="cevre-olcme"){const a=4*k+i,b=3*k+(i%5)+1;out.push(numQ("Kenarları "+a+" cm ve "+b+" cm olan dikdörtgenin çevresi kaç santimetredir?",2*(a+b),2,"Dikdörtgenin çevresi 2 × (uzun kenar + kısa kenar)dır."));}
+    else if(topic==="alan-olcme"&&areaVisuals[difficulty]?.[i]){out.push(areaVisuals[difficulty][i]);}
     else if(topic==="alan-olcme"&&difficulty==="zor"&&i>=5){out.push(areaHardTail[i-5]);}
     else if(topic==="alan-olcme"){const a=3*k+i,b=2+k+(i%4);out.push(numQ("Kenarları "+a+" birim ve "+b+" birim olan dikdörtgen kaç birimkaredir?",a*b,b,"Alan, iki kenar uzunluğunun çarpımıdır."));}
     else if(topic==="tartma"){const kg=2*k+i,g=250*(i%4);out.push(numQ(kg+" kg "+g+" g kaç gramdır?",kg*1000+g,250,"1 kilogram 1000 gramdır."));}
