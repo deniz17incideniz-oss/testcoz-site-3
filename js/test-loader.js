@@ -8,5 +8,6 @@
   if (grade==='1' && subject==='hayat-bilgisi' && (params.get('test')||'1')==='1') files.push('data/tests/zyz2-grade1-safety.js');
   if(files.length) files.unshift('data/runtime/image-dimensions.js');
   function load(src){return new Promise((resolve,reject)=>{const script=document.createElement('script');script.src=src;script.onload=resolve;script.onerror=reject;document.body.appendChild(script);});}
-  (async()=>{try{for(const file of files)await load(file);await load('js/test-runner.js');}catch{document.getElementById('testTitle').textContent='Test yüklenemedi';document.getElementById('testSubtitle').textContent='Bağlantını kontrol edip sayfayı yeniden açabilirsin.';}})();
+  const runner=document.currentScript.dataset.worksheet==='true'?'js/worksheet.js':'js/test-runner.js';
+  (async()=>{try{for(const file of files)await load(file);await load(runner);}catch{document.getElementById('testTitle').textContent='Test yüklenemedi';document.getElementById('testSubtitle').textContent='Bağlantını kontrol edip sayfayı yeniden açabilirsin.';const status=document.getElementById('status');if(status)status.textContent='Test yüklenemedi. Bağlantını kontrol edip sayfayı yeniden açabilirsin.';}})();
 })();
