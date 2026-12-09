@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="222" viewBox="0 0 280 222">
+<rect x="1" y="1" width="278" height="220" rx="16" fill="#f4f9fc" stroke="#dce8ef" stroke-width="2"/>
+<g><circle cx="140" cy="111" r="98" fill="#fff" stroke="#365069" stroke-width="3"/>
+<path d="M140 111 V25 A86 86 0 0 1 226 111 Z" fill="#bde6f4" stroke="#216c89" stroke-width="2"/>
+<line x1="140.00" y1="22.00" x2="140.00" y2="15.00" stroke="#426079" stroke-width="2.3" stroke-linecap="round"/>
+<line x1="149.62" y1="19.50" x2="150.03" y2="15.53" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="159.13" y1="21.01" x2="159.96" y2="17.10" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="168.43" y1="23.50" x2="169.67" y2="19.70" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="177.42" y1="26.95" x2="179.05" y2="23.30" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="184.50" y1="33.92" x2="188.00" y2="27.86" stroke="#426079" stroke-width="2.3" stroke-linecap="round"/>
+<line x1="194.08" y1="36.57" x2="196.43" y2="33.33" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="201.56" y1="42.63" x2="204.24" y2="39.66" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="208.37" y1="49.44" x2="211.34" y2="46.76" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="214.43" y1="56.92" x2="217.67" y2="54.57" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="217.08" y1="66.50" x2="223.14" y2="63.00" stroke="#426079" stroke-width="2.3" stroke-linecap="round"/>
+<line x1="224.05" y1="73.58" x2="227.70" y2="71.95" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="227.50" y1="82.57" x2="231.30" y2="81.33" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="229.99" y1="91.87" x2="233.90" y2="91.04" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="231.50" y1="101.38" x2="235.47" y2="100.97" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="229.00" y1="111.00" x2="236.00" y2="111.00" stroke="#426079" stroke-width="2.3" stroke-linecap="round"/>
+<line x1="231.50" y1="120.62" x2="235.47" y2="121.03" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="229.99" y1="130.13" x2="233.90" y2="130.96" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="227.50" y1="139.43" x2="231.30" y2="140.67" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="224.05" y1="148.42" x2="227.70" y2="150.05" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="217.08" y1="155.50" x2="223.14" y2="159.00" stroke="#426079" stroke-width="2.3" stroke-linecap="round"/>
+<line x1="214.43" y1="165.08" x2="217.67" y2="167.43" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="208.37" y1="172.56" x2="211.34" y2="175.24" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="201.56" y1="179.37" x2="204.24" y2="182.34" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="194.08" y1="185.43" x2="196.43" y2="188.67" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="184.50" y1="188.08" x2="188.00" y2="194.14" stroke="#426079" stroke-width="2.3" stroke-linecap="round"/>
+<line x1="177.42" y1="195.05" x2="179.05" y2="198.70" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="168.43" y1="198.50" x2="169.67" y2="202.30" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="159.13" y1="200.99" x2="159.96" y2="204.90" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="149.62" y1="202.50" x2="150.03" y2="206.47" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="140.00" y1="200.00" x2="140.00" y2="207.00" stroke="#426079" stroke-width="2.3" stroke-linecap="round"/>
+<line x1="130.38" y1="202.50" x2="129.97" y2="206.47" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="120.87" y1="200.99" x2="120.04" y2="204.90" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="111.57" y1="198.50" x2="110.33" y2="202.30" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="102.58" y1="195.05" x2="100.95" y2="198.70" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="95.50" y1="188.08" x2="92.00" y2="194.14" stroke="#426079" stroke-width="2.3" stroke-linecap="round"/>
+<line x1="85.92" y1="185.43" x2="83.57" y2="188.67" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="78.44" y1="179.37" x2="75.76" y2="182.34" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="71.63" y1="172.56" x2="68.66" y2="175.24" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="65.57" y1="165.08" x2="62.33" y2="167.43" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="62.92" y1="155.50" x2="56.86" y2="159.00" stroke="#426079" stroke-width="2.3" stroke-linecap="round"/>
+<line x1="55.95" y1="148.42" x2="52.30" y2="150.05" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="52.50" y1="139.43" x2="48.70" y2="140.67" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="50.01" y1="130.13" x2="46.10" y2="130.96" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="48.50" y1="120.62" x2="44.53" y2="121.03" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="51.00" y1="111.00" x2="44.00" y2="111.00" stroke="#426079" stroke-width="2.3" stroke-linecap="round"/>
+<line x1="48.50" y1="101.38" x2="44.53" y2="100.97" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="50.01" y1="91.87" x2="46.10" y2="91.04" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="52.50" y1="82.57" x2="48.70" y2="81.33" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="55.95" y1="73.58" x2="52.30" y2="71.95" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="62.92" y1="66.50" x2="56.86" y2="63.00" stroke="#426079" stroke-width="2.3" stroke-linecap="round"/>
+<line x1="65.57" y1="56.92" x2="62.33" y2="54.57" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="71.63" y1="49.44" x2="68.66" y2="46.76" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="78.44" y1="42.63" x2="75.76" y2="39.66" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="85.92" y1="36.57" x2="83.57" y2="33.33" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="95.50" y1="33.92" x2="92.00" y2="27.86" stroke="#426079" stroke-width="2.3" stroke-linecap="round"/>
+<line x1="102.58" y1="26.95" x2="100.95" y2="23.30" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="111.57" y1="23.50" x2="110.33" y2="19.70" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="120.87" y1="21.01" x2="120.04" y2="17.10" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="130.38" y1="19.50" x2="129.97" y2="15.53" stroke="#426079" stroke-width="0.9" stroke-linecap="round"/>
+<text x="176.50" y="47.78" text-anchor="middle" dominant-baseline="central" fill="#15243d" font-family="system-ui,sans-serif" font-size="19" font-weight="700">1</text>
+<text x="203.22" y="74.50" text-anchor="middle" dominant-baseline="central" fill="#15243d" font-family="system-ui,sans-serif" font-size="19" font-weight="700">2</text>
+<text x="213.00" y="111.00" text-anchor="middle" dominant-baseline="central" fill="#15243d" font-family="system-ui,sans-serif" font-size="19" font-weight="700">3</text>
+<text x="203.22" y="147.50" text-anchor="middle" dominant-baseline="central" fill="#15243d" font-family="system-ui,sans-serif" font-size="19" font-weight="700">4</text>
+<text x="176.50" y="174.22" text-anchor="middle" dominant-baseline="central" fill="#15243d" font-family="system-ui,sans-serif" font-size="19" font-weight="700">5</text>
+<text x="140.00" y="184.00" text-anchor="middle" dominant-baseline="central" fill="#15243d" font-family="system-ui,sans-serif" font-size="19" font-weight="700">6</text>
+<text x="103.50" y="174.22" text-anchor="middle" dominant-baseline="central" fill="#15243d" font-family="system-ui,sans-serif" font-size="19" font-weight="700">7</text>
+<text x="76.78" y="147.50" text-anchor="middle" dominant-baseline="central" fill="#15243d" font-family="system-ui,sans-serif" font-size="19" font-weight="700">8</text>
+<text x="67.00" y="111.00" text-anchor="middle" dominant-baseline="central" fill="#15243d" font-family="system-ui,sans-serif" font-size="19" font-weight="700">9</text>
+<text x="76.78" y="74.50" text-anchor="middle" dominant-baseline="central" fill="#15243d" font-family="system-ui,sans-serif" font-size="19" font-weight="700">10</text>
+<text x="103.50" y="47.78" text-anchor="middle" dominant-baseline="central" fill="#15243d" font-family="system-ui,sans-serif" font-size="19" font-weight="700">11</text>
+<text x="140.00" y="38.00" text-anchor="middle" dominant-baseline="central" fill="#15243d" font-family="system-ui,sans-serif" font-size="19" font-weight="700">12</text></g>
+</svg>
