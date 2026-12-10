@@ -724,6 +724,25 @@
       6: dataVisual("bottles", "Şişe sayısı grafiğinin dikey ekseni 0’dan 24’e dörder artıyor. Pazartesi sütunu üçüncü, Salı beşinci, Çarşamba ikinci çizgiye ulaşıyor; 0 başlangıç çizgisidir.", "Sütun grafiği tabloya aktarılacak. Pazartesi, Salı ve Çarşamba sütunlarına sırasıyla hangi değerler yazılmalıdır?", ["3, 5, 2", "12, 8, 20", "8, 20, 12", "12, 20, 8"], "12, 20, 8", "Dikey eksende her aralık 4 şişe demektir. İlk sütun 3 × 4 = 12, ikinci 5 × 4 = 20 ve üçüncü 2 × 4 = 8 şişeyi gösterir.")
     }
   };
+  function lengthVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-length-" + name + ".svg", imageAlt: alt };
+  }
+  const lengthVisuals = {
+    kolay: {
+      1: lengthVisual("ruler", "Kalemin sol ucu cetvelde 0 cm, sağ ucu 7 cm çizgisine denk geliyor.", "Cetveldeki kalem kaç santimetre uzunluğundadır?", ["6 cm", "7 cm", "8 cm", "70 cm"], "7 cm", "Kalem 0’dan başladığı için sağ ucun gösterdiği 7 cm, kalemin uzunluğudur. Çizgileri değil, 0 ile 7 arasındaki yedi birim aralığı sayarız."),
+      3: lengthVisual("shift", "Şeridin sol ucu cetvelin 2 cm, sağ ucu 8 cm çizgisine denk geliyor.", "Şerit 0’dan başlamıyor. Uzunluğu kaç santimetredir?", ["8 cm", "10 cm", "6 cm", "7 cm"], "6 cm", "Şeridin uzunluğu iki uç arasındaki uzaklıktır. Sağ uç değeri 8’den sol uç değeri 2’yi çıkarırız: 8 − 2 = 6 cm. 2 ile 8 arasında yedi sayı, ama altı birim aralık vardır."),
+      5: lengthVisual("meter", "Bir şerit, uç uca duran 1 m ve 35 cm uzunluğunda iki parçadan oluşuyor.", "Şeridin tamamı kaç santimetredir?", ["36 cm", "105 cm", "135 cm", "350 cm"], "135 cm", "1 m = 100 cm’dir. Parçalar uç uca durduğundan uzunlukları toplarız: 100 + 35 = 135 cm."),
+    },
+    orta: {
+      1: lengthVisual("mm", "K şeridinin uzunluğu 14 cm; L şeridinin uzunluğu 125 mm. İkisinin de sol ucu aynı hizada.", "Uzun olan şerit, diğerinden kaç milimetre daha uzundur?", ["K, 15 mm", "K, 25 mm", "L, 111 mm", "L, 15 mm"], "K, 15 mm", "Ölçüleri aynı birime çevir. 14 cm = 140 mm. K, 125 mm olan L’den uzundur: 140 − 125 = 15 mm."),
+      4: lengthVisual("route", "Okuldan kütüphaneye iki rota çizilmiş. Park üzerinden giden yolun bölümleri 650 m ve 550 m. Meydan üzerinden giden yolun bölümleri 400 m ve 750 m.", "Okuldan kütüphaneye tek yönde giderken hangi rota kaç metre daha kısadır?", ["Park üzerinden, 50 m", "Meydan üzerinden, 50 m", "Meydan üzerinden, 250 m", "İki rota eşit."], "Meydan üzerinden, 50 m", "Park rotası 650 + 550 = 1.200 m, meydan rotası 400 + 750 = 1.150 m’dir. 1.200 − 1.150 = 50 m olduğu için meydan üzerinden giden rota kısadır."),
+      7: lengthVisual("table", "Bir pencerenin boşluğu 1 m 8 cm. Üç rafın uzunluğu: A 180 cm, B 1.080 mm, C 118 cm.", "Kesmeden ya da ekleme yapmadan pencere boşluğunu tam dolduracak raf hangisidir?", ["A", "B", "C", "Hiçbiri"], "B", "Pencere boşluğu 100 + 8 = 108 cm’dir. B rafı 1.080 mm, yani 108 cm olduğu için tam uyar. A ve C’nin santimetre değerleri 108’den büyüktür."),
+    },
+    zor: {
+      4: lengthVisual("overlap", "İki kurdele düz bir çizgide kısmen üst üste geliyor. A kurdelesi 1 m 20 cm, B kurdelesi 95 cm. Ortak bölüm 25 cm.", "Soldaki uçtan sağdaki uca kadar kurdelelerle örtülen toplam uzunluk kaç santimetredir?", ["190 cm", "215 cm", "240 cm", "165 cm"], "190 cm", "A’nın uzunluğu 120 cm’dir. 120 + 95 = 215 cm toplandığında 25 cm’lik ortak bölüm iki kez sayılmış olur. Ortak bölümü bir kez çıkar: 215 − 25 = 190 cm."),
+      8: lengthVisual("steps", "Kırık ölçü bandında 20, 30, 40, 50, 60, 70 ve 80 mm çizgileri etiketli. Küçük çizgi aralıkları 1 mm. A şeridi 24 ile 48 mm arasında, B şeridi 51 ile 79 mm arasında.", "İki şerit ölçü bandından alınarak aralarında boşluk kalmadan uç uca ekleniyor. Birleşen şeridin uzunluğu kaç milimetredir?", ["52 mm", "55 mm", "50 mm", "127 mm"], "52 mm", "Kırık bandın başlangıcı 0 değil, bu yüzden her şeritte uç değerlerinin farkını al. A: 48 − 24 = 24 mm; B: 79 − 51 = 28 mm. Uç uca toplam 24 + 28 = 52 mm’dir."),
+    },
+  };
   function math(topic,difficulty){if(topic==="dogal-sayilar"&&difficulty==="orta")return naturalNumbersMedium;if(topic==="cevre-olcme"&&difficulty==="zor")return perimeterHard.map((row,i)=>perimeterVisuals.zor[i+1]||row);const k={kolay:1,orta:2,zor:3}[difficulty], out=[];for(let i=1;i<=10;i++){
     if(topic==="dogal-sayilar"){const n=12000+k*7000+i*431, ans=Math.floor(n/100)%10*100;out.push(numQ(n+" sayısının yüzler basamağındaki rakamın basamak değeri kaçtır?",ans,100,"Yüzler basamağındaki rakam 100 ile çarpılır."));}
     else if(topic==="toplama"){const a=1200*k+i*137,b=600*k+i*83;out.push(numQ(a+" + "+b+" işleminin sonucu kaçtır?",a+b,10,"Toplananlar basamaklarına göre toplanır."));}
@@ -732,6 +751,7 @@
     else if(topic==="bolme"){const b=2+k+(i%4),ans=8*k+i,a=b*ans;out.push(numQ(a+" ÷ "+b+" işleminin sonucu kaçtır?",ans,1,"Bölüm "+ans+"dir; çünkü "+ans+" × "+b+" = "+a+"."));}
     else if(topic==="kesirler"&&fractionVisuals[difficulty]?.[i]){out.push(fractionVisuals[difficulty][i]);}
     else if(topic==="kesirler"){const den=4+(i%3),whole=den*(3*k+i),pay=1+(i%(den-1)),ans=whole/den*pay;out.push(numQ(whole+" sayısının "+pay+"/"+den+"'ü kaçtır?",ans,whole/den,"Önce sayı paydaya bölünür, sonra pay ile çarpılır."));}
+    else if(topic==="uzunluk-olcme"&&lengthVisuals[difficulty]?.[i]){out.push(lengthVisuals[difficulty][i]);}
     else if(topic==="uzunluk-olcme"){const m=3*k+i,cm=25*(i%4);out.push(numQ(m+" m "+cm+" cm kaç santimetredir?",m*100+cm,25,"1 metre 100 santimetredir."));}
     else if(topic==="cevre-olcme"&&perimeterVisuals[difficulty]?.[i]){out.push(perimeterVisuals[difficulty][i]);}
     else if(topic==="cevre-olcme"){const a=4*k+i,b=3*k+(i%5)+1;out.push(numQ("Kenarları "+a+" cm ve "+b+" cm olan dikdörtgenin çevresi kaç santimetredir?",2*(a+b),2,"Dikdörtgenin çevresi 2 × (uzun kenar + kısa kenar)dır."));}
