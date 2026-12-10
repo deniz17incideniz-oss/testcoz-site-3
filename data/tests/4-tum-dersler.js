@@ -575,6 +575,25 @@
       8: myDayVisual("change", "Mert’in pazartesi ve salı çizelgesi. İki gün de 07.00’de kalkar ve 08.00’de okula gider. Akşam yemeği pazartesi 18.30, salı 19.00.", "On Monday, Mert has dinner at half past six. What time does he have dinner on Tuesday?", ["He has dinner at seven o’clock.", "He has dinner at six o’clock.", "He has dinner at half past seven.", "He has dinner at half past six."], "He has dinner at seven o’clock.", "‘On Tuesday’ salı sütununa, ‘has dinner’ akşam yemeği satırına bakmamız gerektiğini gösterir. İkisinin kesiştiği yerde 7:00 p.m. yazıyor. ‘Seven o’clock’ tam yedidir; ‘half past six’ pazartesiye aittir."),
     },
   };
+  function technologySocietyVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-tech-society-" + name + ".svg", imageAlt: alt };
+  }
+  const technologySocietyVisuals = {
+    kolay: {
+      1: technologySocietyVisual("tools", "Dört araç çizilmiş: A büyüteç, B metre, C kum saati, D terazi.", "Çok küçük yazılmış bir etiketi daha büyük görmek isteyen Eylül hangi aracı seçmeli?", ["A • Büyüteç", "B • Metre", "C • Kum saati", "D • Terazi"], "A • Büyüteç", "Önce ihtiyacı belirle: yazıyı daha büyük görmek. A’daki büyüteç küçük yazıyı daha büyük gösterir. Metre uzunluğu, kum saati süreyi, terazi kütleyi ölçmek için kullanılır."),
+      3: technologySocietyVisual("request", "Örnek oyun mesajında tanımadığın bir oyuncu, ödül için ev adresini ve telefon numaranı istiyor. Mesajın altında Yanıtla ve Bildir düğmeleri var.", "Bu mesajı alan öğrenci ne yapmalı?", ["Bilgi vermeden güvenilir bir yetişkine göstermeli.", "Ödülü denemek için yalnız telefonunu yazmalı.", "Ev adresini yazıp telefonunu gizlemeli.", "Aynı bilgileri bir arkadaşından isteyip göndermeli."], "Bilgi vermeden güvenilir bir yetişkine göstermeli.", "Mesaj kişisel bilgiler istiyor ve gönderen tanınmıyor. Ödül vaadi bilgileri paylaşmayı güvenli yapmaz. Yanıt vermeden mesajı güvenilir bir yetişkine göstermek, gerekirse birlikte bildirmek doğru adımdır."),
+      5: technologySocietyVisual("caption", "A ekranında konuşan bir kişi var; konuşma yazı olarak gösterilmiyor. B ekranında aynı görüntünün altında konuşmayı yazan altyazı bulunuyor.", "Bir öğrenci videonun sesini duyamıyor. Konuşmayı takip etmesi için hangi özellik yardımcı olur?", ["B’deki altyazı", "A’daki daha boş ekran", "Videoyu daha hızlı oynatma", "Ekranın rengini değiştirme"], "B’deki altyazı", "Öğrencinin ihtiyacı konuşulanları ses olmadan anlamak. B’de altyazı, konuşmayı ekranda yazıya dönüştürüyor. Renk veya oynatma hızı konuşmanın sözcüklerini göstermez."),
+    },
+    orta: {
+      1: technologySocietyVisual("notice", "Örnek okul duyuruları: 3 Mayıs tarihli paylaşım “Etkinlik 10 Mayıs, bahçe” diyor. 8 Mayıs tarihli okul duyurusu “Yeni bilgi: Etkinlik 12 Mayıs, salon” diyor.", "Etkinliğe gidecek öğrenci hangi bilgiyi kullanmalı ve neden?", ["12 Mayıs, salon; okulun daha yeni duyurusu.", "10 Mayıs, bahçe; ilk bilgiyi sonradan değiştiremezler.", "10 Mayıs, salon; iki duyurunun parçaları birleştirilmeli.", "12 Mayıs, bahçe; yalnız tarih değişmiş sayılır."], "12 Mayıs, salon; okulun daha yeni duyurusu.", "Önce kaynağı, sonra duyuru tarihini karşılaştır. 8 Mayıs tarihli okul duyurusu daha yeni ve güncellendiğini belirtiyor. Hem tarihi hem yeri aynı duyurudan al: 12 Mayıs, salon."),
+      4: technologySocietyVisual("trial", "A aracı sabit tekerlekli, B aracı dönen tekerlekli. Aynı koridorda, aynı yükle A’nın köşeyi dönmesi için üç, B’nin dönmesi için bir deneme gerekmiş.", "Dar köşeyi dönmek için hangisi daha uygun görünüyor?", ["A; üç deneme gerekti.", "B; aynı koşullarda daha az deneme gerekti.", "A; iki aracın tekerlekleri aynı.", "B; daha çok yük taşıdığı ölçüldü."], "B; aynı koşullarda daha az deneme gerekti.", "İki araç aynı koridorda aynı yükle denenmiş. A üç, B bir denemede dönmüş. Bu gözlem, bu köşeyi dönmek için B’yi destekler. Araçların ne kadar yük taşıyabildiği ölçülmedi."),
+      7: technologySocietyVisual("reuse", "Okul panosunda A seçeneğinde çalışan tabletin ekranı onarılıyor ve aynı tablet yeniden kullanılıyor. B’de tablet yenisiyle değiştiriliyor, eski tablet kullanılmıyor.", "Okul, tabletin kullanım ömrünü uzatmak istiyor. Hangi plan amaca uyar?", ["A; aynı tablet onarılıp kullanılmaya devam eder.", "B; yeni tablet almak eski tabletin ömrünü uzatır.", "A; onarım tabletin artık kullanılamaması demektir.", "B; eski tabletin kullanılmaması ömrünü uzatır."], "A; aynı tablet onarılıp kullanılmaya devam eder.", "Kullanım ömrünü uzatmak, eldeki ürünü daha uzun süre kullanmak demektir. A planında onarılan tablet kullanılmaya devam eder. B’de yeni cihaz işe yarasa da eski cihazın kullanım süresi uzamaz."),
+    },
+    zor: {
+      4: technologySocietyVisual("devices", "Kütüphane cihazları: A internet olmadan çalışır, metni sesli okuyamaz. B internet ister, metni sesli okur. C internet olmadan çalışır ve metni sesli okur.", "İnterneti olmayan sınıfta öğrenci metni dinlemek istiyor. Hangi cihaz iki gereksinimi de karşılar?", ["Yalnız C", "A ve C", "B ve C", "Yalnız B"], "Yalnız C", "İlk koşul internet olmadan çalışmasıdır: A ve C uygun. İkinci koşul metni sesli okumasıdır: A elenir. B sesli okur ama internet ister; iki koşulu yalnız C karşılar."),
+      8: technologySocietyVisual("balance", "Örnek teslim çizelgesi: aynı 20 öğrenci. Pazartesi ödev duyurusu panodan yapıldı, 12 öğrenci ödevi zamanında verdi. Perşembe panoya sınıf uygulaması da eklendi, 17 öğrenci zamanında verdi. Ödevler farklıydı.", "Tabloya göre kanıtla desteklenen sonuç hangisidir?", ["Perşembe günü daha çok öğrenci zamanında teslim etti; tek nedeni tablodan bilinemez.", "Uygulama tek başına beş öğrencinin daha zamanında teslim etmesini sağladı.", "Pazartesi günü sınıfta daha az öğrenci vardı.", "Perşembe günü bütün öğrenciler zamanında teslim etti."], "Perşembe günü daha çok öğrenci zamanında teslim etti; tek nedeni tablodan bilinemez.", "12 ile 17’yi karşılaştır: perşembe zamanında teslim edenler daha çoktur ama 17, 20’nin tamamı değildir. Ödevler farklı olduğu için artışı yalnız uygulamaya bağlayamayız."),
+    },
+  };
   Object.entries(verbalSubjects).forEach(([subject,{name,topics}])=>{
     Object.entries(topics).forEach(([topic,config])=>{
       levels.forEach(d=>{
@@ -590,7 +609,8 @@
           : topic === "besinlerimiz" ? foodVisuals[d]
           : subject === "sosyal-bilgiler" && topic === "uretim-dagitim-ve-tuketim" ? economyVisuals[d]
           : subject === "sosyal-bilgiler" && topic === "kultur-ve-miras" ? heritageVisuals[d]
-          : subject === "ingilizce" && topic === "my-day" ? myDayVisuals[d] : null;
+          : subject === "ingilizce" && topic === "my-day" ? myDayVisuals[d]
+          : subject === "sosyal-bilgiler" && topic === "bilim-teknoloji-ve-toplum" ? technologySocietyVisuals[d] : null;
         if (illustrated) {
           for (const [index, question] of Object.entries(illustrated)) questionSet[Number(index)-1] = question;
         }
