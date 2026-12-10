@@ -857,8 +857,28 @@
       9: subtractionVisual("mistake", "Sütunlarda 4.302 − 1.875 yazıyor. Öğrenci sonuç satırına 2.527 yazmış.", "Öğrenci birler ve onlar basamağını doğru hesapladı. Hangi adımı unutmuş olabilir?", ["Onlara verdiği 1 yüzlüğü yüzlerden düşmeyi", "Birliğe verdiği 1 onluğu onlardan düşmeyi", "Yüzlere verdiği 1 binliği binlerden düşmeyi", "Yüzler sütununda 8’den 2’yi çıkarmayı"], "Onlara verdiği 1 yüzlüğü yüzlerden düşmeyi", "Birler 12 − 5 = 7, onlar 9 − 7 = 2. Yüzler, onlara bir yüzlük verdikten sonra 2 kalır. Binlerden 10 yüzlük alınca 12 − 8 = 4 olur. Öğrenci yüzleri 3 bırakıp 13 − 8 = 5 yazmış. Doğru fark 2.427’dir."),
     },
   };
-  function math(topic,difficulty){if(topic==="dogal-sayilar"&&difficulty==="orta")return naturalNumbersMedium;if(topic==="cevre-olcme"&&difficulty==="zor")return perimeterHard.map((row,i)=>perimeterVisuals.zor[i+1]||row);const k={kolay:1,orta:2,zor:3}[difficulty], out=[];for(let i=1;i<=10;i++){
-    if(topic==="dogal-sayilar"){const n=12000+k*7000+i*431, ans=Math.floor(n/100)%10*100;out.push(numQ(n+" sayısının yüzler basamağındaki rakamın basamak değeri kaçtır?",ans,100,"Yüzler basamağındaki rakam 100 ile çarpılır."));}
+  function naturalVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-natural-" + name + ".svg", imageAlt: alt };
+  }
+  const naturalVisuals = {
+    kolay: {
+      1: naturalVisual("place", "Basamak tablosunda on binler 4, binler 7, yüzler 2, onlar 7 ve birler 5. Soldaki 7 çerçeveli.", "Çerçeve içindeki 7’nin basamak değeri kaçtır?", ["7.000", "70", "700", "7"], "7.000", "Soldaki 7 binler sütunundadır. Her binlik 1.000 eder; 7 × 1.000 = 7.000. Diğer 7 onlar basamağında olduğu için değeri 70’tir."),
+      2: naturalVisual("compose", "Sayı panosunda 4 on binlik, 3 binlik, 0 yüzlük, 6 onluk ve 2 birlik var.", "Panodaki gruplardan oluşan sayı hangisidir?", ["43.062", "43.602", "40.362", "4.362"], "43.062", "4 on binlik 40.000, 3 binlik 3.000, 6 onluk 60, 2 birlik 2 eder. Yüzlük olmadığı için yüzler basamağına 0 yazılır. 40.000 + 3.000 + 60 + 2 = 43.062."),
+      4: naturalVisual("compare", "Sergi sayaçlarında A 35.294, B 35.429, C 34.992 ziyaretçi gösteriyor.", "En çok ziyaretçisi olan sergi hangisidir?", ["B sergisi", "A sergisi", "C sergisi", "A ve B eşit"], "B sergisi", "C’nin binler bölüğü 34, diğer ikisinin 35’tir; C daha küçüktür. A ve B’nin binler bölükleri aynı. Yüzlerde B’nin 4’ü A’nın 2’sinden büyük; bu yüzden B öndedir."),
+      5: naturalVisual("hundred", "Sayı doğrusunda 2.300 ile 2.400 uçlarda, 2.350 ortada. P noktası 2.350’nin tam üstünde.", "P noktasındaki sayı en yakın yüzlüğe yuvarlandığında hangi sayı olur?", ["2.400", "2.300", "2.350", "2.500"], "2.400", "2.350, iki yüzlüğe de 50 uzaklıktadır. Tam ortadaysa yuvarlama kuralına göre üst yüzlük seçilir. Dolayısıyla sonuç 2.400’dür."),
+      7: naturalVisual("pattern", "Pano 1: 12.000, Pano 2: 12.250, Pano 3: boş, Pano 4: 12.750.", "Sayılar her panoda aynı miktarda artıyor. Pano 3’e hangi sayı yazılmalıdır?", ["12.500", "12.350", "12.450", "13.000"], "12.500", "12.250 − 12.000 = 250. Her adımda 250 eklenir. Pano 3: 12.250 + 250 = 12.500. Bir 250 daha eklenirse Pano 4’teki 12.750 bulunur."),
+      9: naturalVisual("cards", "Kartlarda 0, 4, 1, 7 ve 2 yazıyor. Altında beş boş kutu var.", "Kartları birer kez kullan. Yazdığın sayı 20.000’den büyük olacak. Buna göre yazabileceğin en küçük sayı hangisidir?", ["20.147", "21.047", "20.174", "10.247"], "20.147", "20.000’i geçmek için ilk kart en az 2 olmalı. Kalan kartları küçükten büyüğe 0, 1, 4, 7 diz. 20.147, 20.000’den büyük ve bu koşulu sağlayan en küçük sayıdır."),
+    },
+    orta: {
+      4: naturalVisual("thousand", "A: 158.000, B: 158.500 ve C: 159.000 işaretli. 158.476’yı gösteren ok, A ile B arasında ve B’nin hemen solunda.", "Okun gösterdiği sayı en yakın binliğe yuvarlandığında hangi sayı olur?", ["158.000", "159.000", "158.500", "158.400"], "158.000", "Binliklerin ortası 158.500’dür. 158.476 ortanın solunda kaldığı için 158.000’e yakındır: alt binliğe uzaklığı 476, üst binliğe uzaklığı 524’tür."),
+    },
+    zor: {
+      10: naturalVisual("counter", "Sayaç çizelgesinde ilk değer kapalı. Oklar sırasıyla +1 ve +100 artışı gösteriyor. Son değer 268.100.", "Sayaçta görülen ilk sayının binler ve yüzler basamak değerlerinin toplamı kaçtır?", ["7.900", "8.000", "8.900", "7.000"], "7.900", "Çizelgeyi sondan oku: 268.100 − 100 = 268.000, sonra 268.000 − 1 = 267.999. Bu sayının binler basamağı 7, yüzler basamağı 9’dur. 7.000 + 900 = 7.900."),
+    },
+  };
+  function math(topic,difficulty){if(topic==="dogal-sayilar"&&difficulty==="orta")return naturalNumbersMedium.map((row,i)=>naturalVisuals.orta[i+1]||row);if(topic==="cevre-olcme"&&difficulty==="zor")return perimeterHard.map((row,i)=>perimeterVisuals.zor[i+1]||row);const k={kolay:1,orta:2,zor:3}[difficulty], out=[];for(let i=1;i<=10;i++){
+    if(topic==="dogal-sayilar"&&naturalVisuals[difficulty]?.[i]){out.push(naturalVisuals[difficulty][i]);}
+    else if(topic==="dogal-sayilar"){const n=12000+k*7000+i*431, ans=Math.floor(n/100)%10*100;out.push(numQ(n+" sayısının yüzler basamağındaki rakamın basamak değeri kaçtır?",ans,100,"Yüzler basamağındaki rakam 100 ile çarpılır."));}
     else if(topic==="toplama"&&additionVisuals[difficulty]?.[i]){out.push(additionVisuals[difficulty][i]);}
     else if(topic==="toplama"){const a=1200*k+i*137,b=600*k+i*83;out.push(numQ(a+" + "+b+" işleminin sonucu kaçtır?",a+b,10,"Toplananlar basamaklarına göre toplanır."));}
     else if(topic==="cikarma"&&subtractionVisuals[difficulty]?.[i]){out.push(subtractionVisuals[difficulty][i]);}
