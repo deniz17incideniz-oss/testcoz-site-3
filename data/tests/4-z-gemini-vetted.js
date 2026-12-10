@@ -137,6 +137,7 @@
       // Keep newly authored visual questions instead of restoring the older text-only variants.
       if (topic === "carpma" && test.questions[index]?.image?.startsWith("images/tests/g4-multiplication-")) return;
       if (topic === "bolme" && test.questions[index]?.image?.startsWith("images/tests/g4-division-")) return;
+      if (topic === "toplama" && test.questions[index]?.image?.startsWith("images/tests/g4-addition-")) return;
       test.questions[index] = replacement;
     });
   }

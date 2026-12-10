@@ -819,8 +819,28 @@
       5: divisionVisual("fits", "Okul panosunda A sınıfı 29, B sınıfı 27, C sınıfı 35 öğrenci. Etkinlik kuralı: Her takımda 8 öğrenci.", "Önce her sınıf kendi içinde tam takımlar kuruyor. Sonra takımsız öğrenciler bir araya gelip olabildiğince çok yeni tam takım kuruyor. İlk takımlara ek kaç takım kurulur ve kaç öğrenci artar?", ["1 takım, 3 öğrenci", "2 takım, 0 öğrenci", "1 takım, 5 öğrenci", "3 takım, 3 öğrenci"], "1 takım, 3 öğrenci", "A’dan 29 − 24 = 5, B’den 27 − 24 = 3, C’den 35 − 32 = 3 öğrenci artar. Toplam 5 + 3 + 3 = 11 öğrenci var. 11 ÷ 8 = 1 kalan 3 olduğu için bir ek takım kurulur, üç öğrenci artar."),
     },
   };
+  function additionVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-addition-" + name + ".svg", imageAlt: alt };
+  }
+  const additionVisuals = {
+    kolay: {
+      1: additionVisual("blocks", "A’da bir yüzlük, dört onluk ve üç birlik var. B’de iki yüzlük, iki onluk ve beş birlik var.", "İki modeldeki bloklar bir araya getirildiğinde hangi sayı oluşur?", ["268", "358", "368", "386"], "368", "Yüzlükler 1 + 2 = 3, onluklar 4 + 2 = 6, birlikler 3 + 5 = 8 olur. 300 + 60 + 8 = 368."),
+      3: additionVisual("bridge", "Sayı doğrusu 398’den başlıyor. İlk ok +2 ile 400’e, ikinci ok +45 ile soru işaretine gidiyor.", "Bir öğrenci 398’e 47 eklerken görseldeki gibi iki sıçrama yapıyor. Son durak hangi sayıdır?", ["443", "445", "447", "455"], "445", "47’yi 2 ve 45 olarak ayır. İlk 2, 398’i 400’e tamamlar. Kalan 45’i ekleyince 400 + 45 = 445 olur."),
+      5: additionVisual("books", "Kitap panosunda sabah bağışlanan 245, öğleden sonra bağışlanan 178 kitap gösteriliyor.", "Gün boyunca toplam kaç kitap bağışlanmıştır?", ["313", "413", "423", "433"], "423", "245’e 178’i parçalayarak ekle: 245 + 100 = 345, 345 + 70 = 415, 415 + 8 = 423. İki zaman dilimi birlikte 423 kitaptır."),
+    },
+    orta: {
+      1: additionVisual("carry", "Basamak tablosunda 1.387 ve 645 alt alta yazılı. Birlikler sütununda 7 ve 5, onlar sütununda 8 ve 4 bulunuyor.", "Birliklerden gelen elde de eklenirse onlar sütununa hangi rakam yazılır ve yüzler sütununa kaç yüzlük aktarılır?", ["2 yazılır, 1 yüzlük aktarılır.", "3 yazılır, 1 yüzlük aktarılır.", "3 yazılır, hiç yüzlük aktarılmaz.", "1 yazılır, 3 yüzlük aktarılır."], "3 yazılır, 1 yüzlük aktarılır.", "7 + 5 = 12 birlik, yani 1 onluk ve 2 birlik. Bu 1 onluk, 8 ve 4 onluğa eklenir: 8 + 4 + 1 = 13 onluk. 13 onluk, 1 yüzlük ve 3 onluktur."),
+      4: additionVisual("compensate", "İki toplama kartında 298 ve 547 var. Ok, 547’den 298’e 2 aktarıldığını gösteriyor.", "Toplam değişmeden kartlardaki yeni işlem hangisi olur?", ["300 + 547", "300 + 545", "296 + 545", "298 + 549"], "300 + 545", "298’e 2 ekleyince 300 olur. Aynı 2, 547’den alındığından 547 − 2 = 545 olur. İki sayının toplamı değişmez: 300 + 545 = 845."),
+      7: additionVisual("target", "Bir panoda iki sınıf 978 ve 985 puan, hedef ise 2.000 puan olarak yazılı.", "Puanlar en yakın yüzlüğe yuvarlanınca tahmin hedefe eşit çıkıyor. Tam toplama göre hedefe ulaşılmış mıdır?", ["Evet, tam 2.000 puan var.", "Hayır, 37 puan eksik.", "Hayır, 73 puan eksik.", "Evet, 37 puan fazla."], "Hayır, 37 puan eksik.", "978 ve 985 en yakın yüzlüğe yuvarlanınca 1.000 ve 1.000 olur. Ama tam toplam 978 + 985 = 1.963’tür. 2.000 − 1.963 = 37 puan eksik. Tahmin, tam toplamın yerine geçmez."),
+    },
+    zor: {
+      1: additionVisual("libraries", "Bir kütüphanenin A salonunda 1.250 kitap, B salonunda A’dan 225 fazla kitap, C salonunda B’den 95 eksik kitap var.", "A, B ve C salonlarındaki kitapların toplamı kaçtır?", ["3.880", "4.010", "4.105", "4.200"], "4.105", "A’da 1.250 kitap var. B: 1.250 + 225 = 1.475. C: 1.475 − 95 = 1.380. Üç salonu topla: 1.250 + 1.475 + 1.380 = 4.105."),
+      4: additionVisual("mistake", "Basamak tablosunda 4.687 ile 2.758 toplanmış. Öğrenci 7.345 yazmış. Alt satırda birler 5, onlar 4, yüzler 3, binler 7.", "Bu toplamadaki hata hangi elde unutulduğunda oluşur?", ["Birlerden onlara aktarılan 1 onluk", "Onlardan yüzlere aktarılan 1 yüzlük", "Yüzlerden binlere aktarılan 1 binlik", "Birlerden yüzlere aktarılan 1 yüzlük"], "Onlardan yüzlere aktarılan 1 yüzlük", "7 + 8 = 15: 5 yazılır, 1 onluk aktarılır. 8 + 5 + 1 = 14: 4 yazılır, 1 yüzlük aktarılmalıdır. 6 + 7 + 1 = 14 olması gerekirken öğrenci burada 13 bulmuştur. Bu nedenle 7.345 yazmıştır; doğru sonuç 7.445’tir."),
+    },
+  };
   function math(topic,difficulty){if(topic==="dogal-sayilar"&&difficulty==="orta")return naturalNumbersMedium;if(topic==="cevre-olcme"&&difficulty==="zor")return perimeterHard.map((row,i)=>perimeterVisuals.zor[i+1]||row);const k={kolay:1,orta:2,zor:3}[difficulty], out=[];for(let i=1;i<=10;i++){
     if(topic==="dogal-sayilar"){const n=12000+k*7000+i*431, ans=Math.floor(n/100)%10*100;out.push(numQ(n+" sayısının yüzler basamağındaki rakamın basamak değeri kaçtır?",ans,100,"Yüzler basamağındaki rakam 100 ile çarpılır."));}
+    else if(topic==="toplama"&&additionVisuals[difficulty]?.[i]){out.push(additionVisuals[difficulty][i]);}
     else if(topic==="toplama"){const a=1200*k+i*137,b=600*k+i*83;out.push(numQ(a+" + "+b+" işleminin sonucu kaçtır?",a+b,10,"Toplananlar basamaklarına göre toplanır."));}
     else if(topic==="cikarma"){const b=350*k+i*47,a=b+900*k+i*61;out.push(numQ(a+" − "+b+" işleminin sonucu kaçtır?",a-b,10,"Eksilen sayıdan çıkan sayı çıkarılır."));}
     else if(topic==="carpma"&&multiplicationVisuals[difficulty]?.[i]){out.push(multiplicationVisuals[difficulty][i]);}
