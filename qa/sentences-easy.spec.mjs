@@ -6,13 +6,13 @@ const model = tests.find(t => t.slug === slug);
 const expected = [
   ['tamamlanmış bir cümledir','Rafın üstündeki mavi kutu yere düştü.','kutuya ne olduğunu bildirir'],
   ['her sabah köpeğini','gezdirir','yaptığı iş köpeğini gezdirmektir'],
-  ['arka bahçesinde voleybol','Okulun arka bahçesinde','oyunun oynandığı yeri bildirir'],
-  ['ablasına bir bardak su','Bora','suyun getirildiği kişidir'],
+  ["sahanın yerini belirtir", "Okulun arka bahçesinde", "yapılan işin yerini bildirir"],
+  ["bir bardak su getirdi", "Bora", "“Kim getirdi?”"],
   ['bir bilgi istemektedir','Yeni kitabını ne zaman okuyacaksın?','bir zaman bilgisi isteniyor'],
   ['bir işin yapılmadığı','Seda bugün resim yapmadı.','resim yapma işinin gerçekleşmediğini'],
   ['arkadaşlarımla / dün','Dün arkadaşlarımla parkta oynadık.','bu sözcük cümlenin sonundadır'],
   ['Gözlüğünü bulamayınca','Gözlüğünü bulamaması','bir neden bildirir'],
-  ['iki meyveyi büyüklüklerine','Bu elma, tabaktaki armuttan daha büyüktür.','elmanın büyüklüğü armudunkiyle karşılaştırılıyor'],
+  ["büyüklüklerine göre karşılaştırıyor", "Portakal erikten daha büyüktür.", "Portakal çizimde erikten büyük"],
   ['Kalemimi kutuma koydum','Ece kalemimi kutuma koydu.','bu kez işi Ece yapar'],
 ];
 test('easy sentence exercises give examples and worked explanations at 320 pixels', async ({ page }) => {
