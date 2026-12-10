@@ -518,6 +518,25 @@
       8: foodVisual("drying", "Örnek meyvenin sütunu kurutmadan önce 100 g: 80 g su ve 20 g diğer kısım. Kurutmadan sonra 40 g: 20 g su ve 20 g diğer kısım.", "Bu basitleştirilmiş modele göre kurutma sırasında kütledeki azalma hangi değişimden kaynaklanır?", ["Diğer kısım 60 g azaldı, su değişmedi.", "Su 60 g azaldı, diğer kısım aynı kaldı.", "Su ve diğer kısım otuzar gram azaldı.", "Su 20 g arttı, diğer kısım arttı."], "Su 60 g azaldı, diğer kısım aynı kaldı.", "Su, modelde 80 g’dan 20 g’a düşüyor: 80 − 20 = 60 g azalma. Diğer kısım her iki sütunda da 20 g. Toplamdaki 100 − 40 = 60 g azalma bu modelde su kaybından gelir."),
     },
   };
+  function economyVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-economy-" + name + ".svg", imageAlt: alt };
+  }
+  const economyVisuals = {
+    kolay: {
+      1: economyVisual("chain", "Domatesin yolculuğu: 1. serada yetiştirme, 2. kamyonla pazara taşıma, 3. evde salata yapıp yeme.", "Domatesin üretildiği yerden satış yerine ulaştırıldığı aşama hangisidir?", ["2. aşama: dağıtım", "1. aşama: dağıtım", "3. aşama: üretim", "3. aşama: dağıtım"], "2. aşama: dağıtım", "Serada domates yetiştirmek üretimdir. Kamyon, domatesi seradan pazara ulaştırır; buna dağıtım denir. Evde domatesi yeme ise tüketimdir."),
+      3: economyVisual("needs", "Yarınki ders için boş bir defter gerekiyor; Duru’nun boya kalemi var. Defter 45 TL, yeni boya 40 TL, çıkartma 20 TL. Bütçe 50 TL.", "Duru, yarınki derse hazırlık için bütçesinde önce neye yer vermeli?", ["Deftere", "Yeni boyaya", "Çıkartmaya", "Yeni boya ve çıkartmaya"], "Deftere", "Önce yarın için gerekli olup evde bulunmayan eşyayı belirle: defter. 45 TL, 50 TL’lik bütçeyi aşmaz. Boyası zaten var; çıkartma ise ders için gerekli değil."),
+      5: economyVisual("receipt", "Örnek fişte bir defter ve iki silgi yazıyor. Alışveriş çantasında bir defter ve bir silgi var.", "Alışverişi kontrol eden öğrenci önce hangi farkı görevliye göstermeli?", ["Fişte iki silgi, çantada bir silgi var.", "Fişte iki defter, çantada bir defter var.", "Çantada fişte yazmayan bir defter var.", "Fiş ve çantadaki ürün sayıları aynı."], "Fişte iki silgi, çantada bir silgi var.", "Defter iki kayıtta da bir tane. Silgiyi karşılaştır: fişte iki adet, çantada bir adet. Ürün adının yanı sıra adedine de bakınca fark görülür."),
+    },
+    orta: {
+      1: economyVisual("notebook", "Geri dönüştürülmüş kâğıttan defterin yolu: K’de atölye defter yapıyor, L’de araç kutuları okula taşıyor, M’de öğrenciler deftere yazıyor.", "Okula götüren araç gelmezse hangi aşama doğrudan aksar?", ["Dağıtım; hazır defterler okula ulaşmaz.", "Üretim; atölye henüz defter yapmamıştır.", "Tüketim; öğrenciler daha önce defter kullanmıştır.", "Üretim; araçta yeni defterler yapılmaktadır."], "Dağıtım; hazır defterler okula ulaşmaz.", "Atölye defterleri çoktan üretmiştir. Aracın görevi yapılmış ürünü okula taşımak, yani dağıtmaktır. Öğrenciler ürünü daha sonra kullanır; aksayan ilk iş taşımadır."),
+      4: economyVisual("offer", "Üç paket kartı: A’da 6 kalem 60 TL, B’de 4 kalem 45 TL, C’de 6 kalem 55 TL. Alışveriş notu: En az 6 kalem, en çok 58 TL.", "Bir paket alınacak. Hem gereken kalem sayısına hem de bütçeye uyan seçenek hangisidir?", ["Yalnız C paketi", "Yalnız A paketi", "Yalnız B paketi", "A ve C paketleri"], "Yalnız C paketi", "A’da yeterli kalem var ama 60 TL bütçeyi aşar. B bütçeye uyar ama kalemleri yetmez. C, 6 kalemi 55 TL’ye verdiği için iki koşulu da karşılar."),
+      7: economyVisual("leftover", "Piknik kaydı: A planında 24 ayran götürüldü, 20 içildi, 4 kaldı. B planında 22 götürüldü, 20 içildi, 2 kaldı. Kalanlar kullanılamadı.", "Hangi kayıt, aynı sayıda ayran tüketilirken daha az israf olduğunu gösterir?", ["B planı; içilen sayı aynı, artan daha az.", "A planı; daha çok ayran götürüldü.", "A planı; içilen ayran sayısı daha fazla.", "İki plan eşit; götürülen ayran sayısı aynı."], "B planı; içilen sayı aynı, artan daha az.", "İki planda da 20 ayran içilmiş. Fark, kullanılmadan kalanlarda: A’da 4, B’de 2. İhtiyaç aynı ölçüde karşılanırken B’de daha az ayran boşa gitmiş."),
+    },
+    zor: {
+      4: economyVisual("route", "Dağıtım çizelgesi: A köprüden 25 dakika, köprü kapalı. B ana yoldan 40 dakika, açık. C tünelden 35 dakika, açık. Çıkış 08.10, son teslim 08.48.", "Sebzeler zamanında yetişmeli. Çizelgeye göre hangi rota seçilmeli?", ["C; açık ve 08.45’te varır.", "A; en kısa süreli rota.", "B; açık ve 08.40’ta varır.", "B; açık olan her rota zamanında yetişir."], "C; açık ve 08.45’te varır.", "A köprü kapalı olduğu için seçilemez. B açık ama 08.10’dan 40 dakika sonra saat 08.50 olur; geç kalır. C açık ve varış 08.45 olduğundan son teslim saatinden öncedir."),
+      8: economyVisual("reuse", "İki haftalık kantin tablosu: 1. hafta 80 içecek, 80 tek kullanımlık bardak. 2. hafta 100 içecek, 50 tek kullanımlık bardak. 2. hafta kupa seçeneği var.", "Yalnız tablodaki verilere dayanarak hangi sonuca ulaşabiliriz?", ["Daha çok içecek verilmesine rağmen tek kullanımlık bardak sayısı azalmıştır.", "İkinci hafta daha az içecek verildiği için bardak kullanımı azalmıştır.", "Azalmayı yalnızca kupa seçeneğinin sağladığı kesin olarak kanıtlanmıştır.", "Kupa seçeneği açılınca tek kullanımlık bardak kullanımı tamamen bitmiştir."], "Daha çok içecek verilmesine rağmen tek kullanımlık bardak sayısı azalmıştır.", "İçecek sayısı 80’den 100’e çıkarken tek kullanımlık bardak 80’den 50’ye inmiş; 50 sıfır değildir. Tabloda kupa seçeneği görülüyor ama tek başına bu değişimin yalnızca kupadan kaynaklandığını kanıtlamaz."),
+    },
+  };
   Object.entries(verbalSubjects).forEach(([subject,{name,topics}])=>{
     Object.entries(topics).forEach(([topic,config])=>{
       levels.forEach(d=>{
@@ -530,7 +549,8 @@
           : topic === "maddenin-ozellikleri" ? matterVisuals[d]
           : topic === "basit-elektrik-devreleri" ? circuitVisuals[d]
           : topic === "insan-ve-cevre" ? environmentVisuals[d]
-          : topic === "besinlerimiz" ? foodVisuals[d] : null;
+          : topic === "besinlerimiz" ? foodVisuals[d]
+          : subject === "sosyal-bilgiler" && topic === "uretim-dagitim-ve-tuketim" ? economyVisuals[d] : null;
         if (illustrated) {
           for (const [index, question] of Object.entries(illustrated)) questionSet[Number(index)-1] = question;
         }
