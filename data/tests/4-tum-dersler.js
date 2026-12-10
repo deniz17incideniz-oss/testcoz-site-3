@@ -442,6 +442,25 @@
       8: earthVisual("rock-test", "Başlangıçta aynı koşullardaki su dolu iki kapta ikişer kayaç parçası vardı. Bekletilen A kabında sonunda 2 parça, hareket ettirilen B kabında 7 parça sayıldı.", "Eş kayaç parçaları ve eş miktarda su kullanılan iki kap aynı süre gözlendi. Görselde yalnız B kabı hareket ettirildi. Gözleme dayanarak hangi sonuca varılabilir?", ["Su her kayaç türünü aynı sürede yedi parçaya ayırır.", "Hareket ettirilen kapta daha çok parçalanma gözlenmiştir.", "A kabında hareket olmadan bütün kayaçlar erimiştir.", "B kabındaki taşların sayısı deney başlamadan önce daha fazlaydı."], "Hareket ettirilen kapta daha çok parçalanma gözlenmiştir.", "Başlangıçta iki kapta da parça sayısı 2’dir. A’da sayı değişmemiş, B’de 7 olmuştur. Bu sonuç B’de parçalanma gözlendiğini destekler; bütün kayaçların aynı şekilde parçalanacağını göstermez.")
     }
   };
+  function matterVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-matter-" + name + ".svg", imageAlt: alt };
+  }
+  const matterVisuals = {
+    kolay: {
+      1: matterVisual("states", "K kabında buz küpleri, L kabında su, M balonunda hava var.", "Görseldeki K, L ve M maddeleri sırasıyla hangi hâldedir?", ["Sıvı, katı, gaz", "Katı, gaz, sıvı", "Katı, sıvı, gaz", "Gaz, sıvı, katı"], "Katı, sıvı, gaz", "K’deki buz küpleri kendi şeklini korur ve katıdır. L’deki su kabın şeklini alır ve sıvıdır. M’deki hava balonun içini doldurur ve gazdır."),
+      3: matterVisual("pour", "A dar bir kap, B geniş bir kap. A’daki suyun tamamı B’ye aktarılmış. B’de su seviyesi daha alçak.", "Taşma veya dökülme olmadığına göre kap değişince su için ne değişmiştir?", ["Yalnızca miktarı", "Kabın içinde aldığı şekil", "Miktarı ve hâli", "Ne miktarı ne şekli"], "Kabın içinde aldığı şekil", "Suyun tamamı B’ye geçtiği için miktar aynıdır. Geniş kapta aynı miktar su daha alçak seviyeye kadar yükselir. Sıvı su yeni kabın şeklini almıştır."),
+      5: matterVisual("surface", "A kapağı suyun üstünde. B bilyesi suyun dibinde.", "Görselde suya bırakılan iki cisim için doğru gözlem hangisidir?", ["İkisi de suda yüzer.", "A batar, B yüzer.", "İkisi de suda batar.", "A yüzer, B batar."], "A yüzer, B batar.", "A kapağı suyun yüzeyinde kaldığı için yüzer. B bilyesi dibe indiği için batar. Bu çizim yalnızca deneyde kullanılan cisimlerin davranışını gösterir."),
+    },
+    orta: {
+      1: matterVisual("elastic", "A ve B şeritleri başlangıçta 6 cm. Çekilince ikisi de 9 cm. Bırakılınca A 6 cm, B 8 cm.", "Hangi şerit çekme etkisi kalktığında başlangıçtaki uzunluğuna dönmüştür?", ["Yalnız A", "Yalnız B", "A ve B", "Hiçbiri"], "Yalnız A", "A, çekme bittikten sonra 6 cm’ye döner. B ise 8 cm kalır. Esnekliğe kanıt olan, yalnızca uzamak değil, etki kalkınca eski biçimine dönmektir."),
+      4: matterVisual("air", "Kuru kâğıt ters çevrilmiş bardağın iç tabanında. Bardak dik tutulunca kâğıt kuru. Eğilince kabarcıklar çıkıyor, su yükseliyor ve kâğıt ıslanıyor.", "Ters bardak dik tutulduğunda su neden kâğıda kadar yükselmemiştir?", ["Kâğıt suyu hiç emmez.", "Bardaktaki hava yer kaplar.", "Bardağın içindeki su buharlaşır.", "Su, açık ağızdan hiçbir koşulda içeri giremez."], "Bardaktaki hava yer kaplar.", "Dik tutulduğunda bardağın içinde hava kalır ve suyun kâğıda ulaşacağı bölgeyi doldurur. Bardak eğilince bir miktar hava kabarcık olarak çıkar, su yükselir ve kâğıda ulaşır."),
+      7: matterVisual("melt-freeze", "K’de buz küpleri gösteriliyor. Isı alan K, su bulunan L’ye dönüşüyor. Isı veren L, buz bulunan M’ye dönüşüyor.", "Görseldeki K → L ve L → M değişimlerinin sırası nedir?", ["Donma, erime", "Buharlaşma, donma", "Erime, donma", "Erime, buharlaşma"], "Erime, donma", "Buz ısı aldığında sıvı suya dönüşür: erime. Sıvı su yeterince ısı verdiğinde yeniden katılaşır: donma. Her iki değişimde de madde sudur; hâli değişir."),
+    },
+    zor: {
+      4: matterVisual("displace", "Önce ölçü kabında 50 mL su var. Taş tamamen su altında kalınca seviye 80 mL. Su taşmamış.", "Kabın üzerindeki değer, taşın hacmini bulmak için nasıl kullanılmalıdır?", ["80 − 50 = 30 mL", "80 + 50 = 130 mL", "Yalnızca ilk değer: 50 mL", "Yalnızca son değer: 80 mL"], "80 − 50 = 30 mL", "Taş tamamen battığı için kendi hacmi kadar suyun yerini kaplar. Su seviyesi 50 mL’den 80 mL’ye yükselmiş. Taşın hacmi son değer ile ilk değerin farkıdır: 30 mL."),
+      8: matterVisual("absorb", "Her malzemeye 20 mL su verilmiş. Kapta 1 dakika sonra kalan su: A 12 mL, B 5 mL, C 18 mL.", "Eş büyüklükteki malzemelere aynı miktarda su verildi. Su kaybı olmadı; kapta kalan su malzemenin emmediği kısımdır. En çok suyu hangisi, ne kadar emmiştir?", ["A, 12 mL", "B, 5 mL", "B, 15 mL", "C, 18 mL"], "B, 15 mL", "Emilen miktarı bulmak için kalan suyu 20 mL’den çıkar. A: 8 mL, B: 15 mL, C: 2 mL. Kapta en az su bırakan B, en çok suyu emmiştir."),
+    },
+  };
   Object.entries(verbalSubjects).forEach(([subject,{name,topics}])=>{
     Object.entries(topics).forEach(([topic,config])=>{
       levels.forEach(d=>{
@@ -450,7 +469,8 @@
         const illustrated = topic === "insanlar-yerler-ve-cevreler" ? placeVisuals[d]
           : topic === "kuvvetin-etkileri" ? forceVisuals[d]
           : topic === "aydinlatma-ve-ses-teknolojileri" ? lightSoundVisuals[d]
-          : topic === "yer-kabugu-ve-dunyanin-hareketleri" ? earthVisuals[d] : null;
+          : topic === "yer-kabugu-ve-dunyanin-hareketleri" ? earthVisuals[d]
+          : topic === "maddenin-ozellikleri" ? matterVisuals[d] : null;
         if (illustrated) {
           for (const [index, question] of Object.entries(illustrated)) questionSet[Number(index)-1] = question;
         }
