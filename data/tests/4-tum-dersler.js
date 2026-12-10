@@ -556,6 +556,25 @@
       8: heritageVisual("evidence", "Örnek sergi kayıtları: K, 1962 tarihli fotoğrafta dükkân önünde çömlekler; L, 1965 tarihli fişte çömlek satışı; M, 2021 tarihli görüşmede dükkânın kapanışını hatırlayan bir komşu.", "“Bu dükkânda 1965 yılında çömlek satılıyordu.” iddiasını doğrudan destekleyen kaynak hangisidir?", ["L; hem yıl hem satış kayıtta var.", "K; çömlek resmi 1965’te satışı kanıtlar.", "M; görüşmenin tarihi satışın da o yıl olduğunu gösterir.", "K ve M; iki kaynak varsa tarih kesinleşir."], "L; hem yıl hem satış kayıtta var.", "İddia hem 1965 yılını hem satış yapıldığını içerir. K yalnız 1962’de çömlek görüldüğünü gösterir; M kapanışla ilgili bir anlatıdır. L’de ise 1965 tarihi ve satış birlikte yer alır."),
     },
   };
+  function myDayVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-myday-" + name + ".svg", imageAlt: alt };
+  }
+  const myDayVisuals = {
+    kolay: {
+      1: myDayVisual("past", "Analog saatte uzun kol 3’ü gösteriyor. Kısa kol 8’i biraz geçmiş.", "What time is it?", ["It’s quarter past eight.", "It’s quarter to eight.", "It’s half past eight.", "It’s quarter past three."], "It’s quarter past eight.", "Uzun kol 3’teyse 15 dakika geçmiştir. Kısa kol 8’i yeni geçtiğine göre saat 08.15’tir. İngilizcede ‘quarter past eight’, sekizi çeyrek geçiyor demektir."),
+      3: myDayVisual("breakfast", "Pencereden güneşin doğduğu görülüyor. Çocuk masada, üzerinde yumurta ve ekmek duran bir tabağın önünde oturuyor.", "What is the child doing?", ["Having breakfast.", "Packing a school bag.", "Doing homework.", "Going to bed."], "Having breakfast.", "Güneş doğuyor ve çocuğun önünde yumurta ile ekmek var. Bu görsel sabah öğününü gösteriyor. İngilizcede kahvaltı yapmak ‘have breakfast’; soruyu yanıtlarken ‘Having breakfast.’ deriz."),
+      5: myDayVisual("bag", "Bir el açık okul çantasının içine bir kitap koyuyor. Yanında bir kalem kutusu duruyor.", "Which sentence matches the picture?", ["I pack my school bag.", "I clean my room.", "I have lunch.", "I read a book in bed."], "I pack my school bag.", "Kitap açık çantaya giriyor; çocuk kitabı yatakta okumuyor. ‘Pack my school bag’ okul çantamı hazırlamak demektir."),
+    },
+    orta: {
+      1: myDayVisual("timetable", "Ece’nin sabah programı: 07.10 giyinir, 07.30 kahvaltı yapar, 08.00 okula gider. Görselde etkinlikler İngilizce yazılı.", "What does Ece do after breakfast?", ["She goes to school.", "She gets dressed.", "She has breakfast.", "She goes to bed."], "She goes to school.", "‘After’ bir olaydan sonrasını sorar. Ece 07.30’da kahvaltı yapar ve sonraki satırda, 08.00’de okula gider. Giyinmek ise 07.10’da, kahvaltıdan öncedir."),
+      4: myDayVisual("dialogue", "Arda’nın akşam programı: 18.00 akşam yemeği, 19.15 ödev, 20.45 kitap. İngilizce tabloda 19.15 satırında ‘Do homework’ yazıyor.", "Mina: What time do you do your homework? Arda: ______", ["I do my homework at quarter past seven.", "I do my homework at quarter to seven.", "I do my homework at quarter past eight.", "I do my homework at half past seven."], "I do my homework at quarter past seven.", "Sorudaki ‘what time’ saati sorar. Ödev satırında 7:15 p.m. yazar. 15 dakika ‘quarter past’ olur; ‘quarter past seven’ yediyi çeyrek geçiyor demektir."),
+      7: myDayVisual("cards", "Karışık üç kart: A’da 07.45 ve okul binası; B’de 07.00 ve yatak; C’de 07.20 ve kahvaltı tabağı.", "Which sentence goes with the second card in time order?", ["I have breakfast.", "I go to school.", "I get up.", "I go to bed."], "I have breakfast.", "‘Second’ ikinci demektir. Saatleri sırala: 07.00, 07.20, 07.45. İkinci kart C’dir ve kahvaltıyı gösterir. İngilizce karşılığı ‘I have breakfast.’ olur."),
+    },
+    zor: {
+      4: myDayVisual("compare", "Günlük programda Deniz: kahvaltı 07.15, okul 08.00, öğle yemeği 12.00. Ada: kahvaltı 07.30, okul 08.00, öğle yemeği 12.15.", "Which sentence is true for both Deniz and Ada?", ["They go to school at eight o’clock.", "They have breakfast at quarter past seven.", "They have lunch at twelve o’clock.", "They have breakfast at half past seven."], "They go to school at eight o’clock.", "‘Both’ ikisi için de doğru olan bilgiyi aratır. Kahvaltı ve öğle yemeği saatleri farklıdır. Okul satırında iki kişi için de 08.00 yazıyor; ‘at eight o’clock’ saat sekizde demektir."),
+      8: myDayVisual("change", "Mert’in pazartesi ve salı çizelgesi. İki gün de 07.00’de kalkar ve 08.00’de okula gider. Akşam yemeği pazartesi 18.30, salı 19.00.", "On Monday, Mert has dinner at half past six. What time does he have dinner on Tuesday?", ["He has dinner at seven o’clock.", "He has dinner at six o’clock.", "He has dinner at half past seven.", "He has dinner at half past six."], "He has dinner at seven o’clock.", "‘On Tuesday’ salı sütununa, ‘has dinner’ akşam yemeği satırına bakmamız gerektiğini gösterir. İkisinin kesiştiği yerde 7:00 p.m. yazıyor. ‘Seven o’clock’ tam yedidir; ‘half past six’ pazartesiye aittir."),
+    },
+  };
   Object.entries(verbalSubjects).forEach(([subject,{name,topics}])=>{
     Object.entries(topics).forEach(([topic,config])=>{
       levels.forEach(d=>{
@@ -570,7 +589,8 @@
           : topic === "insan-ve-cevre" ? environmentVisuals[d]
           : topic === "besinlerimiz" ? foodVisuals[d]
           : subject === "sosyal-bilgiler" && topic === "uretim-dagitim-ve-tuketim" ? economyVisuals[d]
-          : subject === "sosyal-bilgiler" && topic === "kultur-ve-miras" ? heritageVisuals[d] : null;
+          : subject === "sosyal-bilgiler" && topic === "kultur-ve-miras" ? heritageVisuals[d]
+          : subject === "ingilizce" && topic === "my-day" ? myDayVisuals[d] : null;
         if (illustrated) {
           for (const [index, question] of Object.entries(illustrated)) questionSet[Number(index)-1] = question;
         }
