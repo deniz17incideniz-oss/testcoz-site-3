@@ -651,6 +651,25 @@
       8: spellingVisual("poster", "Afiş taslağı: “kulübümüz geziye çıkıyor.”, “Hedef: eskişehir”, “Hareket: 09.00”. Paylaşım notu, ilk cümleyi düzeltmeyi ve hedefi “nereye?” sorusuna yanıt olacak şekilde yazmayı istiyor.", "Hem yazımı hem afişteki hedefi ve saati koruyan paylaşım hangisidir?", ["Kulübümüz saat 09.00’da Eskişehir’e gidiyor.", "Kulübümüz saat 09.00’da eskişehir’e gidiyor.", "Kulübümüz saat 09.00’da Eskişehirde buluşuyor.", "Kulübümüz saat 10.00’da Eskişehir’e gidiyor."], "Kulübümüz saat 09.00’da Eskişehir’e gidiyor.", "Cümle büyük harfle başlar. Hedef Eskişehir’dir; şehir adı büyük yazılır ve yönelme eki kesmeyle ayrılır: Eskişehir’e. Taslaktaki 09.00 saati korunur; ‘dokuz’a gelen ek ‘-da’dır."),
     },
   };
+  function contextWordVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-vocab-" + name + ".svg", imageAlt: alt };
+  }
+  const contextWordVisuals = {
+    kolay: {
+      3: contextWordVisual("summer", "Takvimde haziran, temmuz ve ağustos işaretli. Yanındaki notta “Bu yaz köyde kaldık.” yazıyor.", "Takvimdeki ipucuna göre nottaki “yaz” sözcüğü ne anlama geliyor?", ["Bir mevsim", "Yazı yazma isteği", "Bir yer adı", "Bir hafta günü"], "Bir mevsim", "İşaretli aylar haziran, temmuz ve ağustostur. Notta bu aylarda köyde kalındığı anlatılıyor. Dolayısıyla “yaz”, yazı yazma işi değil bir mevsimdir."),
+      5: contextWordVisual("cover", "A’da kapalı bir kitap var; ok, resimli dış yüzüne bakıyor. B’de bir tencere var; ok, üstündeki tutacaklı parçayı gösteriyor.", "“Kitabın kapağı yırtıldı.” cümlesindeki “kapak”, görseldeki hangi parçayla aynı anlamdadır?", ["A’da okun gösterdiği parça", "B’de okun gösterdiği parça", "A’daki kitabın iç sayfaları", "B’deki tencerenin kulpu"], "A’da okun gösterdiği parça", "Cümledeki “kitabın” sözcüğü neye bakacağımızı belirtir. A’daki ok kitabın dış yüzünü gösterir. B’deki parça da “kapak” diye adlandırılır, ama o tencerenin ağzını kapatır."),
+      6: contextWordVisual("base", "A’da bir sınıf zemini ve üstünde su birikintisi var. B’de bir üçgenin alt kenarı kalın çizilmiş ve 6 cm olarak belirtilmiş.", "A için “Sınıfın tabanı ıslandı.”, B için “Üçgenin tabanı 6 santimetre.” deniyor. “Taban” hangi görselde geometri terimi olarak kullanılmıştır?", ["Yalnız B’de", "Yalnız A’da", "Her ikisinde", "Hiçbirinde"], "Yalnız B’de", "A’daki “taban” yürüdüğümüz zemindir. B’de kalın çizgiyle belirtilen ve ölçüsü verilen kenar kastedilir. Sözcük bir geometrik şeklin kenarını adlandırdığı için B’de terim anlamındadır."),
+    },
+    orta: {
+      4: contextWordVisual("warm", "A çiziminde fincandan buhar çıkıyor. B’de yeni öğrenciye iki sınıf arkadaşı “Hoş geldin!” ve “Yanımıza oturabilirsin.” diyor.", "A için “Çay sıcak.”, B için “Arkadaşları Selin’e sıcak davrandı.” deniyor. B’de “sıcak” ne anlatıyor?", ["İçten ve samimi bir davranışı", "Çok yüksek hava sıcaklığını", "Isınmış çayın sıcaklığını", "Kızgın ve kırıcı bir davranışı"], "İçten ve samimi bir davranışı", "A’da fincanın buharı çayın sıcaklığıyla ilgilidir. B’de selam ve davet, Selin’e içten davranıldığını gösterir. “Sıcak” burada dereceyle ölçülen bir ısıyı değil, arkadaşların tutumunu anlatır."),
+      7: contextWordVisual("key", "A’da metal bir anahtar ve kilit var. B’de sınav kontrol kartında 1–C, 2–A, 3–D, 4–B işaretli.", "Öğretmen “Cevap anahtarını kullanarak kâğıdınızı kontrol edin.” diyor. Görseldeki hangi bilgi bu işe yarar?", ["B’deki doğru seçeneklerin listesi", "A’daki anahtarın dişlerinin biçimi", "B’deki soruların konularının listesi", "A’daki kilidin açıldığı yön"], "B’deki doğru seçeneklerin listesi", "“Cevap” sözcüğü burada kapı açan aracı değil, doğru seçenekleri gösteren listeyi aradığımızı belirtir. B’de soru numaraları doğru seçenek harfleriyle eşleştirilmiş. Bu eşleştirme kendi yanıtlarımızı denetlememizi sağlar."),
+      10: contextWordVisual("shore", "Krokide kesik noktalı yol, toprakta başlıyor. Yol suya girmeden, su ile toprağın birleştiği çizgide sona eriyor.", "“Elif kıyıya indi.” cümlesini krokideki yol anlatıyor. “Kıyı” için sözlükte hangi açıklamaya bakmalıyız?", ["Kara ile suyun birleştiği yer", "Denizin kıyıdan uzak açık bölümü", "Yokuşun en yüksek noktası", "Toprağın altındaki katman"], "Kara ile suyun birleştiği yer", "Kesik işaretleri sonuna kadar izle. Yol suyun ortasında veya yamacın tepesinde değil, kara ile suyun buluştuğu kenarda bitiyor. “Kıyı” bu kenarı anlatır."),
+    },
+    zor: {
+      1: contextWordVisual("open", "I’de bir kutunun kapağı yukarı kaldırılmış. II’de toplantı notunda “Yeni konu: Sınıf kitaplığı” başlığı ve altında ilk öneri yer alıyor.", "“Elif kapağı açtı.” ve “Elif bu konuyu açtı.” cümlelerinde “açmak” fiili, görsellerle birlikte düşünüldüğünde sırasıyla hangi anlamlardadır?", ["Kapalı olanı kaldırmak; bir konuyu konuşmaya başlamak", "Bir konuyu konuşmaya başlamak; kapalı olanı kaldırmak", "Her ikisinde de kapalı olanı kaldırmak", "Her ikisinde de bir konuyu konuşmaya başlamak"], "Kapalı olanı kaldırmak; bir konuyu konuşmaya başlamak", "I’de kapağın kalktığını görüyoruz: kapalı kutu açılıyor. II’de kapak yok; toplantıda yeni bir konu başlatılıyor. Aynı fiilin anlamını neyin açıldığı ve olayın geçtiği durum belirler."),
+      7: contextWordVisual("trail", "Krokide geniş ana yol kapanmış. Yanındaki taşlı patikada yürüyen üç kişi yan yana değil, peş peşe gösterilmiş.", "Hangi görsel ipucu, “patika”nın burada dar bir yol anlamına geldiğini en iyi destekler?", ["Yürüyenlerin patikada peş peşe ilerlemesi", "Ana yolun kapalı olduğunu gösteren işaret", "Yürüyüşçülerin çanta taşıması", "Patikanın yanında taşların bulunması"], "Yürüyenlerin patikada peş peşe ilerlemesi", "Kapalı ana yol neden başka yola girildiğini, çanta ve taşlar ise ortamı gösterir. Patikada kişilerin yan yana değil tek sıra ilerlemesi, yolun genişliğiyle ilgili en doğrudan ipucudur."),
+    },
+  };
   Object.entries(verbalSubjects).forEach(([subject,{name,topics}])=>{
     Object.entries(topics).forEach(([topic,config])=>{
       levels.forEach(d=>{
@@ -670,7 +689,8 @@
           : subject === "sosyal-bilgiler" && topic === "bilim-teknoloji-ve-toplum" ? technologySocietyVisuals[d]
           : subject === "sosyal-bilgiler" && topic === "etkin-vatandaslik" ? civicVisuals[d]
           : subject === "sosyal-bilgiler" && topic === "birey-ve-toplum" ? peopleVisuals[d]
-          : subject === "turkce" && topic === "yazim-kurallari" ? spellingVisuals[d] : null;
+          : subject === "turkce" && topic === "yazim-kurallari" ? spellingVisuals[d]
+          : subject === "turkce" && topic === "soz-varligi" ? contextWordVisuals[d] : null;
         if (illustrated) {
           for (const [index, question] of Object.entries(illustrated)) questionSet[Number(index)-1] = question;
         }
