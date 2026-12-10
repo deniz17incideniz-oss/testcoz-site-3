@@ -781,10 +781,30 @@
       8: liquidVisual("packs", "Bir aktarım kabı 1 L 750 mL alır. Kullanılabilecek tam dolu şişeler 750 mL ve 500 mL’liktir; her iki türden yeterince vardır.", "Her seçilen şişenin tamamı boşaltılacak. Kabı taşırmadan tam doldurmak için en az kaç şişe ve hangi türler gerekir?", ["2 şişe: iki tane 750 mL", "3 şişe: bir 750 mL ve iki 500 mL", "3 şişe: iki 750 mL ve bir 500 mL", "4 şişe: dört tane 500 mL"], "3 şişe: bir 750 mL ve iki 500 mL", "Hedef 1.750 mL’dir. İki şişenin en büyük toplamı 750 + 750 = 1.500 mL, yani yetmez. 750 + 500 + 500 = 1.750 mL olduğundan üç şişe hem yeterli hem en az sayıdır."),
     },
   };
+  function multiplicationVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-multiplication-" + name + ".svg", imageAlt: alt };
+  }
+  const multiplicationVisuals = {
+    kolay: {
+      1: multiplicationVisual("array", "Dört yatay sıra var. Her sırada eşit aralıklarla 6 yıldız dizilmiş.", "Yıldız sayısını her yıldızı tek tek saymadan nasıl bulursun?", ["4 + 6 = 10", "4 × 6 = 24", "6 + 6 = 12", "4 × 4 = 16"], "4 × 6 = 24", "Bir sırada 6 yıldız var ve bu sıra dört kez tekrarlanıyor. 6 + 6 + 6 + 6 toplamını 4 × 6 = 24 olarak yazabiliriz."),
+      3: multiplicationVisual("jumps", "Sayı doğrusunda 0’dan başlayıp sırasıyla 7, 14, 21 ve 28’e ulaşan dört eş sıçrama var.", "Her sıçramada alınan yol eşittir. Görseldeki toplam ilerlemeyi hangi çarpma gösterir?", ["3 × 7 = 21", "4 × 4 = 16", "5 × 7 = 35", "4 × 7 = 28"], "4 × 7 = 28", "İlk sıçrama 0’dan 7’ye kadar, yani 7 birimdir. Dört sıçrama da 7 birim olduğundan 4 × 7 = 28 birim ilerlenmiştir. Başlangıç noktası bir sıçrama değildir."),
+      5: multiplicationVisual("groups", "Üç eş kalem kutusu çizilmiş. Her kutunun etiketinde 12 kalem yazıyor. Kutuların dışında 4 kalem daha var.", "Kutulardakilerle dışarıdakiler birlikte kaç kalem eder?", ["36", "40", "48", "51"], "40", "Üç kutunun içindeki kalem sayısı 3 × 12 = 36’dır. Dışarıdaki 4 kalem kutulara ait değildir. Toplam 36 + 4 = 40 kalem eder."),
+    },
+    orta: {
+      1: multiplicationVisual("split", "Dikdörtgen dizilim 6 sıra yüksekliğinde. Sol bölümde 20 sütun, sağ bölümde 4 sütun var. Her hücre bir kareyi gösteriyor.", "6 × 24 işlemini görseldeki iki bölümü kullanarak doğru hesaplayan ifade hangisidir?", ["6 × 20 + 4 = 124", "6 × 20 + 6 × 4 = 144", "6 + 20 + 4 = 30", "6 × 20 − 6 × 4 = 96"], "6 × 20 + 6 × 4 = 144", "24 sütun 20 ve 4 olarak ayrılmıştır. İki bölümde de 6 sıra var. Solda 120, sağda 24 kare bulunur. 120 + 24 = 144 eder."),
+      4: multiplicationVisual("chairs", "Salon planında 7 sıra var. Her sırada sol bölümde 8, sağ bölümde 5 koltuk var. Ortadaki koridorda koltuk yok.", "Salon planında iki bölümde toplam kaç koltuk vardır?", ["56", "61", "85", "91"], "91", "Bir sırada koridor hariç 8 + 5 = 13 koltuk vardır. Yedi sırada 7 × 13 = 91 koltuk eder. İki bölümü ayrı hesaplarsak da 7 × 8 + 7 × 5 = 56 + 35 = 91 buluruz."),
+      7: multiplicationVisual("compare", "A planında günlük 18 kutu, 6 gün; B planında günlük 16 kutu, 7 gün yazıyor.", "Her plan çizimde gösterildiği gibi uygulanırsa hangi planda kaç kutu daha çok hazırlanır?", ["A’da, 2 kutu", "A’da, 4 kutu", "B’de, 4 kutu", "B’de, 16 kutu"], "B’de, 4 kutu", "A: 18 × 6 = 108 kutu. B: 16 × 7 = 112 kutu. B günde daha az hazırlasa da bir gün fazla sürer. Sonuçta 112 − 108 = 4 kutu daha çok hazırlanır."),
+    },
+    zor: {
+      4: multiplicationVisual("partial", "24 × 13 alan modelinde sütunlar 20 ve 4, satırlar 10 ve 3 olarak ayrılmış. Sol üst 200, sağ üst 40, sol alt boş, sağ alt 12.", "Boş hücredeki ara çarpım ve tüm modelin toplamı sırasıyla hangisidir?", ["60 ve 312", "30 ve 282", "60 ve 272", "12 ve 264"], "60 ve 312", "Boş hücre 3 sıra ve 20 sütundan oluşur: 3 × 20 = 60. Dört bölgenin toplamı 200 + 40 + 60 + 12 = 312’dir. Sağ üstteki 40’ı atlamak, dört parçadan birini saymamak olur."),
+      8: multiplicationVisual("nested", "Çizimde iki palet var. A paletinde her sırada 8 kutu olacak şekilde 4 sıra ve kutu başına 15 kalem yazıyor. B paletinde her sırada 6 kutu olacak şekilde 5 sıra ve kutu başına 18 kalem yazıyor.", "Kutuların hepsi dolu. Hangi paletteki kalem sayısı daha fazladır ve fark kaçtır?", ["A’da, 2 kalem", "A’da, 60 kalem", "B’de, 3 kalem", "B’de, 60 kalem"], "B’de, 60 kalem", "Önce kutu sayılarını hesapla: A’da 4 × 8 = 32, B’de 5 × 6 = 30. Sonra kutu başına miktarla çarp: A’da 32 × 15 = 480, B’de 30 × 18 = 540. B’de 540 − 480 = 60 kalem daha vardır."),
+    },
+  };
   function math(topic,difficulty){if(topic==="dogal-sayilar"&&difficulty==="orta")return naturalNumbersMedium;if(topic==="cevre-olcme"&&difficulty==="zor")return perimeterHard.map((row,i)=>perimeterVisuals.zor[i+1]||row);const k={kolay:1,orta:2,zor:3}[difficulty], out=[];for(let i=1;i<=10;i++){
     if(topic==="dogal-sayilar"){const n=12000+k*7000+i*431, ans=Math.floor(n/100)%10*100;out.push(numQ(n+" sayısının yüzler basamağındaki rakamın basamak değeri kaçtır?",ans,100,"Yüzler basamağındaki rakam 100 ile çarpılır."));}
     else if(topic==="toplama"){const a=1200*k+i*137,b=600*k+i*83;out.push(numQ(a+" + "+b+" işleminin sonucu kaçtır?",a+b,10,"Toplananlar basamaklarına göre toplanır."));}
     else if(topic==="cikarma"){const b=350*k+i*47,a=b+900*k+i*61;out.push(numQ(a+" − "+b+" işleminin sonucu kaçtır?",a-b,10,"Eksilen sayıdan çıkan sayı çıkarılır."));}
+    else if(topic==="carpma"&&multiplicationVisuals[difficulty]?.[i]){out.push(multiplicationVisuals[difficulty][i]);}
     else if(topic==="carpma"){const a=12*k+i,b=3+k+(i%4);out.push(numQ(a+" × "+b+" işleminin sonucu kaçtır?",a*b,b,"Çarpma, eşit grupların toplamını kısa yoldan bulur."));}
     else if(topic==="bolme"){const b=2+k+(i%4),ans=8*k+i,a=b*ans;out.push(numQ(a+" ÷ "+b+" işleminin sonucu kaçtır?",ans,1,"Bölüm "+ans+"dir; çünkü "+ans+" × "+b+" = "+a+"."));}
     else if(topic==="kesirler"&&fractionVisuals[difficulty]?.[i]){out.push(fractionVisuals[difficulty][i]);}

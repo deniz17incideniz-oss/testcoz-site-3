@@ -133,6 +133,10 @@
   for (const [topic, replacements] of Object.entries(groups)) {
     const test = tests.find((item) => item.classLevel === 4 && item.subject === "matematik" && item.topic === topic && item.difficulty === "zor" && item.testNumber === 1);
     if (!test) continue;
-    replacements.forEach((replacement, index) => { test.questions[index] = replacement; });
+    replacements.forEach((replacement, index) => {
+      // Keep newly authored visual questions instead of restoring the older text-only variants.
+      if (topic === "carpma" && test.questions[index]?.image?.startsWith("images/tests/g4-multiplication-")) return;
+      test.questions[index] = replacement;
+    });
   }
 })();
