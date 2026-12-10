@@ -1,4 +1,4 @@
-/* 2. sınıf Hayat Bilgisi testleri — Türkiye Yüzyılı Maarif Modeli konu kapsamı. */
+/* 3. sınıf Hayat Bilgisi testleri — Türkiye Yüzyılı Maarif Modeli konu kapsamı. */
 (function () {
   const difficulties = ["kolay", "orta", "zor"];
 
@@ -83,7 +83,7 @@
       q(t.name + " etkinliğinde ilk yapılması gereken hangisidir?", [t.sequence[0], t.sequence[1], t.sequence[2], t.result], t.sequence[0], "Etkinlik “" + t.sequence[0] + "” adımıyla başlar."),
       q(t.name + " görselinde kullanılabilecek bir bilgi kaynağı verilmiştir. Bu kaynak hangisidir?", [t.resource, "boş oyuncak kutusu", "kapalı perde", "kullanılmayan etiket"], t.resource, "“" + t.resource + "” konuyla ilgili bilgi edinmeye yardım eder.", visual("Bilgi kaynakları", { source: t.resource, topic: t.name })),
       q(t.hero + " neden " + t.action + " davranışını seçmiştir?", [t.reason, "işleri zorlaştırmak", "başkalarını üzmek", "sorunu gizlemek"], t.reason, "Davranışın amacı " + t.reason + "tır."),
-      q("2. sınıf " + t.name + " konusunda uyulması gereken doğru kural hangisidir?", [t.rule, t.wrong, "uyarıları görmezden gelmek", "ortak eşyalara zarar vermek"], t.rule, "“" + t.rule + "” güvenli ve saygılı bir kuraldır."),
+      q(t.name + " konusunda uyulması gereken doğru kural hangisidir?", [t.rule, t.wrong, "uyarıları görmezden gelmek", "ortak eşyalara zarar vermek"], t.rule, "“" + t.rule + "” güvenli ve saygılı bir kuraldır."),
       q(t.name + " görselindeki soruna uygun çözüm hangisidir?", [t.solution, t.wrong, "yardım istememek", "sorunu büyütmek"], t.solution, "Soruna uygun çözüm “" + t.solution + "”dır.", visual("Sorun ve çözüm", { problem: t.problem, solution: t.solution })),
       q(t.hero + " doğru davranışı seçtiğinde hangi sonuç ortaya çıkmıştır?", [t.result, "sorun büyümüştür", "kurallar gereksiz olmuştur", "çalışma yarım kalmıştır"], t.result, "Metindeki olumlu sonuç “" + t.result + "” ifadesidir."),
       q(t.name + " olayı için en uygun başlık hangisidir?", [t.title, "Kayıp Oyuncak", "Yağmurlu Pencere", "Sessiz Bir Gece"], t.title, "“" + t.title + "” başlığı olayın konusunu en iyi yansıtır.", visual("Uygun başlığı bul", { title: t.title, hero: t.hero, place: t.place }))
@@ -95,7 +95,7 @@
       q(t.hero + " bir sorunu fark edip durumu değerlendirdikten sonra " + t.solution + " yolunu seçti. Bu davranıştan hangi sonuç çıkarılır?", [t.inference, t.hero + " kuralları önemsemez", t.hero + " sorunu büyütmek ister", t.hero + " çevresini dinlemez"], t.inference, "Sorunu düşünüp uygun çözüm seçmesi, " + t.inference.toLocaleLowerCase("tr-TR") + " sonucunu destekler."),
       q(t.name + " görselindeki üç adımın ikincisi hangisidir?", [t.sequence[1], t.sequence[0], t.sequence[2], t.wrong], t.sequence[1], "İlk adımdan sonra “" + t.sequence[1] + "” yapılır.", visual("Etkinlik sırası", { first: t.sequence[0], second: t.sequence[1], third: t.sequence[2] })),
       q("“" + t.problem + ".” Bu durumda en güvenli ve uygun çözüm hangisidir?", [t.solution, t.wrong, "hiçbir şey olmamış gibi davranmak", "sorunu başkasına yüklemek"], t.solution, "Güvenli ve sorumlu çözüm doğru seçenekte verilmiştir."),
-      q("2. sınıf " + t.name + " konusunda hem haklara hem sorumluluklara uygun davranış hangisidir?", [t.responsibility, t.wrong, "yalnız kendi isteğini düşünmek", "ortak kuralları yok saymak"], t.responsibility, "Haklar kullanılırken sorumluluklar da yerine getirilmelidir."),
+      q(t.name + " konusunda hem haklara hem sorumluluklara uygun davranış hangisidir?", [t.responsibility, t.wrong, "yalnız kendi isteğini düşünmek", "ortak kuralları yok saymak"], t.responsibility, "Haklar kullanılırken sorumluluklar da yerine getirilmelidir."),
       q(t.name + " konuşma kartında “Kimden yardım isteyebilirim?” sorusu vardır. En uygun cevap hangisidir?", [t.helper, "tanımadığı biri", "hiç kimse", "yalnızca yaşıtı"], t.helper, "Bu durumda güvenli yardım kaynağı “" + t.helper + "”dır.", visual("Yardım kaynakları", { question: "Kimden yardım istemeliyim?", answer: t.helper })),
       q(t.hero + " “" + t.rule + "” kuralına uyarsa bunun en önemli nedeni ne olur?", [t.reason, "daha çok sorun çıkarmak", "çevresini rahatsız etmek", "işini geciktirmek"], t.reason, "Kuralın temel amacı " + t.reason + "tır."),
       q(t.action + " ile " + t.responsibility + " davranışlarının ortak yönü nedir?", [t.focus, t.wrong, "başkalarına zarar vermek", "kurallardan kaçmak"], t.focus, "İki davranış da " + t.focus + " düşüncesini destekler."),
@@ -139,6 +139,32 @@
       9: scenarioVisual("meeting", "Park krokisinde çeşme, büyük ağaç, danışma kulübesi ve iki giriş var. Aile planı, “Birbirimizi göremezsek danışma kulübesinde buluşacağız.” diyor.", "Ailesini parkta göremeyen çocuk, çizimdeki plana göre ne yapmalı?", ["Danışma kulübesine gidip görevliye buluşma planını söylemeli.", "Ağaçların arasına gidip tek başına ailesini aramalı.", "En yakın girişten parktan ayrılmalı.", "Çeşmede beklemeli, çünkü çeşme işareti daha büyük."], "Danışma kulübesine gidip görevliye buluşma planını söylemeli.", "Aile buluşma yerini önceden belirlemiş. Kroki, danışma kulübesini parkın içinde gösteriyor. Oraya gitmek ve görevliye anlaşmayı söylemek, başka bir yerde oyalanmaktan daha uygundur."),
     },
   };
+  function lifeEvidence(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g3-life-evidence-" + name + ".svg", imageAlt: alt };
+  }
+  const authoredByTopic = {
+    "sagligim-ve-guvenligim": scenarioVisuals,
+    "ben-ve-okulum": {
+      kolay: { 7: lifeEvidence("book-rule", "Ödünç alma panosunda üç adım var: kitabı seç, adını listeye yaz, cuma günü geri getir. Ela kitabı seçti.", "Ela, kitabı eve götürmeden önce ne yapmalı?", ["Cuma günü için başka bir kitap seçmeli.", "Adını ödünç alma listesine yazmalı.", "Kitabı arkadaşının sırasına bırakmalı.", "Kitabın adını panodan silmeli."], "Adını ödünç alma listesine yazmalı.", "Panoda kitap seçmek ilk adım. Ela bu adımı tamamladı. Cuma günü iade etmeden önce kitabı kimin aldığının bilinmesi için adını listeye yazmalı.") },
+      orta: { 4: lifeEvidence("meeting-order", "Grup panosunda söz sırası Ada, Mert ve Nisa olarak yazıyor. Ada ve Mert’in yanında “Anlattı”, Nisa’nın yanında “Bekliyor” yazıyor.", "Oylamaya geçmeden önce grup hangi adımı atmalı?", ["Mert’ten fikrini yeniden anlatmasını istemeli.", "İlk konuşanın fikrini seçmeli.", "Nisa’nın fikrini dinlemeli.", "Kimin konuştuğuna bakmadan oy vermeli."], "Nisa’nın fikrini dinlemeli.", "Ada ve Mert konuşmuş, Nisa henüz bekliyor. Grubun kararından önce Nisa’ya da söz verilirse herkes fikrini paylaşmış olur.") },
+    },
+    "ailem-ve-toplum": {
+      kolay: { 7: lifeEvidence("park-board", "Parktaki levhada çim alanda piknik yapılabildiği ve bisikletin yalnızca çizgili yolda sürülebildiği yazıyor.", "Bisikletiyle parka gelen Selin, levhaya uygun olarak nerede sürmeli?", ["Yalnızca çizgili yolda.", "Piknik örtülerinin arasında.", "Çim alanın boş bölümünde.", "Çim alan ile yolun her ikisinde."], "Yalnızca çizgili yolda.", "Levha çim alanı piknik için, çizgili yolu ise bisiklet için ayırıyor. Çim alan boş olsa da levhadaki bisiklet yolu değişmez.") },
+      orta: { 4: lifeEvidence("task-rotation", "Görev tablosu: pazartesi sofrayı İpek kurdu, kediyi Alp besledi. Salı günü görevler değişti: sofrayı Alp kurdu, kediyi İpek besledi. Çarşamba satırı boş.", "İpek ve Alp çarşamba günü de bir önceki günle görev değiştirecek. Çarşamba satırı nasıl doldurulmalı?", ["Sofra: Alp; kedi: İpek.", "Sofra: İpek; kedi: İpek.", "Sofra: Alp; kedi: Alp.", "Sofra: İpek; kedi: Alp."], "Sofra: İpek; kedi: Alp.", "Son dolu satır olan salıya bak: Alp sofrayı kurdu, İpek kediyi besledi. Yer değiştirince çarşamba sofrayı İpek kurar, kediyi Alp besler. İkisi de bir görev üstlenir.") },
+    },
+    "yasadigim-yer-ve-ulkem": {
+      kolay: { 7: lifeEvidence("museum-label", "Bir müze etiketinde “Nesne: Dokuma tezgâhı”, “Kullanım: Kumaş dokuma” ve “Malzeme: Ahşap” yazıyor.", "Müze etiketindeki nesne geçmişte hangi iş için kullanılmış?", ["Su taşımak için.", "Ahşap kesmek için.", "Kumaş dokumak için.", "Tahıl öğütmek için."], "Kumaş dokumak için.", "Etikette “Malzeme” nesnenin neyden yapıldığını, “Kullanım” ne işe yaradığını söyler. Tezgâh ahşaptan yapılmış ama kullanım satırına göre kumaş dokumaya yarıyor.") },
+      orta: { 4: lifeEvidence("visit-program", "Cumartesi ziyaret panosu: eski fotoğraflar saat 10.00 ve 14.00’te; dokuma araçları saat 11.00 ve 15.00’te gösteriliyor.", "Ailesiyle 10.30’da gelip 13.00’te ayrılacak olan Deniz, hangi gösterimi izleyebilir?", ["Eski fotoğraflar, 10.00.", "Dokuma araçları, 11.00.", "Eski fotoğraflar, 14.00.", "Dokuma araçları, 15.00."], "Dokuma araçları, 11.00.", "Önce 10.30’dan önce başlayan 10.00 gösterimini ele. Sonra 13.00’ten sonraki 14.00 ve 15.00 saatlerini ele. Geriye 11.00’deki dokuma araçları gösterimi kalır.") },
+    },
+    "doga-ve-cevre": {
+      kolay: { 7: lifeEvidence("paper-trays", "Sınıfta iki kâğıt kutusu var: “Tekrar kullan” ve “Kâğıt geri dönüşümü”. İlk kutuda yalnız bir yüzü dolu bir kâğıt, ikinci kutuda iki yüzü dolu bir kâğıt var.", "Toprak not yazmak istiyor. Yeni kâğıt harcamadan hangi seçimi yapabilir?", ["Geri dönüşüm kutusundaki iki yüzü dolu kâğıdı seçmek.", "İki kutudaki kâğıtları da çöpe atmak.", "İki yüzü dolu kâğıda yeni bir sayfa yapıştırmak.", "Tekrar kullan kutusundaki kâğıdın boş yüzüne yazmak."], "Tekrar kullan kutusundaki kâğıdın boş yüzüne yazmak.", "İlk kutudaki kâğıdın bir yüzü hâlâ boş. Toprak notunu o yüze yazabilir. Böylece kâğıdı geri dönüşüme göndermeden önce bir kez daha kullanmış olur.") },
+      orta: { 4: lifeEvidence("quiet-observation", "Park krokisinde kuş yuvası olan ağaç, ağacın yanındaki patika ve uzaktaki gözlem noktası işaretli. Görevli levhasında “Yuvaya yaklaşmadan sessizce izleyin” yazıyor.", "Sınıf kuşları izlemek ve gözlemlerini yazmak istiyor. Hangi plan levhaya uyar?", ["Gözlem noktasından sessizce bakıp gördüklerini not almak.", "Ağacın yanındaki patikada toplanıp yuvayı yakından saymak.", "Sessizce ağacın altına gidip beklemek.", "Gözlem noktasından seslenip kuşları çağırmak."], "Gözlem noktasından sessizce bakıp gördüklerini not almak.", "Levha yuvaya yaklaşmadan sessizce izlemeyi istiyor. Krokide bunun için uzakta bir gözlem noktası var. Oradan sessizce bakıp not almak, kuşları yuvadan çıkarmaya çalışmadan gözlem yapmayı sağlar.") },
+    },
+    "bilim-teknoloji-ve-sanat": {
+      kolay: { 7: lifeEvidence("exhibit-steps", "Atölye planı üç kutu: ilki “Taslağı çiz” ve tamamlandı, ikincisi “Renkleri dene” ve boş, üçüncüsü “Afişi sergile” ve boş.", "Atölye planına göre Lina şimdi ne yapmalı?", ["Taslağın ilk adımını silmeli.", "Afişi hemen sergilemeli.", "Seçtiği renkleri denemeli.", "Afişi toplayıp atölyeyi bitirmeli."], "Seçtiği renkleri denemeli.", "İlk kutuda taslak tamamlandı. Sergileme, renk denemesinden sonra geliyor. Bu nedenle Lina önce renklerin birlikte nasıl göründüğünü denemeli.") },
+      orta: { 4: lifeEvidence("bridge-model", "Eşit uzunlukta aynı kartondan yapılan iki köprü aynı açıklığa konmuş. Düz karton 2, katlı karton 5 eşit küp taşıdı.", "Sadece bu denemeye dayanarak hangi sonuca ulaşılır?", ["Katlanan her türlü karton her zaman beş küp taşır.", "Bu denemede katlı karton, düz kartondan daha çok küp taşıdı.", "Düz karton hiç yük taşıyamadı.", "Katlı kartonun rengi taşıdığı küp sayısını artırdı."], "Bu denemede katlı karton, düz kartondan daha çok küp taşıdı.", "İki karton aynı malzemeden ve aynı uzunlukta; küpler de eşit. Düz karton 2, katlı karton 5 küp taşıdı. Bu sonuç yalnızca denenen düzenekleri karşılaştırır; her malzeme için aynı olacağını göstermez.") },
+    },
+  };
   const builders = { kolay: easy, orta: medium, zor: hard };
   const tests = [];
   Object.keys(themes).forEach(function (topic) {
@@ -146,7 +172,7 @@
     difficulties.forEach(function (difficulty) {
       const slug = "3-sinif-hayat-bilgisi-" + topic + "-" + difficulty + "-test-1";
       const questions = builders[difficulty](theme).map(function (baseQuestion, index) {
-        const authored = topic === "sagligim-ve-guvenligim" ? scenarioVisuals[difficulty][index + 1] : null;
+        const authored = authoredByTopic[topic]?.[difficulty]?.[index + 1];
         const question = authored || baseQuestion;
         if (!authored) question.question = "3. sınıf " + difficulty + ": " + question.question;
         question.id = index + 1;
