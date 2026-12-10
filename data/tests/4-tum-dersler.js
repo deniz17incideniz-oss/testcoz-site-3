@@ -762,6 +762,25 @@
       8: massVisual("mix", "Başlangıçta 2 kg un var. Önce 4 küçük torbanın her birine 180 g konuyor. Kalan un, 400 g alan büyük torbalara doldurulacak.", "Kaç büyük torba tamamen dolar ve kaç gram un açıkta kalır?", ["3 torba, 80 g", "4 torba, 80 g", "3 torba, 280 g", "5 torba, 0 g"], "3 torba, 80 g", "Küçük torbalara 4 × 180 = 720 g gider. 2.000 − 720 = 1.280 g kalır. Üç büyük torba 3 × 400 = 1.200 g alır; 80 g artar. Dördüncü torbayı doldurmak için 1.600 g gerekirdi."),
     },
   };
+  function liquidVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-liquid-" + name + ".svg", imageAlt: alt };
+  }
+  const liquidVisuals = {
+    kolay: {
+      1: liquidVisual("marks", "Ölçekli kapta 200, 300, 400 ve 500 mL işaretli. Her iki etiketli çizgi arasında bir kısa çizgi var. Su düzeyi 300 ile 400’ün tam ortasındaki kısa çizgide.", "Ölçekli kaptaki su kaç mililitredir?", ["250 mL", "300 mL", "350 mL", "400 mL"], "350 mL", "300 ile 400 arasındaki fark 100 mL’dir. Ortadaki çizgiye kadar olan artış bunun yarısı, 50 mL’dir. Su düzeyi 300 + 50 = 350 mL’yi gösterir."),
+      3: liquidVisual("cups", "Dört eş ölçü bardağı tam dolu. Her birinde 250 mL yazıyor.", "Dört bardaktaki su kaç litre eder?", ["1 L", "2 L", "4 L", "250 L"], "1 L", "Her bardaktaki 250 mL’yi dört kez toplarız: 4 × 250 = 1.000 mL. 1.000 mL, 1 L’ye eşittir."),
+      5: liquidVisual("space", "Sürahinin dolu çizgisi 900 mL. Su düzeyi 600 mL çizgisine kadar geliyor.", "Sürahiyi dolu çizgisine kadar doldurmak için kaç mililitre su eklenmeli?", ["200 mL", "300 mL", "600 mL", "900 mL"], "300 mL", "Dolu çizgisi 900 mL’yi gösteriyor ama şu anda 600 mL var. Eklenecek miktar, bu iki değerin farkıdır: 900 − 600 = 300 mL."),
+    },
+    orta: {
+      1: liquidVisual("compare", "A kabının etiketi 1 L 200 mL, B kabının etiketi 950 mL. İkisi de tam dolu.", "A kabındaki sıvı B kabındakinden kaç mililitre fazladır?", ["50 mL", "150 mL", "250 mL", "350 mL"], "250 mL", "A’daki 1 L 200 mL = 1.200 mL’dir. İki değeri aynı birimde çıkarırız: 1.200 − 950 = 250 mL."),
+      4: liquidVisual("transfer", "Bir ölçü kabı aktarım öncesi 800 mL, aktarım sonrası 450 mL gösteriyor. Aktarılan su boş bir kaba gidiyor.", "Aktarımda hiç su dökülmedi. Başta boş olan kapta şimdi kaç mililitre su vardır?", ["250 mL", "350 mL", "450 mL", "1.250 mL"], "350 mL", "İlk kaptaki su 800 mL’den 450 mL’ye düştü. Aradaki 800 − 450 = 350 mL fark, diğer kaba geçen miktardır."),
+      7: liquidVisual("width", "Dar K kabında su seviyesi daha yüksek, okunan miktar 400 mL. Geniş L kabında su seviyesi daha alçak, okunan miktar 600 mL.", "Hangi kapta kaç mililitre daha fazla su bulunur?", ["K’de, 200 mL", "L’de, 200 mL", "K’de, 400 mL", "İkisinde de eşit."], "L’de, 200 mL", "Farklı genişlikte kaplarda suyun yüksekliğine değil, ölçeğin gösterdiği miktara bakarız. L’de 600 mL, K’de 400 mL var. 600 − 400 = 200 mL daha fazla su L’dedir."),
+    },
+    zor: {
+      4: liquidVisual("overflow", "A kabında 1 L 250 mL su var. B kabının kapasitesi 1 L, içinde 350 mL su var. Ok A’dan B’ye aktarımı gösteriyor.", "A’daki suyun tamamı B’ye dökülüyor. B dolunca artan su taşarak boş C kabına akıyor. Hiç su kaybolmazsa C’de kaç mililitre birikir?", ["250 mL", "350 mL", "600 mL", "650 mL"], "600 mL", "B’nin boş kısmı 1.000 − 350 = 650 mL’dir. A’dan 1.250 mL gelince 650 mL’si B’ye sığar. Geri kalan 1.250 − 650 = 600 mL, C’ye akar."),
+      8: liquidVisual("packs", "Bir aktarım kabı 1 L 750 mL alır. Kullanılabilecek tam dolu şişeler 750 mL ve 500 mL’liktir; her iki türden yeterince vardır.", "Her seçilen şişenin tamamı boşaltılacak. Kabı taşırmadan tam doldurmak için en az kaç şişe ve hangi türler gerekir?", ["2 şişe: iki tane 750 mL", "3 şişe: bir 750 mL ve iki 500 mL", "3 şişe: iki 750 mL ve bir 500 mL", "4 şişe: dört tane 500 mL"], "3 şişe: bir 750 mL ve iki 500 mL", "Hedef 1.750 mL’dir. İki şişenin en büyük toplamı 750 + 750 = 1.500 mL, yani yetmez. 750 + 500 + 500 = 1.750 mL olduğundan üç şişe hem yeterli hem en az sayıdır."),
+    },
+  };
   function math(topic,difficulty){if(topic==="dogal-sayilar"&&difficulty==="orta")return naturalNumbersMedium;if(topic==="cevre-olcme"&&difficulty==="zor")return perimeterHard.map((row,i)=>perimeterVisuals.zor[i+1]||row);const k={kolay:1,orta:2,zor:3}[difficulty], out=[];for(let i=1;i<=10;i++){
     if(topic==="dogal-sayilar"){const n=12000+k*7000+i*431, ans=Math.floor(n/100)%10*100;out.push(numQ(n+" sayısının yüzler basamağındaki rakamın basamak değeri kaçtır?",ans,100,"Yüzler basamağındaki rakam 100 ile çarpılır."));}
     else if(topic==="toplama"){const a=1200*k+i*137,b=600*k+i*83;out.push(numQ(a+" + "+b+" işleminin sonucu kaçtır?",a+b,10,"Toplananlar basamaklarına göre toplanır."));}
@@ -779,6 +798,7 @@
     else if(topic==="alan-olcme"){const a=3*k+i,b=2+k+(i%4);out.push(numQ("Kenarları "+a+" birim ve "+b+" birim olan dikdörtgen kaç birimkaredir?",a*b,b,"Alan, iki kenar uzunluğunun çarpımıdır."));}
     else if(topic==="tartma"&&massVisuals[difficulty]?.[i]){out.push(massVisuals[difficulty][i]);}
     else if(topic==="tartma"){const kg=2*k+i,g=250*(i%4);out.push(numQ(kg+" kg "+g+" g kaç gramdır?",kg*1000+g,250,"1 kilogram 1000 gramdır."));}
+    else if(topic==="sivi-olcme"&&liquidVisuals[difficulty]?.[i]){out.push(liquidVisuals[difficulty][i]);}
     else if(topic==="sivi-olcme"){const l=2*k+i,ml=250*(i%4);out.push(numQ(l+" L "+ml+" mL kaç mililitredir?",l*1000+ml,250,"1 litre 1000 mililitredir."));}
     else if(topic==="veri"&&dataVisuals[difficulty]?.[i]){out.push(dataVisuals[difficulty][i]);}
     else if(topic==="veri"){const a=5*k+i,b=7*k+2*i,c=4*k+3*i;out.push(numQ("Bir tabloda pazartesi "+a+", salı "+b+", çarşamba "+c+" kitap okunmuştur. Toplam kaç kitap okunmuştur?",a+b+c,2,"Üç güne ait veriler toplanır."));}
