@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="148" viewBox="0 0 480 148" font-family="Arial, sans-serif" fill="#16324b">
+<rect x="1" y="1" width="478" height="146" rx="11" fill="#f4f8fe" stroke="#a9c0d0" stroke-width="2"/>
+<text x="24" y="37" font-size="24" font-weight="700" text-anchor="start">Sınıfta kâğıt kullanımı</text><rect x="19" y="55" width="442" height="36" rx="11" fill="#ffffff" stroke="#a9c0d0" stroke-width="2"/><text x="31" y="80" font-size="20" font-weight="650" text-anchor="start">Tekrar kullan</text><text x="245" y="80" font-size="20" font-weight="500" text-anchor="start">Bir yüzü boş</text><rect x="19" y="99" width="442" height="36" rx="11" fill="#edf6f4" stroke="#a9c0d0" stroke-width="2"/><text x="31" y="124" font-size="20" font-weight="650" text-anchor="start">Kâğıt geri dönüşümü</text><text x="245" y="124" font-size="20" font-weight="500" text-anchor="start">İki yüzü dolu</text>
+</svg>
