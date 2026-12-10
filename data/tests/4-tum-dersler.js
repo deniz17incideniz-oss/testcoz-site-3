@@ -632,6 +632,25 @@
       8: peopleVisual("interview", "İki tanışma kartı var. Irmak okulda sessiz, arkadaşlarıyla bahçede oyun kurmayı seviyor. Umut sınıfta fikrini kolayca söylüyor, yeni bir grupta önce dinlemeyi seçiyor.", "Bu iki kart hangi düşünceyi destekler?", ["Bir kişinin davranışı bulunduğu ortama göre değişebilir.", "Sınıfta sessiz olan biri hiçbir ortamda oyun kuramaz.", "Sınıfta konuşkan olan biri yeni grupta da hep önce konuşur.", "İki öğrencinin her ortamdaki davranışları aynıdır."], "Bir kişinin davranışı bulunduğu ortama göre değişebilir.", "Irmak’ın sınıftaki davranışı ile bahçedeki davranışı aynı değil. Umut da tanıdığı sınıfta konuşurken yeni grupta önce dinliyor. İkisi de bir kişinin tek bir ortamda görülen davranışla tanımlanamayacağını gösterir."),
     },
   };
+  function spellingVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-spelling-" + name + ".svg", imageAlt: alt };
+  }
+  const spellingVisuals = {
+    kolay: {
+      1: spellingVisual("map", "Krokinin anahtarında A parkın tam adını, B bir çeşmeyi gösteriyor. Kroki üzerindeki A tabelasında “güneş parkı” yazıyor.", "A tabelası parkın tam adını gösterecek. Hangi yazım kullanılmalı?", ["Güneş Parkı", "Güneş parkı", "güneş Parkı", "güneş parkı"], "Güneş Parkı", "Anahtar, A’nın belirli bir yerin adı olduğunu gösteriyor. Burada ‘Parkı’ da yer adının bir parçası. Bu yüzden iki kelimenin de ilk harfi büyük yazılır: Güneş Parkı."),
+      3: spellingVisual("start", "İki satırlık günlükte ilk satır “Sabah çantamı hazırladım.”, ikinci satır “sonra okula yürüdüm.” şeklinde. İkinci satırdaki ilk harf çerçeveli.", "Çerçeveli harf nasıl düzeltilmeli?", ["s yerine S yazılmalı.", "S yerine s yazılmalı.", "İlk harf silinmeli.", "İkinci cümlede bütün harfler büyük yazılmalı."], "s yerine S yazılmalı.", "İlk satırdaki nokta bir cümleyi bitirir. ‘Sonra’ yeni cümlenin ilk kelimesidir. Bu yüzden yalnız ilk harf büyük yazılır: ‘Sonra okula yürüdüm.’"),
+      5: spellingVisual("holiday", "Okul panosundaki afişte “cumhuriyet bayramı” yazıyor. Afişin altındaki not, bunun bayramın tam adı olduğunu söylüyor.", "Afişteki bayram adı nasıl yazılmalı?", ["Cumhuriyet Bayramı", "Cumhuriyet bayramı", "cumhuriyet Bayramı", "cumhuriyet bayramı"], "Cumhuriyet Bayramı", "Afiş genel olarak bir bayramdan değil, adı belli bir bayramdan söz ediyor. Bu tam adda ‘Cumhuriyet’ ve ‘Bayramı’ büyük harfle başlar: Cumhuriyet Bayramı."),
+    },
+    orta: {
+      1: spellingVisual("destination", "Gezi biletinde Nereye? kutusunda Edirne yazıyor. Duyuru taslağında “Sınıfımız [boşluk] gidiyor.” cümlesi var.", "Taslakta boşluk nasıl doldurulmalı?", ["Edirne’ye", "Edirneye", "edirne’ye", "Edirne de"], "Edirne’ye", "Bilette gidilen şehir Edirne, yani özel ad. ‘Nereye?’ sorusuna yanıt veren ‘-ye’ eki şehir adından kesme işaretiyle ayrılır. Şehir adının ilk harfi de büyük kalır: Edirne’ye."),
+      4: spellingVisual("time", "Örnek programda Film: 14.30, Sergi: 15.00 yazıyor. Duyuru taslağı “Film saat [boşluk] başlayacak.”", "Filmin saatini taslağa hangi biçimde yazmalıyız?", ["14.30’da", "14:30 da", "14.30’te", "15.00’te"], "14.30’da", "Programdaki film saati 14.30’dur; 15.00 sergiye aittir. Saat ve dakika noktayla ayrılır. ‘Otuz’ sesine uygun ek ‘-da’dır ve kesme işaretiyle yazılır: 14.30’da."),
+      7: spellingVisual("ordinal", "Yarışma çizelgesinde Elif 1., Deniz 2., Sarp 3. Yazı alanında “Deniz yarışmayı [boşluk] sırada bitirdi.” yazıyor.", "Sıra sayısını rakam ve ekle göstereceğiz. Boşluğa ne yazılmalı?", ["2’nci", "2.’nci", "2nci", "2’inci"], "2’nci", "Tabloda Deniz ikinci sıradadır. ‘İkinci’ sözcüğünün sıra eki rakama yazılırken kesme işaretiyle ayrılır: 2’nci. Eki yazdığımız için ayrıca sıra noktası koymayız."),
+    },
+    zor: {
+      4: spellingVisual("two-edits", "Editör tablosunda A satırında “İzmirden” yerine “İzmir’den”, B satırında “Yağmur İlkokulu’na” yerine “Yağmur İlkokuluna” yazılmış.", "A ve B satırlarında kesme işaretinin farklı kullanılmasının nedeni nedir?", ["A şehir adı, B kurum adıdır.", "A şehir adı, B özel ad değildir.", "İki adda da ek kesmeyle ayrılmalıydı.", "İki adda da kesme işareti kaldırılmalıydı."], "A şehir adı, B kurum adıdır.", "İzmir bir şehir adıdır ve ayrılma eki kesmeyle ayrılır: İzmir’den. Yağmur İlkokulu bir kurum adıdır; kurum adlarına gelen ekler kesmeyle ayrılmaz. Bu nedenle iki editör düzeltmesi de doğrudur."),
+      8: spellingVisual("poster", "Afiş taslağı: “kulübümüz geziye çıkıyor.”, “Hedef: eskişehir”, “Hareket: 09.00”. Paylaşım notu, ilk cümleyi düzeltmeyi ve hedefi “nereye?” sorusuna yanıt olacak şekilde yazmayı istiyor.", "Hem yazımı hem afişteki hedefi ve saati koruyan paylaşım hangisidir?", ["Kulübümüz saat 09.00’da Eskişehir’e gidiyor.", "Kulübümüz saat 09.00’da eskişehir’e gidiyor.", "Kulübümüz saat 09.00’da Eskişehirde buluşuyor.", "Kulübümüz saat 10.00’da Eskişehir’e gidiyor."], "Kulübümüz saat 09.00’da Eskişehir’e gidiyor.", "Cümle büyük harfle başlar. Hedef Eskişehir’dir; şehir adı büyük yazılır ve yönelme eki kesmeyle ayrılır: Eskişehir’e. Taslaktaki 09.00 saati korunur; ‘dokuz’a gelen ek ‘-da’dır."),
+    },
+  };
   Object.entries(verbalSubjects).forEach(([subject,{name,topics}])=>{
     Object.entries(topics).forEach(([topic,config])=>{
       levels.forEach(d=>{
@@ -650,7 +669,8 @@
           : subject === "ingilizce" && topic === "my-day" ? myDayVisuals[d]
           : subject === "sosyal-bilgiler" && topic === "bilim-teknoloji-ve-toplum" ? technologySocietyVisuals[d]
           : subject === "sosyal-bilgiler" && topic === "etkin-vatandaslik" ? civicVisuals[d]
-          : subject === "sosyal-bilgiler" && topic === "birey-ve-toplum" ? peopleVisuals[d] : null;
+          : subject === "sosyal-bilgiler" && topic === "birey-ve-toplum" ? peopleVisuals[d]
+          : subject === "turkce" && topic === "yazim-kurallari" ? spellingVisuals[d] : null;
         if (illustrated) {
           for (const [index, question] of Object.entries(illustrated)) questionSet[Number(index)-1] = question;
         }
