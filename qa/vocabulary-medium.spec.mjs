@@ -7,13 +7,13 @@ const expected = [
   ['sınıf kitaplığı', 'Tavsiye', 'yapılması uygun görülen bir şeyi'],
   ['hepimiz tedirgindik', 'Sabahki sunumda hepimiz rahattık.', 'kaygı veya huzursuzluk'],
   ['avludaki iki gül', 'Bu komik fotoğrafa istediğin kadar gül.', 'yani gülmeyi bildirir'],
-  ['sıcak davrandı', 'İçten', 'içten ve yakın davrandıklarını'],
+  ["B’de “sıcak”", "İçten ve samimi bir davranışı", "selam ve davet"],
   ['hatırı sayılır miktarda', 'Oldukça çok', 'azımsanmayacak kadar çok'],
   ['gün sayıyordu', 'Yeni okulunun açılmasını sabırsızlıkla beklediğini', 'takvim hesabı yapmak değil'],
-  ['cevap anahtarını', 'Soruların doğru cevaplarını', 'doğru cevap listesidir'],
+  ["cevap anahtarını", "B’deki doğru seçeneklerin listesi", "doğru seçenek harfleriyle"],
   ['bisiklet tamir etmiş', 'Akıl akıldan üstündür.', 'başkasının deneyiminden ve bilgisinden'],
   ['Çamura basınca iz kaldı', 'Masada bardağın yuvarlak izi vardı.', 'gözle görülen işaretlerdir'],
-  ['deniz kabuklarını', 'Karayla suyun birleştiği kenar', 'su ile karanın birleştiği kenardır'],
+  ["Elif kıyıya indi", "Kara ile suyun birleştiği yer", "kara ile suyun buluştuğu kenarda"],
 ];
 test('medium vocabulary exercises use context and worked explanations at 320 pixels', async ({ page }) => {
   await page.route('https://**/*', r => r.abort());

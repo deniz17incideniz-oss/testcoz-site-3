@@ -6,10 +6,10 @@ const model = tests.find(t => t.slug === slug);
 const expected = [
   ['hikâyeyi dün okudum', 'Öykü', 'Hikâye ve öykü eş anlamlıdır'],
   ['yarış pazar sabahı', 'Bitmek', 'ilk anını, bitmek ise sonunu'],
-  ['bu yaz köyde', 'Yılın sıcak mevsimi', 'bir mevsimin adıdır'],
+  ["Takvimdeki ipucuna", "Bir mevsim", "haziran, temmuz ve ağustostur"],
   ['fırından taze ekmek', 'Yeni pişmiş', 'henüz bayatlamamış'],
-  ['kitabın kapağı yırtıldı', 'Defter yerine getirdiğim romanın kapağı maviydi.', 'kitabın dış bölümüdür'],
-  ['geometri terimidir', 'Yalnız ikinci cümlede', 'geometrik bir şeklin kenarlarından'],
+  ["hangi parçayla", "A’da okun gösterdiği parça", "kitabın dış yüzünü gösterir"],
+  ["geometri terimi olarak", "Yalnız B’de", "geometrik şeklin kenarını"],
   ['ağzı kulaklarına vardı', 'Çok sevinmiştir.', 'çok sevinmek anlamına gelir'],
   ['sözlükte “muz”dan önce', 'Limon', 'l, m’den önce gelir'],
   ['yağmur kesilince', 'Durmak', 'artık yağmaz'],

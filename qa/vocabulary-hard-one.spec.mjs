@@ -5,13 +5,13 @@ import { tests } from '../scripts/load-bank.mjs';
 const slug = '4-sinif-turkce-soz-varligi-zor-test-1';
 const model = tests.find(t => t.slug === slug);
 const expected = [
-  ['Elif kapağı', 'Kapalı durumdan çıkarmak / konuşmaya başlamak', 'bir konudan söz etmeye başlamıştır'],
+  ["Elif kapağı açtı", "Kapalı olanı kaldırmak; bir konuyu konuşmaya başlamak", "neyin açıldığı"],
   ['Arızanın kaynağını', 'Arızanın nedenini', 'arızanın neden oluştuğunu'],
   ['fiziksel bir genişliği', 'Ekip, geniş salona yan yana üç masa yerleştirdi.', 'ölçülebilen bir boyuttur'],
   ['çehre', 'Güneşte kaldığı için yüzü kızarmıştı.', 'Çizgileri sayan “yüz” sayıdır'],
   ['Türkçe dersine', 'Öğretmen, “gözlük” sözcüğünün kökünü sordu.', '“göz”dür'],
   ['üçüncü sıradadır', 'böğürtlen', 'bozkır, böcek, böğürtlen, börülce'],
-  ['patikanın dar', 'Yan yana değil, tek sıra yürümeleri', 'yan yana yürüyememesi'],
+  ["patika”nın burada dar", "Yürüyenlerin patikada peş peşe ilerlemesi", "yolun genişliğiyle ilgili"],
   ['sorumluluğu üstlenmesini', 'Elini taşın altına koymak', 'zor bir işin sorumluluğunu almak'],
   ['hangi atasözü', 'Damlaya damlaya göl olur.', 'küçük miktarların zamanla birikerek büyümesini'],
   ['ikinci cümledekiyle aynı', 'Yönergeler açık olunca herkes görevi anladı.', 'Ece’nin dili ve yönergeler kolayca anlaşılır'],
