@@ -838,10 +838,30 @@
       4: additionVisual("mistake", "Basamak tablosunda 4.687 ile 2.758 toplanmış. Öğrenci 7.345 yazmış. Alt satırda birler 5, onlar 4, yüzler 3, binler 7.", "Bu toplamadaki hata hangi elde unutulduğunda oluşur?", ["Birlerden onlara aktarılan 1 onluk", "Onlardan yüzlere aktarılan 1 yüzlük", "Yüzlerden binlere aktarılan 1 binlik", "Birlerden yüzlere aktarılan 1 yüzlük"], "Onlardan yüzlere aktarılan 1 yüzlük", "7 + 8 = 15: 5 yazılır, 1 onluk aktarılır. 8 + 5 + 1 = 14: 4 yazılır, 1 yüzlük aktarılmalıdır. 6 + 7 + 1 = 14 olması gerekirken öğrenci burada 13 bulmuştur. Bu nedenle 7.345 yazmıştır; doğru sonuç 7.445’tir."),
     },
   };
+  function subtractionVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-subtraction-" + name + ".svg", imageAlt: alt };
+  }
+  const subtractionVisuals = {
+    kolay: {
+      1: subtractionVisual("bars", "İki karşılaştırma çubuğu aynı yerden başlıyor. A 680, B 520. A’nın B’yi geçen bölümü soru işaretiyle gösterilmiş.", "A rafında B rafından kaç kitap daha fazladır?", ["160", "140", "200", "1.200"], "160", "Çubukların ortak kısmı 520 kitaptır. Önce 680 − 500 = 180, sonra 180 − 20 = 160. A rafında 160 kitap daha vardır."),
+      3: subtractionVisual("jumps", "Sayı doğrusu 640’tan sola doğru iki sıçrama gösteriyor. İlk sıçrama −100 ile 540’a, ikincisi −30 ile soru işaretine gidiyor.", "Bir öğrenci 640’tan 130 çıkarırken görseldeki yolu izliyor. Hangi sayıda durur?", ["510", "530", "570", "610"], "510", "130 = 100 + 30. İlk sıçrama 640 − 100 = 540’tır. İkinci sıçrama 540 − 30 = 510’dur. Çıkarma yönü sola doğrudur."),
+      5: subtractionVisual("shelf", "Oyun dolabında başlangıçta 420 kutu var. Etkinlik için 150 kutu alınmış.", "Etkinlik için alınanlardan sonra dolapta kaç kutu kalır?", ["270", "280", "370", "570"], "270", "420’den önce 100 çıkar: 320 kalır. Sonra 50 çıkar: 320 − 50 = 270. 270 + 150 = 420 olduğundan sonucu kontrol edebilirsin."),
+    },
+    orta: {
+      1: subtractionVisual("zero", "Basamak tablosunda Binler, Yüzler, Onlar, Birler sırasıyla üst satırda 2, 0, 0, 4 ve alt satırda boş, 5, 8, 6 yazılı.", "Bu çıkarma işleminde birler sütununda 14 − 6 yapılır. Bu adımdan hemen önce onlar sütununda kaç onluk kalır?", ["9", "0", "8", "10"], "9", "1 binlik, 10 yüzlüğe çevrilir. Bunlardan 1 yüzlük 10 onluğa çevrilir. Onluklardan 1’i birler sütununa 10 birlik olarak verilir; bu yüzden 10 − 1 = 9 onluk kalır."),
+      4: subtractionVisual("change", "Ödeme fişinde fiyat 385 TL ve verilen para 500 TL. Sayı doğrusunda 385’ten 400’e ve 400’den 500’e oklar var.", "Sayı doğrusunda ileri sayarak para üstünü bul. Kaç lira geri alınır?", ["115 TL", "105 TL", "125 TL", "215 TL"], "115 TL", "385’ten 400’e ulaşmak için 15 TL, 400’den 500’e ulaşmak için 100 TL eklenir. Aradaki fark 15 + 100 = 115 TL’dir."),
+      7: subtractionVisual("difference", "Başlangıç kartında 725 − 398, yeni kartta 727 − 400 yazıyor. Her iki sayı da 2 artırılmış.", "İki işlem karşılaştırıldığında hangisi doğrudur?", ["Fark aynı kalır.", "Fark 2 artar.", "Fark 2 azalır.", "Fark 4 azalır."], "Fark aynı kalır.", "Eksilene 2 eklemek farkı 2 artırır. Çıkana da 2 eklemek farkı 2 azaltır. Etkiler birbirini götürür: 727 − 400 = 327 ve 725 − 398 de 327’dir."),
+    },
+    zor: {
+      6: subtractionVisual("visitors", "Ziyaretçi tablosunda A sergisi cumartesi 1.240, pazar 985; B sergisi cumartesi 1.105, pazar 1.190.", "İki günün toplamında hangi sergiyi kaç kişi daha fazla ziyaret etti?", ["B sergisini 70 kişi", "A sergisini 135 kişi", "B sergisini 205 kişi", "A sergisini 70 kişi"], "B sergisini 70 kişi", "A’nın toplamı 1.240 + 985 = 2.225; B’nin toplamı 1.105 + 1.190 = 2.295. 2.295 − 2.225 = 70, yani iki günde B’ye 70 kişi daha fazla geldi."),
+      9: subtractionVisual("mistake", "Sütunlarda 4.302 − 1.875 yazıyor. Öğrenci sonuç satırına 2.527 yazmış.", "Öğrenci birler ve onlar basamağını doğru hesapladı. Hangi adımı unutmuş olabilir?", ["Onlara verdiği 1 yüzlüğü yüzlerden düşmeyi", "Birliğe verdiği 1 onluğu onlardan düşmeyi", "Yüzlere verdiği 1 binliği binlerden düşmeyi", "Yüzler sütununda 8’den 2’yi çıkarmayı"], "Onlara verdiği 1 yüzlüğü yüzlerden düşmeyi", "Birler 12 − 5 = 7, onlar 9 − 7 = 2. Yüzler, onlara bir yüzlük verdikten sonra 2 kalır. Binlerden 10 yüzlük alınca 12 − 8 = 4 olur. Öğrenci yüzleri 3 bırakıp 13 − 8 = 5 yazmış. Doğru fark 2.427’dir."),
+    },
+  };
   function math(topic,difficulty){if(topic==="dogal-sayilar"&&difficulty==="orta")return naturalNumbersMedium;if(topic==="cevre-olcme"&&difficulty==="zor")return perimeterHard.map((row,i)=>perimeterVisuals.zor[i+1]||row);const k={kolay:1,orta:2,zor:3}[difficulty], out=[];for(let i=1;i<=10;i++){
     if(topic==="dogal-sayilar"){const n=12000+k*7000+i*431, ans=Math.floor(n/100)%10*100;out.push(numQ(n+" sayısının yüzler basamağındaki rakamın basamak değeri kaçtır?",ans,100,"Yüzler basamağındaki rakam 100 ile çarpılır."));}
     else if(topic==="toplama"&&additionVisuals[difficulty]?.[i]){out.push(additionVisuals[difficulty][i]);}
     else if(topic==="toplama"){const a=1200*k+i*137,b=600*k+i*83;out.push(numQ(a+" + "+b+" işleminin sonucu kaçtır?",a+b,10,"Toplananlar basamaklarına göre toplanır."));}
+    else if(topic==="cikarma"&&subtractionVisuals[difficulty]?.[i]){out.push(subtractionVisuals[difficulty][i]);}
     else if(topic==="cikarma"){const b=350*k+i*47,a=b+900*k+i*61;out.push(numQ(a+" − "+b+" işleminin sonucu kaçtır?",a-b,10,"Eksilen sayıdan çıkan sayı çıkarılır."));}
     else if(topic==="carpma"&&multiplicationVisuals[difficulty]?.[i]){out.push(multiplicationVisuals[difficulty][i]);}
     else if(topic==="carpma"){const a=12*k+i,b=3+k+(i%4);out.push(numQ(a+" × "+b+" işleminin sonucu kaçtır?",a*b,b,"Çarpma, eşit grupların toplamını kısa yoldan bulur."));}
