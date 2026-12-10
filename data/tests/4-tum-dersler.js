@@ -537,6 +537,25 @@
       8: economyVisual("reuse", "İki haftalık kantin tablosu: 1. hafta 80 içecek, 80 tek kullanımlık bardak. 2. hafta 100 içecek, 50 tek kullanımlık bardak. 2. hafta kupa seçeneği var.", "Yalnız tablodaki verilere dayanarak hangi sonuca ulaşabiliriz?", ["Daha çok içecek verilmesine rağmen tek kullanımlık bardak sayısı azalmıştır.", "İkinci hafta daha az içecek verildiği için bardak kullanımı azalmıştır.", "Azalmayı yalnızca kupa seçeneğinin sağladığı kesin olarak kanıtlanmıştır.", "Kupa seçeneği açılınca tek kullanımlık bardak kullanımı tamamen bitmiştir."], "Daha çok içecek verilmesine rağmen tek kullanımlık bardak sayısı azalmıştır.", "İçecek sayısı 80’den 100’e çıkarken tek kullanımlık bardak 80’den 50’ye inmiş; 50 sıfır değildir. Tabloda kupa seçeneği görülüyor ama tek başına bu değişimin yalnızca kupadan kaynaklandığını kanıtlamaz."),
     },
   };
+  function heritageVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-heritage-" + name + ".svg", imageAlt: alt };
+  }
+  const heritageVisuals = {
+    kolay: {
+      1: heritageVisual("weaving", "Sergi kartı A’da yan yana renkli iplik ruloları ve baklava desenli bir kilim var. Kart B’de bir tepsi ve hamur parçaları var.", "Hangi kart dokumacılıkla ilgili bir kültürel miras örneğini gösterir?", ["A; iplik ve kilim birlikte gösterilmiş.", "B; hamur parçaları dokumayı gösterir.", "A; kilim pişirme aracı olarak kullanılır.", "İkisi de; her el işi dokumadır."], "A; iplik ve kilim birlikte gösterilmiş.", "Önce görseldeki malzemelere bak: A’da iplik var. Kilim dokumak için iplikler tezgâhta birbirinin altından ve üstünden geçirilir. B’deki hamur ve tepsi yemek hazırlamayla ilgilidir."),
+      3: heritageVisual("timeline", "Üç örnek aile kaydı karışık verilmiş: A, 1995 okul fotoğrafı; B, 1972 mektup; C, 1984 bayram defteri.", "Aile sergisinde kayıtlar en eskiden en yeniye dizilecek. Doğru sıra hangisidir?", ["B, C, A", "A, C, B", "C, B, A", "B, A, C"], "B, C, A", "En küçük yıl 1972, o kayıt B’dir. Sonra 1984 tarihli C gelir. En yeni kayıt 1995 tarihli A’dır. Tarihleri karşılaştırarak B, C, A sırasını buluruz."),
+      5: heritageVisual("rule", "Sergi tabelasında “Camın içindeki eski deftere dokunma. Okumak için masadaki kopyayı kullan.” yazıyor.", "Öğrenci, defterin ilk sayfasını okumak istiyor. Hangi davranış hem okumasını sağlar hem asıl defteri korur?", ["Masadaki kopyayı açmak", "Camı açıp asıl deftere dokunmak", "Asıl defteri masaya taşımak", "Asıl defterin sayfasına işaret koymak"], "Masadaki kopyayı açmak", "Tabeladaki iki ipucunu birleştir: asıl deftere dokunulmaz; kopya okumak için bırakılmıştır. Kopyayı açarsak bilgiye ulaşır, eski sayfalara zarar vermeyiz."),
+    },
+    orta: {
+      1: heritageVisual("source", "İki örnek kaynak: 1982 tarihli davetiyede “Cumartesi halk oyunu gösterisi” yazıyor. 2020’de kaydedilen bir anlatıda “Gösteri pazar günü yapıldı” deniyor.", "Gösterinin hangi gün yapıldığını araştıran öğrenci nasıl ilerlemeli?", ["O günden bir fotoğraf veya etkinlik haberi bulup iki kaynakla karşılaştırmalı.", "Davetiyeyi tek başına yeterli saymalı; plan hiç değişmez.", "Anlatıyı tek başına yeterli saymalı; hatıralar hep aynı kalır.", "İki kayıt farklıysa gösterinin hiç yapılmadığını yazmalı."], "O günden bir fotoğraf veya etkinlik haberi bulup iki kaynakla karşılaştırmalı.", "Davetiye planı, anlatı bir kişinin sonradan hatırladığını gösterir. İkisi farklı günler söylüyor. O günden tarihli bir fotoğraf veya haber, gösterinin gerçekte hangi gün yapıldığını sınamaya yardım eder."),
+      4: heritageVisual("practice", "Üç aktarım kartı: A’da oyunun kuralları yazılıyor; B’de aile büyüğü oyunu gösteriyor; C’de öğrenciler oyunu arkadaşlarına oynatıyor.", "Bu çalışmada geleneksel oyun bilgisinin çocuklara uygulamalı olarak aktarıldığını en açık hangi iki kart gösterir?", ["B ve C", "A ve B", "A ve C", "Yalnız A"], "B ve C", "B’de bir aile büyüğü oyunun nasıl oynandığını gösterir. C’de öğrenciler öğrendikleri oyunu başkalarına oynatır. A kuralları saklar; uygulamalı aktarımı tek başına göstermez."),
+      7: heritageVisual("damage", "Eski kumaş çiziminde yırtık sağ kenarda; bir ok doğrudan kumaşın üzerine güneş ışığı geldiğini gösteriyor.", "Kumaşı inceleyen öğrenci gördüklerini koruma görevlisine nasıl bildirmeli?", ["Yırtığın yerini ve güneş ışığını not etmeli; kumaşa dokunmamalı.", "Güneş izini silmek için kumaşı ıslatmalı.", "Yırtık büyümesin diye üstüne bant yapıştırmalı.", "Yırtığı daha iyi görmek için bezi kenarından çekmeli."], "Yırtığın yerini ve güneş ışığını not etmeli; kumaşa dokunmamalı.", "Çizimde iki durum var: sağ kenarda yırtık ve kumaşın üzerinde doğrudan güneş ışığı. Yerini ve koşulu yazılı bildirmek görevliye yardımcı olur. Islatmak, bantlamak veya çekmek esere zarar verebilir."),
+    },
+    zor: {
+      4: heritageVisual("accounts", "İki örnek aile anlatısı: 1980’de “Bayram sabahı büyüklerimize gider, sonra komşuları ziyaret ederdik.” 2020’de “Önce büyüklerimizi görüntülü arar, sonra komşularımıza uğrarız.”", "Yalnız bu ailenin iki anlatısına dayanarak 1980’den 2020’ye neyin değişmediği söylenebilir?", ["Komşularla yüz yüze bayramlaşmak", "Büyüklerle yüz yüze bayramlaşmak", "Bütün ailelerin aynı şekilde bayramlaşması", "Büyüklerle görüntülü görüşmek"], "Komşularla yüz yüze bayramlaşmak", "Her iki anlatıda da komşulara gidildiği söylenir. Büyüklerle görüşme biçimi değişmiştir: eskiden ziyaret, sonra görüntülü arama. Bu iki kayıt yalnız bir aileye aittir; bütün aileler için sonuç çıkaramayız."),
+      8: heritageVisual("evidence", "Örnek sergi kayıtları: K, 1962 tarihli fotoğrafta dükkân önünde çömlekler; L, 1965 tarihli fişte çömlek satışı; M, 2021 tarihli görüşmede dükkânın kapanışını hatırlayan bir komşu.", "“Bu dükkânda 1965 yılında çömlek satılıyordu.” iddiasını doğrudan destekleyen kaynak hangisidir?", ["L; hem yıl hem satış kayıtta var.", "K; çömlek resmi 1965’te satışı kanıtlar.", "M; görüşmenin tarihi satışın da o yıl olduğunu gösterir.", "K ve M; iki kaynak varsa tarih kesinleşir."], "L; hem yıl hem satış kayıtta var.", "İddia hem 1965 yılını hem satış yapıldığını içerir. K yalnız 1962’de çömlek görüldüğünü gösterir; M kapanışla ilgili bir anlatıdır. L’de ise 1965 tarihi ve satış birlikte yer alır."),
+    },
+  };
   Object.entries(verbalSubjects).forEach(([subject,{name,topics}])=>{
     Object.entries(topics).forEach(([topic,config])=>{
       levels.forEach(d=>{
@@ -550,7 +569,8 @@
           : topic === "basit-elektrik-devreleri" ? circuitVisuals[d]
           : topic === "insan-ve-cevre" ? environmentVisuals[d]
           : topic === "besinlerimiz" ? foodVisuals[d]
-          : subject === "sosyal-bilgiler" && topic === "uretim-dagitim-ve-tuketim" ? economyVisuals[d] : null;
+          : subject === "sosyal-bilgiler" && topic === "uretim-dagitim-ve-tuketim" ? economyVisuals[d]
+          : subject === "sosyal-bilgiler" && topic === "kultur-ve-miras" ? heritageVisuals[d] : null;
         if (illustrated) {
           for (const [index, question] of Object.entries(illustrated)) questionSet[Number(index)-1] = question;
         }
