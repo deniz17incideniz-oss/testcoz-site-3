@@ -5,12 +5,12 @@ const slug = '4-sinif-turkce-cumle-bilgisi-zor-test-1';
 const model = tests.find(t => t.slug === slug);
 const expected = [
   ['Fotoğrafı çerçevelemek','Daha çok tohum ekebilmek için bahçedeki taşları topladık.','daha çok tohum ekmek ise amaçtır'],
-  ['Bazı öğrencilerin geziye','Sınıftaki öğrencilerin bir bölümü geziye katıldı, bir bölümü katılmadı.','iki grubunu açıkça ayırır'],
+  ["Listedeki durumu kesin", "Bazı öğrenciler geziye katıldı, bazıları katılmadı.", "iki grubu açıkça ayırır"],
   ['Zeynep notaları okudu','okudu ve çaldı','iki işi ayrı ayrı bildirir'],
   ['Sadece II. ve III. cümle','Fidanlık bugün kapalı olduğu için yarın tekrar uğrayacağız.','yeniden gitme kararının nedenidir'],
   ['başvuru formunu','Formu en geç cuma günü gönderirsen yarışmaya katılma hakkın olur.','formun belirtilen tarihe dek'],
   ['yalnızca matematik defterini','Dün matematik defterini eve yalnızca Nisa götürdü.','işi yapan başka kimse olmadığı'],
-  ['Elif onu panoya astı','Elif, Enes’in çizimini panoya astı.','çizime gönderme yapar'],
+  ["anlatılan nesne daha açık", "Enes’in çizimini", "neyin asıldığını açıkça bildirir"],
   ['Merdiveni dikkatlice çıktı','Can, öğle arasında merdiveni dikkatlice çıktı.','bunu ne zaman yaptığını'],
   ['Bu çorba fazla tuzlu','Bora tadı değerlendiriyor, görevli kullanılan miktarı bildiriyor.','ölçülebilen bir miktardır'],
   ['Dün kütüphanede Selin’e','Dün kütüphanede kitabı kime verdim?','yüklem “verdim” sonda durur'],

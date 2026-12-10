@@ -670,6 +670,25 @@
       7: contextWordVisual("trail", "Krokide geniş ana yol kapanmış. Yanındaki taşlı patikada yürüyen üç kişi yan yana değil, peş peşe gösterilmiş.", "Hangi görsel ipucu, “patika”nın burada dar bir yol anlamına geldiğini en iyi destekler?", ["Yürüyenlerin patikada peş peşe ilerlemesi", "Ana yolun kapalı olduğunu gösteren işaret", "Yürüyüşçülerin çanta taşıması", "Patikanın yanında taşların bulunması"], "Yürüyenlerin patikada peş peşe ilerlemesi", "Kapalı ana yol neden başka yola girildiğini, çanta ve taşlar ise ortamı gösterir. Patikada kişilerin yan yana değil tek sıra ilerlemesi, yolun genişliğiyle ilgili en doğrudan ipucudur."),
     },
   };
+  function sentenceVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-sentence-" + name + ".svg", imageAlt: alt };
+  }
+  const sentenceVisuals = {
+    kolay: {
+      3: sentenceVisual("where", "Krokide okul binasının arkasında voleybol sahası, önünde küçük bir bahçe ve sağında spor salonu var.", "“Çocuklar okulun arka bahçesinde voleybol oynadı.” cümlesindeki hangi söz, krokideki sahanın yerini belirtir?", ["Okulun arka bahçesinde", "Çocuklar", "Voleybol", "Oynadı"], "Okulun arka bahçesinde", "Krokide saha okulun arkasında. Cümlede “Nerede oynadı?” diye sorunca “okulun arka bahçesinde” yanıtını alırız. Bu söz grubu yapılan işin yerini bildirir."),
+      4: sentenceVisual("who", "Aynı sahnede Bora, masanın yanındaki ablasına su bardağını uzatıyor. Kişiler “Bora” ve “Ablası” olarak etiketli.", "Görseli anlatan “Bora, ablasına bir bardak su getirdi.” cümlesinde işi yapan kimdir?", ["Bora", "Ablası", "Bardak", "Su"], "Bora", "Görselde bardağı uzatan Bora, alan ablasıdır. Cümlede de “Kim getirdi?” sorusunun yanıtı Bora’dır. “Ablasına” suyun kime getirildiğini bildirir."),
+      9: sentenceVisual("fruit", "Çizimde armut, portakaldan daha büyük; portakal, erikten daha büyük gösterilmiş.", "Hangi cümle iki meyveyi büyüklüklerine göre karşılaştırıyor ve çizimle uyuşuyor?", ["Portakal erikten daha büyüktür.", "Erik armuttan daha büyüktür.", "Armut masanın üzerindedir.", "Portakal yuvarlaktır."], "Portakal erikten daha büyüktür.", "Portakal çizimde erikten büyük. “Daha büyüktür” sözü iki meyveyi karşılaştırır. Diğer seçenekler ya büyüklük sırasını ters söyler ya da iki meyveyi karşılaştırmaz."),
+    },
+    orta: {
+      3: sentenceVisual("when", "Zaman şeridinde 08.50: Zeynep çantasını sıranın altına koyar; ardından 09.00: Ders başlar yazıyor.", "“Ders başlamadan önce Zeynep çantasını sıranın altına koydu.” cümlesindeki hangi söz, iki olayın zaman sırasını anlatır?", ["Ders başlamadan önce", "Zeynep", "Sıranın altına", "Çantasını koydu"], "Ders başlamadan önce", "Şeritte çanta 08.50’de konuyor, ders 09.00’da başlıyor. “Ders başlamadan önce” bu sırayı anlatır ve “Ne zaman?” sorusuna yanıt verir. “Sıranın altına” ise yeri gösterir."),
+      6: sentenceVisual("bench", "Bahçe krokisinde A sırası okul kapısına yakın, B sırası bahçenin uzak tarafında. A ile kapı arasında 2 adım, B ile kapı arasında 8 adım yazıyor.", "Krokiye göre iki sırayı okul kapısına yakınlığı bakımından doğru karşılaştıran cümle hangisidir?", ["A sırası, okul kapısına B sırasından daha yakındır.", "B sırası, okul kapısına A sırasından daha yakındır.", "A ile B sıraları okul kapısına eşit uzaklıktadır.", "Her iki sıra da bahçededir."], "A sırası, okul kapısına B sırasından daha yakındır.", "A ile kapı arasında 2, B ile kapı arasında 8 adım var. İki uzaklığı karşılaştırınca A’nın kapıya yakın olduğu görülür. “Her iki sıra da bahçededir.” cümlesi uzaklıkları karşılaştırmaz."),
+      7: sentenceVisual("negative", "Bugünkü etkinlik kartında kişi Mina, yer okul bahçesi, etkinlik ip atlama ve sonuç “Yapılmadı” olarak işaretli.", "Hangi olumsuz cümle görseldeki kişi, yer ve zaman bilgilerini olduğu gibi korur?", ["Mina bugün okul bahçesinde ip atlamadı.", "Mina dün okul bahçesinde ip atlamadı.", "Mina bugün parkta ip atlamadı.", "Ece bugün okul bahçesinde ip atlamadı."], "Mina bugün okul bahçesinde ip atlamadı.", "Kartta kişi Mina, zaman bugün, yer okul bahçesidir. “Yapılmadı” bilgisi için “atladı” yerine “atlamadı” deriz. Doğru cümlede kişi, yer ve zaman aynen kalır."),
+    },
+    zor: {
+      2: sentenceVisual("roster", "Gezi listesinde Elif ve Baran “Katıldı”, Deniz ve Mina “Katılmadı” sütununda.", "“Bütün sınıf geziye katılmadı.” cümlesi yanlış anlaşılabilir. Listedeki durumu kesin olarak anlatan cümle hangisidir?", ["Bazı öğrenciler geziye katıldı, bazıları katılmadı.", "Sınıftan kimse geziye katılmadı.", "Sınıftaki herkes geziye katıldı.", "Yalnızca bir öğrenci geziye katılmadı."], "Bazı öğrenciler geziye katıldı, bazıları katılmadı.", "Kayıtta iki öğrenci katılmış, iki öğrenci katılmamıştır. “Bütün sınıf geziye katılmadı.” ifadesi “kimse katılmadı” diye de anlaşılabilir. “Bazıları” sözü iki grubu açıkça ayırır."),
+      7: sentenceVisual("referent", "İlk karede Enes bir çizimi Elif’e gösteriyor. İkinci karede Elif aynı çizimi duvardaki panoya iliştiriyor.", "“Enes çizimini Elif’e gösterdi. Elif onu panoya astı.” İkinci cümlede “onu” yerine hangi söz yazılırsa anlatılan nesne daha açık olur?", ["Enes’in çizimini", "Elif’in çantasını", "Sınıfın panosunu", "Enes’in kendisini"], "Enes’in çizimini", "İlk karede gösterilen bir çizim var. İkinci karede Elif bu çizimi panoya asıyor. “Onu” yerine “Enes’in çizimini” yazmak neyin asıldığını açıkça bildirir."),
+    },
+  };
   Object.entries(verbalSubjects).forEach(([subject,{name,topics}])=>{
     Object.entries(topics).forEach(([topic,config])=>{
       levels.forEach(d=>{
@@ -690,7 +709,8 @@
           : subject === "sosyal-bilgiler" && topic === "etkin-vatandaslik" ? civicVisuals[d]
           : subject === "sosyal-bilgiler" && topic === "birey-ve-toplum" ? peopleVisuals[d]
           : subject === "turkce" && topic === "yazim-kurallari" ? spellingVisuals[d]
-          : subject === "turkce" && topic === "soz-varligi" ? contextWordVisuals[d] : null;
+          : subject === "turkce" && topic === "soz-varligi" ? contextWordVisuals[d]
+          : subject === "turkce" && topic === "cumle-bilgisi" ? sentenceVisuals[d] : null;
         if (illustrated) {
           for (const [index, question] of Object.entries(illustrated)) questionSet[Number(index)-1] = question;
         }
