@@ -330,6 +330,7 @@ const coreUrls = [
   "",
   "hakkimizda.html",
   "icerik-yaklasimimiz.html",
+  "calisma-kagitlari.html",
   "iletisim.html",
   "gizlilik-politikasi.html",
   "kullanim-sartlari.html",
