@@ -461,6 +461,25 @@
       8: matterVisual("absorb", "Her malzemeye 20 mL su verilmiş. Kapta 1 dakika sonra kalan su: A 12 mL, B 5 mL, C 18 mL.", "Eş büyüklükteki malzemelere aynı miktarda su verildi. Su kaybı olmadı; kapta kalan su malzemenin emmediği kısımdır. En çok suyu hangisi, ne kadar emmiştir?", ["A, 12 mL", "B, 5 mL", "B, 15 mL", "C, 18 mL"], "B, 15 mL", "Emilen miktarı bulmak için kalan suyu 20 mL’den çıkar. A: 8 mL, B: 15 mL, C: 2 mL. Kapta en az su bırakan B, en çok suyu emmiştir."),
     },
   };
+  function circuitVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-circuit-" + name + ".svg", imageAlt: alt };
+  }
+  const circuitVisuals = {
+    kolay: {
+      1: circuitVisual("parts", "Pil devrenin üstünde, anahtar sağda, ampul altta. A oku pile, B oku anahtara, C oku ampule, D oku bir kabloya gidiyor.", "Devrede ışık veren parça hangi harfle gösterilmiştir?", ["A", "B", "C", "D"], "C", "C, ampulü gösterir. Pil enerji sağlar, anahtar yolu açıp kapatır ve kablolar parçaları birbirine bağlar. Işık veren parça ampuldür."),
+      3: circuitVisual("switch", "İki devrede de bir pil, bir ampul ve bir anahtar var. A’da anahtarın iki ucu arasında boşluk var. B’de iki uç birbirine değiyor.", "Çizimde tüm parçalar sağlamdır. Hangi devrede ampul yanar?", ["Yalnız A", "Yalnız B", "A ve B", "Hiçbiri"], "Yalnız B", "B’de anahtar kapalıdır ve pilin iki ucu arasında ampulden geçen kesintisiz bir yol vardır. A’da anahtar açık olduğundan bu yol kesilir."),
+      5: circuitVisual("gap", "Soldaki pilin artı ve eksi uçları ayrı kablolarla bağlanmış. Üst kablo ampulün A ucuna bağlı. Alt kablo P’de bitiyor; ampulün B ucu ile P arasında bir boşluk var.", "Pil ve ampul sağlamdır. Ampulün iki ucundan da geçen yolu tamamlamak için hangi iki nokta birleştirilmeli?", ["A ile B", "P ile A", "P ile B", "P ile pilin eksi ucu"], "P ile B", "Üstteki yol pilin artı ucundan ampulün A ucuna ulaşıyor. Akımın ampulden geçip pilin eksi ucuna dönebilmesi için ampulün B ucu boşta kalan P’ye bağlanmalıdır."),
+    },
+    orta: {
+      1: circuitVisual("source", "A’da ampul ve pil bir kapalı yol üzerinde. B’de aynı ampul var ama pil yok; bağlantı kablosu kapalı bir halka oluşturuyor.", "İki çizimde de kapalı bir yol var. Buna rağmen neden yalnız A’daki ampul yanar?", ["A’daki kablo daha uzun olduğu için.", "B’de ampulün uçları hiç bağlı olmadığı için.", "A’da ampule elektrik enerjisi sağlayan pil bulunduğu için.", "B’de anahtar kapalı olduğu için."], "A’da ampule elektrik enerjisi sağlayan pil bulunduğu için.", "Kapalı yol tek başına yetmez. A’daki pil devreye enerji sağlar. B’de iki ucu bağlı bir ampul olsa da devrede enerji kaynağı olmadığı için ampul yanmaz."),
+      4: circuitVisual("materials", "Aynı pilli devrede Q ve R uçları arasına ayrı ayrı iki şerit yerleştirilmiş. Alüminyum şeritle ampul yanmış, kuru plastik şeritle yanmamış.", "Şeritler aynı boyutta, bağlantılar sağlam ve değişen tek şey şeridin malzemesidir. Bu gözlemler hangi sonucu destekler?", ["İki şerit de akımı geçirir.", "Kuru plastik akımı geçirir, alüminyum geçirmez.", "Şeritler eşit boyutta olduğu için aynı sonucu verir.", "Alüminyum akımı geçirir, kuru plastik geçirmez."], "Alüminyum akımı geçirir, kuru plastik geçirmez.", "Şerit, devrenin Q ile R arasındaki boşluğuna yerleştirilmiştir. Ampul alüminyumla yanıyorsa o şeritten akım geçmiştir. Plastik şerit takılınca ampulün sönük kalması, bu koşullarda plastiğin akımı iletmediğini gösterir."),
+      7: circuitVisual("two-switches", "Pil ve ampul aynı yol üzerinde. Üst yoldaki K anahtarı açık. Alt yoldaki L anahtarı kapalı. Başka yol yok.", "Tüm parçalar sağlamdır. Ampulü yakmak için hangi işlem yeterlidir?", ["Yalnız K’yi kapatmak", "Yalnız L’yi açmak", "K’yi kapatıp L’yi açmak", "K’yi açık bırakmak"], "Yalnız K’yi kapatmak", "Akımın dolaşabileceği tek yol hem K’den hem L’den geçer. L zaten kapalıdır. K kapanınca yol tamamlanır. Birini kapatıp ötekini açmak, yolu yeniden keser."),
+    },
+    zor: {
+      4: circuitVisual("diagnose", "Aynı devrede üç deneme yapılmış: P pili ve A ampulü ile yandı; Q pili ve A ampulü ile yanmadı; Q pili ve B ampulü ile yanmadı.", "Kablolar ile ampul yuvası sağlam, anahtar üç denemede de kapalı. Tablodaki sonuçların tümü hangi yorumu destekler?", ["Anahtar üç denemede de açık kalmıştır.", "Q pili bu devre için yeterli enerji veremiyor olabilir.", "A ampulü hiçbir pille çalışmıyor.", "Sorun kesinlikle B ampulündedir."], "Q pili bu devre için yeterli enerji veremiyor olabilir.", "İlk iki denemede yalnızca pil değişiyor. A ampulü P ile yanarken Q ile yanmıyor. Q, B ampulüyle de ışık vermiyor. Bu sonuçlar sorunun Q piliyle ilişkili olabileceğini gösterir; B ampulünün sağlam olup olmadığını tek başına söylemez."),
+      8: circuitVisual("fair", "Deneme kartları malzeme, şerit boyu ve kullanılan pil bilgilerini gösteriyor. K: Alüminyum, 4 cm, P. L: Plastik, 4 cm, P. M: Plastik, 8 cm, P. N: Alüminyum, 4 cm, Q.", "Bu denemelerde ampul, anahtar ve şerit kalınlığı hep aynı. Ampulün yanmasında yalnızca şerit malzemesinin etkisini karşılaştırmak için hangi iki deneme seçilmeli?", ["K ve M", "K ve N", "K ve L", "L ve N"], "K ve L", "K ve L aynı P pilini ve 4 cm’lik şeritleri kullanır. K’de alüminyum, L’de plastik vardır. Yalnız malzeme değiştiği için sonuçtaki farkı bu değişkenle ilişkilendirebiliriz. K ve M’de boy, L ve N’de pil de değişir."),
+    },
+  };
   Object.entries(verbalSubjects).forEach(([subject,{name,topics}])=>{
     Object.entries(topics).forEach(([topic,config])=>{
       levels.forEach(d=>{
@@ -470,7 +489,8 @@
           : topic === "kuvvetin-etkileri" ? forceVisuals[d]
           : topic === "aydinlatma-ve-ses-teknolojileri" ? lightSoundVisuals[d]
           : topic === "yer-kabugu-ve-dunyanin-hareketleri" ? earthVisuals[d]
-          : topic === "maddenin-ozellikleri" ? matterVisuals[d] : null;
+          : topic === "maddenin-ozellikleri" ? matterVisuals[d]
+          : topic === "basit-elektrik-devreleri" ? circuitVisuals[d] : null;
         if (illustrated) {
           for (const [index, question] of Object.entries(illustrated)) questionSet[Number(index)-1] = question;
         }
