@@ -613,6 +613,25 @@
       8: civicVisual("follow", "Bahçe kulübü izleme panosu: 1. hafta su birikintisi üç gün görüldü. 2. hafta bahçe görevlisi suyun akış yolunu temizledi, birikinti bir gün görüldü. Yağmur verisi kaydedilmedi.", "Panodaki kayıtlara göre hangi sonuç kesin olarak söylenebilir?", ["İkinci hafta birikinti görülen gün sayısı azaldı.", "Temizleme, azalmanın tek nedeniydi.", "İkinci hafta hiç su birikmedi.", "İlk hafta daha çok yağmur yağdığı ölçüldü."], "İkinci hafta birikinti görülen gün sayısı azaldı.", "İlk hafta üç, ikinci hafta bir gün kaydedilmiş. Bu yüzden azalma görüldüğünü söyleyebiliriz. Yağış bilgisi verilmediği için bunun yalnızca temizleme sayesinde olduğunu söyleyemeyiz."),
     },
   };
+  function peopleVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-people-" + name + ".svg", imageAlt: alt };
+  }
+  const peopleVisuals = {
+    kolay: {
+      1: peopleVisual("interests", "İki kesişen daire var. Ada’nın dairesinin yalnız kendisine ait bölümünde resim, Efe’nin bölümünde basketbol, ortak bölümde kitap okuma yazıyor.", "Ada ve Efe’nin ortak ilgi alanı hangisidir?", ["Kitap okuma", "Resim", "Basketbol", "Hem resim hem basketbol"], "Kitap okuma", "İki dairenin ortadaki kesişimi, iki öğrencinin de sevdiği etkinliği gösterir. Kitap okuma bu bölümde. Resim ve basketbol ise yalnız birer öğrencinin bölümünde."),
+      3: peopleVisual("portfolio", "Lina’nın kartında okuma için “önce heceleyerek, şimdi akıcı” yazıyor. Öykü anlatmayı seviyor ve saz çalmayı öğrenmek istiyor.", "Lina’nın zaman içinde gelişen becerisi hangisidir?", ["Akıcı okuma", "Saz çalma", "Öykü yazma", "Resim çizme"], "Akıcı okuma", "Kartın önce ve şimdi bölümünü karşılaştır. Lina önce heceleyerek, şimdi akıcı okuyor. Öykü anlatmak sevdiği bir etkinlik, saz çalmak ise gelecekte öğrenmek istediği bir beceridir."),
+      5: peopleVisual("milestones", "Yılları karışık olan üç kartta 2025: ilk kez koroda şarkı söyledi; 2023: okula başladı; 2024: ilk sınıf sunumunu yaptı yazıyor.", "Arda’nın okula başlamasından sonra gerçekleşen ilk olay hangisidir?", ["İlk sınıf sunumunu yaptı.", "Koroda şarkı söyledi.", "Okula başladı.", "Önce koro, sonra okul oldu."], "İlk sınıf sunumunu yaptı.", "Başlangıç yılı 2023. Bundan sonraki en küçük yıl 2024 ve o kartta ilk sınıf sunumu var. Koroya katıldığı 2025 ise daha sonra gelir."),
+    },
+    orta: {
+      1: peopleVisual("listen", "Birinci konuşma kutusunda Ozan “Sunumda ilk konuşmak beni heyecanlandırıyor.” diyor. İkinci kutuda arkadaşının yanıtı için soru işareti var.", "Arkadaşı, Ozan’ın neye ihtiyacı olduğunu anlamak için ne söyleyebilir?", ["İstersen birlikte prova yapalım. Nasıl yardımcı olayım?", "Ben heyecanlanmıyorum, sen de heyecanlanma.", "Sen hiç konuşma, bütün sunumu ben yaparım.", "Sunum bittikten sonra bu konuyu açarsın."], "İstersen birlikte prova yapalım. Nasıl yardımcı olayım?", "Ozan sunum yapmak istemediğini söylemiyor; ilk konuşmanın onu heyecanlandırdığını söylüyor. Prova önermek duygusunu dikkate alır, nasıl yardım edileceğini sormak da kararını onun yerine vermez."),
+      4: peopleVisual("groups", "Görev panosunda maket, yazı ve sunum görevleri var. Selin maket veya resim, Mert yazı veya maket, Zeynep sunum veya yazı tercih ediyor.", "Herkese tercih ettiği bir görev verilecek ve üç görev de paylaşılacak. Hangi plan bu koşulları karşılar?", ["Selin maket, Mert yazı, Zeynep sunum", "Selin yazı, Mert maket, Zeynep sunum", "Selin maket, Mert sunum, Zeynep yazı", "Selin maket, Mert maket, Zeynep sunum"], "Selin maket, Mert yazı, Zeynep sunum", "Önce görevlerin her birinin bir kez verilip verilmediğine bak. Sonra kartlardaki tercihlerle eşleştir: Selin maketi, Mert yazıyı, Zeynep sunumu seçebiliyor. Böylece görevler eksiksiz ve tercihlere uygun paylaşılır."),
+      7: peopleVisual("context", "Etkinlik notunda Naz “Kendim okumak istiyorum ama yazı küçük.”, Cem “Yönergeyi okumadan da dinlemek istiyorum.” diyor.", "Aynı yönergeyi Naz ve Cem için daha kullanışlı yapmak isteyen ekip ne hazırlamalı?", ["Büyük yazılı ve dinlenebilir bir yönerge", "Daha küçük yazılı, kısa bir yönerge", "Yalnız renkli başlıklardan oluşan bir yönerge", "Yalnız sesli bir yönerge"], "Büyük yazılı ve dinlenebilir bir yönerge", "Naz metni okumak istiyor ama yazının boyutu engel oluyor. Cem’in isteği yönergeyi dinlemek. Büyük yazı Naz’a okumayı, sesli anlatım Cem’e dinlemeyi sağlar."),
+    },
+    zor: {
+      4: peopleVisual("feedback", "Birinci deneyimde Asya tek başına uzun metin okuyup özet yazdı; “Zorlandım” dedi. İkinci deneyimde arkadaşıyla görseli inceleyip özet yazdı; “Daha rahat ettim” dedi. Etkinlikler farklıydı.", "Bu iki kayıttan Asya hakkında hangi sonuç çıkarılabilir?", ["Asya ikinci etkinlikte daha rahat ettiğini söyledi; tek nedeni belli değil.", "Asya hiçbir metni tek başına okuyamaz.", "Asya’nın tek başına çalışmaktan her zaman hoşlanmadığı kanıtlandı.", "Asya’nın iyi anlamasının tek nedeni görsel kullanılmasıdır."], "Asya ikinci etkinlikte daha rahat ettiğini söyledi; tek nedeni belli değil.", "Asya’nın söylediği şey, ikinci çalışmada daha rahat oluşudur. Hem kullanılan malzeme hem çalışma biçimi değişti. Bu yüzden tek bir neden seçemeyiz veya her etkinlikte aynı duyguyu yaşayacağını söyleyemeyiz."),
+      8: peopleVisual("interview", "İki tanışma kartı var. Irmak okulda sessiz, arkadaşlarıyla bahçede oyun kurmayı seviyor. Umut sınıfta fikrini kolayca söylüyor, yeni bir grupta önce dinlemeyi seçiyor.", "Bu iki kart hangi düşünceyi destekler?", ["Bir kişinin davranışı bulunduğu ortama göre değişebilir.", "Sınıfta sessiz olan biri hiçbir ortamda oyun kuramaz.", "Sınıfta konuşkan olan biri yeni grupta da hep önce konuşur.", "İki öğrencinin her ortamdaki davranışları aynıdır."], "Bir kişinin davranışı bulunduğu ortama göre değişebilir.", "Irmak’ın sınıftaki davranışı ile bahçedeki davranışı aynı değil. Umut da tanıdığı sınıfta konuşurken yeni grupta önce dinliyor. İkisi de bir kişinin tek bir ortamda görülen davranışla tanımlanamayacağını gösterir."),
+    },
+  };
   Object.entries(verbalSubjects).forEach(([subject,{name,topics}])=>{
     Object.entries(topics).forEach(([topic,config])=>{
       levels.forEach(d=>{
@@ -630,7 +649,8 @@
           : subject === "sosyal-bilgiler" && topic === "kultur-ve-miras" ? heritageVisuals[d]
           : subject === "ingilizce" && topic === "my-day" ? myDayVisuals[d]
           : subject === "sosyal-bilgiler" && topic === "bilim-teknoloji-ve-toplum" ? technologySocietyVisuals[d]
-          : subject === "sosyal-bilgiler" && topic === "etkin-vatandaslik" ? civicVisuals[d] : null;
+          : subject === "sosyal-bilgiler" && topic === "etkin-vatandaslik" ? civicVisuals[d]
+          : subject === "sosyal-bilgiler" && topic === "birey-ve-toplum" ? peopleVisuals[d] : null;
         if (illustrated) {
           for (const [index, question] of Object.entries(illustrated)) questionSet[Number(index)-1] = question;
         }
