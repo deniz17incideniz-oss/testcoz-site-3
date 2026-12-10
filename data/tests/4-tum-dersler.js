@@ -800,12 +800,32 @@
       8: multiplicationVisual("nested", "Çizimde iki palet var. A paletinde her sırada 8 kutu olacak şekilde 4 sıra ve kutu başına 15 kalem yazıyor. B paletinde her sırada 6 kutu olacak şekilde 5 sıra ve kutu başına 18 kalem yazıyor.", "Kutuların hepsi dolu. Hangi paletteki kalem sayısı daha fazladır ve fark kaçtır?", ["A’da, 2 kalem", "A’da, 60 kalem", "B’de, 3 kalem", "B’de, 60 kalem"], "B’de, 60 kalem", "Önce kutu sayılarını hesapla: A’da 4 × 8 = 32, B’de 5 × 6 = 30. Sonra kutu başına miktarla çarp: A’da 32 × 15 = 480, B’de 30 × 18 = 540. B’de 540 − 480 = 60 kalem daha vardır."),
     },
   };
+  function divisionVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-division-" + name + ".svg", imageAlt: alt };
+  }
+  const divisionVisuals = {
+    kolay: {
+      1: divisionVisual("share", "Solda 20 boncuk, sağda dört boş kutu var.", "Tüm boncuklar kutulara eşit paylaştırılırsa bir kutuda kaç boncuk olur?", ["4", "5", "6", "16"], "5", "20 boncuğu 4 kutuya paylaştırıyoruz. 20 ÷ 4 = 5. Kontrol için 4 × 5 = 20: her kutuya 5 boncuk koyunca hiç boncuk artmaz."),
+      3: divisionVisual("group", "Bir tepside 26 kurabiye var. Yandaki örnek kutuda 6 kurabiye bulunuyor.", "Her kutuya 6 kurabiye konursa kaç kutu tam dolar ve kaç kurabiye artar?", ["4 kutu, 2 kurabiye", "4 kutu, 6 kurabiye", "5 kutu, 0 kurabiye", "6 kutu, 2 kurabiye"], "4 kutu, 2 kurabiye", "Dört kutuya 4 × 6 = 24 kurabiye sığar. 26 − 24 = 2 kurabiye artar. İki kurabiye beşinci kutuyu tam dolduramaz."),
+      5: divisionVisual("jumps", "Sayı doğrusunda 30’dan 0’a altışar geriye gidiliyor. Oklar 30, 24, 18, 12, 6 ve 0 çizgilerini birleştiriyor.", "Bu çizime göre 30’un içinde kaç tane 6 vardır?", ["4", "5", "6", "24"], "5", "Her ok 6 birimlik bir grup çıkarmayı gösterir. Dizi 30 → 24 → 18 → 12 → 6 → 0 biçimindedir. Beş ok var, yani 30 ÷ 6 = 5."),
+    },
+    orta: {
+      1: divisionVisual("parts", "Toplam 96 nesne, 80 ve 16 nesneden oluşan iki kutuda gösteriliyor. Her iki kutudan alınan nesneler aynı dört öğrenciye eşit paylaştırılacak.", "Her öğrenci iki kutudan da payını alırsa bir öğrencinin toplam payı kaçtır?", ["20", "24", "36", "40"], "24", "80 nesnenin dörtte biri 80 ÷ 4 = 20’dir. 16 nesnenin dörtte biri 16 ÷ 4 = 4’tür. Her öğrenci iki payı da alır: 20 + 4 = 24."),
+      4: divisionVisual("equation", "Şema, 75 boncuğun 9 eş poşete konacağını gösteriyor. Poşet başına miktar boş bırakılmış, artan boncuk sayısı 3 olarak yazılmış.", "Bir poşete kaç boncuk konmuştur?", ["3", "7", "8", "9"], "8", "Önce pakete girmeyen 3 boncuğu çıkar: 75 − 3 = 72. Ardından 72 boncuğu 9 poşete böl: 72 ÷ 9 = 8. Kontrol: 9 × 8 + 3 = 75."),
+      7: divisionVisual("stacks", "Üç kitap kolisi var. A’da 41, B’de 33, C’de 26 kitap var. Bir rafa en fazla 12 kitap sığıyor.", "Koliler birlikte açılıyor. Bütün kitapları yerleştirmek için en az kaç raf gerekir?", ["7", "8", "9", "10"], "9", "Önce kitapları topla: 41 + 33 + 26 = 100. 100 ÷ 12 = 8 kalan 4. Sekiz raf dolunca kalan dört kitap için bir raf daha gerekir: 9 raf."),
+    },
+    zor: {
+      4: divisionVisual("cards", "Paketleme planları: A’da 146 kart, her pakette 12 kart; B’de 134 kart, her pakette 10 kart.", "Her plan kendi kartlarıyla uygulanıyor ve eksik dolan paket sayılmıyor. Hangi planda kaç tane daha fazla tam paket hazırlanır?", ["A’da, 1 paket", "B’de, 1 paket", "B’de, 2 paket", "Tam paket sayıları eşittir."], "B’de, 1 paket", "A’da 146 ÷ 12 = 12 kalan 2; B’de 134 ÷ 10 = 13 kalan 4. Yalnız tam paketler sayılır. B’de kart sayısı daha az olsa da paket kapasitesi daha küçük olduğu için 13 − 12 = 1 paket fazla çıkar."),
+      5: divisionVisual("fits", "Okul panosunda A sınıfı 29, B sınıfı 27, C sınıfı 35 öğrenci. Etkinlik kuralı: Her takımda 8 öğrenci.", "Önce her sınıf kendi içinde tam takımlar kuruyor. Sonra takımsız öğrenciler bir araya gelip olabildiğince çok yeni tam takım kuruyor. İlk takımlara ek kaç takım kurulur ve kaç öğrenci artar?", ["1 takım, 3 öğrenci", "2 takım, 0 öğrenci", "1 takım, 5 öğrenci", "3 takım, 3 öğrenci"], "1 takım, 3 öğrenci", "A’dan 29 − 24 = 5, B’den 27 − 24 = 3, C’den 35 − 32 = 3 öğrenci artar. Toplam 5 + 3 + 3 = 11 öğrenci var. 11 ÷ 8 = 1 kalan 3 olduğu için bir ek takım kurulur, üç öğrenci artar."),
+    },
+  };
   function math(topic,difficulty){if(topic==="dogal-sayilar"&&difficulty==="orta")return naturalNumbersMedium;if(topic==="cevre-olcme"&&difficulty==="zor")return perimeterHard.map((row,i)=>perimeterVisuals.zor[i+1]||row);const k={kolay:1,orta:2,zor:3}[difficulty], out=[];for(let i=1;i<=10;i++){
     if(topic==="dogal-sayilar"){const n=12000+k*7000+i*431, ans=Math.floor(n/100)%10*100;out.push(numQ(n+" sayısının yüzler basamağındaki rakamın basamak değeri kaçtır?",ans,100,"Yüzler basamağındaki rakam 100 ile çarpılır."));}
     else if(topic==="toplama"){const a=1200*k+i*137,b=600*k+i*83;out.push(numQ(a+" + "+b+" işleminin sonucu kaçtır?",a+b,10,"Toplananlar basamaklarına göre toplanır."));}
     else if(topic==="cikarma"){const b=350*k+i*47,a=b+900*k+i*61;out.push(numQ(a+" − "+b+" işleminin sonucu kaçtır?",a-b,10,"Eksilen sayıdan çıkan sayı çıkarılır."));}
     else if(topic==="carpma"&&multiplicationVisuals[difficulty]?.[i]){out.push(multiplicationVisuals[difficulty][i]);}
     else if(topic==="carpma"){const a=12*k+i,b=3+k+(i%4);out.push(numQ(a+" × "+b+" işleminin sonucu kaçtır?",a*b,b,"Çarpma, eşit grupların toplamını kısa yoldan bulur."));}
+    else if(topic==="bolme"&&divisionVisuals[difficulty]?.[i]){out.push(divisionVisuals[difficulty][i]);}
     else if(topic==="bolme"){const b=2+k+(i%4),ans=8*k+i,a=b*ans;out.push(numQ(a+" ÷ "+b+" işleminin sonucu kaçtır?",ans,1,"Bölüm "+ans+"dir; çünkü "+ans+" × "+b+" = "+a+"."));}
     else if(topic==="kesirler"&&fractionVisuals[difficulty]?.[i]){out.push(fractionVisuals[difficulty][i]);}
     else if(topic==="kesirler"){const den=4+(i%3),whole=den*(3*k+i),pay=1+(i%(den-1)),ans=whole/den*pay;out.push(numQ(whole+" sayısının "+pay+"/"+den+"'ü kaçtır?",ans,whole/den,"Önce sayı paydaya bölünür, sonra pay ile çarpılır."));}
