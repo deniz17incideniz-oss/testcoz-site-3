@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <title>Test ve Konu Ara | TestÇöz</title>
+  <meta name="description" content="Sınıf, ders, konu ve seviyeye göre TestÇöz testlerini ara.">
+  <link rel="stylesheet" href="css/catalog-search.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">İçeriğe geç</a>
+  <header class="top"><div><a href="index.html" class="brand">TestÇöz</a><nav aria-label="Ana menü"><a href="index.html#siniflar">Test çöz</a><a href="ogren/index.html">Öğrenme Atölyesi</a><a href="calisma-kagidi.html">Çalışma kâğıdı</a></nav></div></header>
+  <main id="main-content" class="container">
+    <p class="eyebrow">KEŞFET · SEÇ · ÇALIŞ</p>
+    <h1>Test ve konu ara</h1>
+    <p class="intro">Bir konu yaz veya sınıfını ve dersini seç. Örneğin “kesirler”, “3. sınıf fen” ya da “4. sınıf zor matematik” arayabilirsin.</p>
+    <noscript><p>Aramayı kullanmak için JavaScript'i aç. İstersen <a href="index.html#siniflar">sınıfını seçerek</a> testlere ulaşabilirsin.</p></noscript>
+    <section id="search-app" hidden="" aria-label="Test arama">
+      <form id="search-form" role="search">
+        <label class="query-label" for="query">Ne çalışmak istiyorsun?</label>
+        <div class="query-row"><input type="search" id="query" name="q" maxlength="100" placeholder="Konu veya ders ara" autocomplete="off"><button type="submit">Ara</button></div>
+        <p class="privacy-note">Arama bu cihazda yapılır; yazdıkların başka bir servise gönderilmez.</p>
+        <div class="filters">
+          <label>Sınıf<select id="grade"><option value="">Tüm sınıflar</option></select></label>
+          <label>Ders<select id="subject"><option value="">Tüm dersler</option></select></label>
+          <label>Konu<select id="topic"><option value="">Tüm konular</option></select></label>
+          <label>Seviye<select id="difficulty"><option value="">Tüm seviyeler</option><option value="kolay">Kolay</option><option value="orta">Orta</option><option value="zor">Zor</option></select></label>
+        </div>
+        <button type="button" id="clear-filters" class="secondary">Aramayı temizle</button>
+      </form>
+      <section class="results" aria-labelledby="results-heading">
+        <div class="results-heading"><h2 id="results-heading">Testler</h2><p id="result-count" role="status" aria-live="polite"></p></div>
+        <div id="tool-suggestions" class="tool-suggestions" hidden=""><h3>Birlikte keşfet</h3><p id="tool-links"></p></div>
+        <ul id="results-list" class="results-list"></ul>
+        <button type="button" id="more" class="secondary" hidden="">Daha fazla sonuç göster</button>
+      </section>
+    </section>
+  </main>
+  <footer><div class="container"><a href="index.html">Ana sayfa</a> · <a href="gizlilik-politikasi.html">Gizlilik</a> · <a href="iletisim.html">İletişim</a></div></footer>
+  <script src="js/utils.js" defer=""></script>
+  <script src="data/catalog.js" defer=""></script>
+  <script src="data/quick-test-manifest.js" defer=""></script>
+  <script src="js/catalog-search.js" defer=""></script>
+
+</body></html>
