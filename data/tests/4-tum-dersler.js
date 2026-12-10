@@ -743,6 +743,25 @@
       8: lengthVisual("steps", "Kırık ölçü bandında 20, 30, 40, 50, 60, 70 ve 80 mm çizgileri etiketli. Küçük çizgi aralıkları 1 mm. A şeridi 24 ile 48 mm arasında, B şeridi 51 ile 79 mm arasında.", "İki şerit ölçü bandından alınarak aralarında boşluk kalmadan uç uca ekleniyor. Birleşen şeridin uzunluğu kaç milimetredir?", ["52 mm", "55 mm", "50 mm", "127 mm"], "52 mm", "Kırık bandın başlangıcı 0 değil, bu yüzden her şeritte uç değerlerinin farkını al. A: 48 − 24 = 24 mm; B: 79 − 51 = 28 mm. Uç uca toplam 24 + 28 = 52 mm’dir."),
     },
   };
+  function massVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-mass-" + name + ".svg", imageAlt: alt };
+  }
+  const massVisuals = {
+    kolay: {
+      1: massVisual("dial", "Tartının kadranında 0, 200, 400, 600, 800 ve 1.000 g işaretli. İbre 600 g çizgisinde.", "Tartının gösterdiği kütle kaç gramdır?", ["400 g", "600 g", "800 g", "1.000 g"], "600 g", "Kadranda ibrenin ucunu izle. İbre 400 ile 800 arasındaki 600 g çizgisini gösteriyor. Bu nedenle ölçüm 600 gramdır."),
+      3: massVisual("balance", "Eş kollu terazi dengede. Solda tek bir kutu, sağda 500 g ve 200 g ağırlıklar var.", "Kutunun kütlesi kaç gramdır?", ["300 g", "500 g", "700 g", "1.000 g"], "700 g", "Terazi dengedeyse iki kefedeki toplam kütle aynıdır. Sağ kefede 500 + 200 = 700 g var. Sol kefedeki kutu da 700 g gelir."),
+      5: massVisual("unit", "K paketinde 1 kg, L paketinde 750 g, M paketinde 950 g yazıyor.", "En ağır paket hangisidir?", ["K", "L", "M", "K ve M eşittir."], "K", "1 kg = 1.000 g olduğundan K’yı gram cinsinden 1.000 olarak karşılaştırırız. 1.000, hem 950’den hem de 750’den büyük olduğu için en ağır paket K’dır."),
+    },
+    orta: {
+      1: massVisual("bowl", "Boş kâse tartıda 260 g, aynı kâse meyveyle birlikte 860 g gösteriyor.", "Kâsenin içindeki meyvenin kütlesi kaç gramdır?", ["260 g", "600 g", "860 g", "1.120 g"], "600 g", "860 g değeri kâse ile meyvenin toplamıdır. Yalnız meyveyi bulmak için boş kâsenin kütlesini çıkarırız: 860 − 260 = 600 g."),
+      4: massVisual("same", "Bir kefede 1 kg ve 250 g ağırlık, diğer kefede 750 g ve boş bir yer var.", "Teraziyi dengelemek için 750 g bulunan kefeye hangi ağırlık konmalıdır?", ["250 g", "500 g", "750 g", "1.250 g"], "500 g", "İlk kefenin toplamı 1.000 + 250 = 1.250 g’dır. Diğer kefedeki 750 g’ın üzerine 1.250 − 750 = 500 g eklenirse kefeler eşit olur."),
+      7: massVisual("stock", "Bir depoda pazartesi başında 7 kg pirinç var. Sabah 1 kg 400 g, öğleden sonra 2 kg 750 g çıkarılıyor.", "Günün sonunda depoda kaç gram pirinç kalır?", ["2.850 g", "3.150 g", "4.150 g", "5.600 g"], "2.850 g", "7 kg = 7.000 g. İki çıkışın toplamı 1.400 + 2.750 = 4.150 g’dır. Kalanı bulmak için 7.000 − 4.150 = 2.850 g hesaplanır."),
+    },
+    zor: {
+      4: massVisual("truck", "Araç yük sınırı 1 ton. Şu an araçta 620 kg yük var. Eklenecek yük için seçenekler: A 380 kg, B 400 kg, C 290 kg, D 420 kg.", "Mevcut yük indirilmeden seçeneklerdeki yüklerden yalnızca biri eklenecek. Sınırı aşmadan taşınabilen en ağır yük hangisidir?", ["A", "B", "C", "D"], "A", "1 ton = 1.000 kg. Araçta 1.000 − 620 = 380 kg yer kalır. A yükü 380 kg ile sınırı tam doldurur. C de sığar ama daha hafiftir; B ve D sınırı aşar."),
+      8: massVisual("mix", "Başlangıçta 2 kg un var. Önce 4 küçük torbanın her birine 180 g konuyor. Kalan un, 400 g alan büyük torbalara doldurulacak.", "Kaç büyük torba tamamen dolar ve kaç gram un açıkta kalır?", ["3 torba, 80 g", "4 torba, 80 g", "3 torba, 280 g", "5 torba, 0 g"], "3 torba, 80 g", "Küçük torbalara 4 × 180 = 720 g gider. 2.000 − 720 = 1.280 g kalır. Üç büyük torba 3 × 400 = 1.200 g alır; 80 g artar. Dördüncü torbayı doldurmak için 1.600 g gerekirdi."),
+    },
+  };
   function math(topic,difficulty){if(topic==="dogal-sayilar"&&difficulty==="orta")return naturalNumbersMedium;if(topic==="cevre-olcme"&&difficulty==="zor")return perimeterHard.map((row,i)=>perimeterVisuals.zor[i+1]||row);const k={kolay:1,orta:2,zor:3}[difficulty], out=[];for(let i=1;i<=10;i++){
     if(topic==="dogal-sayilar"){const n=12000+k*7000+i*431, ans=Math.floor(n/100)%10*100;out.push(numQ(n+" sayısının yüzler basamağındaki rakamın basamak değeri kaçtır?",ans,100,"Yüzler basamağındaki rakam 100 ile çarpılır."));}
     else if(topic==="toplama"){const a=1200*k+i*137,b=600*k+i*83;out.push(numQ(a+" + "+b+" işleminin sonucu kaçtır?",a+b,10,"Toplananlar basamaklarına göre toplanır."));}
@@ -758,6 +777,7 @@
     else if(topic==="alan-olcme"&&areaVisuals[difficulty]?.[i]){out.push(areaVisuals[difficulty][i]);}
     else if(topic==="alan-olcme"&&difficulty==="zor"&&i>=5){out.push(areaHardTail[i-5]);}
     else if(topic==="alan-olcme"){const a=3*k+i,b=2+k+(i%4);out.push(numQ("Kenarları "+a+" birim ve "+b+" birim olan dikdörtgen kaç birimkaredir?",a*b,b,"Alan, iki kenar uzunluğunun çarpımıdır."));}
+    else if(topic==="tartma"&&massVisuals[difficulty]?.[i]){out.push(massVisuals[difficulty][i]);}
     else if(topic==="tartma"){const kg=2*k+i,g=250*(i%4);out.push(numQ(kg+" kg "+g+" g kaç gramdır?",kg*1000+g,250,"1 kilogram 1000 gramdır."));}
     else if(topic==="sivi-olcme"){const l=2*k+i,ml=250*(i%4);out.push(numQ(l+" L "+ml+" mL kaç mililitredir?",l*1000+ml,250,"1 litre 1000 mililitredir."));}
     else if(topic==="veri"&&dataVisuals[difficulty]?.[i]){out.push(dataVisuals[difficulty][i]);}
