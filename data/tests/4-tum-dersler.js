@@ -499,6 +499,25 @@
       8: environmentVisual("campaign", "İki benzer okul bahçesinde önce ve sonra yerdeki atık sayısı verilmiş. A: 18’den 10’a, B: 17’den 9’a. Hatırlatma afişi yalnız A’ya asılmış.", "Sayımlar eş süreyle ve benzer okul günlerinde yapıldı. Afişin etkisi hakkında bu iki bahçenin verisine dayanarak hangisi söylenebilir?", ["Afiş, azalışın tek nedenidir; A’da sayı düştü.", "Yalnızca afiş olan A’da atık sayısı azaldı.", "İki bahçede de 8 parça azalma olduğu için azalış yalnız afişe bağlanamaz.", "Afiş işe yaramaz; A’da hiç azalma yoktur."], "İki bahçede de 8 parça azalma olduğu için azalış yalnız afişe bağlanamaz.", "A’daki azalma 18 − 10 = 8, B’deki azalma 17 − 9 = 8’dir. Afiş olmayan bahçede de aynı büyüklükte azalma görülmesi başka etkenlerin de olabileceğini gösterir."),
     },
   };
+  function foodVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-food-" + name + ".svg", imageAlt: alt };
+  }
+  const foodVisuals = {
+    kolay: {
+      1: foodVisual("plate", "A tabağında bulgur, mercimek ve salatalık var. B tabağında üç dilim ekmek var.", "Görselde hangi tabakta daha fazla farklı yiyecek çeşidi vardır?", ["A, çünkü üç farklı yiyecek var.", "B, çünkü üç dilim ekmek üç farklı çeşittir.", "İki tabakta da bir çeşit var.", "Çeşitleri bulmak için yalnız tabakların boyuna bakılır."], "A, çünkü üç farklı yiyecek var.", "A’da bulgur, mercimek ve salatalık olmak üzere üç farklı yiyecek vardır. B’de üç dilim olsa da hepsi ekmektir. Parça sayısı ile yiyecek çeşidi aynı şey değildir."),
+      3: foodVisual("water", "Eşit kütlede iki örnek karşılaştırılıyor. A salatalık, B kraker. Yüz eş parçalı çubuğun A’da 95, B’de 4 parçası su olarak işaretlenmiş.", "Görseldeki örneklerden hangisinin eşit kütledeki miktarı daha fazla su içerir?", ["A örneği", "B örneği", "İkisi eşit", "İkisinde de su yoktur."], "A örneği", "İki çubuk da 100 eş parçayı temsil ediyor. Su bölümü A’da 95, B’de 4 parça. Bu örnekte daha fazla su içeren yiyecek salatalıktır. Kraker kuru görünse de su miktarı sıfır değildir."),
+      5: foodVisual("date", "Ürün kartında Üretim tarihi: 6 Mayıs, Son tüketim tarihi: 12 Mayıs, Paket ağırlığı: 200 g yazıyor.", "Bu örnek paketin son tüketim tarihi hangisidir?", ["6 Mayıs", "12 Mayıs", "6 ve 12 Mayıs", "Etikette tarih yok."], "12 Mayıs", "Etikette 6 Mayıs, üretim tarihi olarak yazılmıştır. 12 Mayıs ise ayrı satırda son tüketim tarihi olarak belirtilmiştir. Tarihlere bakarken satırın başlığını da okumak gerekir."),
+    },
+    orta: {
+      1: foodVisual("protein", "100 gram başına protein miktarları: örnek A 8 g, örnek B 3 g, örnek C 5 g.", "Örneklerin her birinden 100 g alınıyor. En çok protein içeren örnek ve bunu gösteren değer hangisidir?", ["A: 8 g protein", "B: 3 g protein", "C: 5 g protein", "İçerikleri eşit: hepsi 100 g protein"], "A: 8 g protein", "Tablo, yiyeceklerin aynı miktarı için protein değerlerini verir. 8 > 5 > 3 olduğundan A en çok proteini içerir. Yiyeceklerin kütlesinin eşit olması içeriklerinin eşit olduğu anlamına gelmez."),
+      4: foodVisual("menu", "Dört tepsi kartı: K’de sade yoğurt ve peynir; L’de bulgur ve ekmek; M’de sade yoğurt, bulgur ve elma; N’de bulgur, ekmek ve elma.", "Yiyecekleri tahıl, süt ürünü ve meyve gruplarına ayıran bir öğrenci, üç grubun da bulunduğu tek tepsiyi arıyor. Hangisini seçmeli?", ["K", "L", "M", "N"], "M", "M’de bulgur tahıl, sade yoğurt süt ürünü, elma meyvedir. N’de üç yiyecek adı görülse de bulgur ve ekmek aynı gruptadır; N’de süt ürünü yoktur."),
+      7: foodVisual("parts", "Etikette 100 g için karbonhidrat 14 g, protein 6 g, yağ 4 g yazıyor.", "Bu etiket, aynı yiyecekte birden fazla besin içeriği bulunabileceğini nasıl gösterir?", ["Yalnız en yüksek değer olan karbonhidrat bulunur.", "Ölçülen 100 g, tek bir besin içeriğinin miktarıdır.", "Karbonhidrat, protein ve yağın her biri için sıfırdan büyük bir miktar yazıyor.", "Yağ en az olduğu için yiyecekte hiç yağ yoktur."], "Karbonhidrat, protein ve yağın her biri için sıfırdan büyük bir miktar yazıyor.", "100 g, yiyeceğin karşılaştırma miktarıdır. Aynı 100 g içinde 14 g karbonhidrat, 6 g protein ve 4 g yağ bulunur. Bir içeriğin miktarının küçük olması o içeriğin bulunmadığını göstermez."),
+    },
+    zor: {
+      4: foodVisual("serving", "Örnek A etiketinde 50 g porsiyonda 4 g protein; örnek B etiketinde 100 g porsiyonda 6 g protein yazıyor.", "A ve B’nin etiketleri farklı porsiyon büyüklükleri kullanıyor. Her birinden 100 g alınırsa hangisi daha çok protein içerir?", ["B; 6 g, etiketteki 4 g’dan büyüktür.", "İkisi eşit; her birinden 100 g alınmıştır.", "A; 100 g’da 8 g, B’de 6 g protein vardır.", "A; 100 g’da 4 g, B’de 3 g protein vardır."], "A; 100 g’da 8 g, B’de 6 g protein vardır.", "A’da 50 g için 4 g protein var. 100 g, iki tane 50 g olduğundan A’nın değeri 4 + 4 = 8 g olur. B zaten 100 g için 6 g veriyor. Adil karşılaştırma için önce yiyecek miktarlarını eşitle."),
+      8: foodVisual("drying", "Örnek meyvenin sütunu kurutmadan önce 100 g: 80 g su ve 20 g diğer kısım. Kurutmadan sonra 40 g: 20 g su ve 20 g diğer kısım.", "Bu basitleştirilmiş modele göre kurutma sırasında kütledeki azalma hangi değişimden kaynaklanır?", ["Diğer kısım 60 g azaldı, su değişmedi.", "Su 60 g azaldı, diğer kısım aynı kaldı.", "Su ve diğer kısım otuzar gram azaldı.", "Su 20 g arttı, diğer kısım arttı."], "Su 60 g azaldı, diğer kısım aynı kaldı.", "Su, modelde 80 g’dan 20 g’a düşüyor: 80 − 20 = 60 g azalma. Diğer kısım her iki sütunda da 20 g. Toplamdaki 100 − 40 = 60 g azalma bu modelde su kaybından gelir."),
+    },
+  };
   Object.entries(verbalSubjects).forEach(([subject,{name,topics}])=>{
     Object.entries(topics).forEach(([topic,config])=>{
       levels.forEach(d=>{
@@ -510,7 +529,8 @@
           : topic === "yer-kabugu-ve-dunyanin-hareketleri" ? earthVisuals[d]
           : topic === "maddenin-ozellikleri" ? matterVisuals[d]
           : topic === "basit-elektrik-devreleri" ? circuitVisuals[d]
-          : topic === "insan-ve-cevre" ? environmentVisuals[d] : null;
+          : topic === "insan-ve-cevre" ? environmentVisuals[d]
+          : topic === "besinlerimiz" ? foodVisuals[d] : null;
         if (illustrated) {
           for (const [index, question] of Object.entries(illustrated)) questionSet[Number(index)-1] = question;
         }
