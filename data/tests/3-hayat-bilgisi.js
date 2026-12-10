@@ -120,14 +120,35 @@
     ];
   }
 
+  function scenarioVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g3-safety-scene-" + name + ".svg", imageAlt: alt };
+  }
+  const scenarioVisuals = {
+    kolay: {
+      3: scenarioVisual("glass", "Sınıfın yerinde kırık bir bardak var. Ece kırıklara yaklaşmadan duruyor. Öğretmen sınıf kapısının yanında.", "Ece’nin güvenli biçimde yapabileceği iş hangisidir?", ["Öğretmene kırıkların yerini söylemek", "Kırıkları çıplak elle toplamak", "Kırıkları sıranın altına itmek", "Arkadaşlarını kırıkların yanına çağırmak"], "Öğretmene kırıkların yerini söylemek", "Önce kırıklardan uzak durmak gerekir. Ece yakındaki öğretmene kırıkların nerede olduğunu söyleyebilir. Böylece kimse kırıklara basmadan bir yetişkin alanı güvenli hâle getirebilir."),
+      7: scenarioVisual("walk", "Okul kapısından kaldırıma iki yol çizilmiş. A yolu yaya yolundan gidiyor. B yolu araçların giriş yaptığı otopark kapısından geçiyor.", "Bu krokide okuldan çıkan bir öğrenci hangi yolu kullanmalıdır?", ["A yolu; araç girişinden geçmez.", "B yolu; araçların arasından geçer.", "B yolu; otopark kapısı yaya yoludur.", "Her ikisi; işaretler arasında fark yoktur."], "A yolu; araç girişinden geçmez.", "A yolu okul kapısını kaldırıma yaya yoluyla bağlar. B ise araç girişinden geçer. Yaya yolu, araçlarla aynı geçidi kullanmadan kaldırıma ulaşmayı sağlar."),
+      9: scenarioVisual("swing", "Salıncağın ileri geri hareket ettiği bölge bir çerçeveyle belirtilmiş. A bekleme noktası bu bölgenin içinde, B noktası bölgenin dışında.", "Salıncak doluyken sıranı beklemek için hangi nokta uygundur?", ["B; hareket bölgesinin dışında.", "A; salıncağa daha yakın.", "A; salıncak geriye giderken boş görünür.", "İşaretli bölgenin tam ortası."], "B; hareket bölgesinin dışında.", "Salıncak yalnız o anki yerinde kalmaz; ileri geri gider. A, salıncağın hareket alanındadır. B bu alanın dışında olduğu için sıranı orada bekleyebilirsin."),
+    },
+    orta: {
+      1: scenarioVisual("helmet", "Bisiklet hazırlığında A’da kask başta ama çene kayışı açık; B’de kask başta ve kayış kapalı. İki çizim de sürüş öncesi hazırlığı gösteriyor.", "Bisiklete binmeye hazırlanan çocuğun hangi adımı atladığını A gösteriyor?", ["Kaskın kayışını kapatmayı", "Kaskı başına takmayı", "Bisiklete binmeden önce durmayı", "Bisikletin yanında beklemeyi"], "Kaskın kayışını kapatmayı", "A’da kask başta; eksik olan, altındaki açık kayışın kapatılması. B’de kayış kapalı çizilmiş. Hazırlığı hareket etmeden önce tamamlamak gerekir."),
+      4: scenarioVisual("corridor", "Koridor krokisinde sınıf ile kütüphane arasında ıslak zemin uyarısı var. A yolu ıslak bölümden, B yolu kuru koridordan gidiyor.", "Kütüphaneye ulaşmak isteyen öğrenci, hem kendini korumak hem de diğer öğrencileri uyarmak için ne yapmalı?", ["B yolunu yürüyerek kullanıp arkadaşlarına uyarı levhasını göstermeli.", "A yolundan koşup levhayı kenara çekmeli.", "A yolundan geçip levhayı görmeyenlere seslenmeli.", "B yolunu seçip levhayı oyun alanına taşımalı."], "B yolunu yürüyerek kullanıp arkadaşlarına uyarı levhasını göstermeli.", "Uyarı levhası A yolundaki ıslak bölümü gösteriyor. B yolu kurudur. B’den yürümek öğrenciyi kayma riskinden uzak tutar; levhanın yerini göstermek diğer öğrencilerin de tehlikeyi fark etmesini sağlar."),
+      7: scenarioVisual("exit", "Sınıf koridorunda iki kapı var. A kapısının üstünde çıkış oku var ama önüne kutular bırakılmış. B kapısında “Malzeme odası” yazıyor.", "Kutuları gören öğrenci durumu anlatırken güvenlik açısından hangi bilgiyi özellikle vermeli?", ["Kutular, çıkış olarak işaretlenen kapının önünde.", "Malzeme odasının kapısında bir yazı var.", "Kutuların kaç renk olduğu belli değil.", "Çıkış okunun levhası duvara asılmış."], "Kutular, çıkış olarak işaretlenen kapının önünde.", "Kutular herhangi bir yerde değil, çıkış kapısının önündedir. Çıkış yolunun açık olması gerekir. Bu nedenle bir öğretmene kutuların bulunduğu yeri ve kapının çıkış olarak işaretlendiğini söylemek yararlıdır."),
+    },
+    zor: {
+      1: scenarioVisual("crossing", "Okul yolunda iki nokta gösteriliyor. A’da yaya geçidi var ama kenarındaki parklı minibüs yolu görmeyi engelliyor. B’de yaya geçidi, açık görüş alanı ve okul geçiş görevlisi var.", "Bir öğrenci karşıya geçmek için bu krokide hangi noktayı ve davranışı seçmeli?", ["B’yi seçip görevlinin yönlendirmesini ve araçların durmasını beklemeli.", "A’yı seçip geçit çizgili olduğu için araçlara bakmadan geçmeli.", "A’yı seçip minibüsün önünden koşmalı.", "B’yi seçip görevliyi gördüğü anda yola çıkmalı."], "B’yi seçip görevlinin yönlendirmesini ve araçların durmasını beklemeli.", "A’daki araç, gelenleri görmeyi zorlaştırır. B’de görüş açık ve bir görevli var. Geçidin olması tek başına yeterli değildir: araçların durduğunu ve görevlinin geçişe izin verdiğini kontrol etmek gerekir."),
+      9: scenarioVisual("meeting", "Park krokisinde çeşme, büyük ağaç, danışma kulübesi ve iki giriş var. Aile planı, “Birbirimizi göremezsek danışma kulübesinde buluşacağız.” diyor.", "Ailesini parkta göremeyen çocuk, çizimdeki plana göre ne yapmalı?", ["Danışma kulübesine gidip görevliye buluşma planını söylemeli.", "Ağaçların arasına gidip tek başına ailesini aramalı.", "En yakın girişten parktan ayrılmalı.", "Çeşmede beklemeli, çünkü çeşme işareti daha büyük."], "Danışma kulübesine gidip görevliye buluşma planını söylemeli.", "Aile buluşma yerini önceden belirlemiş. Kroki, danışma kulübesini parkın içinde gösteriyor. Oraya gitmek ve görevliye anlaşmayı söylemek, başka bir yerde oyalanmaktan daha uygundur."),
+    },
+  };
   const builders = { kolay: easy, orta: medium, zor: hard };
   const tests = [];
   Object.keys(themes).forEach(function (topic) {
     const theme = themes[topic];
     difficulties.forEach(function (difficulty) {
       const slug = "3-sinif-hayat-bilgisi-" + topic + "-" + difficulty + "-test-1";
-      const questions = builders[difficulty](theme).map(function (question, index) {
-        question.question = "3. sınıf " + difficulty + ": " + question.question;
+      const questions = builders[difficulty](theme).map(function (baseQuestion, index) {
+        const authored = topic === "sagligim-ve-guvenligim" ? scenarioVisuals[difficulty][index + 1] : null;
+        const question = authored || baseQuestion;
+        if (!authored) question.question = "3. sınıf " + difficulty + ": " + question.question;
         question.id = index + 1;
         if (question.visual) {
           question.image = "images/tests/" + slug + "-soru-" + (index + 1) + ".svg";
