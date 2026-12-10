@@ -480,6 +480,25 @@
       8: circuitVisual("fair", "Deneme kartları malzeme, şerit boyu ve kullanılan pil bilgilerini gösteriyor. K: Alüminyum, 4 cm, P. L: Plastik, 4 cm, P. M: Plastik, 8 cm, P. N: Alüminyum, 4 cm, Q.", "Bu denemelerde ampul, anahtar ve şerit kalınlığı hep aynı. Ampulün yanmasında yalnızca şerit malzemesinin etkisini karşılaştırmak için hangi iki deneme seçilmeli?", ["K ve M", "K ve N", "K ve L", "L ve N"], "K ve L", "K ve L aynı P pilini ve 4 cm’lik şeritleri kullanır. K’de alüminyum, L’de plastik vardır. Yalnız malzeme değiştiği için sonuçtaki farkı bu değişkenle ilişkilendirebiliriz. K ve M’de boy, L ve N’de pil de değişir."),
     },
   };
+  function environmentVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-environment-" + name + ".svg", imageAlt: alt };
+  }
+  const environmentVisuals = {
+    kolay: {
+      1: environmentVisual("sorting", "Masada kullanılmış bir kalem pili var. K kutusunda Kâğıt, L kutusunda Atık Pil, M kutusunda Cam yazıyor.", "Kullanılmış pil okulda hangi kutuya bırakılmalıdır?", ["K", "L", "M", "K ve M’den herhangi birine"], "L", "L, atık piller için ayrılmış kutudur. Pil, kâğıt ya da cam değildir. Ayrı toplandığında bu atık, diğer atıklara karışmadan uygun şekilde işlenebilir."),
+      3: environmentVisual("tap", "K’de musluk açık ve su akıyor. L’de musluk kapalı ve su akmıyor.", "İki öğrenci de dişlerini aynı süreyle fırçalıyor. Fırçalama sırasında hangi tercih su tasarrufu sağlar?", ["K, çünkü su sürekli akıyor.", "İkisi aynı, çünkü süre eşit.", "L, çünkü kullanılmayan su akmıyor.", "K, çünkü su lavaboya gidiyor."], "L, çünkü kullanılmayan su akmıyor.", "Diş fırçası kullanılırken musluğun açık kalması gerekmez. L’de musluk kapalı olduğu için o süre boyunca kullanılmayan su boşa akmaz."),
+      5: environmentVisual("habitat", "Gölet krokisinde kuş yuvaları sazlığın içinde. A yolu sazlıktan geçiyor. B yolu sazlığın dışından dolaşıyor.", "Ziyaretçiler kuşların yuvalarını daha az rahatsız etmek için hangi yolu seçmeli?", ["A; yuvaların yanından geçer.", "A; sazlığın içinden geçer.", "İkisi de sazlığın içinden geçer.", "B; sazlığın dışında kalır."], "B; sazlığın dışında kalır.", "B, sazlıktaki yuvaların arasından geçmez. İşaretli yolda kalıp yuvalardan uzak durmak, kuşların yaşam alanını daha az rahatsız eder."),
+    },
+    orta: {
+      1: environmentVisual("refill", "A planı: her gün bir yeni tek kullanımlık şişe. Beş güne beş şişe çizilmiş. B planı: beş gün boyunca aynı matara yeniden dolduruluyor.", "Her iki planda ekip aynı miktarda su içiyor. B planı neden daha az ambalaj atığı oluşturur?", ["Boş şişeleri daha küçük hacme sıkıştırır.", "Her gün yeni bir ambalaj kullanmadan aynı matarayı doldurur.", "Yalnızca içme suyu miktarını azaltır.", "A’daki şişeleri çöpe atmadan ayrı bir kutuya taşır."], "Her gün yeni bir ambalaj kullanmadan aynı matarayı doldurur.", "A’da beş günde beş yeni şişe kullanılır. B’de aynı matara tekrar doldurulur ve her gün yeni şişe atığı çıkmaz. Bu, atık oluştuktan sonra ayrıştırmak değil, oluşmasını önlemektir."),
+      4: environmentVisual("soil", "A tepsisi bitki örtülü, B tepsisi çıplak topraklı. A’dan akan su açık renkli ve az topraklı, B’den akan su koyu ve daha çok topraklı.", "Eş eğimdeki iki tepsiye aynı miktarda su dökülüyor. Modeldeki gözlem hangi çıkarımı destekler?", ["Bitki örtüsü suyla taşınan toprak miktarını azaltabilir.", "Bitki örtüsü toprağın suyla taşınmasını hızlandırır.", "Eğimler eşit olduğundan iki tepsiden de aynı miktarda toprak taşınır.", "B’deki su daha koyu olduğundan B tepsisine daha fazla su dökülmüştür."], "Bitki örtüsü suyla taşınan toprak miktarını azaltabilir.", "Tepsilere verilen su ve eğim aynı. Buna rağmen A’dan akan suda daha az toprak var. Bu modelde bitki örtüsü toprağın taşınmasını azaltmıştır."),
+      7: environmentVisual("litter", "Aynı avluda iki gün ölçülmüş: Öğle çıkışında salı 12, çarşamba 8 parça; gün sonunda salı 16, çarşamba 10 parça atık sayılmış.", "Salıdan çarşambaya atık sayısı hangi ölçüm saatinde daha çok azalmıştır?", ["Öğle çıkışında, 4 parça", "Gün sonunda, 6 parça", "İki saatte de 4 parça", "Gün sonunda, 10 parça"], "Gün sonunda, 6 parça", "Aynı saatleri karşılaştır. Öğle çıkışında 12 − 8 = 4, gün sonunda 16 − 10 = 6 parça azalma var. 10, son ölçümdeki atık sayısıdır; azalma değildir."),
+    },
+    zor: {
+      4: environmentVisual("visitors", "Park A: 20 ziyaretçi, 6 parça atık. Park B: 40 ziyaretçi, 8 parça atık.", "İki benzer parkta bir saatlik sayım yapılıyor. Ziyaretçi sayıları farklı. 20 ziyaretçi başına hangi parkta daha az yerde atık gözlenmiştir?", ["A’da; toplamda 6 parça, B’de 8 parça.", "B’de; 20 ziyaretçi başına 4 parça, A’da 6 parça.", "İkisinde eşit; sayım birer saat sürmüş.", "A’da; 20 ziyaretçi başına 3 parça, B’de 8 parça."], "B’de; 20 ziyaretçi başına 4 parça, A’da 6 parça.", "B’de 40 ziyaretçi, iki tane 20 kişilik gruba karşılık gelir. 8 ÷ 2 = 4 parça düşer. A’da 20 ziyaretçiye 6 parça düşer. Ziyaretçi sayısı eşitlenince B’nin değeri daha küçüktür."),
+      8: environmentVisual("campaign", "İki benzer okul bahçesinde önce ve sonra yerdeki atık sayısı verilmiş. A: 18’den 10’a, B: 17’den 9’a. Hatırlatma afişi yalnız A’ya asılmış.", "Sayımlar eş süreyle ve benzer okul günlerinde yapıldı. Afişin etkisi hakkında bu iki bahçenin verisine dayanarak hangisi söylenebilir?", ["Afiş, azalışın tek nedenidir; A’da sayı düştü.", "Yalnızca afiş olan A’da atık sayısı azaldı.", "İki bahçede de 8 parça azalma olduğu için azalış yalnız afişe bağlanamaz.", "Afiş işe yaramaz; A’da hiç azalma yoktur."], "İki bahçede de 8 parça azalma olduğu için azalış yalnız afişe bağlanamaz.", "A’daki azalma 18 − 10 = 8, B’deki azalma 17 − 9 = 8’dir. Afiş olmayan bahçede de aynı büyüklükte azalma görülmesi başka etkenlerin de olabileceğini gösterir."),
+    },
+  };
   Object.entries(verbalSubjects).forEach(([subject,{name,topics}])=>{
     Object.entries(topics).forEach(([topic,config])=>{
       levels.forEach(d=>{
@@ -490,7 +509,8 @@
           : topic === "aydinlatma-ve-ses-teknolojileri" ? lightSoundVisuals[d]
           : topic === "yer-kabugu-ve-dunyanin-hareketleri" ? earthVisuals[d]
           : topic === "maddenin-ozellikleri" ? matterVisuals[d]
-          : topic === "basit-elektrik-devreleri" ? circuitVisuals[d] : null;
+          : topic === "basit-elektrik-devreleri" ? circuitVisuals[d]
+          : topic === "insan-ve-cevre" ? environmentVisuals[d] : null;
         if (illustrated) {
           for (const [index, question] of Object.entries(illustrated)) questionSet[Number(index)-1] = question;
         }
