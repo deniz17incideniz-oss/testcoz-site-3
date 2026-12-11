@@ -58,10 +58,12 @@ for (const [level, rows] of Object.entries(revisions)) {
   });
 }
 
-test('the printable myday worksheet loads the three diagrams and their text alternatives', async ({page}) => {
+test('the printable myday worksheet preserves the three original diagrams and their text alternatives', async ({page}) => {
   await page.goto('/calisma-kagidi.html?sinif=4&ders=ingilizce&konu=my-day&zorluk=kolay&test=1');
   await expect(page.locator('#printButton')).toBeEnabled();
-  const diagrams = page.locator('#questions img[src*="g4-myday-"]');
+  const originalDiagramSelectors = [...revisions.kolay.values()]
+    .map(([asset]) => '#questions img[src$="g4-myday-' + asset + '.svg"]');
+  const diagrams = page.locator(originalDiagramSelectors.join(', '));
   await expect(diagrams).toHaveCount(3);
   await expect(diagrams.first()).toHaveAttribute('alt', /uzun kol 3’ü/);
   await expect(diagrams.last()).toHaveAttribute('alt', /okul çantasının içine/);
