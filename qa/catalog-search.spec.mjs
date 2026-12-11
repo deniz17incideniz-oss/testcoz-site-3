@@ -53,6 +53,47 @@ test('filters select an existing test and its identical worksheet', async ({ pag
   await expect(page.locator('#printButton')).toBeEnabled();
 });
 
+test('grade, test and topic numbers are interpreted in their own context', async ({ page }) => {
+  await page.goto('/arama.html');
+  const q = page.locator('#query');
+  const count = page.locator('#result-count');
+  for (const level of [1, 2, 3, 4]) {
+    const expected = tests.filter(item => item.classLevel === level && item.subject === 'matematik').length;
+    for (const query of [`${level}. sınıf matematik`, `${level} sinif matematik`]) {
+      await q.fill(query);
+      await expect(count).toHaveText(`${expected} test bulundu`);
+      for (const title of await page.locator('#results-list h3').allTextContents()) expect(title).toContain(`${level}. Sınıf Matematik`);
+    }
+  }
+  for (const number of [1, 2]) {
+    await q.fill(`test ${number}`);
+    await expect(count).toHaveText(`${tests.filter(item => item.testNumber === number).length} test bulundu`);
+    for (const text of await page.locator('#results-list .result-meta').allTextContents()) expect(text).toContain(`Test ${number}`);
+    await q.fill(`4. sınıf matematik test ${number}`);
+    const expected = tests.filter(item => item.classLevel === 4 && item.subject === 'matematik' && item.testNumber === number).length;
+    await expect(count).toHaveText(`${expected} test bulundu`);
+  }
+  await q.fill('2. sınıf matematik sayılar ve nicelikler 1');
+  await expect(count).toHaveText(`${tests.filter(item => item.classLevel === 2 && item.subject === 'matematik' && item.topic === 'sayilar-ve-nicelikler-1').length} test bulundu`);
+  await q.fill('2. sinif matematik sayilar ve nicelikler 2 test 1');
+  await expect(count).toHaveText(`${tests.filter(item => item.classLevel === 2 && item.subject === 'matematik' && item.topic === 'sayilar-ve-nicelikler-2' && item.testNumber === 1).length} test bulundu`);
+  await page.locator('#grade').selectOption('3');
+  await q.fill('2. sınıf matematik');
+  await expect(count).toHaveText('0 test bulundu');
+  await q.fill('3. sınıf matematik sayılar ve nicelikler 1');
+  await expect(count).toHaveText(`${tests.filter(item => item.classLevel === 3 && item.subject === 'matematik' && item.topic === 'sayilar-ve-nicelikler-1').length} test bulundu`);
+});
+
+for (const asset of ['data/catalog.js', 'data/quick-test-manifest.js', 'js/catalog-search.js']) {
+  test(`search displays a useful fallback if ${asset} fails to load`, async ({ page }) => {
+    await page.route(`**/${asset}`, route => route.abort());
+    await page.goto('/arama.html');
+    await expect(page.locator('#search-app')).toBeHidden();
+    await expect(page.locator('#search-fallback')).toBeVisible();
+    await expect(page.locator('#search-fallback').getByRole('link', { name:'sınıfını seçerek testlere ulaşabilirsin' })).toHaveAttribute('href', 'index.html#siniflar');
+  });
+}
+
 test('pagination, filter reset and accessible layout work on mobile', async ({ page }) => {
   await page.setViewportSize({ width:320, height:700 });
   await page.goto('/arama.html');
@@ -83,7 +124,7 @@ test('search is reachable from quick selection and has a JavaScript-free fallbac
   const context = await browser.newContext({ javaScriptEnabled:false });
   const noScriptPage = await context.newPage();
   await noScriptPage.goto(new URL('/arama.html', baseURL).href);
-  await expect(noScriptPage.getByText('Aramayı kullanmak için JavaScript\'i aç.', { exact:false })).toBeVisible();
-  await expect(noScriptPage.getByRole('link', { name:'sınıfını seçerek' })).toHaveAttribute('href','index.html#siniflar');
+  await expect(noScriptPage.locator('#search-fallback')).toBeVisible();
+  await expect(noScriptPage.getByRole('link', { name:'sınıfını seçerek testlere ulaşabilirsin' })).toHaveAttribute('href','index.html#siniflar');
   await context.close();
 });

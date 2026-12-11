@@ -2,7 +2,7 @@
   'use strict';
   const catalog = window.TESTCOZ_CATALOG;
   const manifest = window.TESTCOZ_QUICK_TESTS;
-  if (!catalog || !Array.isArray(manifest)) return;
+  if (!catalog || !catalog.grades || !Array.isArray(manifest) || !manifest.length) return;
 
   const app = document.getElementById('search-app');
   const form = document.getElementById('search-form');
@@ -31,8 +31,10 @@
     if (!gradeInfo || !subjectInfo || !topicInfo || !labels[entry.difficulty]) return null;
     const title = `${gradeInfo.name} ${subjectInfo.name} · ${topicInfo.name}`;
     const words = normalize(`${gradeInfo.name} ${subjectInfo.name} ${subjectInfo.id} ${topicInfo.name} ${topicInfo.id} ${labels[entry.difficulty]} test ${entry.testNumber}`).split(' ');
-    return { ...entry, gradeName:gradeInfo.name, subjectName:subjectInfo.name, topicName:topicInfo.name, title, words };
+    const topicWords = normalize(`${topicInfo.name} ${topicInfo.id}`).split(' ');
+    return { ...entry, gradeName:gradeInfo.name, subjectName:subjectInfo.name, topicName:topicInfo.name, title, words, topicWords };
   }).filter(Boolean);
+  if (!records.length) return;
 
   function option(select, value, label) { select.add(new Option(label, String(value))); }
   function fillSelect(select, defaultLabel, items) {
@@ -71,7 +73,18 @@
   const aliases = { saat:['saat','zaman'], aile:['aile','family'], carpim:['carpim','carpma'], ingilizce:['ingilizce','english'] };
   function tokenMatches(token, words) {
     const terms = aliases[token] || [token];
-    return terms.some(term => words.some(word => word.includes(term) || (term.length >= 5 && oneEdit(term, word))));
+    return terms.some(term => words.some(word => /^\d+$/.test(term) ? word === term : word.includes(term) || (term.length >= 5 && oneEdit(term, word))));
+  }
+
+  function parseQuery(value) {
+    const grades = [];
+    const testNumbers = [];
+    const remainder = normalize(value)
+      .replace(/\b(\d+)\s+sinif\b/g, (_, number) => { grades.push(Number(number)); return ' '; })
+      .replace(/\bsinif\s+(\d+)\b/g, (_, number) => { grades.push(Number(number)); return ' '; })
+      .replace(/\btest\s+(\d+)\b/g, (_, number) => { testNumbers.push(Number(number)); return ' '; })
+      .replace(/\b(\d+)\s+test\b/g, (_, number) => { testNumbers.push(Number(number)); return ' '; });
+    return { grades, testNumbers, tokens: remainder.split(' ').filter(Boolean) };
   }
 
   function link(text, href) { const node = document.createElement('a'); node.textContent = text; node.href = href; return node; }
@@ -116,13 +129,15 @@
     showTools();
   }
   function update() {
-    const tokens = normalize(query.value).split(' ').filter(Boolean);
+    const parsed = parseQuery(query.value);
     matching = records.filter(item =>
       (!grade.value || String(item.classLevel) === grade.value) &&
       (!subject.value || item.subject === subject.value) &&
       (!topic.value || item.topic === topic.value) &&
       (!difficulty.value || item.difficulty === difficulty.value) &&
-      tokens.every(token => tokenMatches(token, item.words))
+      parsed.grades.every(value => item.classLevel === value) &&
+      parsed.testNumbers.every(value => item.testNumber === value) &&
+      parsed.tokens.every(token => /^\d+$/.test(token) ? item.topicWords.includes(token) : tokenMatches(token, item.words))
     );
     visible = pageSize;
     render();
@@ -143,6 +158,7 @@
     const firstNewLink = list.children[previousCount]?.querySelector('a');
     if (firstNewLink) firstNewLink.focus();
   });
-  app.hidden = false;
   update();
+  document.getElementById('search-fallback').hidden = true;
+  app.hidden = false;
 })();
