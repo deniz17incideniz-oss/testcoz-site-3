@@ -21098,15 +21098,15 @@
       },
       {
         "id": "T2-G4-INGI-NATION-02",
-        "question": "If the classroom is too dark, what does the teacher say?",
+        "question": "‘The room is dark. Turn on the lights, please. Leave the blinds closed.’ Which action follows both instructions? (Blinds = jaluzi.)",
         "choices": [
-          "Turn off the lights, please.",
-          "Open your books, please.",
-          "Close the window, please.",
-          "Turn on the lights, please."
+          "Turn the lights on and open the blinds.",
+          "Turn the lights on and leave the blinds closed.",
+          "Keep the lights off and open the blinds.",
+          "Turn the lights off and leave the blinds closed."
         ],
-        "correctAnswer": 3,
-        "explanation": "Dark karanlık demektir. Turn on the lights ışıkları aç yönergesidir; turn off kapatmak anlamına gelir.",
+        "correctAnswer": 1,
+        "explanation": "‘Turn on’ ışıkları açmayı, ‘leave the blinds closed’ jaluzilerin kapalı kalmasını ister. Doğru seçenekte ışıklar açık, jaluziler kapalıdır. Jaluzileri açmak ikinci yönergeyi bozar.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_ingilizce_konu1_classroom_2",
@@ -21178,15 +21178,15 @@
       },
       {
         "id": "T2-G4-INGI-NATION-07",
-        "question": "Which of the following is a BAD classroom rule?",
+        "question": "The art teacher says, ‘Keep your drawing. Put the paintbrush back on the shelf.’ Which plan follows the whole instruction?",
         "choices": [
-          "Listen to your teacher.",
-          "Do your homework.",
-          "Fight with your friends.",
-          "Raise your hand to speak."
+          "Leave the drawing on the shelf and keep the paintbrush.",
+          "Keep the drawing and return the paintbrush to the shelf.",
+          "Put the drawing and the paintbrush on the shelf.",
+          "Keep both the drawing and the paintbrush."
         ],
-        "correctAnswer": 2,
-        "explanation": "BAD kötü veya uygun olmayan anlamındadır. Fight with your friends arkadaşlarınla kavga et demektir ve sınıf kuralı olamaz.",
+        "correctAnswer": 1,
+        "explanation": "‘Keep your drawing’ çizimini yanında tut demektir. ‘Put the paintbrush back on the shelf’ fırçayı rafa geri koymayı ister. Çizim kalır, fırça rafa döner; görevleri karıştırmamak gerekir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_ingilizce_konu1_classroom_7",
@@ -21194,15 +21194,15 @@
       },
       {
         "id": "T2-G4-INGI-NATION-08",
-        "question": "\"Can you ________ the door, please? It is very cold outside.\"\nWhich verb completes the sentence?",
+        "question": "Both the door and the window are open. The teacher says, ‘Can you close the door, please, and leave the window open?’ What should you change?",
         "choices": [
-          "open",
-          "clean",
-          "look",
-          "close"
+          "Close the window only.",
+          "Close the door and the window.",
+          "Leave both of them open.",
+          "Close the door only."
         ],
         "correctAnswer": 3,
-        "explanation": "Dışarısı soğuk olduğu için kapıyı kapatma isteniyor. Close kapatmak, open açmak demektir.",
+        "explanation": "‘Close the door’ kapıyı kapat der. ‘Leave the window open’ pencere zaten açık olduğu için ona dokunmamanı ister. Değişmesi gereken yalnızca kapıdır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_ingilizce_konu1_classroom_8",
@@ -21210,27 +21210,20 @@
       },
       {
         "id": "T2-G4-INGI-NATION-09",
-        "question": "Look at the picture. The teacher is pointing to the board. What does she say?",
+        "question": "Look at the board. The teacher says, ‘Don’t copy the date. Write the new word in your notebook.’ What should you write?",
         "choices": [
-          "Sit down, please.",
-          "Look at the board, please.",
-          "Come in.",
-          "Turn left."
+          "12 May",
+          "shelf and 12 May",
+          "shelf",
+          "Date"
         ],
-        "correctAnswer": 1,
-        "explanation": "Pointing to the board tahtayı işaret etmektir. Look at the board, tahtaya bakın yönergesidir.",
+        "correctAnswer": 2,
+        "explanation": "‘Don’t copy the date’ tarih olan 12 May’ı yazmaman gerektiğini söyler. ‘Write the new word’ yeni sözcüğü bulup deftere yaz demektir. Tahtada ‘New word’ kutusunun altında ‘shelf’ var; yalnız onu yazarsın.",
         "image": "images/tests/4-sinif-ingilizce-classroom-rules-zor-test-2-soru-9.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_ingilizce_konu1_classroom_9",
         "sourceType": "EXISTING_V4B",
-        "visual": {
-          "type": "finalDiagram",
-          "title": "Sınıfta",
-          "data": {
-            "kind": "teacher"
-          }
-        },
-        "imageAlt": "Sınıfta"
+        "imageAlt": "Tahtada iki kutu var: Date kutusunda 12 May, New word kutusunda shelf yazıyor."
       },
       {
         "id": "T2-G4-INGI-NATION-10",
