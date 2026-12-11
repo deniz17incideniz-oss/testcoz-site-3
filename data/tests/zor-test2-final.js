@@ -20924,27 +20924,20 @@
       },
       {
         "id": "T2-G4-INGI-CLASSR-02",
-        "question": "In the science room, which sign tells us not to take photos?",
+        "question": "The teacher says, ‘Do not take photos or use a mobile phone.’ Which two signs match these instructions?",
         "choices": [
-          "The sign with a dog",
-          "The sign with a hamburger",
-          "The sign with a camera",
-          "The sign with a mobile phone"
+          "A and B.",
+          "B and C.",
+          "C and D.",
+          "A and D."
         ],
         "correctAnswer": 2,
-        "explanation": "Take photos fotoğraf çekmek demektir. Üzerinde çizgi bulunan kamera işareti fotoğraf çekilmemesini anlatır.",
+        "explanation": "‘Take photos’ fotoğraf çekmek demektir: kamera C işaretinde. ‘Use a mobile phone’ telefon kullanmaktır: telefon D işaretinde. İkisinde de kırmızı çizgi yasağı gösterir. Bu yüzden iki yönergeyi birlikte karşılayan işaretler C ve D’dir.",
         "image": "images/tests/4-sinif-ingilizce-fun-with-science-zor-test-2-soru-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_ingilizce_2",
         "sourceType": "EXISTING_V4B",
-        "visual": {
-          "type": "finalDiagram",
-          "title": "İşaretler",
-          "data": {
-            "kind": "signs"
-          }
-        },
-        "imageAlt": "İşaretler"
+        "imageAlt": "Dört yasak işaretinde kırmızı çizgi var. A’nın içinde köpek, B’nin içinde hamburger, C’nin içinde fotoğraf makinesi, D’nin içinde cep telefonu görünüyor."
       },
       {
         "id": "T2-G4-INGI-CLASSR-03",
