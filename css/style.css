@@ -1932,6 +1932,9 @@ summary { cursor:pointer; font-weight:600; min-height:44px; padding:8px 0; }
 
 .study-access-links { display: flex; flex-wrap: wrap; gap: 4px 24px; margin: 8px 0 18px; }
 .study-access-links a { display: inline-flex; align-items: center; min-height: 44px; color: #1d4ed8; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.learning-resume { margin: 12px 0 18px; padding: 14px 16px; border: 1px solid #c5d4ed; border-radius: 12px; background: #f4f8ff; color: #243858; }
+.learning-resume p { margin: 0 0 10px; line-height: 1.5; }
+.learning-resume div { display: flex; flex-wrap: wrap; gap: 8px; }
 .mobile-nav.open { max-height: calc(100vh - var(--header-height)); max-height: calc(100dvh - var(--header-height)); overflow-y: auto; }
 @media (min-width: 769px) and (max-width: 1050px) {
   .header-inner:has(.mobile-menu-btn) .main-nav { display: none; }

@@ -79,6 +79,10 @@
     try {
       const response = await fetch("/api/logout", { method: "POST", headers: { "Content-Type": "application/json" } });
       if (!response.ok) throw new Error("Çıkış tamamlanamadı.");
+      try {
+        localStorage.setItem('testcoz-resume-auth-epoch-v1', String(Date.now()) + '-' + Math.random());
+        sessionStorage.removeItem('testcoz-learning-resume-v1');
+      } catch (_) { /* Keeping the session in memory is not required for logout. */ }
       window.location.replace("index.html");
     } catch {
       show("Çıkış işlemi tamamlanamadı. Lütfen tekrar deneyin.", "error");

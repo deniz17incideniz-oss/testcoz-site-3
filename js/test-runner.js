@@ -18,6 +18,7 @@
   const letters = ["A", "B", "C", "D", "E"];
   let currentIndex = 0;
   let answers = test ? new Array(test.questions.length).fill(null) : [];
+  let resumeControl = null;
 
   // Some authored questions use paired ** markers for emphasis. Escape the
   // content first so that markup in question data can never become HTML.
@@ -102,12 +103,14 @@
         });
         updateProgress();
         if (learningMode) showLearningFeedback(question, answers[currentIndex]);
+        if (resumeControl) resumeControl.save();
       });
     });
     document.getElementById("previousQuestion").addEventListener("click", function () {
       if (currentIndex > 0) {
         currentIndex -= 1;
         renderQuestion();
+        if (resumeControl) resumeControl.save();
       }
     });
     document.getElementById("skipQuestion").addEventListener("click", function (event) { if(event.detail > 1)return; answers[currentIndex] = null; goNext(); });
@@ -122,6 +125,7 @@
   }
 
   function showLearningResult() {
+    if (resumeControl) resumeControl.finish();
     document.getElementById("questionArea").style.display = "none";
     document.getElementById("testBarFill").style.width = "100%";
     document.querySelector("[role=progressbar]").setAttribute("aria-valuenow", "100");
@@ -137,6 +141,7 @@
       resultArea.style.display = "none";
       document.getElementById("questionArea").style.display = "";
       renderQuestion();
+      if (resumeControl) resumeControl.reset();
     });
     resultArea.focus({preventScroll:true});
     window.scrollTo({top:0, behavior:"smooth"});
@@ -146,6 +151,7 @@
     if (currentIndex < test.questions.length - 1) {
       currentIndex += 1;
       renderQuestion();
+      if (resumeControl) resumeControl.save();
     } else {
       if (learningMode) showLearningResult();
       else showResult();
@@ -286,6 +292,16 @@
     modeBox.append(document.createTextNode(learningMode ? "Öğrenme modu açık. " : "Normal test modu açık. "), modeLink, document.createTextNode(" · Mod değişince bu çalışma baştan başlar."));
     document.getElementById("testPurposeBox").after(modeBox);
     renderQuestion();
+    if (learningMode && window.TestCozLearningResume) {
+      resumeControl = window.TestCozLearningResume.start({
+        test: test,
+        container: modeBox,
+        questionArea: document.getElementById('questionArea'),
+        getState: function () { return { index:currentIndex, answers:answers.slice() }; },
+        restore: function (record) { currentIndex = record.index; answers = record.answers.slice(); renderQuestion(); },
+        clearAnswers: function () { currentIndex = 0; answers = new Array(test.questions.length).fill(null); renderQuestion(false); }
+      });
+    }
   }
   if(document.readyState === "loading")document.addEventListener("DOMContentLoaded", initialize);
   else initialize();
