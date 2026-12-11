@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="201" viewBox="0 0 460 201">
+<rect width="460" height="201" rx="16" fill="#fff7dd"/>
+<g font-family="system-ui, sans-serif" fill="#30251d">
+<text x="22" y="35" font-size="24" font-weight="700">Sahne provası notları</text>
+<rect x="16" y="49" width="428" height="62" rx="9" fill="#fff" stroke="#bc9e6c"/>
+<text x="28" y="72" font-size="19" font-weight="700" fill="#63451e">A · Onur’a söylenen söz</text>
+<text x="28" y="98" font-size="22">Onur □ perdeyi aç.</text>
+<rect x="16" y="120" width="428" height="62" rx="9" fill="#fff" stroke="#bc9e6c"/>
+<text x="28" y="143" font-size="19" font-weight="700" fill="#63451e">B · Yapılan işin kaydı</text>
+<text x="28" y="169" font-size="22">Onur □ perdeyi açtı.</text>
+</g>
+</svg>
