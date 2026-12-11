@@ -21649,27 +21649,20 @@
       },
       {
         "id": "T2-G4-INGI-MYDAY-02",
-        "question": "The boy in the picture says, \"I do not like reading books.\" Which sentence matches his words?",
+        "question": "Read Nisa and Arda’s hobby cards. Which activity should they choose together?",
         "choices": [
-          "He doesn't like reading books.",
-          "He likes reading books.",
-          "He can read books.",
-          "He loves books."
+          "Watching cartoons",
+          "Reading books",
+          "Playing chess",
+          "Drawing pictures"
         ],
         "correctAnswer": 0,
-        "explanation": "Metindeki açık ifade I don’t like reading books, kitap okumayı sevmiyorum demektir. Ağlamak tek başına birinin okuma tercihini kanıtlamaz.",
+        "explanation": "Nisa kitap okumayı ve çizgi film izlemeyi seviyor. Arda satranç oynamayı ve çizgi film izlemeyi seviyor. İki kartta ortak olan tek etkinlik ‘watching cartoons’, yani çizgi film izlemek.",
         "image": "images/tests/4-sinif-ingilizce-free-time-zor-test-2-soru-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_ingilizce_konu4_free_time_2",
         "sourceType": "EXISTING_V4B",
-        "visual": {
-          "type": "finalDiagram",
-          "title": "Kitap okuyan çocuk",
-          "data": {
-            "kind": "reading"
-          }
-        },
-        "imageAlt": "Kitap okuyan çocuk"
+        "imageAlt": "İki hobi kartı. Nisa: ‘I like reading books and watching cartoons.’ Arda: ‘I like playing chess and watching cartoons.’"
       },
       {
         "id": "T2-G4-INGI-MYDAY-03",
