@@ -21443,28 +21443,21 @@
     "pageUrl": "tests/4-sinif-ingilizce-cartoon-characters-zor-test-2.html",
     "questions": [
       {
-        "id": "T2-G4-INGI-FREETI-01",
-        "question": "Look at the picture. A bird is in the sky.\nWhich sentence is correct?",
-        "choices": [
-          "It can swim.",
-          "It can fly.",
-          "It can't fly.",
-          "It can ride a bike."
-        ],
-        "correctAnswer": 1,
-        "explanation": "Görselde kuş havada uçmaktadır. Can fly uçabilir demektir; can’t fly uçamaz anlamına gelir.",
-        "image": "images/tests/4-sinif-ingilizce-cartoon-characters-zor-test-2-soru-1.svg",
-        "source": "zor-test2-final",
-        "sourceId": "Q_4_sinif_ingilizce_konu3_cartoon_characters_1",
-        "sourceType": "EXISTING_V4B",
-        "visual": {
-          "type": "finalDiagram",
-          "title": "Gökyüzünde",
-          "data": {
-            "kind": "bird"
-          }
-        },
-        "imageAlt": "Gökyüzünde"
+          "id": "T2-G4-INGI-FREETI-01",
+          "question": "The character must get over the wall without climbing. Which card fits the task?",
+          "choices": [
+            "Nova’s card",
+            "Luma’s card",
+            "Both cards",
+            "Neither card"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Görev, duvarı tırmanmadan aşmak. Nova’nın kartında ‘Can fly: Yes’, yani uçabilir yazıyor. Luma tırmanabiliyor ama uçamıyor. Bu iki karttan göreve uyan Nova’nın kartı.",
+          "image": "images/tests/4-sinif-ingilizce-cartoon-characters-zor-test-2-soru-1.svg",
+          "source": "zor-test2-final",
+          "sourceId": "Q_4_sinif_ingilizce_konu3_cartoon_characters_1",
+          "sourceType": "EXISTING_V4B",
+          "imageAlt": "Görev kartında bir duvar var. Nova: ‘Can fly: Yes. Can climb: No.’ Luma: ‘Can fly: No. Can climb: Yes.’"
       },
       {
         "id": "T2-G4-INGI-FREETI-02",
@@ -21547,20 +21540,20 @@
         "sourceType": "EXISTING_V4B"
       },
       {
-        "id": "T2-G4-INGI-FREETI-07",
-        "question": "Which animal can jump very high but can't fly?",
-        "choices": [
-          "A kangaroo",
-          "A fish",
-          "A bird",
-          "A snake"
-        ],
-        "correctAnswer": 0,
-        "explanation": "Kangaroo kangurudur; zıplayabilir fakat uçamaz. Seçeneklerdeki bu iki özelliği birlikte sağlayan hayvan kangurudur.",
-        "image": null,
-        "source": "zor-test2-final",
-        "sourceId": "Q_4_sinif_ingilizce_konu3_cartoon_characters_7",
-        "sourceType": "EXISTING_V4B"
+          "id": "T2-G4-INGI-FREETI-07",
+          "question": "In this cartoon, the rabbit says, ‘I can jump, but I can’t fly.’ The bird says, ‘I can fly, but I can’t swim.’ Which sentence follows from their words?",
+          "choices": [
+            "The rabbit can jump but cannot fly.",
+            "The bird can fly and swim.",
+            "The rabbit and the bird can both fly.",
+            "The rabbit cannot jump."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Yaşama dair tahmin yapmaya gerek yok; çizgi filmde karakterler becerilerini söylüyor. Tavşanın ‘can jump’ sözü zıplayabildiğini, ‘can't fly’ sözü uçamadığını bildiriyor. Kuşun ise yüzemediği açıkça söyleniyor.",
+          "image": null,
+          "source": "zor-test2-final",
+          "sourceId": "Q_4_sinif_ingilizce_konu3_cartoon_characters_7",
+          "sourceType": "EXISTING_V4B"
       },
       {
         "id": "T2-G4-INGI-FREETI-08",
@@ -21579,28 +21572,21 @@
         "sourceType": "EXISTING_V4B"
       },
       {
-        "id": "T2-G4-INGI-FREETI-09",
-        "question": "Look at the fish. It is under the water. What can it do?",
-        "choices": [
-          "It can run.",
-          "It can swim.",
-          "It can sing.",
-          "It can climb a tree."
-        ],
-        "correctAnswer": 1,
-        "explanation": "Balık su altında yüzmektedir. Swim yüzmek demektir; run koşmak, climb tırmanmaktır.",
-        "image": "images/tests/4-sinif-ingilizce-cartoon-characters-zor-test-2-soru-9.svg",
-        "source": "zor-test2-final",
-        "sourceId": "Q_4_sinif_ingilizce_konu3_cartoon_characters_9",
-        "sourceType": "EXISTING_V4B",
-        "visual": {
-          "type": "finalDiagram",
-          "title": "Su altında",
-          "data": {
-            "kind": "fish"
-          }
-        },
-        "imageAlt": "Su altında"
+          "id": "T2-G4-INGI-FREETI-09",
+          "question": "Look at both cartoons. Which sentence is supported by the two pictures?",
+          "choices": [
+            "Nilo can swim and carry a shell.",
+            "Nilo can fly and carry a shell.",
+            "Nilo can swim but cannot carry a shell.",
+            "Nilo can climb a tree with a shell."
+          ],
+          "correctAnswer": 0,
+          "explanation": "İlk karede Nilo yüzgeçlerini kullanıp su altında ilerliyor. İkinci karede bir deniz kabuğunu tutarak yüzüyor. Bu iki ipucu ‘can swim’ ve ‘can carry a shell’ becerilerinin ikisini de gösteriyor.",
+          "image": "images/tests/4-sinif-ingilizce-cartoon-characters-zor-test-2-soru-9.svg",
+          "source": "zor-test2-final",
+          "sourceId": "Q_4_sinif_ingilizce_konu3_cartoon_characters_9",
+          "sourceType": "EXISTING_V4B",
+          "imageAlt": "İki çizgi film karesi: 1’de Nilo balığı su altında yüzüyor. 2’de Nilo aynı yönde yüzerken bir yüzgeciyle deniz kabuğu taşıyor."
       },
       {
         "id": "T2-G4-INGI-FREETI-10",
