@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="204" viewBox="0 0 460 204">
+<rect width="460" height="204" rx="16" fill="#eaf7f2"/>
+<g font-family="system-ui, sans-serif" fill="#133b33">
+<text x="22" y="36" font-size="24" font-weight="700">Kütüphane atölyesi</text>
+<rect x="16" y="51" width="428" height="62" rx="9" fill="#fff" stroke="#77a99c"/>
+<text x="28" y="74" font-size="20" font-weight="700">Ayrılan parçalar</text>
+<text x="28" y="100" font-size="22">Sağlam sayfalar ve kapaklar</text>
+<rect x="16" y="121" width="428" height="62" rx="9" fill="#fff" stroke="#77a99c"/>
+<text x="28" y="144" font-size="20" font-weight="700">Atölyeden çıkan ürün</text>
+<text x="28" y="170" font-size="22">Küçük not defterleri</text>
+</g>
+</svg>

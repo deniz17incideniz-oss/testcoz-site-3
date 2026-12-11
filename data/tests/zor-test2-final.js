@@ -14543,7 +14543,7 @@
       },
       {
         "id": "T2-G4-TÜRK-OKUMAA-06",
-        "question": "(I) Karıncalar kendi ağırlıklarının elli katını taşıyabilen muazzam canlılardır. (II) Yuvalarını genellikle toprak altına veya ağaç kovuklarına yaparlar. (III) Topluluk halinde yaşar ve iş bölümü yaparak kolonilerini hayatta tutarlar. (IV) Dünyadaki karınca sayısının insan sayısından trilyonlarca fazla olduğu tahmin edilmektedir.\nBu metindeki numaralanmış cümlelerden hangisi karıncaların **sosyal (birlikte)** yaşantısına vurgu yapmaktadır?",
+        "question": "(I) Can, kulübün duvarına boş bir pano astı. (II) Öğrenciler yanı başındaki masaya renkli kâğıtlar bıraktı. (III) Bir grup yazıları hazırlarken diğer grup başlıkları çizdi. (IV) Tamamlanan pano cuma günü koridorda sergilendi.\nHangi cümle, çalışmada görevlerin paylaşıldığını gösterir?",
         "choices": [
           "III",
           "II",
@@ -14551,7 +14551,7 @@
           "IV"
         ],
         "correctAnswer": 0,
-        "explanation": "III. cümlede karıncaların topluluk halinde yaşayıp iş bölümü yaptığı anlatılır. Bu, sosyal yaşamlarına dair bilgidir.",
+        "explanation": "III. cümlede iki grup ve iki ayrı görev var: yazıları hazırlamak ve başlıkları çizmek. Diğer cümleler hazırlık veya sergi hakkında bilgi verir, görevin kimler arasında bölündüğünü anlatmaz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_turkce_6",
@@ -14607,27 +14607,20 @@
       },
       {
         "id": "T2-G4-TÜRK-OKUMAA-10",
-        "question": "Metin: \"Kartallar yüksek dağ zirvelerine yuva yaparlar. Keskin gözleri sayesinde kilometrelerce yüksekten avlarını görebilirler. Gökyüzünün bu muhteşem avcıları, saatte yüzlerce kilometre hıza ulaşarak avlarına dalış yaparlar.\"\nBu metnin başlığı aşağıdakilerden hangisi olursa metnin içeriğini **en kapsamlı** şekilde yansıtır?",
+        "question": "Gözlem kulübü geziden sonra kısa bir yazı hazırlıyor. Yazı yalnızca kuşların ne yaptığını anlatacak; sayılarını veya bütün kuşların davranışlarını genellemeyecek.\nKayıtlardaki iki yeri ve ortak gözlem konusunu birlikte kapsayan en uygun başlık hangisidir?",
         "choices": [
-          "Kartalların Yuvaları",
-          "Kartalların Beslenme Şekilleri",
-          "Gökyüzünün Hızlı Avcıları: Kartallar",
-          "Dağ Zirvelerindeki Kuşlar"
+          "Yalnızca Okul Bahçesindeki Kuş",
+          "Bir Günde Kaç Kuş Sayıldı?",
+          "Kıyıdaki ve Okul Bahçesindeki Kuş Gözlemleri",
+          "Bütün Kuşlar Nasıl Davranır?"
         ],
         "correctAnswer": 2,
-        "explanation": "Metin kartalların yuvalarını, keskin görüşünü ve hızlı avlanışını birlikte anlatır. Kapsamlı başlık bütün özelliklere değinir.",
+        "explanation": "İlk kayıt kıyı yolundaki, ikinci kayıt okul bahçesindeki bir gözlemi anlatır. İki kayıtta da ortak konu kuşların bulunduğu yerlerdir. Doğru başlık iki gözlemi kapsar; bütün kuşlar hakkında iddiada bulunmaz.",
         "image": "images/tests/4-sinif-turkce-okuma-anlama-zor-test-2-soru-10.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_turkce_10",
         "sourceType": "EXISTING_V4B",
-        "visual": {
-          "type": "finalDiagram",
-          "title": "Gökyüzündeki kuş",
-          "data": {
-            "kind": "eagle"
-          }
-        },
-        "imageAlt": "Gökyüzündeki kuş"
+        "imageAlt": "Gözlem kulübünün iki kaydı. Pazartesi · Kıyı yolu: İki kuş suya yakın durdu. Çarşamba · Okul bahçesi: Bir kuş çit üzerinde durdu."
       }
     ]
   },
