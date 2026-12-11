@@ -21366,27 +21366,20 @@
       },
       {
         "id": "T2-G4-INGI-CARTOO-07",
-        "question": "Look at the compass. What is the direction pointing up?",
+        "question": "Read the two messages. Which sentence reports both replies correctly?",
         "choices": [
-          "South",
-          "East",
-          "North",
-          "West"
+          "Rita is from France and Ivo is from Italy.",
+          "Rita is from Italy and Ivo is from France.",
+          "Both Rita and Ivo are from France.",
+          "Both Rita and Ivo are from Italy."
         ],
-        "correctAnswer": 2,
-        "explanation": "Pusulanın üstündeki N işareti North, yani kuzeydir. South güney, East doğu, West batıdır.",
+        "correctAnswer": 0,
+        "explanation": "Önce hangi balonun kime ait olduğunu bul. Rita ‘I’m from France.’, Ivo ‘I’m from Italy.’ diyor. Onlardan söz ederken ‘I’m’ yerine isimleri ve ‘is’ kullanırız. Ülkeler karışmamalı.",
         "image": "images/tests/4-sinif-ingilizce-nationality-zor-test-2-soru-7.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_ingilizce_konu2_nationality_7",
         "sourceType": "EXISTING_V4B",
-        "visual": {
-          "type": "finalDiagram",
-          "title": "Pusula",
-          "data": {
-            "kind": "compass"
-          }
-        },
-        "imageAlt": "Pusula"
+        "imageAlt": "İki mesaj: Rita ‘I’m from France.’ diyor. Ivo ‘I’m from Italy.’ diyor."
       },
       {
         "id": "T2-G4-INGI-CARTOO-08",
