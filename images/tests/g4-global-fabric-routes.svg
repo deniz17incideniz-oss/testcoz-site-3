@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 194" width="460" height="194">
+<rect width="100%" height="100%" rx="16" fill="#eff6ff"/>
+<g font-family="system-ui, sans-serif" fill="#102747">
+<text x="22" y="35" font-size="23" font-weight="700">Örnek üretim zinciri</text>
+<rect x="16" y="51" width="428" height="55" rx="9" fill="white" stroke="#9ab4d3"/>
+<text x="29" y="85" font-size="21">Türkiye</text>
+<text x="230" y="73" text-anchor="middle" font-size="19" font-weight="600">İplik</text>
+<path d="M164 85 H296 m-9 -6 l9 6 -9 6" fill="none" stroke="#094980" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="431" y="85" text-anchor="end" font-size="21">Mısır</text>
+<rect x="16" y="116" width="428" height="55" rx="9" fill="white" stroke="#9ab4d3"/>
+<text x="29" y="150" font-size="21">Mısır</text>
+<text x="230" y="138" text-anchor="middle" font-size="19" font-weight="600">Kumaş</text>
+<path d="M164 150 H296 m-9 -6 l9 6 -9 6" fill="none" stroke="#094980" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="431" y="150" text-anchor="end" font-size="21">Türkiye</text>
+</g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 342" width="460" height="342">
+<rect width="100%" height="100%" rx="16" fill="#eff6ff"/>
+<g font-family="system-ui, sans-serif" fill="#102747">
+<text x="22" y="35" font-size="23" font-weight="700">Dört okul etkinliği</text>
+<rect x="16" y="49" width="428" height="62" rx="10" fill="white" stroke="#9ab4d3"/>
+<text x="29" y="73" font-size="21" font-weight="700">1 · Ortak atölye</text>
+<text x="29" y="98" font-size="21">İki okul aynı salonda</text>
+<rect x="16" y="119" width="428" height="62" rx="10" fill="white" stroke="#9ab4d3"/>
+<text x="29" y="143" font-size="21" font-weight="700">2 · Ekran buluşması</text>
+<text x="29" y="168" font-size="21">İki okul farklı yerlerde</text>
+<rect x="16" y="189" width="428" height="62" rx="10" fill="white" stroke="#9ab4d3"/>
+<text x="29" y="213" font-size="21" font-weight="700">3 · Sınıf panosu</text>
+<text x="29" y="238" font-size="21">Yalnızca ev sahibi okul</text>
+<rect x="16" y="259" width="428" height="62" rx="10" fill="white" stroke="#9ab4d3"/>
+<text x="29" y="283" font-size="21" font-weight="700">4 · Bahçe oyunu</text>
+<text x="29" y="308" font-size="21">Yalnızca ev sahibi okul</text>
+</g>
+</svg>

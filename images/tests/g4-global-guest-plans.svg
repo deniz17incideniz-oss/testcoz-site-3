@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 272" width="460" height="272">
+<rect width="100%" height="100%" rx="16" fill="#eff6ff"/>
+<g font-family="system-ui, sans-serif" fill="#102747">
+<text x="22" y="35" font-size="23" font-weight="700">Okul buluşması planı</text>
+<rect x="16" y="49" width="428" height="62" rx="10" fill="white" stroke="#9ab4d3"/>
+<text x="29" y="73" font-size="21" font-weight="700">A Grubu</text>
+<text x="29" y="98" font-size="21">Yakın okul · İki dilli duyuru</text>
+<rect x="16" y="119" width="428" height="62" rx="10" fill="white" stroke="#9ab4d3"/>
+<text x="29" y="143" font-size="21" font-weight="700">B Grubu</text>
+<text x="29" y="168" font-size="21">Yurt dışı · İki dilli duyuru</text>
+<rect x="16" y="189" width="428" height="62" rx="10" fill="white" stroke="#9ab4d3"/>
+<text x="29" y="213" font-size="21" font-weight="700">C Grubu</text>
+<text x="29" y="238" font-size="21">Yurt dışı · Tek dilli duyuru</text>
+</g>
+</svg>
