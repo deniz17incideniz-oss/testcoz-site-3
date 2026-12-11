@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 274" width="460" height="274">
+<rect width="460" height="274" rx="16" fill="#eff6ff"/>
+<g fill="#102747" font-family="system-ui, sans-serif">
+<text x="22" y="34" font-size="23" font-weight="700">Hayalî yardım güzergâhı</text>
+<path d="M77 135 L223 80 M77 135 L223 190 L380 135" stroke="#174c77" stroke-width="4" fill="none"/>
+<path d="M223 80 L380 135" stroke="#aa3030" stroke-width="4" stroke-dasharray="8 4"/>
+<path d="M289 93 l19 20 m0 -20 l-19 20" stroke="#aa3030" stroke-width="4" stroke-linecap="round"/>
+<g fill="white" stroke="#7d9bbd"><rect x="25" y="112" width="104" height="44" rx="10"/><rect x="171" y="58" width="104" height="44" rx="10"/><rect x="171" y="168" width="104" height="44" rx="10"/><rect x="328" y="112" width="104" height="44" rx="10"/></g>
+<g text-anchor="middle" font-size="22" font-weight="600"><text x="77" y="142">Liman</text><text x="223" y="88">Köprü</text><text x="223" y="198">Tepe</text><text x="380" y="142">Göl</text></g>
+<path d="M24 246 h38" stroke="#174c77" stroke-width="4"/>
+<path d="M224 246 h38" stroke="#aa3030" stroke-width="4" stroke-dasharray="8 4"/>
+<text x="72" y="253" font-size="20">Açık yol</text><text x="272" y="253" font-size="20">Kapalı yol</text>
+</g></svg>

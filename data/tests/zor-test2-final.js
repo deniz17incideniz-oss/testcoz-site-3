@@ -20767,15 +20767,15 @@
       },
       {
         "id": "T2-G4-SOSY-KÜRESE-03",
-        "question": "Bizimle aynı dili konuşan, kültür ve tarih bağımız olan Orta Asya ve Kafkasya'daki devletlere \"Türk Cumhuriyetleri\" denir. Aşağıdakilerden hangisi bu devletlerden biri **değildir**?",
+        "question": "Türkiye’deki Ece ve Azerbaycan’daki Leyla, ortak sözlük hazırlarken benzer duyulan iki sözcüğün ailelerinde farklı anlamlarda kullanıldığını fark ediyor. Sergi için hangi not kanıtla uyumludur?",
         "choices": [
-          "Azerbaycan",
-          "Özbekistan",
-          "Kazakistan",
-          "Fransa"
+          "Benzer duyulan bütün sözcükler aynı anlama gelir.",
+          "İki dil arasında hiçbir benzerlik olamaz.",
+          "Tek örnek bütün sözcüklerin farklı olduğunu gösterir.",
+          "Diller arasında benzerlikler olsa da sözcüklerin anlamı her zaman aynı değildir."
         ],
         "correctAnswer": 3,
-        "explanation": "Azerbaycan, Özbekistan ve Kazakistan Türk dili ve kültürüyle bağlantılı devletlerdir. Fransa bu grupta yer almaz.",
+        "explanation": "Örnekte benzer sesleri duyuyoruz ama anlamların aynı olmadığını öğreniyoruz. Tek bir örnek, bütün sözcüklerin aynı veya farklı olduğunu kanıtlamaz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_sosyal_konu6_kuresel_baglantilar_3",
@@ -20783,19 +20783,20 @@
       },
       {
         "id": "T2-G4-SOSY-KÜRESE-04",
-        "question": "Farklı ülkelerin farklı gelenekleri, kıyafetleri ve yemekleri vardır. Örneğin, Japonların suşi yemesi, Hintlilerin baharatlı yemekleri tercih etmesi veya İskoç erkeklerinin etek giymesi neyin göstergesidir?",
+        "question": "İki aile, kutlama kartlarında yaptıkları hazırlıkları anlatıyor. Kartlarda ortak olan davranış ve farklı olan ayrıntı hangisidir?",
         "choices": [
-          "Askeri güçlerin",
-          "İklim benzerliğinin",
-          "Kültürel farklılıkların",
-          "Ekonomik krizlerin"
+          "Yiyecek ortak, konuk ağırlamak farklıdır.",
+          "Konuklar da ikramlar da iki kartta aynıdır.",
+          "Konuk ağırlamak ortak, ikram edilen yiyecek farklıdır.",
+          "İki kart da kimsenin konuk olmadığını gösterir."
         ],
         "correctAnswer": 2,
-        "explanation": "Yemek, giyim ve gelenek örneklerinin ülkeler arasında değişmesi kültürel farklılıkları gösterir; askerî güç hakkında bilgi vermez.",
-        "image": null,
+        "explanation": "A kartında komşular, B kartında arkadaşlar geliyor. İki aile de konuk ağırlıyor; ancak A’da meyve, B’de çörek ikram ediliyor. Bu sonuç kartlardaki iki aileyle sınırlıdır.",
+        "image": "images/tests/g4-global-family-cards-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_sosyal_konu6_kuresel_baglantilar_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İki ailenin kutlama kartı. A ailesi: Komşularla buluşur · Meyve. B ailesi: Arkadaşlarla buluşur · Çörek."
       },
       {
         "id": "T2-G4-SOSY-KÜRESE-05",
@@ -20831,15 +20832,15 @@
       },
       {
         "id": "T2-G4-SOSY-KÜRESE-07",
-        "question": "Ülkelerin kendi ürettikleri fazla ürünleri başka ülkelere satmasına \"ihracat (dış satım)\", ihtiyaçları olan ürünleri başka ülkelerden satın almasına \"ithalat (dış alım)\" denir.\nBuna göre, Türkiye'nin tarlalarında yetiştirip Avrupa ülkelerine fındık, incir ve kayısı göndermesi hangi kavrama örnektir?",
+        "question": "Türkiye’de bir okul kooperatifi, burada üretilen kalem kutularını başka ülkedeki bir kooperatife satıyor. Alıcı gönderim ücretini ödüyor. Bu işlem Türkiye açısından neden ihracattır?",
         "choices": [
-          "İthalat",
-          "İhracat",
-          "Tüketim",
-          "İsraf"
+          "Ürünü göndermenin ücreti alıcı tarafından ödendiği için.",
+          "Türkiye’deki satıcı, ürünü başka ülkedeki alıcıya sattığı için.",
+          "Türkiye’deki kooperatif başka ülkeden kutu aldığı için.",
+          "Ürünün okulda kullanılan bir eşya olduğu için."
         ],
         "correctAnswer": 1,
-        "explanation": "Türkiye'de yetişen ürünlerin başka ülkelere satılması ihracattır. İthalat başka ülkelerden ürün satın almaktır.",
+        "explanation": "İhracatı belirleyen, başka ülkedeki alıcıya ürün satılmasıdır. Ürünün türü ya da taşıma ücretini kimin ödediği bu yönü değiştirmez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_sosyal_konu6_kuresel_baglantilar_7",
@@ -20847,15 +20848,15 @@
       },
       {
         "id": "T2-G4-SOSY-KÜRESE-08",
-        "question": "Doğal afetler (deprem, sel) yaşandığında sadece kendi ülkemize değil, dünyadaki diğer zor durumdaki ülkelere de çadır, yiyecek ve kan yardımı götüren uluslararası yardım kuruluşumuz hangisidir?",
+        "question": "Selden etkilenen bir bölgeye bir grup su, ikinci grup battaniye yollayabiliyor. Deftere göre ikisine de gereksinim var. Gereksiz tekrarları önleyip iki ihtiyacı karşılayan plan hangisidir?",
         "choices": [
-          "Yeşilay",
-          "LÖSEV",
-          "TEMA",
-          "Türk Kızılayı (Kızılay)"
+          "İki grubun da yalnızca battaniye göndermesi.",
+          "İki grubun aynı ürünü göndereceğini varsayıp yardım toplamaması.",
+          "Bir grubun ne yolladığını ötekinden saklaması.",
+          "İhtiyaç listesini paylaşarak her grubun kendi ürününü göndermesi."
         ],
         "correctAnswer": 3,
-        "explanation": "Doğal afetler (deprem, sel) yaşandığında sadece kendi ülkemize değil, dünyadaki diğer zor durumdaki ülkelere de çadır, yiyecek ve kan yardımı götüren uluslararası yardım kuruluşumuz 'Türk Kızılayı (Kızılay)' olarak bilinir.",
+        "explanation": "Listede iki farklı ihtiyaç var. Gruplar listeyi paylaşınca biri su, diğeri battaniye gönderebilir. Aynı ürünü tekrar etmek diğer ihtiyacı karşılamaz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_sosyal_konu6_kuresel_baglantilar_8",
@@ -20863,19 +20864,20 @@
       },
       {
         "id": "T2-G4-SOSY-KÜRESE-09",
-        "question": "Aşağıdaki tarihi yapılardan hangisi Mısır uygarlığına aittir ve dünyanın yedi harikasından biri olarak kabul edilir?",
+        "question": "Bir kültür sergisinde öğrenciler, kartlara göre hem taş bloklardan yapılmış hem de mezar olarak kullanılmış yapıyı seçecek. İki koşulu hangi yapı karşılar?",
         "choices": [
-          "Keops Piramidi",
-          "Özgürlük Anıtı",
-          "Eiffel (Eyfel) Kulesi",
-          "Çin Seddi"
+          "A kartındaki yapı",
+          "B kartındaki yapı",
+          "C kartındaki yapı",
+          "Üç karttaki yapı da"
         ],
         "correctAnswer": 0,
-        "explanation": "Keops Piramidi Mısır'daki Gize piramitlerindendir. Diğer yapılar ABD, Fransa ve Çin'dedir.",
-        "image": null,
+        "explanation": "A kartında hem taş blok hem mezar bilgisi var. B taş bloklardan yapılmış ama köprü. C mezar fakat kerpiçten yapılmış. Yalnızca A iki koşula birden uyuyor.",
+        "image": "images/tests/g4-global-heritage-cards-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_sosyal_konu6_kuresel_baglantilar_9",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Araştırma kartları. A · Yapı: Taş blok · Mezar. B · Yapı: Taş blok · Köprü. C · Yapı: Kerpiç · Mezar."
       },
       {
         "id": "T2-G4-SOSY-KÜRESE-10",
