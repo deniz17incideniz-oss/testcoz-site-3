@@ -21786,19 +21786,20 @@
     "questions": [
       {
         "id": "T2-G4-INGI-FUNWIT-01",
-        "question": "On an analogue clock, the big hand points to 12 and the small hand points to 7. What time is it?",
+        "question": "School starts at eight o’clock. Look at the clock. Which sentence is true?",
         "choices": [
-          "It is half past seven.",
-          "It is seven o'clock.",
-          "It is eight o'clock.",
-          "It is half past six."
+          "It’s quarter past seven. School hasn’t started.",
+          "It’s quarter to eight. School hasn’t started.",
+          "It’s quarter past eight. School has started.",
+          "It’s eight o’clock. School is starting now."
         ],
         "correctAnswer": 1,
-        "explanation": "Yelkovan 12’deyken dakika sıfırdır; akrep 7’deyse saat yedidir. Seven o’clock tam 07.00 anlamındadır.",
-        "image": null,
+        "explanation": "Yelkovan 9’da olduğundan 45 dakika geçmiştir. Akrep 8’e yaklaşıyor; saat 7.45, yani ‘quarter to eight’. Okul 8.00’de başladığı için henüz başlamadı.",
+        "image": "images/tests/g4-myday-zor-test-2-clock-before-school.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_ingilizce_konu5_my_day_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Şimdiki saati gösteren analog saatte yelkovan 9’da, akrep 7 ile 8 arasında ve 8’e yakın."
       },
       {
         "id": "T2-G4-INGI-FUNWIT-02",
@@ -21818,15 +21819,15 @@
       },
       {
         "id": "T2-G4-INGI-FUNWIT-03",
-        "question": "What do you do in the morning?",
+        "question": "Before school, Efe washes his face. After school, he plays with friends. In the evening, he watches TV. Which report is correct?",
         "choices": [
-          "I have dinner.",
-          "I go to bed.",
-          "I watch stars.",
-          "I wash my face."
+          "Efe plays with friends before school.",
+          "Efe washes his face before school.",
+          "Efe watches TV before school.",
+          "Efe washes his face after school."
         ],
-        "correctAnswer": 3,
-        "explanation": "Morning sabah demektir. Seçeneklerde sabah temizliğini anlatan ifade I wash my face, yani yüzümü yıkarım cümlesidir.",
+        "correctAnswer": 1,
+        "explanation": "‘Before school’ okuldan önce demektir. Efe o zaman yüzünü yıkar. Arkadaşlarıyla okuldan sonra oynar, televizyonu ise akşam izler. Cevap Efe’nin verdiği sıraya dayanır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_ingilizce_konu5_my_day_3",
@@ -21898,19 +21899,20 @@
       },
       {
         "id": "T2-G4-INGI-FUNWIT-08",
-        "question": "Which routine do you do in the EVENING?",
+        "question": "Which sentence matches one activity from each part of Ada’s plan?",
         "choices": [
-          "Have dinner",
-          "Go to school",
-          "Have breakfast",
-          "Wake up"
+          "Ada has dinner in the morning and reads in the evening.",
+          "Ada reads in the morning and packs her bag in the evening.",
+          "Ada has breakfast in the morning and reads in the evening.",
+          "Ada has breakfast and dinner in the evening."
         ],
-        "correctAnswer": 0,
-        "explanation": "Evening akşam demektir. Have dinner akşam yemeği yemek, have breakfast kahvaltı yapmaktır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "‘Morning’ sabah, ‘evening’ akşam demektir. Sabah kartında ‘Have breakfast’, akşam kartında ‘Read a book’ var. İki eylemi doğru zamanla eşleştiren cümle kahvaltıyı sabaha, okumayı akşama koyar.",
+        "image": "images/tests/g4-myday-zor-test-2-morning-evening-plan.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_ingilizce_konu5_my_day_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Ada’nın iki plan kartı. Morning: Have breakfast, Pack the bag. Evening: Have dinner, Read a book."
       },
       {
         "id": "T2-G4-INGI-FUNWIT-09",
@@ -21930,15 +21932,15 @@
       },
       {
         "id": "T2-G4-INGI-FUNWIT-10",
-        "question": "If someone asks \"What time is it?\", what should be your answer?",
+        "question": "‘Do you go to bed at quarter to nine?’ ‘Not today. Today I go to bed at half past eight.’ Which time should you write for today?",
         "choices": [
-          "It is half past three.",
-          "It is sunny.",
-          "I like playing tennis.",
-          "It is a book."
+          "8:45 p.m.",
+          "9:15 p.m.",
+          "9:30 p.m.",
+          "8:30 p.m."
         ],
-        "correctAnswer": 0,
-        "explanation": "What time is it saati sorar. It is half past three saat üç buçuk anlamındadır; diğer seçenekler saat bildirmez.",
+        "correctAnswer": 3,
+        "explanation": "‘Quarter to nine’ 8.45’tir ama öğrenci ‘Not today’ diyerek o saati reddeder. Bugün ‘half past eight’ der: saat 8’i 30 dakika geçer. Seçeneklerdeki ‘p.m.’ akşam saatini gösterir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_ingilizce_konu5_my_day_10",
