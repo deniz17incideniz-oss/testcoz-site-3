@@ -59,6 +59,7 @@ test('pagination, filter reset and accessible layout work on mobile', async ({ p
   await expect(page.locator('#results-list li')).toHaveCount(12);
   await page.getByRole('button', { name:'Daha fazla sonuç göster' }).click();
   await expect(page.locator('#results-list li')).toHaveCount(24);
+  await expect(page.locator('#results-list li').nth(12).getByRole('link', { name:'Teste git' })).toBeFocused();
   await page.locator('#grade').selectOption('3');
   await page.locator('#subject').selectOption('fen-bilimleri');
   await page.getByRole('button', { name:'Aramayı temizle' }).click();
@@ -69,4 +70,20 @@ test('pagination, filter reset and accessible layout work on mobile', async ({ p
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy();
   const audit = await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze();
   expect(audit.violations).toEqual([]);
+});
+
+test('search is reachable from quick selection and has a JavaScript-free fallback', async ({ page, browser, baseURL }) => {
+  await page.goto('/');
+  const shortcut = page.getByRole('link', { name:'Test ara' });
+  await expect(shortcut).toBeVisible();
+  await shortcut.focus();
+  await page.keyboard.press('Enter');
+  await expect(page).toHaveURL(/arama\.html$/);
+  await expect(page.locator('#result-count')).toHaveText('520 test bulundu');
+  const context = await browser.newContext({ javaScriptEnabled:false });
+  const noScriptPage = await context.newPage();
+  await noScriptPage.goto(new URL('/arama.html', baseURL).href);
+  await expect(noScriptPage.getByText('Aramayı kullanmak için JavaScript\'i aç.', { exact:false })).toBeVisible();
+  await expect(noScriptPage.getByRole('link', { name:'sınıfını seçerek' })).toHaveAttribute('href','index.html#siniflar');
+  await context.close();
 });

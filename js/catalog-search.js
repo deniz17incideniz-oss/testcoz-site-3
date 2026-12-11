@@ -136,7 +136,13 @@
   document.getElementById('clear-filters').addEventListener('click', function () {
     form.reset(); refreshFilters(); update(); query.focus();
   });
-  more.addEventListener('click', function () { visible += pageSize; render(); });
+  more.addEventListener('click', function () {
+    const previousCount = visible;
+    visible += pageSize;
+    render();
+    const firstNewLink = list.children[previousCount]?.querySelector('a');
+    if (firstNewLink) firstNewLink.focus();
+  });
   app.hidden = false;
   update();
 })();
