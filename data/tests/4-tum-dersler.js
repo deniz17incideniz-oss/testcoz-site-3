@@ -556,6 +556,23 @@
       8: heritageVisual("evidence", "Örnek sergi kayıtları: K, 1962 tarihli fotoğrafta dükkân önünde çömlekler; L, 1965 tarihli fişte çömlek satışı; M, 2021 tarihli görüşmede dükkânın kapanışını hatırlayan bir komşu.", "“Bu dükkânda 1965 yılında çömlek satılıyordu.” iddiasını doğrudan destekleyen kaynak hangisidir?", ["L; hem yıl hem satış kayıtta var.", "K; çömlek resmi 1965’te satışı kanıtlar.", "M; görüşmenin tarihi satışın da o yıl olduğunu gösterir.", "K ve M; iki kaynak varsa tarih kesinleşir."], "L; hem yıl hem satış kayıtta var.", "İddia hem 1965 yılını hem satış yapıldığını içerir. K yalnız 1962’de çömlek görüldüğünü gösterir; M kapanışla ilgili bir anlatıdır. L’de ise 1965 tarihi ve satış birlikte yer alır."),
     },
   };
+  function classroomVisual(name, alt, text, choices, answer, explanation) {
+    return { ...q(text, choices, answer, explanation), image: "images/tests/g4-classroom-" + name + ".svg", imageAlt: alt };
+  }
+  const classroomVisuals = {
+    kolay: {
+      2: classroomVisual("hand", "Sınıfta oturan bir öğrenci bir elini başının üstüne kaldırmış. Önündeki kitap kapalı, öğretmen karşısında.", "Which classroom instruction matches the picture?", ["Close your book.", "Raise your hand.", "Clean the board.", "Stand up."], "Raise your hand.", "Görselde öğrenci oturmaya devam ediyor ama bir elini yukarı kaldırıyor. ‘Raise’ kaldırmak, ‘your hand’ elin demektir. ‘Stand up’ ise ayağa kalk demektir."),
+      3: classroomVisual("window", "İlk karede pencere açık. İkinci karede öğrenci pencereyi çerçeveye doğru itmiş ve pencere kapanmış.", "What does the teacher say before the second picture?", ["Open the door, please.", "Clean the window, please.", "Open the window, please.", "Close the window, please."], "Close the window, please.", "Önce açık olan nesneyi bul: bu pencere, yani ‘window’. İkinci karede pencere kapanmış. ‘Close the window’ pencereyi kapat, ‘please’ lütfen demektir."),
+      4: classroomVisual("door", "Sınıf kapısının dışında bir öğrenci bekliyor. Öğrencinin konuşma balonu boş; öğretmen açık kapının iç tarafında.", "The pupil wants to enter. What should the pupil ask?", ["May I come in?", "May I go out?", "May I open my book?", "May I sit here?"], "May I come in?", "Öğrenci sınıfın dışında ve içeri girmek istiyor. ‘May I …?’ izin ister; ‘come in’ içeri girmek demektir. ‘Go out’ bunun tersidir: dışarı çıkmak."),
+      5: classroomVisual("board", "Tahtada silinmemiş yazı ve yanında mıknatıslı bir silgi var. Öğrenci elini tahtadaki silgiye uzatıyor.", "Which instruction fits this scene?", ["Open your notebook.", "Look at the window.", "Clean the board, please.", "Put the eraser in your bag."], "Clean the board, please.", "El silgiye uzanıyor ve tahtada silinecek yazı var. ‘Clean’ temizlemek, ‘board’ tahta demektir. Diğer seçeneklerde ya nesne ya da yapılacak iş farklıdır."),
+      7: classroomVisual("queue", "Sınıf kapısının önünde üç öğrenci arka arkaya ve aralarında boşluk bırakarak duruyor. Kapıyı ilk öğrenciye doğru gösteren ok var.", "Which instruction matches what the pupils are doing?", ["Talk to your partner.", "Line up at the door.", "Sit down at your desks.", "Run to the board."], "Line up at the door.", "Öğrenciler masada oturmuyor veya tahtaya koşmuyor. Kapıda arka arkaya duruyorlar. ‘Line up’ sıraya girin, ‘at the door’ kapıda demektir."),
+    },
+    orta: {
+      4: classroomVisual("order", "Sınıf panosunda şu sıra yazıyor: 1. Open your notebook. 2. Write your name. 3. Close your notebook. İlk adımın yanında tamam işareti var.", "Ada has opened her notebook. What should she do next?", ["Close her notebook.", "Open it again.", "Put it in her bag.", "Write her name."], "Write her name.", "‘Next’ bir sonraki adımı sorar. Ada defterini açmış, yani ilk adım tamam. İkinci adım ‘Write your name.’, adını yaz demektir. Defteri kapatmak üçüncü adımdır."),
+      5: classroomVisual("signs", "İki sınıf işareti var. İlkinde konuşma balonunun üstünde yasak çizgisi, ikincisinde kaldırılmış el var. Yazılı İngilizce kural yok.", "Which pair of rules fits both signs, from left to right?", ["Don’t talk. / Raise your hand.", "Raise your hand. / Don’t talk.", "Don’t run. / Open your book.", "Talk to your friend. / Stand up."], "Don’t talk. / Raise your hand.", "‘From left to right’ soldan sağa bak demektir. Solda konuşma balonu yasaklanmış: ‘Don’t talk.’ Sağda el yukarıda: ‘Raise your hand.’ İkinci seçenek işaretlerin sırasını ters çeviriyor."),
+      8: classroomVisual("borrow", "İki karelik konuşma. Deniz kalemini gösteriyor ama silgisi yok; Ada’nın masasında bir silgi var. Deniz’in sözü boş, Ada “Sure. Here you are.” diyor.", "What does Deniz say to ask for the object he needs?", ["Can I borrow your pencil?", "May I clean the board?", "Can I borrow your eraser?", "May I close the door?"], "Can I borrow your eraser?", "Deniz’in kalemi var, eksik nesne silgi. ‘Can I borrow …?’ ödünç isteğidir; ‘eraser’ silgi demektir. Ada’nın ‘Sure. Here you are.’ cevabı, ‘Tabii, buyur.’ anlamıyla bu isteğe uyar."),
+    },
+  };
   function myDayVisual(name, alt, text, choices, answer, explanation) {
     return { ...q(text, choices, answer, explanation), image: "images/tests/g4-myday-" + name + ".svg", imageAlt: alt };
   }
@@ -704,6 +721,7 @@
           : topic === "besinlerimiz" ? foodVisuals[d]
           : subject === "sosyal-bilgiler" && topic === "uretim-dagitim-ve-tuketim" ? economyVisuals[d]
           : subject === "sosyal-bilgiler" && topic === "kultur-ve-miras" ? heritageVisuals[d]
+          : subject === "ingilizce" && topic === "classroom-rules" ? classroomVisuals[d]
           : subject === "ingilizce" && topic === "my-day" ? myDayVisuals[d]
           : subject === "sosyal-bilgiler" && topic === "bilim-teknoloji-ve-toplum" ? technologySocietyVisuals[d]
           : subject === "sosyal-bilgiler" && topic === "etkin-vatandaslik" ? civicVisuals[d]
