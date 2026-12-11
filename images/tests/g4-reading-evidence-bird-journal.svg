@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="274" viewBox="0 0 460 274">
+<rect width="460" height="274" rx="16" fill="#eaf7f2"/>
+<g font-family="system-ui, sans-serif" fill="#133b33">
+<text x="22" y="36" font-size="24" font-weight="700">Ekin’in gözlem defteri</text>
+<rect x="16" y="51" width="428" height="62" rx="9" fill="#fff" stroke="#77a99c"/>
+<text x="28" y="74" font-size="20" font-weight="700">Pazartesi</text>
+<text x="28" y="100" font-size="22">1 serçe</text>
+<rect x="16" y="121" width="428" height="62" rx="9" fill="#fff" stroke="#77a99c"/>
+<text x="28" y="144" font-size="20" font-weight="700">Salı</text>
+<text x="28" y="170" font-size="22">Kuş görülmedi</text>
+<rect x="16" y="191" width="428" height="62" rx="9" fill="#fff" stroke="#77a99c"/>
+<text x="28" y="214" font-size="20" font-weight="700">Çarşamba</text>
+<text x="28" y="240" font-size="22">2 güvercin</text>
+</g>
+</svg>
