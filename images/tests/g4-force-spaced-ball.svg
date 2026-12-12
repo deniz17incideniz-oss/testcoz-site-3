@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="230" viewBox="0 0 460 230">
+<rect width="460" height="230" rx="16" fill="#ecf4fa"/>
+<g font-family="system-ui, sans-serif" fill="#163147">
+<text x="22" y="36" font-size="24" font-weight="700">Topun eşit aralıklı anları</text>
+<g fill="#fff" stroke="#87a8bc"><rect x="16" y="53" width="428" height="76" rx="9"/><rect x="16" y="142" width="428" height="76" rx="9"/></g>
+<path d="M128 108h272 M128 197h272" stroke="#8aa1ad" stroke-width="2"/>
+<g font-size="19" font-weight="700"><text x="29" y="108">Önce</text><text x="29" y="197">Sonra</text></g>
+<g fill="#ed9d4a" stroke="#835025" stroke-width="2"><circle cx="157" cy="94" r="10"/><circle cx="197" cy="94" r="10"/><circle cx="237" cy="94" r="10"/><circle cx="157" cy="182" r="10"/><circle cx="237" cy="182" r="10"/><circle cx="317" cy="182" r="10"/></g>
+<g font-size="16" text-anchor="middle"><text x="157" y="79">1</text><text x="197" y="79">2</text><text x="237" y="79">3</text><text x="157" y="167">1</text><text x="237" y="167">2</text><text x="317" y="167">3</text></g>
+</g>
+</svg>

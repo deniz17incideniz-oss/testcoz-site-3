@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="180" viewBox="0 0 460 180">
+<rect width="460" height="180" rx="16" fill="#ecf4fa"/>
+<g font-family="system-ui, sans-serif" fill="#163147">
+<text x="22" y="36" font-size="24" font-weight="700">Kutuyu hareket ettirme</text>
+<path d="M25 139h408" stroke="#7194ad" stroke-width="3"/>
+<rect x="201" y="79" width="82" height="60" rx="7" fill="#efd0a7" stroke="#7e5b38" stroke-width="2"/>
+<path d="M91 108h106m-14-9 14 9-14 9" stroke="#175482" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="123" y="90" text-anchor="middle" font-size="20">İtme</text>
+<g fill="#153f59"><circle cx="63" cy="139" r="4"/><circle cx="403" cy="139" r="4"/></g>
+<g text-anchor="middle" font-size="22" font-weight="700"><text x="63" y="166">A</text><text x="403" y="166">B</text></g>
+</g>
+</svg>

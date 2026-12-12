@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="206" viewBox="0 0 460 206">
+<rect width="460" height="206" rx="16" fill="#ecf4fa"/>
+<g font-family="system-ui, sans-serif" fill="#163147">
+<text x="22" y="36" font-size="24" font-weight="700">Çarpışmadan sonraki konum</text>
+<rect x="16" y="52" width="428" height="63" rx="9" fill="#fff" stroke="#87a8bc"/>
+<text x="28" y="76" font-size="20" font-weight="700">A · Sünger var</text>
+<text x="28" y="102" font-size="22">1. ölçüm: 40 cm · 2. ölçüm: 40 cm</text>
+<rect x="16" y="123" width="428" height="63" rx="9" fill="#fff" stroke="#87a8bc"/>
+<text x="28" y="147" font-size="20" font-weight="700">B · Engel yok</text>
+<text x="28" y="173" font-size="22">1. ölçüm: 50 cm · 2. ölçüm: 70 cm</text>
+</g>
+</svg>

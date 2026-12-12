@@ -18974,19 +18974,20 @@
     "questions": [
       {
         "id": "T2-G4-FEN -MADDEN-01",
-        "question": "Hareket halindeki bir cisme, hareket ettiği yönle **aynı yönde** bir kuvvet uygulanırsa cismin hareketinde nasıl bir değişiklik gözlemlenir?",
+        "question": "Araba sağa doğru ilerliyor. Sağa ve sola doğru uygulanan kuvvetlerin büyüklükleri kartta verilmiş. Başka yatay kuvvet yoksa araba kısa süre sonra nasıl hareket eder?",
         "choices": [
-          "Cisim yön değiştirir.",
-          "Cisim aniden geriye doğru gider.",
-          "Cisim yavaşlar ve durur.",
-          "Cisim hızlanarak hareketine devam eder."
+          "Sağa doğru yavaşlar.",
+          "Aynı süratle sağa gider.",
+          "Hemen sola döner.",
+          "Sağa doğru hızlanır."
         ],
         "correctAnswer": 3,
-        "explanation": "Hareket yönüne uygulanan kuvvet, ters etkiler aynıysa cismin hızını artırabilir. Topu ileri itmek buna örnektir.",
-        "image": null,
+        "explanation": "Sağa doğru etki 3 birim, sola doğru etki 1 birimdir. Etkiler birbirini tam dengelemez; sonuç sağa doğrudur. Araba zaten sağa gittiği için sürati artar.",
+        "image": "images/tests/g4-force-net-effects-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu3_kuvvetin_etkileri_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Sağa giden oyuncak araba. Sağa doğru: 3 birim. Sola doğru: 1 birim."
       },
       {
         "id": "T2-G4-FEN -MADDEN-02",
@@ -19054,19 +19055,20 @@
       },
       {
         "id": "T2-G4-FEN -MADDEN-06",
-        "question": "Sürtünme kuvveti hareket eden cisimleri yavaşlatan veya durduran, hareket yönüne zıt bir kuvvettir.\nAşağıdaki zeminlerden hangisinde sürtünme kuvveti **en azdır** (cisim daha kolay kayar)?",
+        "question": "Aynı tahta takoz üç yüzeyde eşit başlangıç süratiyle kaydırılıyor. Duruş uzaklıklarına göre hangi yüzey bu denemede takozun kaymasını en çok zorlaştırmıştır?",
         "choices": [
-          "Kalın dokulu halı",
-          "Çakıllı toprak yol",
-          "Buzlanmış zemin",
-          "Asfalt yol"
+          "Mumlu kâğıt",
+          "Düz karton",
+          "Keçe",
+          "Üçü de aynı etkiyi göstermiştir."
         ],
         "correctAnswer": 2,
-        "explanation": "Buzlanmış yüzeyde tutunma ve sürtünme genellikle halı ile çakıla göre daha azdır. Bu nedenle cisim daha kolay kayar.",
-        "image": null,
+        "explanation": "Takoz ve başlangıç sürati aynı. Mumlu kâğıtta 66 cm, kartonda 44 cm, keçede 19 cm yol alınmış. Takoz keçede daha kısa yolda durduğu için bu denemede keçenin kaymayı en çok zorlaştırdığı anlaşılır.",
+        "image": "images/tests/g4-force-sliding-block-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu3_kuvvetin_etkileri_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Takozun durma uzaklığı. Mumlu kâğıt: 66 cm. Düz karton: 44 cm. Keçe: 19 cm."
       },
       {
         "id": "T2-G4-FEN -MADDEN-07",
@@ -19086,15 +19088,15 @@
       },
       {
         "id": "T2-G4-FEN -MADDEN-08",
-        "question": "Mıknatısların demir, nikel, kobalt gibi maddeleri çekmesi; saçımıza sürttüğümüz tarağın kağıt parçalarını çekmesi kuvvetin hangi türüne girer?",
+        "question": "Çelik bir ataş mıknatısa değmeden ona doğru kayıyor. Masanın üstündeki bir silgi, parmak değdikten sonra ileri kayıyor. Bu iki olay için hangi karşılaştırma doğrudur?",
         "choices": [
-          "Temas gerektiren kuvvet",
-          "Şekil değiştiren kuvvet",
-          "Temas gerektirmeyen (uzaktan etkili) kuvvet",
-          "Sürtünme kuvveti"
+          "İki kuvvet de yalnızca temasla uygulanmıştır.",
+          "İki kuvvet de yalnızca uzaktan uygulanmıştır.",
+          "Ataşa temassız, silgiye temasla kuvvet uygulanmıştır.",
+          "Ataş temasla, silgi uzaktan hareket ettirilmiştir."
         ],
         "correctAnswer": 2,
-        "explanation": "Mıknatıs ve elektriklenmiş tarak nesneleri doğrudan dokunmadan çekebilir. Bu, temas gerektirmeyen kuvvettir.",
+        "explanation": "Ataş hareket etmeye başladığında mıknatısa değmiyor. Silgi ise parmak ona dokunduktan sonra itiliyor. İkisi de hareket edebilir ama kuvvetin uygulanması için gerekli temas koşulu farklıdır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu3_kuvvetin_etkileri_8",
