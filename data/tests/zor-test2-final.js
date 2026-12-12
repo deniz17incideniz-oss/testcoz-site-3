@@ -18646,19 +18646,20 @@
       },
       {
         "id": "T2-G4-FEN -BESINL-02",
-        "question": "Milyonlarca yıl önce yaşamış bitki ve hayvanların taşlaşmış kalıntılarına fosil denir. Buna göre, fosillerle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+        "question": "Müze çalışanı hem canlı kalıntılarını hem de geçmişten korunmuş canlı izlerini aynı bölümde sergileyecek. Verilen örneklerden hangileri bu bölüme uygundur?",
         "choices": [
-          "Fosiller, geçmişte yaşamış canlılar hakkında bilgi verir.",
-          "Sadece hayvanların fosili oluşur, bitkilerin fosili oluşmaz.",
-          "Fosilleşme süreci binlerce veya milyonlarca yıl sürer.",
-          "Fosilleri inceleyen bilim dalına paleontoloji denir."
+          "K ve L",
+          "Yalnız M",
+          "L ve M",
+          "K ve M"
         ],
-        "correctAnswer": 1,
-        "explanation": "Bitkiler de uygun koşullarda fosilleşebilir. Fosiller yalnız hayvanlara ait değildir; eski canlılar hakkında kanıt sağlar.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "K’de canlının bir parçası olan kabuk korunmuş. L’de canlının ayak izi korunmuş. İkisi de geçmiş canlılara kanıttır. M yeni yapılmış bir kopyadır ve kendisi fosil değildir.",
+        "image": "images/tests/g4-earth-museum-evidence-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu1_yer_kabugu_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Üç örnek etiketi: K eski kayaçta korunmuş kabuk; L eski kayaçta korunmuş ayak izi; M bugün yapılmış alçı kopya."
       },
       {
         "id": "T2-G4-FEN -BESINL-03",
@@ -18678,15 +18679,15 @@
       },
       {
         "id": "T2-G4-FEN -BESINL-04",
-        "question": "Ekonomik değeri yüksek olan kayaçlara maden denir. Elektrik elektronik sanayisinde iletkenliğinden dolayı en çok kullanılan maden hangisidir?",
+        "question": "Bir eğitim setinde bakır, ahşap ve plastik örnekler deneniyor. Kayıtta akımı geçiren tek örnek bakır. Bir bağlantı kablosunun içindeki iletken bölüm için hangi seçim bu gözleme dayanır?",
         "choices": [
-          "Bor",
-          "Mermer",
-          "Altın",
-          "Bakır"
+          "Ahşap, çünkü hiçbir akımı geçirmedi.",
+          "Plastik, çünkü kaplama ile iletkenin görevi aynıdır.",
+          "Bakır, çünkü bu denemede akımı geçirdi.",
+          "Üçünden herhangi biri, çünkü deneyde fark görülmedi."
         ],
-        "correctAnswer": 3,
-        "explanation": "Ekonomik değeri yüksek olan kayaçlara maden denir. Elektrik elektronik sanayisinde iletkenliğinden dolayı en çok kullanılan maden 'Bakır' olarak bilinir.",
+        "correctAnswer": 2,
+        "explanation": "İç bölümden akım geçebilmesi gerekiyor. Kayıtta bu koşulu sağlayan örnek bakır. Dıştaki yalıtkan kaplama ise farklı bir görev yapar; akımı iletmesi istenmez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu1_yer_kabugu_4",
@@ -18710,15 +18711,15 @@
       },
       {
         "id": "T2-G4-FEN -BESINL-06",
-        "question": "Gün içinde Güneş'in gökyüzündeki konumu sürekli değişiyormuş gibi görünür. Sabah doğuda olan Güneş, öğlen tepede, akşam ise batıda görünür. Bu durumun **gerçek nedeni** nedir?",
+        "question": "Bir okul bahçesinde aynı günün üç saatinde gölge gözlemi yapılıyor. Öğleye yakın Güneş daha yüksekte görünmüş ama tam tepe noktasında değilmiş. Gün içinde görülen bu konum farkının temel nedeni nedir?",
         "choices": [
-          "Güneş'in Dünya etrafında hızla dönmesi",
-          "Dünya'nın Güneş etrafında elips çizerek dolanması",
-          "Dünya'nın kendi etrafında batıdan doğuya doğru dönmesi",
-          "Ay'ın Dünya'nın ışığını engellemesi"
+          "Güneş’in aynı gün içinde Dünya’nın çevresini bir kez dolanması",
+          "Dünya’nın kendi ekseninde dönmesi",
+          "Dünya’nın bir günde Güneş çevresindeki bir tam turu bitirmesi",
+          "Çubuğun Dünya’yı döndürmesi"
         ],
-        "correctAnswer": 2,
-        "explanation": "Gün içinde Güneş'in gökyüzündeki konumu sürekli değişiyormuş gibi görünür. Sabah doğuda olan Güneş, öğlen tepede, akşam ise batıda görünür. Bu durumun **gerçek nedeni** 'Dünya'nın kendi etrafında batıdan doğuya doğru dönmesi' olarak bilinir.",
+        "correctAnswer": 1,
+        "explanation": "Dünya dönerken gözlemcinin Güneş’e göre yönü değişir. Bu yüzden Güneş gökyüzünde farklı yüksekliklerde görünür. Gün ortasında daha yüksekte görünmesi, her yerde tam başucunda olacağı anlamına gelmez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu1_yer_kabugu_6",
@@ -18726,15 +18727,15 @@
       },
       {
         "id": "T2-G4-FEN -BESINL-07",
-        "question": "Ali, sabah okula giderken gölgesinin çok uzun olduğunu, öğlen teneffüse çıktığında ise gölgesinin kısaldığını fark ediyor. Gölge boyundaki bu değişimin sebebi aşağıdakilerden hangisidir?",
+        "question": "Aynı öğrenci gölge boyuyla ilgili iki salı günü aynı yerde kayıt tutuyor. Bir çizelgede yalnız bir saat, diğerinde üç farklı saat ölçülmüş. Gölgenin gün içinde değişip değişmediğini görmek için neden üç farklı saat daha uygundur?",
         "choices": [
-          "Güneş ışınlarının Dünya'ya geliş açısının gün içinde değişmesi",
-          "Bulutların Güneş ışığını engellemesi",
-          "Dünya'nın Güneş'e yaklaşması ve uzaklaşması",
-          "Öğlen saatlerinde Güneş'in ışık miktarının azalması"
+          "Farklı saatlerdeki değerleri karşılaştırmaya izin verir.",
+          "Bir ölçüm Dünya’nın rengini değiştirebilir.",
+          "Gölgeler ölçüldükçe mutlaka uzar.",
+          "Aynı saatte alınan tek değer günün tamamını gösterir."
         ],
         "correctAnswer": 0,
-        "explanation": "Ali, sabah okula giderken gölgesinin çok uzun olduğunu, öğlen teneffüse çıktığında ise gölgesinin kısaldığını fark ediyor. Gölge boyundaki bu değişimin sebebi aşağıdakilerden 'Güneş ışınlarının Dünya'ya geliş açısının gün içinde değişmesi' olarak bilinir.",
+        "explanation": "Gün içindeki değişimi görmek için farklı zamanlardan ölçüm gerekir. Tek değer sadece o anı anlatır. Üç ayrı saat, gölgenin aynı kaldığını mı yoksa değiştiğini mi incelemeye yarar.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu1_yer_kabugu_7",
@@ -18774,19 +18775,20 @@
       },
       {
         "id": "T2-G4-FEN -BESINL-10",
-        "question": "Dünya'nın dönme ve dolanma hareketlerinin yönü hakkında verilen bilgilerden hangisi doğrudur?",
+        "question": "Görsel iki hareketi üstten gösteren bir sınıf modelidir. A oku küçük kürenin kendi etrafındaki hareketine, B oku kürenin lamba çevresindeki yoluna çizilmiş. Bunların adları sırasıyla nedir?",
         "choices": [
-          "Dünya kendi etrafında doğudan batıya, Güneş etrafında batıdan doğuya döner.",
-          "Dünya hem kendi etrafında hem de Güneş etrafında batıdan doğuya (saat yönünün tersine) doğru döner.",
-          "Dünya kendi etrafında kuzeyden güneye doğru döner.",
-          "Dünya Güneş'in etrafında saat yönünde döner."
+          "Dolanma, dönme",
+          "Dönme, dolanma",
+          "Dönme, dönme",
+          "Dolanma, dolanma"
         ],
         "correctAnswer": 1,
-        "explanation": "Kuzeyden bakıldığında Dünya'nın günlük dönüşü ve Güneş çevresindeki dolanımı aynı genel yönde, saat yönünün tersinedir.",
-        "image": null,
+        "explanation": "A oku tek kürenin kendi çevresindeki dönüşünü gösterir. B oku ise lamba çevresindeki yörüngeyi izler. Okların baktığı yön değil, hangi merkezin çevresinde çizildiği bu ayrımı yapmamızı sağlar.",
+        "image": "images/tests/g4-earth-two-motion-arrows-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu1_yer_kabugu_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Üstten modelde A oku Dünya küresinin hemen çevresinde; B oku merkezdeki lambanın çevresindeki geniş yörünge üstünde."
       }
     ]
   },

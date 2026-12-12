@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="206" viewBox="0 0 460 206">
+<rect width="460" height="206" rx="16" fill="#edf5fa"/>
+<g font-family="system-ui, sans-serif" fill="#19344a">
+<text x="22" y="36" font-size="25" font-weight="700">Çubuğun gölge uzunluğu</text>
+<rect x="18" y="58" width="424" height="38" rx="10" fill="#fff" stroke="#8ba2b3"/><text x="29" y="84" font-size="21" font-weight="700">09.00</text><rect x="112" y="69" width="252" height="16" rx="4" fill="#39769a"/><text x="372" y="83" font-size="19">84 cm</text><rect x="18" y="103" width="424" height="38" rx="10" fill="#fff" stroke="#8ba2b3"/><text x="29" y="129" font-size="21" font-weight="700">12.30</text><rect x="112" y="114" width="78" height="16" rx="4" fill="#39769a"/><text x="198" y="128" font-size="19">26 cm</text><rect x="18" y="148" width="424" height="38" rx="10" fill="#fff" stroke="#8ba2b3"/><text x="29" y="174" font-size="21" font-weight="700">15.30</text><rect x="112" y="159" width="183" height="16" rx="4" fill="#39769a"/><text x="303" y="173" font-size="19">61 cm</text>
+</g>
+</svg>
