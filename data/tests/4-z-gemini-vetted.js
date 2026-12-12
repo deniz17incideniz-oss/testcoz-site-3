@@ -63,19 +63,31 @@
     ],
     kesirler: [
       question("Dört yarışmacının bitiş çizgisine kalan yolları Ali için 3/8, Veli için 5/8, Can için 1/8 ve Cem için 7/8 birimdir. Bitiş çizgisine en yakından en uzağa sıralama hangisidir?", ["Cem > Veli > Ali > Can", "Can > Ali > Veli > Cem", "Can > Veli > Ali > Cem", "Ali > Can > Veli > Cem"], "Can > Ali > Veli > Cem", "Paydalar eşit olduğundan payı küçük olan kesir daha küçüktür ve bitişe daha az yol kalmıştır. Sıra 1/8, 3/8, 5/8, 7/8 olur.", "5.1"),
-      question("17/4 kilogram çileğin tam sayılı kesir gösterimi ve okunuşu hangisidir?", ["3 tam 5/4 — üç tam dörtte beş", "4 tam 1/4 — dört tam dörtte bir", "4 tam 3/4 — dört tam dörtte üç", "5 tam 1/4 — beş tam dörtte bir"], "4 tam 1/4 — dört tam dörtte bir", "17'yi 4'e böleriz: bölüm 4, kalan 1'dir. Bu nedenle 17/4 = 4 tam 1/4 olur.", "5.2"),
+      question("Bir paket altı eş karttan oluşuyor. Bir oyuncu 2 tam paket ve bir paketin 5/6’sı kadar kart kazanıyor. Bu miktarı yalnız altıda birlik parçalarla hangi kesir gösterir?", ["17/6", "12/6", "7/6", "5/18"], "17/6", "Her tam paket 6/6’dır. İki tam 12/6 eder. Buna 5/6 eklenince 12/6 + 5/6 = 17/6 olur. Payda 6’dır, çünkü bir paket altı eş parçadır.", "5.2"),
       {
         ...question("Sayı doğrusunda K noktası hangi bileşik kesre karşılık gelir?", ["11/5", "12/5", "13/5", "14/5"], "13/5", "İki ardışık tam sayı arasında beş eş aralık var. 0’dan 2’ye kadar 10 aralık ilerleriz. 2’den K’ye üç aralık daha var. Her aralık 1/5 olduğundan K, 13/5’tir.", "5.3"),
         image: "images/tests/g4-fraction-beyond-two.svg",
         imageAlt: "0’dan 3’e uzanan sayı doğrusunda ardışık tam sayılar arası beş eş aralığa ayrılmış. K, 2’den sonraki üçüncü işaretin üzerinde."
       },
-      question("24 dilimlik baklavanın önce 5/24'ü, sonra 11/24'ü yeniyor. Kalan kısmın 1/2'ye ulaşması için baklavanın kaçta kaçı gerekir?", ["2/24", "3/24", "4/24", "5/24"], "4/24", "Toplam 16/24 yenir ve 8/24 kalır. 1/2 = 12/24 olduğundan 12/24 − 8/24 = 4/24 gerekir.", "5.7"),
-      question("120 sayfalık kitabın ilk gün 2/10'u, ikinci gün 5/10'u okunuyor. Kalan sayfalar üçüncü gün okunduğuna göre üçüncü gün kaç sayfa okunmuştur?", ["30", "36", "40", "42"], "36", "İlk iki günde kitabın 7/10'u, yani 84 sayfası okunur. 120 − 84 = 36 sayfa kalır.", "5.9"),
-      question("3, 5, 7 ve 8 kartlarından farklı iki kart seçilerek bir kesir yazılıyor. Yazılabilecek en büyük bileşik kesir ile en küçük basit kesir hangileridir?", ["8/3 ve 3/8", "8/5 ve 3/7", "7/3 ve 5/8", "8/3 ve 5/8"], "8/3 ve 3/8", "En büyük bileşik kesir için en büyük pay 8 ve en küçük payda 3 seçilir. En küçük basit kesir için en küçük pay 3 ve en büyük payda 8 seçilir.", "5.10"),
-      question("16 dilimlik pastanın 2/16'sını Ahmet, 3/16'sını Elif ve 4/16'sını Can yiyor; 2 dilim de yenemeyecek durumda. Kalan yenebilir pasta bütünün kaçta kaçıdır?", ["3/16", "4/16", "5/16", "6/16"], "5/16", "Yenen ve ayrılan dilimler 2 + 3 + 4 + 2 = 11 dilimdir. 16 − 11 = 5 yenebilir dilim kaldığı için sonuç 5/16'dır.", "6.1"),
-      question("Bir araç yolun önce 7/20'sini, sonra 8/20'sini gidiyor. Geriye 45 km kaldığına göre yolun tamamı kaç kilometredir?", ["160", "180", "200", "220"], "180", "Gidilen yol 15/20, kalan yol 5/20 yani 1/4'tür. Yolun 1/4'ü 45 km ise tamamı 45 × 4 = 180 km'dir.", "6.4"),
-      question("Bir kitabın fiyatı harçlığın 8/14'ü, bir defterin fiyatı harçlığın 3/14'üdür. Kitap defterden 60 TL pahalıysa harçlığın tamamı kaç TL'dir?", ["140", "154", "168", "182"], "168", "Fiyat farkı harçlığın 5/14'üdür. 5/14'ü 60 TL ise 1/14'ü 12 TL, tamamı 14 × 12 = 168 TL'dir.", "6.6"),
-      question("17/20'si dolu bir su deposunun 9/20'si harcanıyor ve depoya 3/20 ekleniyor. Deponun dolması için kapasitesinin kaçta kaçı kadar daha su gerekir?", ["7/20", "8/20", "9/20", "10/20"], "9/20", "Son miktar 17/20 − 9/20 + 3/20 = 11/20'dir. Tam dolması için 20/20 − 11/20 = 9/20 gerekir.", "6.9")
+      {
+        ...question("İlk gün boyanan alan şeritte M, ikinci gün boyanan alan T ile gösteriliyor. Açılıştan önce bütün panonun en az 3/4’ü boyanmış olmalı. Bu hedefe ulaşmak için boyasız bölmelerden en az kaçı daha boyanmalıdır?", ["2 bölme", "1 bölme", "3 bölme", "4 bölme"], "2 bölme", "Pano 12 eş bölme. 3/4’ü bulmak için 12 ÷ 4 = 3, sonra 3 × 3 = 9 bölme gerekir. Görselde 4 M ve 3 T olmak üzere 7 bölme boyanmış. Hedef için 9 − 7 = 2 bölme daha boyanır.", "5.7"),
+        image: "images/tests/g4-fraction-panel-paint-target.svg",
+        imageAlt: "12 eş bölmenin ilk dördü M (ilk gün), sonraki üçü T (ikinci gün), son beşi boyasız."
+      },
+      question("Ada ve Ece eş uzunluktaki iki parkurda koşuyor. Ada parkurun 5/8’ini tamamlıyor. Ece’nin ise parkurunun 5/8’i kalıyor. Bitişe yakın olan kimdir ve aralarında bir parkurun ne kadarı kadar fark vardır?", ["Ada; 2/8", "Ece; 2/8", "Ada; 5/8", "İkisi de aynı uzaklıkta."], "Ada; 2/8", "Ada’nın kalan yolu 8/8 − 5/8 = 3/8. Ece’nin kalan yolu 5/8. Bütün parkurlar eş, bu yüzden daha az yolu kalan Ada öndedir. 5/8 − 3/8 = 2/8 parkurluk fark vardır.", "5.9"),
+      question("Bir öğrenci ‘Payı daha büyük olan kesir her zaman daha büyüktür.’ diyor. Aşağıdakilerden hangisi bu düşünceyi çürütür?", ["3/8, 2/4’ten küçüktür.", "3/5, 2/5’ten büyüktür.", "4/7, 3/7’den büyüktür.", "2/6, 1/6’dan büyüktür."], "3/8, 2/4’ten küçüktür.", "2/4 bir bütünün yarısıdır ve 4/8 ile aynı büyüklüktedir. 3/8 ise bu yarımdan küçüktür. 3, 2’den büyük olsa da paydalar farklı olduğunda yalnız paya bakmak yeterli değildir.", "5.10"),
+      {
+        ...question("İki kutunun tüm bölmeleri aynı boyda. Görseli incele: Boyalı kareler hangi kutunun daha büyük bir kesrini oluşturuyor?", ["A kutusunun", "B kutusunun", "İkisinde de aynı kesri", "Her ikisinde de bir bütünü"], "A kutusunun", "İki kutuda da 3 bölme boyalı. A’da 6 bölme vardır, yani boyalı kısım 3/6. B’de 8 bölme vardır, boyalı kısım 3/8. Aynı üç parça, daha küçük bütünün daha büyük kısmını kaplar.", "6.1"),
+        image: "images/tests/g4-fraction-painted-same-amount.svg",
+        imageAlt: "A kutusunda altı eş kare: üç kare boyalı. B kutusunda sekiz eş kare: üç kare boyalı. Bütün kareler aynı boyda."
+      },
+      question("Bir yolun 5/12’si yürünüyor, sonra başka bir kesiminden 3/12’si daha yürünüyor. Kalan bölüm 28 metre. Yolun tamamı kaç metredir?", ["84 metre", "56 metre", "112 metre", "36 metre"], "84 metre", "Yürünmüş kısım 5/12 + 3/12 = 8/12. Kalan 4/12, yani üç eş büyük bölümden biri, 28 metredir. Yolun tamamı 3 × 28 = 84 metredir.", "6.4"),
+      {
+        ...question("A ve B’nin her eş kutusu aynı sayıda çıkartmayı temsil ediyor. A’da B’den 15 çıkartma fazla olduğuna göre, çizimdeki on eş kutunun tamamı kaç çıkartmayı temsil eder?", ["50", "30", "60", "75"], "50", "A yedi, B dört kutu uzunluğunda. Aradaki 7 − 4 = 3 kutu, 15 çıkartmaya eşit. Bir kutu 15 ÷ 3 = 5 çıkartmadır. On kutunun tamamı 10 × 5 = 50 çıkartmayı gösterir.", "6.6"),
+        image: "images/tests/g4-fraction-difference-builds-whole.svg",
+        imageAlt: "A şeridi 7 eş dolu kutu, B şeridi 4 eş dolu kutu uzunluğunda. Referans bütün şeridi aynı boydaki 10 eş kutudan oluşur."
+      },
+      question("Hikâye kulübü bir kitabın 9/15’ini okudu. Önceki bölümden 2/15’lik kısmı yeniden okuyacak, sonra henüz okunmamış bölüme geçecek. Okunmamış bölüm kitabın kaçta kaçıdır?", ["6/15", "4/15", "8/15", "11/15"], "6/15", "Tekrar okunacak 2/15’lik bölüm zaten tamamlanan 9/15’in içindedir. Bu yüzden kitabın ilk kez okunmamış kısmını bulurken onu ayrı saymayız. 15/15 − 9/15 = 6/15’i henüz okunmamıştır.", "6.9")
     ],
     "zaman-olcme": [
       {
