@@ -4,16 +4,16 @@ import { tests } from '../scripts/load-bank.mjs';
 const slug = '4-sinif-matematik-cevre-olcme-zor-test-1';
 const model = tests.find(t => t.slug === slug);
 const expected = [
-  ['kısa kenarının iki katından','60','2 × (21 + 9) = 60'],
+  ['üst kenarı, planda iki eş parçaya','60','2 × (21 + 9) = 60'],
   ['en büyük ve en küçük çevreleri','50','74 − 24 = 50'],
   ['üç kenarına ikişer sıra','90','3 × 2 × 15 = 90'],
-  ['birer kenarları tamamen','14','2 × 7 = 14'],
+  ['Levha plandaki gibi','8','2 × 4 = 8'],
   ['iki sırada da ip çekilmiyor','74 m','2 × 37 = 74'],
   ['Uzun kenarından 3 cm','44','50 − 2 × 3 = 44'],
   ['üçgen çerçevenin kenarları','11','44 ÷ 4 = 11'],
-  ['ikinci bahçenin etrafında','8','2 × 4 = 8'],
+  ['A rotası, B rotasından','8','2 × 4 = 8'],
   ['küçük kare kesilip çıkarılıyor','Değişmez.','iki yeni kenar oluşur'],
-  ['çevre 48 cm’yi geçmeyecektir','9','18 ÷ 2 = 9'],
+  ['kısa kenar tam sayı','7, 8 ve 9 cm','18 ÷ 2 = 9'],
 ];
 test('the hard perimeter test exercises ten worked questions at 320 pixels', async ({ page }) => {
   await page.route('https://**/*', r => r.abort());

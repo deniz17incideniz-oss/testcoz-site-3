@@ -16754,19 +16754,20 @@
       },
       {
         "id": "T2-G4-MATE-ÇEVREÖ-02",
-        "question": "Çevresi 96 cm olan karenin bir kenarı 3 cm artırılıyor. Yeni çevre kaç santimetredir?",
+        "question": "Şekildeki karenin bütün kenarları, gösterilen miktarda uzatılarak daha büyük bir kare elde ediliyor. Yeni çevre kaç santimetredir?",
         "choices": [
-          "120",
+          "102",
+          "96",
           "108",
-          "99",
-          "102"
+          "99"
         ],
-        "correctAnswer": 1,
-        "explanation": "İlk kenar 96 ÷ 4 = 24 cm, yeni kenar 27 cm’dir. Yeni çevre 4 × 27 = 108 cm olur.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "İlk çevre 96 cm olduğundan eski bir kenar 96 ÷ 4 = 24 cm’dir. Her kenar 3 cm uzar; yeni kenar 27 cm olur. 4 × 27 = 108 cm. Yalnız bir kenarı uzatmak kareyi korumaz.",
+        "image": "images/tests/g4-perimeter-expand-all-square-sides-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_11_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İlk karede çevre 96 cm yazıyor. Yeni karenin her kenarı ilkinden 3 cm daha uzun; bir kenardaki artış 3 cm olarak işaretli."
       },
       {
         "id": "T2-G4-MATE-ÇEVREÖ-03",
@@ -16786,19 +16787,20 @@
       },
       {
         "id": "T2-G4-MATE-ÇEVREÖ-04",
-        "question": "Bir kenarı 35 m olan kare bahçenin çevresine, 4 m genişliğindeki kapı dışında bir sıra tel çekiliyor. Kaç metre tel gerekir?",
+        "question": "Kare koruluğun iki açıklığına tel çekilmeyecek. Diğer yerlerin tamamı boyunca bir sıra tel gerilirse kaç metre tel kullanılır?",
         "choices": [
-          "140",
-          "144",
-          "132",
-          "136"
+          "131",
+          "136",
+          "135",
+          "122"
         ],
-        "correctAnswer": 3,
-        "explanation": "Bahçe çevresi 4 × 35 = 140 m’dir. Kapı boşluğu çıkarılınca 136 m tel gerekir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Kare 35 m kenarlıdır; tam çevre 4 × 35 = 140 m. Açıklıkların toplamı 4 + 5 = 9 m. Kalan sınır 140 − 9 = 131 m’dir.",
+        "image": "images/tests/g4-perimeter-two-openings-square-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_11_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Kare koruluğun her kenarı 35 m. Alt kenarda 4 m’lik, sağ kenarda 5 m’lik iki kesikli açıklık var."
       },
       {
         "id": "T2-G4-MATE-ÇEVREÖ-05",
@@ -16818,31 +16820,32 @@
       },
       {
         "id": "T2-G4-MATE-ÇEVREÖ-06",
-        "question": "Kenarları 14, 17 ve 19 cm olan üçgen çerçevenin çevresine iki kez şerit sarılıyor. Kaç santimetre şerit kullanılır?",
+        "question": "Üçgen çerçeveye iki tur şerit sarılacak. Her turda şeridin uçları birleştiği yerde ayrıca 2 cm üst üste bindiriliyor. Toplam kaç santimetre şerit gerekir?",
         "choices": [
-          "114",
           "100",
-          "50",
-          "86"
+          "98",
+          "104",
+          "102"
         ],
-        "correctAnswer": 1,
-        "explanation": "Üçgenin çevresi 14 + 17 + 19 = 50 cm’dir. İki tur için 2 × 50 = 100 cm gerekir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Bir tam tur 14 + 17 + 19 = 50 cm. Uçları 2 cm üst üste bindirmek için her turda 50 + 2 = 52 cm şerit kullanılır. İki turda 2 × 52 = 104 cm gerekir.",
+        "image": "images/tests/g4-perimeter-double-triangle-wrap-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_11_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Üçgen çerçevenin sol kenarı 14 cm, sağ kenarı 17 cm, alt kenarı 19 cm. Uçların üst üste gelen kısmı 2 cm olarak şemada ayrıca gösterilmiştir."
       },
       {
         "id": "T2-G4-MATE-ÇEVREÖ-07",
-        "question": "Bir dikdörtgenin iki uzun kenarı 5’er cm artırılıp kısa kenarları değiştirilmezse çevresi nasıl değişir?",
+        "question": "Bir pano çerçevesinde karşılıklı uzun kenarlar 3’er cm uzatılıyor; karşılıklı kısa kenarlar 3’er cm kısaltılıyor. Kısa kenarlar sıfırdan büyük kalıyor. Çevre nasıl değişir?",
         "choices": [
-          "20 cm artar.",
-          "Değişmez.",
-          "10 cm artar.",
-          "5 cm artar."
+          "12 cm azalır.",
+          "Aynı kalır.",
+          "6 cm artar.",
+          "6 cm azalır."
         ],
-        "correctAnswer": 2,
-        "explanation": "Çevrede iki uzun kenar bulunur. Her biri 5 cm uzayınca toplam artış 10 cm olur.",
+        "correctAnswer": 1,
+        "explanation": "İki uzun kenar toplam 3 + 3 = 6 cm artar. İki kısa kenar toplam 3 + 3 = 6 cm azalır. Aynı miktar eklenip çıkarıldığı için çevre değişmez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_11_7",
@@ -16882,19 +16885,20 @@
       },
       {
         "id": "T2-G4-MATE-ÇEVREÖ-10",
-        "question": "Kenarları 6 cm ve 10 cm olan iki eş dikdörtgen, 6 cm’lik kenarları tamamen birleşecek şekilde yan yana konuyor. Oluşan büyük dikdörtgenin çevresi kaç santimetredir?",
+        "question": "Alt alta duran üç eş levha, plandaki gibi tam kenarları boyunca birleştirilmiş. Levhalar arasındaki ek yerlerine ip çekilmezse birleşik şeklin dışına kaç santimetre ip gerekir?",
         "choices": [
-          "40",
-          "52",
-          "64",
-          "32"
+          "72",
+          "96",
+          "56",
+          "64"
         ],
-        "correctAnswer": 1,
-        "explanation": "Yeni dikdörtgenin kenarları 6 cm ve 20 cm olur. Çevresi 2 × (6 + 20) = 52 cm’dir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Her levhanın çevresi 2 × (10 + 6) = 32 cm. Ayrı ayrı toplam 3 × 32 = 96 cm. Çizimde her biri 10 cm olan iki ortak kenar var. İkisi de toplamda iki kez sayıldığı için 96 − 2 × (10 + 10) = 56 cm dış sınır kalır.",
+        "image": "images/tests/g4-perimeter-three-stacked-plates-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_11_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Her levha 10 cm yatay ve 6 cm düşey. Üç levha alt alta hizalı. İçte 10 cm uzunluğunda iki yatay ortak kenar kesikli çizilmiş."
       }
     ]
   },
