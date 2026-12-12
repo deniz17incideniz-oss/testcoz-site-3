@@ -17603,19 +17603,20 @@
     "questions": [
       {
         "id": "T2-G4-MATE-VERI-01",
-        "question": "Bir kitaplıkta pazartesi 18, salı 24, çarşamba 21 kitap ödünç verildi. Dört günlük toplamın 90 olması için perşembe kaç kitap verilmelidir?",
+        "question": "Dört günlük katılım hedefi toplam 90 kişidir. Perşembe günü en fazla 28 kişi gelebilir. Çizelgeye göre hedefe tam ulaşmak mümkün mü?",
         "choices": [
-          "27",
-          "24",
-          "30",
-          "33"
+          "26 kişi gerekir, mümkün.",
+          "27 kişi gerekir, mümkün.",
+          "28 kişi gerekir, mümkün.",
+          "29 kişi gerekir, mümkün değil."
         ],
-        "correctAnswer": 0,
-        "explanation": "İlk üç gün 18 + 24 + 21 = 63 kitap verilmiştir. 90 − 63 = 27 kitap gerekir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "İlk üç günde 18 + 24 + 21 = 63 kişi geldi. Hedefe ulaşmak için 90 − 63 = 27 kişi gerekir. 27, perşembe gününün 28 kişilik sınırını aşmadığından hedefe ulaşılabilir.",
+        "image": "images/tests/g4-data-attendance-limit-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Pazartesi 18, salı 24, çarşamba 21 katılımcı. Perşembe katılımcı sayısı bilinmiyor; perşembe sınırı 28 kişi."
       },
       {
         "id": "T2-G4-MATE-VERI-02",
@@ -17635,31 +17636,32 @@
       },
       {
         "id": "T2-G4-MATE-VERI-03",
-        "question": "Bir sütun grafiğinde her basamak 5 kitabı gösteriyor. Ali’nin sütunu 7, Ece’nin sütunu 4 basamak yüksektir. Ali kaç kitap daha fazla okumuştur?",
+        "question": "Tabloda verilen boya kapları sütun grafiğine aktarılıyor. Grafikte yalnız bir sütunun yüksekliği yanlış çizilmiştir. Hangi sütun ne kadar düzeltilmelidir?",
         "choices": [
-          "20",
-          "35",
-          "15",
-          "3"
+          "Mavi, 2 kap alçaltılmalı.",
+          "Sarı, 2 kap alçaltılmalı.",
+          "Sarı, 2 kap yükseltilmeli.",
+          "Yeşil, 2 kap yükseltilmeli."
         ],
         "correctAnswer": 2,
-        "explanation": "Yükseklik farkı 7 − 4 = 3 basamaktır. Her basamak 5 kitap olduğundan fark 15 kitaptır.",
-        "image": null,
+        "explanation": "Grafiğin bir aralığı 2 kap. Yeşil sütun 8’i, mavi 6’yı gösteriyor; ikisi de tabloda aynı. Sarı sütun 4’ü gösteriyor ama tabloda sarı 6. 6 − 4 = 2 kap yükseltilmelidir.",
+        "image": "images/tests/g4-data-table-chart-mismatch-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Tablo: Yeşil 8, sarı 6, mavi 6. Grafiğin ekseni 0, 2, 4, 6, 8. Yeşil sütun 8’e, sarı 4’e, mavi 6’ya ulaşıyor."
       },
       {
         "id": "T2-G4-MATE-VERI-04",
-        "question": "Bir okulda satranç kulübünde 28, müzikte 36, resimde 24 öğrenci vardır. Müzikten 4 öğrenci resme geçerse hangi iki kulübün sayıları eşit olur?",
+        "question": "Satranç kulübünde 28, müzik kulübünde 36, resim kulübünde 24 öğrenci vardır. Her öğrenci yalnız bir kulübe üye. Müzikten 4 kişi resme geçerse hangi sonuç doğrudur?",
         "choices": [
-          "Satranç ve müzik",
-          "Müzik ve resim",
-          "Üçü de eşit olur",
-          "Satranç ve resim"
+          "Satranç ve resim eşitlenir; toplam üye sayısı 4 artar.",
+          "Müzik ve resim eşitlenir; toplam üye sayısı değişmez.",
+          "Müzik ve satranç eşitlenir; toplam üye sayısı 4 azalır.",
+          "Satranç ve resim eşitlenir; üç kulübün toplam üye sayısı değişmez."
         ],
         "correctAnswer": 3,
-        "explanation": "Müzik 32, resim 28 öğrenci olur. Satranç da 28 olduğu için satranç ve resim eşitlenir.",
+        "explanation": "Müzik 36 − 4 = 32, resim 24 + 4 = 28, satranç 28 olur. Satranç ve resim eşitlenir. Dört üye bir kulüpten diğerine geçtiği için toplamdan kimse çıkmadı ve toplama kimse eklenmedi.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -17667,15 +17669,15 @@
       },
       {
         "id": "T2-G4-MATE-VERI-05",
-        "question": "Bir tabloda üç günün su tüketimleri 120 L, 145 L ve 135 L olarak verilmiştir. İkinci günün tüketimi diğer iki günün toplamından kaç litre azdır?",
+        "question": "Okul bahçesinde ilk üç gün 120 L, 145 L ve 135 L su kullanıldı. Dört günün toplam kullanım sınırı 550 L. Son gün 160 L kullanılırsa sınır kaç litre aşılır?",
         "choices": [
-          "110 L",
-          "255 L",
           "25 L",
-          "135 L"
+          "10 L",
+          "0 L",
+          "15 L"
         ],
-        "correctAnswer": 0,
-        "explanation": "Diğer iki günün toplamı 120 + 135 = 255 L. 255 − 145 = 110 L.",
+        "correctAnswer": 1,
+        "explanation": "İlk üç kullanımın toplamı 120 + 145 + 135 = 400 L. Sınırdan 550 − 400 = 150 L kaldı. Son gün 160 L kullanılırsa 160 − 150 = 10 L aşılmış olur.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -17683,35 +17685,37 @@
       },
       {
         "id": "T2-G4-MATE-VERI-06",
-        "question": "Bir nesne grafiğinde her yıldız 4 öğrenciyi temsil ediyor. A sınıfında 6, B sınıfında 8 yıldız var. İki sınıfta toplam kaç öğrenci vardır?",
+        "question": "Karelerin tamamı aynı sayıda bitkiyi temsil eder; yarım kare bunun yarısını gösterir. Bahçe A’da kaç bitki daha dikilirse Bahçe B ile eşitlenir?",
         "choices": [
-          "64",
-          "56",
-          "14",
-          "48"
+          "12 bitki",
+          "20 bitki",
+          "10 bitki",
+          "8 bitki"
         ],
-        "correctAnswer": 1,
-        "explanation": "Toplam 6 + 8 = 14 yıldız vardır. 14 × 4 = 56 öğrenci.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "A’da 3 tam ve 1 yarım işaret, 3 × 4 + 2 = 14 bitki eder. B’de 6 tam işaret, 6 × 4 = 24 bitki eder. A’ya 24 − 14 = 10 bitki daha dikilmelidir.",
+        "image": "images/tests/g4-data-half-symbol-seedlings-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Bir tam kare 4 bitki, yarım kare 2 bitki. Bahçe A’da üç tam ve bir yarım kare, Bahçe B’de altı tam kare var."
       },
       {
         "id": "T2-G4-MATE-VERI-07",
-        "question": "Bir fırın sabah 85, öğlen 70, akşam 95 ekmek sattı. Hangi bilgi doğrudur?",
+        "question": "Satılan ve rafta kalan ürünler tabloda ayrı sütunlarda gösterilmiştir. Hangi ürünün başlangıçtaki sayısı en fazladır ve bu sayı kaçtır?",
         "choices": [
-          "Toplam 240 ekmek satıldı.",
-          "Öğlen ve akşam toplamı 180 oldu.",
-          "Akşam, öğlenden 25 fazla ekmek satıldı.",
-          "Sabah en az ekmek satıldı."
+          "Defter, 24",
+          "Defter, 34",
+          "Kalem, 30",
+          "Silgi, 33"
         ],
-        "correctAnswer": 2,
-        "explanation": "95 − 70 = 25. En az öğlen satılmıştır; toplam 250, öğlen ve akşam toplamı 165 ekmektir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Başlangıç sayısını bulmak için satılanla kalan ürünleri toplarız. Defter 24 + 10 = 34, kalem 26 + 4 = 30, silgi 18 + 15 = 33. Rafta en çok silgi kalsa da başlangıç sayısı en büyük olan defterdir.",
+        "image": "images/tests/g4-data-stock-original-total-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Satılan ve kalan ürün sayıları: Defter 24 ve 10; kalem 26 ve 4; silgi 18 ve 15."
       },
       {
         "id": "T2-G4-MATE-VERI-08",
@@ -17731,15 +17735,15 @@
       },
       {
         "id": "T2-G4-MATE-VERI-09",
-        "question": "Bir sınıfta 10 öğrenci yürüyerek, 8 öğrenci servisle, 6 öğrenci otobüsle geliyor. Bu dağılımı gösteren nesne grafiğinde her simge 2 öğrenci ise toplam kaç simge gerekir?",
+        "question": "24 öğrencinin okula gelişini gösteren nesne grafiğinde tam simge 4 öğrencidir. Yürüyen 10, servisle gelen 8, otobüsle gelen 6 öğrenci var. Otobüs satırına hangi simgeler çizilmelidir?",
         "choices": [
-          "12",
-          "24",
-          "10",
-          "14"
+          "1 tam simge",
+          "2 tam ve 1 yarım simge",
+          "1 tam ve 1 yarım simge",
+          "2 tam simge"
         ],
-        "correctAnswer": 0,
-        "explanation": "Toplam 10 + 8 + 6 = 24 öğrenci vardır. Her simge 2 kişiyi gösterdiği için 24 ÷ 2 = 12 simge gerekir.",
+        "correctAnswer": 2,
+        "explanation": "Bir tam simge 4, yarım simge 2 öğrenci gösterir. Otobüsle gelen 6 öğrenci 4 + 2 = 6 olduğundan bir tam ve bir yarım simgeyle çizilir. 2 tam simge 8 öğrenciyi gösterirdi.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
