@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="248" viewBox="0 0 460 248">
+<rect width="460" height="248" rx="16" fill="#edf5fa"/>
+<g font-family="system-ui, sans-serif" fill="#19344a">
+<text x="22" y="36" font-size="25" font-weight="700">Aynı kum, iki farklı kap</text>
+<rect x="16" y="53" width="207" height="178" rx="10" fill="#fff" stroke="#8ba2b3"/><rect x="237" y="53" width="207" height="178" rx="10" fill="#fff" stroke="#8ba2b3"/><path d="M42 92L49 176H94L101 92M248 154L255 176H320L326 154" fill="none" stroke="#274b64" stroke-width="3"/><path d="M49 167L73 137L95 166V175H49ZM254 167L265 160L276 165L288 159L300 164L320 161V175H254Z" fill="#ddab66"/><circle cx="152" cy="142" r="31" fill="#fff4de" stroke="#843f23" stroke-width="2"/><ellipse cx="368" cy="143" rx="53" ry="31" fill="#fff4de" stroke="#843f23" stroke-width="2"/><g fill="#ad6d25" stroke="#734914" stroke-width="1.2"><path d="M135 136l6 -5 6 3 -2 7 -7 1z"/><path d="M147 145l6 -5 6 3 -2 7 -7 1z"/><path d="M152 131l6 -5 6 3 -2 7 -7 1z"/><path d="M161 143l6 -5 6 3 -2 7 -7 1z"/><path d="M136 151l6 -5 6 3 -2 7 -7 1z"/><path d="M169 149l6 -5 6 3 -2 7 -7 1z"/><path d="M325 143l6 -5 6 3 -2 7 -7 1z"/><path d="M341 148l6 -5 6 3 -2 7 -7 1z"/><path d="M356 137l6 -5 6 3 -2 7 -7 1z"/><path d="M372 150l6 -5 6 3 -2 7 -7 1z"/><path d="M387 138l6 -5 6 3 -2 7 -7 1z"/><path d="M408 146l6 -5 6 3 -2 7 -7 1z"/></g><text x="26" y="205" font-size="21" font-weight="700">Bardak · Taneler</text><text x="246" y="205" font-size="21" font-weight="700">Tepsi · Taneler</text>
+</g>
+</svg>

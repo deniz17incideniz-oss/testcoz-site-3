@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="228" viewBox="0 0 460 228">
+<rect width="460" height="228" rx="16" fill="#edf5fa"/>
+<g font-family="system-ui, sans-serif" fill="#19344a">
+<text x="22" y="36" font-size="25" font-weight="700">Aynı hamur, iki şekil</text>
+<rect x="16" y="52" width="207" height="163" rx="10" fill="#fff" stroke="#8ba2b3"/><rect x="237" y="52" width="207" height="163" rx="10" fill="#fff" stroke="#8ba2b3"/><text x="28" y="79" font-size="22" font-weight="700">A · Top</text><text x="249" y="79" font-size="22" font-weight="700">B · Çanak</text><path d="M28 93L36 176H202L210 93" fill="none" stroke="#24465f" stroke-width="3"/><path d="M32 117H206L201 174H37Z" fill="#a7d6f3"/><path d="M249 93L257 176H423L431 93" fill="none" stroke="#24465f" stroke-width="3"/><path d="M253 117H427L422 174H258Z" fill="#a7d6f3"/><circle cx="120" cy="160" r="15" fill="#b66a43" stroke="#783f2d" stroke-width="2"/><path d="M309 104Q313 128 341 130Q369 128 373 104" fill="#fff" stroke="#a25738" stroke-width="7" stroke-linejoin="round"/><text x="28" y="201" font-size="21">Dibe indi</text><text x="249" y="201" font-size="21">Yüzeyde kaldı</text>
+</g>
+</svg>

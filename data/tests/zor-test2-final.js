@@ -19149,15 +19149,15 @@
     "questions": [
       {
         "id": "T2-G4-FEN -AYDINL-01",
-        "question": "Maddenin değişmeyen madde miktarına **kütle** denir. Kütleyi ölçmek için aşağıdaki aletlerden hangisi kullanılır?",
+        "question": "Bir öğrenci 1 bardak su ile bir metal parçanın kütlelerini ayrı ayrı karşılaştırmak istiyor. Suyu taşırmadan tartmak için hangi planı seçmeli?",
         "choices": [
-          "Dereceli silindir",
-          "Termometre",
-          "Eşit kollu terazi",
-          "Mezura (Şerit metre)"
+          "Suyu kabıyla terazide tartıp boş kabı ayrıca tartmalı.",
+          "Suyu dereceli kapta ölçüp mL değerini g olarak yazmalı.",
+          "İkisini de cetvelle ölçüp uzunluklarını karşılaştırmalı.",
+          "Dolu kabı tartıp boş kabı ölçmeden sonucu suya ait saymalı."
         ],
-        "correctAnswer": 2,
-        "explanation": "Eşit kollu terazi iki tarafın kütlesini karşılaştırır. Termometre sıcaklığı, mezura uzunluğu ölçer.",
+        "correctAnswer": 0,
+        "explanation": "Metal parça doğrudan terazide tartılabilir. Su için kap gerekir. Dolu kabın kütlesinden boş kabın kütlesi çıkarılırsa yalnız suyun kütlesi elde edilir. mL ise kütle değil, hacim birimidir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu4_madde_olculeri_kutle_hacim_1",
@@ -19197,31 +19197,32 @@
       },
       {
         "id": "T2-G4-FEN -AYDINL-04",
-        "question": "Bir kabın boş ağırlığına **dara**, kabın içindeki maddeyle birlikte olan toplam ağırlığına **brüt kütle**, sadece içindeki maddenin ağırlığına ise **net kütle** denir.\nBir kavanoz balın brüt kütlesi 1200 gramdır. Boş kavanozun ağırlığı (dara) 300 gram olduğuna göre, balın net kütlesi kaç gramdır?",
+        "question": "Çizimde aynı kavanoz boşken ve balla doluyken tartılmış. Bu iki ölçümden balın net kütlesi kaç gram bulunur?",
         "choices": [
-          "1000 gram",
-          "900 gram",
-          "1100 gram",
-          "1500 gram"
+          "280 g",
+          "800 g",
+          "1.080 g",
+          "1.360 g"
         ],
         "correctAnswer": 1,
-        "explanation": "Brüt Kütle eksi Dara = Net Kütle",
-        "image": null,
+        "explanation": "1.080 g kavanozla balın birlikte kütlesidir. Boş kavanoz 280 g gelmiş. Balı tek başına bulmak için boş kavanozun kütlesini çıkarırız: 1.080 − 280 = 800 g.",
+        "image": "images/tests/g4-matter-jar-net-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu4_madde_olculeri_kutle_hacim_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İki terazi göstergesi: boş kavanoz 280 g, aynı kavanoz balla doluyken 1.080 g."
       },
       {
         "id": "T2-G4-FEN -AYDINL-05",
-        "question": "Düzensiz şekilli katı bir cismin (örneğin bir taşın) hacmini ölçmek için hangi yöntem kullanılır?",
+        "question": "Ölçü kabına 50 mL su konmuş. Taş tamamen suyun içinde kalınca su 75 mL çizgisine çıkmış; kabın ağzına kadar daha yer var. Öğrenci aynı işlemi su taşırarak yapsaydı neden aynı hesabı güvenle kullanamazdı?",
         "choices": [
-          "Eşit kollu teraziyle tartılır.",
-          "Cetvel ile boyu ve eni ölçülüp çarpılır.",
-          "İçinde belirli bir miktar su bulunan dereceli silindirin içine atılır ve suyun yükselme miktarına bakılır.",
-          "Erime noktasına kadar ısıtılarak sıvı hacmi ölçülür."
+          "Taşın kütlesi suyun içinde kesinlikle artardı.",
+          "Taşan su nedeniyle son seviye yükselmenin tamamını göstermezdi.",
+          "Taş tamamen batarsa hacmi her zaman 0 mL olurdu.",
+          "Hacim ancak katı cisim cetvelle ölçüldüğünde bulunur."
         ],
-        "correctAnswer": 2,
-        "explanation": "Taş dereceli silindirdeki suya batırılınca su düzeyi yükselir. Önceki ve sonraki okuma farkı taşın hacmini verir.",
+        "correctAnswer": 1,
+        "explanation": "Taşma yoksa 75 − 50 = 25 mL, taşın yerini değiştirdiği suyun hacmidir. Su taşarsa ilk suyun bir kısmı kaptan ayrılır. Yalnız kaptaki son çizgiyi okumak artık yeterli değildir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu4_madde_olculeri_kutle_hacim_5",
@@ -19229,19 +19230,20 @@
       },
       {
         "id": "T2-G4-FEN -AYDINL-06",
-        "question": "İçinde 400 mililitre (ml) su bulunan dereceli bir silindirin içine demir bir bilye atıldığında su seviyesi 550 mililitreye (ml) çıkıyor.\nBuna göre demir bilyenin hacmi kaç mililitredir?",
+        "question": "Deneylerde taşlar tamamen suya batmış ve su taşmamış. Hangi taşın hacmi daha büyüktür, ne kadar fark vardır?",
         "choices": [
-          "100 ml",
-          "150 ml",
-          "550 ml",
-          "950 ml"
+          "K taşı, 15 mL",
+          "L taşı, 15 mL",
+          "L taşı, 10 mL",
+          "Hacimleri eşittir."
         ],
-        "correctAnswer": 1,
-        "explanation": "550 - 400 = 150",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Her taş için kendi kabındaki artışı hesapla. K: 65 − 30 = 35 mL. L: 75 − 55 = 20 mL. L’nin son seviyesi daha yüksek olsa da K’nin hacmi 15 mL daha büyüktür.",
+        "image": "images/tests/g4-matter-two-stones-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu4_madde_olculeri_kutle_hacim_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "K deneyinde su düzeyi önce 30 mL, sonra 65 mL. L deneyinde su düzeyi önce 55 mL, sonra 75 mL."
       },
       {
         "id": "T2-G4-FEN -AYDINL-07",
@@ -19261,15 +19263,15 @@
       },
       {
         "id": "T2-G4-FEN -AYDINL-08",
-        "question": "Hacim, maddenin uzayda kapladığı yerdir. Buna göre aşağıdaki maddelerden hangisinin hacmi **yoktur**?",
+        "question": "Boş gibi görünen bir şırıngaya hava dolu. Ucu kapatılıyor ve piston biraz bastırılınca ilerliyor. Bu gözlem havayla ilgili neyi gösterir?",
         "choices": [
-          "Su (Sıvı)",
-          "Hava (Gaz)",
-          "Taş (Katı)",
-          "Işık (Enerji)"
+          "Piston ilerlerse içeride madde yoktur.",
+          "Hava yer kaplar ve sıkıştırılınca daha az yer kaplayabilir.",
+          "Şırıngadaki hava tamamen suya dönüşür.",
+          "Sıkışan hava kapalı uçtan dışarı çıkar."
         ],
-        "correctAnswer": 3,
-        "explanation": "Işık ve ısı madde değildir, kütlesi ve hacmi yoktur.",
+        "correctAnswer": 1,
+        "explanation": "Uç kapalı olduğu için hava dışarı çıkamıyor. Piston ilerleyince havanın kapladığı iç bölüm küçülüyor. Havanın görünmemesi şırınganın boş olduğu anlamına gelmez; gaz yer kaplar ve sıkıştırılabilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu4_madde_olculeri_kutle_hacim_8",

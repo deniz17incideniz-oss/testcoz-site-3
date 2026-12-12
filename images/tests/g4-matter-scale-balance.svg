@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="218" viewBox="0 0 460 218">
+<rect width="460" height="218" rx="16" fill="#edf5fa"/>
+<g font-family="system-ui, sans-serif" fill="#19344a">
+<text x="22" y="36" font-size="25" font-weight="700">Terazi dengede</text>
+<path d="M230 67V187M197 188H263M106 82H354M106 82L32 153M106 82L180 153M354 82L280 153M354 82L428 153" fill="none" stroke="#274b64" stroke-width="4" stroke-linecap="round"/><path d="M26 155H186L172 166H40ZM274 155H434L420 166H288Z" fill="#91acc0"/><rect x="78" y="124" width="56" height="30" rx="10" fill="#ffdbab" stroke="#8ba2b3"/><rect x="286" y="118" width="64" height="36" rx="10" fill="#dcf2df" stroke="#8ba2b3"/><rect x="354" y="118" width="64" height="36" rx="10" fill="#dcf2df" stroke="#8ba2b3"/><text x="87" y="195" font-size="20" font-weight="700">Silgi</text><text x="295" y="143" font-size="20" font-weight="700">20 g</text><text x="363" y="143" font-size="20" font-weight="700">10 g</text>
+</g>
+</svg>

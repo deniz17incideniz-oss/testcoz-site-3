@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="213" viewBox="0 0 460 213">
+<rect width="460" height="213" rx="16" fill="#edf5fa"/>
+<g font-family="system-ui, sans-serif" fill="#19344a">
+<text x="22" y="36" font-size="25" font-weight="700">Bir dakika sonra</text>
+<rect x="16" y="55" width="207" height="145" rx="10" fill="#fff" stroke="#8ba2b3"/><rect x="237" y="55" width="207" height="145" rx="10" fill="#fff" stroke="#8ba2b3"/><text x="27" y="82" font-size="22" font-weight="700">A parçası</text><text x="248" y="82" font-size="22" font-weight="700">B parçası</text><rect x="31" y="108" width="175" height="52" rx="6" fill="#f4e3b7"/><rect x="252" y="108" width="175" height="52" rx="6" fill="#f4e3b7"/><ellipse cx="119" cy="133" rx="45" ry="19" fill="#5183a7"/><path d="M339 109 C332 121 323 130 323 140 A16 16 0 0 0 355 140 C355 130 346 121 339 109Z" fill="#286eaa"/><text x="27" y="185" font-size="21">Islak leke</text><text x="248" y="185" font-size="21">Yüzeyde damla</text>
+</g>
+</svg>

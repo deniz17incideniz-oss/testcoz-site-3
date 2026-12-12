@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="221" viewBox="0 0 460 221">
+<rect width="460" height="221" rx="16" fill="#edf5fa"/>
+<g font-family="system-ui, sans-serif" fill="#19344a">
+<text x="22" y="36" font-size="25" font-weight="700">Aynı kavanoz tartılıyor</text>
+<rect x="16" y="53" width="207" height="154" rx="10" fill="#fff" stroke="#8ba2b3"/><rect x="237" y="53" width="207" height="154" rx="10" fill="#fff" stroke="#8ba2b3"/><text x="27" y="81" font-size="21" font-weight="700">Boş kavanoz</text><text x="248" y="81" font-size="21" font-weight="700">Ballı kavanoz</text><g stroke="#295167" stroke-width="3"><rect x="87" y="96" width="65" height="58" rx="8" fill="#f5fbfd"/><rect x="308" y="96" width="65" height="58" rx="8" fill="#f5fbfd"/><path d="M311 116H370V146Q370 151 365 151H316Q311 151 311 146Z" fill="#e6a24d" stroke="none"/><path d="M87 100H152M308 100H373"/></g><rect x="51" y="157" width="138" height="33" rx="10" fill="#dff1e7" stroke="#8ba2b3"/><rect x="272" y="157" width="138" height="33" rx="10" fill="#dff1e7" stroke="#8ba2b3"/><text x="88" y="181" font-size="21" font-weight="700">280 g</text><text x="303" y="181" font-size="21" font-weight="700">1.080 g</text>
+</g>
+</svg>
