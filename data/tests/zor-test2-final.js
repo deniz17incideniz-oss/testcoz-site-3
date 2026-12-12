@@ -16033,19 +16033,20 @@
     "questions": [
       {
         "id": "T2-G4-MATE-BÖLME-01",
-        "question": "Bir feribot 00.25’te limana yanaştı. Yolculuk, mola vermeden 1 saat 50 dakika sürdü. Feribot ne zaman yola çıktı?",
+        "question": "Aktarma panosunda eve giden son iki otobüs ve durağa ulaşma süreleri gösteriliyor. İstasyonun çıkış kapısına 17.42’de gelen biri, yürüyüşe hemen başlarsa hangi otobüse yetişir ve durakta kaç dakika bekler?",
         "choices": [
-          "Bir önceki gün 22.25’te",
-          "Bir önceki gün 23.35’te",
-          "Bir önceki gün 22.35’te",
-          "Aynı gün 02.15’te"
+          "X, 5 dakika",
+          "X, 8 dakika",
+          "Y, 10 dakika",
+          "Y, 6 dakika"
         ],
-        "correctAnswer": 2,
-        "explanation": "00.25’ten 25 dakika geri gidince gece yarısına geliriz. 1 saat 50 dakikadan 1 saat 25 dakika kalır. Gece yarısından 1 saat 25 dakika geri gidince önceki gün 22.35 olur.",
-        "image": null,
+        "correctAnswer": 3,
+        "explanation": "X durağına 17.42 + 9 dakika = 17.51’de varılır; X 17.47’de kalkmıştır. Y durağına 17.50’de varılır. Y 17.56’da kalkacağı için 6 dakika beklenir.",
+        "image": "images/tests/g4-time-last-connections-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_7_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Çıkış kapısından X durağı 9 dakika yürüyüş, X kalkış 17.47. Y durağı 8 dakika yürüyüş, Y kalkış 17.56."
       },
       {
         "id": "T2-G4-MATE-BÖLME-02",
@@ -16065,15 +16066,15 @@
       },
       {
         "id": "T2-G4-MATE-BÖLME-03",
-        "question": "Bir gösteride arka arkaya 2 dakika 45 saniyelik, 1 dakika 38 saniyelik ve 50 saniyelik üç video oynatıldı. Videolar arasında bekleme olmadı. Üç video toplam ne kadar sürdü?",
+        "question": "Sergide 3 dakika 40 saniyelik bir videonun tamamı, ardından 2 dakika 25 saniyelik videonun yalnız ilk 50 saniyesi oynatılıyor. Arada bekleme yok. Ekran toplam ne kadar süre açık kalır?",
         "choices": [
-          "4 dakika 13 saniye",
-          "5 dakika 13 saniye",
-          "5 dakika 3 saniye",
-          "6 dakika 13 saniye"
+          "6 dakika 5 saniye",
+          "4 dakika 30 saniye",
+          "3 dakika 50 saniye",
+          "5 dakika 5 saniye"
         ],
         "correctAnswer": 1,
-        "explanation": "Saniyeleri toplayalım: 45 + 38 + 50 = 133 saniye, yani 2 dakika 13 saniye. Videolarda yazılı 2 + 1 = 3 dakikayı da ekleyince 5 dakika 13 saniye olur.",
+        "explanation": "İlk videonun tamamı 3 dakika 40 saniyedir. İkinciden yalnız 50 saniye oynatılmış, tamamı oynatılmamıştır. 40 + 50 = 90 saniye, yani 1 dakika 30 saniye; toplam 4 dakika 30 saniye olur.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_7_3",
@@ -16081,31 +16082,32 @@
       },
       {
         "id": "T2-G4-MATE-BÖLME-04",
-        "question": "1. Yarış: 1 sa 15 dk 40 sn / 2. Yarış: 4500 sn / 3. Yarış: 85 dk 10 sn. Süreleri kısadan uzuna sıralayınız.",
+        "question": "Üç istasyonun ayrı birimlerle tuttuğu süreler panoda. En kısa süre ile en uzun süre arasındaki fark nedir?",
         "choices": [
-          "2 < 1 < 3",
-          "1 < 3 < 2",
-          "1 < 2 < 3",
-          "3 < 1 < 2"
+          "35 saniye",
+          "25 saniye",
+          "30 saniye",
+          "45 saniye"
         ],
         "correctAnswer": 0,
-        "explanation": "Birinci süre 4.540 saniye, ikinci 4.500 saniye, üçüncü 5.110 saniyedir. Kısadan uzuna sıralama 2 < 1 < 3 olur.",
-        "image": null,
+        "explanation": "K 2 dakika 5 saniye, yani 125 saniyedir. L 90 saniye, M 1 dakika 40 saniye, yani 100 saniyedir. En büyük 125 ve en küçük 90 olduğundan fark 35 saniyedir.",
+        "image": "images/tests/g4-time-station-time-records-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_7_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Üç istasyonun süreleri: K 2 dakika 5 saniye; L 90 saniye; M 1 dakika 40 saniye."
       },
       {
         "id": "T2-G4-MATE-BÖLME-05",
-        "question": "14 Haziran günü saat 09.00’da başlayan bir etkinlikten tam 8 hafta 4 gün sonra saat yine 09.00 olacaktır. O günün tarihi nedir? Haziran 30, temmuz 31 gündür.",
+        "question": "Bir kitap fuarı 28 Kasım’da açılıyor ve aralık ayının 4’ü dâhil her gün açık kalıyor. Kasım 30 gün olduğuna göre açık kaldığı gün sayısı kaçtır?",
         "choices": [
-          "12 Ağustos",
-          "11 Ağustos",
-          "10 Ağustos",
-          "13 Ağustos"
+          "6 gün",
+          "8 gün",
+          "4 gün",
+          "7 gün"
         ],
         "correctAnswer": 3,
-        "explanation": "8 hafta 4 gün toplam 60 gündür. 14 Haziran’dan 14 Temmuz’a 30 gün, oradan 13 Ağustos’a 30 gün geçer. Aranan tarih 13 Ağustos’tur.",
+        "explanation": "Kasımda 28, 29 ve 30 olmak üzere üç açık gün var. Aralıkta 1, 2, 3 ve 4 olmak üzere dört gün daha var. Açılış ve kapanış günleri de sayıldığı için 3 + 4 = 7 gündür.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_7_5",
@@ -16113,31 +16115,32 @@
       },
       {
         "id": "T2-G4-MATE-BÖLME-06",
-        "question": "Saat 08.50’de başlayan bir atölyede iki etkinlik yapıldı. İlk etkinlik 35 dakika, ara 15 dakika sürdü. Atölye 10.30’da bitti. İkinci etkinlik kaç dakika sürdü?",
+        "question": "Programdaki 09.20–09.35 arası ve fotoğraf bölümü atölye süresine girmez. Katılımcılar yalnız A ve B atölyelerinde toplam ne kadar kalır?",
         "choices": [
-          "45 dakika",
-          "60 dakika",
-          "65 dakika",
-          "50 dakika"
+          "95 dakika",
+          "110 dakika",
+          "80 dakika",
+          "85 dakika"
         ],
-        "correctAnswer": 3,
-        "explanation": "08.50’den 10.30’a 100 dakika geçer. Bu süreden ilk etkinliğin 35 ve aranın 15 dakikasını çıkarınca 100 − 35 − 15 = 50 dakika kalır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "A atölyesi 08.45’ten 09.20’ye 35 dakika; B 09.35’ten 10.20’ye 45 dakika sürer. Ara ve fotoğrafı toplama katmayız. 35 + 45 = 80 dakika kalırlar.",
+        "image": "images/tests/g4-time-workshop-active-time-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_7_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Program sırasıyla A atölyesi 08.45–09.20, ara 09.20–09.35, B atölyesi 09.35–10.20, fotoğraf 10.20–10.35."
       },
       {
         "id": "T2-G4-MATE-BÖLME-07",
-        "question": "Kasaba otobüsü 09.10’dan başlayarak her 25 dakikada bir kalkıyor. Ece durağa 10.07’de geliyor. Bir sonraki otobüsü kaç dakika bekler?",
+        "question": "Bir okul servisi ilk kez 08.05’te, sonra her 18 dakikada bir kalkıyor. Mert 08.42’de durağa gelirse bir sonraki servise kaç dakika vardır?",
         "choices": [
-          "18 dakika",
-          "7 dakika",
-          "15 dakika",
-          "25 dakika"
+          "19 dakika",
+          "17 dakika",
+          "1 dakika",
+          "18 dakika"
         ],
-        "correctAnswer": 0,
-        "explanation": "Kalkış saatleri 09.10, 09.35, 10.00 ve 10.25’tir. Ece 10.00’daki otobüsü kaçırır. 10.07’den 10.25’e 18 dakika kalmıştır.",
+        "correctAnswer": 1,
+        "explanation": "08.05’ten sonraki kalkışlar 08.23 ve 08.41’dir. Mert 08.42’de geldiği için 08.41’i kaçırır. Bir sonraki servis 08.59’da kalkar. 08.42 ile 08.59 arasında 17 dakika vardır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_7_7",
@@ -16145,15 +16148,15 @@
       },
       {
         "id": "T2-G4-MATE-BÖLME-08",
-        "question": "Bir müzede tadilat 15 Eylül 2022’de başladı. Müze tam 2 yıl 5 ay sonra açıldı. Açılış hangi tarihte oldu?",
+        "question": "Bir müze sergisi 12 Ekim 2024’te açıldı ve tam 19 ay sonra yenilendi. Yenileme hangi tarihte gerçekleşti?",
         "choices": [
-          "15 Ocak 2025",
-          "15 Şubat 2024",
-          "15 Şubat 2025",
-          "15 Mart 2025"
+          "12 Mayıs 2026",
+          "12 Nisan 2026",
+          "12 Mayıs 2025",
+          "19 Mayıs 2026"
         ],
-        "correctAnswer": 2,
-        "explanation": "15 Eylül 2022’den 2 yıl sonrası 15 Eylül 2024’tür. Ekim, kasım, aralık, ocak ve şubat olmak üzere 5 ay ilerlersek 15 Şubat 2025’e geliriz.",
+        "correctAnswer": 0,
+        "explanation": "19 ayı 12 ay ve 7 ay olarak ayır. Bir yıl sonra 12 Ekim 2025. Bundan yedi ay sonrası 12 Mayıs 2026’dır. Başlangıç ve sonuç tarihlerinde ayın günü 12 olarak kalır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_7_8",
@@ -16161,15 +16164,15 @@
       },
       {
         "id": "T2-G4-MATE-BÖLME-09",
-        "question": "Öğleden önce bir duvar saatinin kısa kolu 10 ile 11 arasında, uzun kolu 7’nin üzerindedir. Bu saat gerçek zamandan 20 dakika ileridedir. Gerçek saat kaçtır?",
+        "question": "Sabah 08.10’da doğruya ayarlanan duvar saati her tam saatte 2 dakika geri kalıyor. Gerçek saat 11.10 olduğunda duvar saati kaçı gösterir?",
         "choices": [
-          "09.55",
-          "10.35",
-          "10.55",
-          "10.15"
+          "11.02",
+          "11.10",
+          "11.16",
+          "11.04"
         ],
         "correctAnswer": 3,
-        "explanation": "Uzun kolun 7’yi göstermesi 7 × 5 = 35 dakika demektir. Kısa kol 10’u geçtiği için gösterilen saat 10.35’tir. Saat 20 dakika ileri olduğundan gerçek saat 10.15’tir.",
+        "explanation": "08.10 ile 11.10 arasında 3 tam saat geçer. Saat 3 × 2 = 6 dakika geri kalır. Gerçek saatten 6 dakika çıkardığımızda gösterge 11.04 olur.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_7_9",

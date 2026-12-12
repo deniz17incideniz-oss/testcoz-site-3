@@ -78,11 +78,23 @@
       question("17/20'si dolu bir su deposunun 9/20'si harcanıyor ve depoya 3/20 ekleniyor. Deponun dolması için kapasitesinin kaçta kaçı kadar daha su gerekir?", ["7/20", "8/20", "9/20", "10/20"], "9/20", "Son miktar 17/20 − 9/20 + 3/20 = 11/20'dir. Tam dolması için 20/20 − 11/20 = 9/20 gerekir.", "6.9")
     ],
     "zaman-olcme": [
-      question("Saat 22.45'te yola çıkan otobüs 7 saat 35 dakika ilerliyor ve iki kez 25 dakika mola veriyor. Varış saati kaçtır?", ["06.20", "07.10", "07.35", "08.10"], "07.10", "Yol ve molalar toplam 8 saat 25 dakika sürer. 22.45'e 8 saat 25 dakika eklenince ertesi gün 07.10 olur.", "7.1"),
-      question("Her ayın 30 gün kabul edildiği bir hesapta, 14 Mayıs 2023'te üretilen ve raf ömrü 3 yıl 8 ay 15 gün olan ürünün son kullanım tarihi hangisidir?", ["29 Ocak 2027", "29 Şubat 2027", "14 Ocak 2027", "14 Şubat 2027"], "29 Ocak 2027", "Önce 3 yıl eklenince 14 Mayıs 2026, 8 ay eklenince 14 Ocak 2027 olur. 15 gün daha eklenince 29 Ocak 2027 bulunur.", "7.2"),
-      question("4 dakika 20 saniyelik bir şarkının 135. saniyesinde elektrik kesiliyor. Şarkının bitmesine ne kadar süre kalmıştır?", ["1 dakika 55 saniye", "2 dakika 5 saniye", "2 dakika 15 saniye", "2 dakika 25 saniye"], "2 dakika 5 saniye", "4 dakika 20 saniye 260 saniyedir. 260 − 135 = 125 saniye, yani 2 dakika 5 saniye kalır.", "7.3"),
-      question("08.30'da başlayan çalışma 17.45'te bitiyor ve arada 45 dakikalık mola veriliyor. Mola hariç çalışma süresi nedir?", ["8 saat 15 dakika", "8 saat 30 dakika", "8 saat 45 dakika", "9 saat"], "8 saat 30 dakika", "08.30 ile 17.45 arası 9 saat 15 dakikadır. 45 dakikalık mola çıkarılınca 8 saat 30 dakika kalır.", "7.6"),
-      question("Salı günü saat 14.20'den tam 100 saat sonra gün ve saat ne olur?", ["Cumartesi 18.20", "Cumartesi 19.20", "Pazar 18.20", "Pazar 19.20"], "Cumartesi 18.20", "100 saat, 4 gün 4 saattir. Salıdan 4 gün sonrası cumartesi; 14.20'ye 4 saat eklenince 18.20 olur.", "7.7"),
+      {
+        ...question("Ada istasyona 09.07’de ulaşıyor. Perona geçmesi 8 dakika sürüyor. Görseldeki araçlardan hangisine yetişebilir ve onunla en erken kaçta varır?", ["B ile 09.43’te", "A ile 09.35’te", "C ile 09.48’de", "A ile 09.43’te"], "B ile 09.43’te", "Ada 09.07 + 8 dakika = 09.15’te peronda olur. A 09.12’de ayrılmıştır. Yetişebileceği B ve C için varış saatlerini karşılaştır: 09.43, 09.48’den erkendir.", "7.1"),
+        image: "images/tests/g4-time-connection-options.svg",
+        imageAlt: "Seferler: A kalkış 09.12, varış 09.35. B kalkış 09.18, varış 09.43. C kalkış 09.24, varış 09.48."
+      },
+      {
+        ...question("Sergi ekibi, hazırlık günü tamamlandıktan tam 5 gün sonra panoyu açacak. Takvime göre açılış tarihi nedir?", ["2 Haziran", "1 Haziran", "31 Mayıs", "3 Haziran"], "2 Haziran", "Hazırlık günü 28 Mayıs. Ertesi gün 1. gün: 29 Mayıs. Sonra 30 Mayıs ikinci, 31 Mayıs üçüncü gündür. Ay değişince 1 Haziran dördüncü, 2 Haziran beşinci gün olur.", "7.2"),
+        image: "images/tests/g4-time-calendar-month-boundary.svg",
+        imageAlt: "27, 28, 29, 30 ve 31 Mayıs ile ardından 1, 2, 3 Haziran sıralanmış. Hazırlık tamamlandı işareti 28 Mayıs’ta."
+      },
+      question("Bir ses kaydı 5 dakika 15 saniyedir. İlk 2 dakika 50 saniyelik bölüm kesilip çıkarılıyor. Geriye kaç dakika kaç saniye kalır?", ["2 dakika 25 saniye", "3 dakika 25 saniye", "2 dakika 35 saniye", "3 dakika 35 saniye"], "2 dakika 25 saniye", "5 dakika 15 saniye 315 saniye, 2 dakika 50 saniye 170 saniyedir. 315 − 170 = 145 saniye kalır. 145 saniyenin 120 saniyesi 2 dakika, kalanı 25 saniyedir.", "7.3"),
+      {
+        ...question("İki grup aynı odayı kullanmak istiyor. Görseldeki saatlere göre iki grubun oda kullanımı kaç dakika çakışır?", ["15 dakika", "20 dakika", "35 dakika", "40 dakika"], "15 dakika", "İkinci grup 10.00’da girer. İlk grup 10.15’e kadar odadadır. İki grubun birlikte orada olduğu bölüm 10.00–10.15’tir, yani 15 dakika. Tüm etkinlik sürelerini toplamak çakışmayı vermez.", "7.6"),
+        image: "images/tests/g4-time-room-overlap.svg",
+        imageAlt: "A grubu odayı 09.40–10.15, B grubu odayı 10.00–10.35 arasında kullanıyor. Aynı eksende 09.40, 10.00, 10.15 ve 10.35 işaretli."
+      },
+      question("Bir bulmaca sitesinde ilk tur çarşamba 16.30’da açılıyor. Yeni tur, ilk turun açılışından 2 gün 10 saat sonra otomatik açılacak. Yeni turun gün ve saati nedir?", ["Cumartesi 02.30", "Cuma 02.30", "Cuma 22.30", "Cumartesi 06.30"], "Cumartesi 02.30", "Çarşamba 16.30’a 2 gün eklenince cuma 16.30 olur. 7 saat 30 dakika sonra cumartesi 00.00’a varırız. 10 saatin kalan 2 saat 30 dakikası ile zaman cumartesi 02.30 olur.", "7.7"),
       question("Bir dede torununa '1968 yılında doğum günümü kutladığım gün, senin şimdiki yaşındaydım.' diyor. Dede 1957 doğumluysa torunu şimdi kaç yaşındadır?", ["11", "12", "13", "14"], "11", "Dede 1968'de doğum gününü kutladığı için yaşı 1968 − 1957 = 11'di. Torunu da şimdi 11 yaşındadır.", "7.8"),
       {
         ...question("Akşam bahçede film gösterimi başlamadan önce duvar saati görseldeki gibidir. Film 45 dakika sonra başlayacak. Görseldeki saat ve filmin başlangıç saati dijital olarak nasıl yazılır?", ["19.45 → 20.30", "19.45 → 20.15", "20.45 → 21.30", "18.45 → 19.30"], "19.45 → 20.30", "Yelkovan 9’un üzerindedir: 9 × 5 = 45 dakika. Akrep 8’e yaklaşsa da henüz 8’i geçmemiştir; akşam saat 19.45’tir. 15 dakika sonra 20.00, kalan 30 dakika sonra 20.30 olur.", "7.9"),
