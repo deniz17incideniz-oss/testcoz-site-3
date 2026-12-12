@@ -18805,15 +18805,15 @@
     "questions": [
       {
         "id": "T2-G4-FEN -KUVVET-01",
-        "question": "Vücudumuzda meydana gelen yaraların iyileşmesi, saçlarımızın ve tırnaklarımızın uzaması için en çok ihtiyaç duyduğumuz \"yapıcı ve onarıcı\" besin içeriği hangisidir?",
+        "question": "Fen panosunda proteinlerin görevlerinden biri ‘vücutta yeni yapıların oluşmasına ve dokuların onarılmasına katkı’ olarak verilmiş. Hangi cümle panodaki bilgiyi abartmadan açıklar?",
         "choices": [
-          "Proteinler",
-          "Yağlar",
-          "Karbonhidratlar",
-          "Vitaminler"
+          "Vücuttaki yapım ve onarımı tek başına proteinler yapar.",
+          "Protein sadece vücuda su sağlar.",
+          "Proteinlerin yapım ve onarımla ilgisi yoktur.",
+          "Vücudun yapım ve onarım çalışmalarında proteinlerin de rolü vardır."
         ],
-        "correctAnswer": 0,
-        "explanation": "Vücudumuzda meydana gelen yaraların iyileşmesi, saçlarımızın ve tırnaklarımızın uzaması için en çok ihtiyaç duyduğumuz \"yapıcı ve onarıcı\" besin içeriği 'Proteinler' olarak bilinir.",
+        "correctAnswer": 3,
+        "explanation": "Panoda proteinin katkısından söz edilir, bütün işi tek başına yaptığı söylenmez. Yapım-onarım görevinde rol almak ile tek başına tüm işi yapmak aynı değildir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu2_besinlerimiz_1",
@@ -18821,31 +18821,32 @@
       },
       {
         "id": "T2-G4-FEN -KUVVET-02",
-        "question": "Ağır bir antrenman yapan sporcunun kısa sürede enerji kazanmak için tüketmesi gereken temel besin içeriği ve bulunduğu yiyecek aşağıdakilerden hangisidir?",
+        "question": "Örnek ürün kartlarında yazan protein değerleri farklı miktarlar için verilmiş. İki yiyeceğin 100’er gramı karşılaştırıldığında hangisi daha az protein içerir?",
         "choices": [
-          "Yağ - Zeytin",
-          "Vitamin - Elma",
-          "Protein - Balık",
-          "Karbonhidrat - Makarna"
+          "K; 100 g’da 8 g, L’de 9 g.",
+          "İkisi de 100 g olduğu için ikisinde de 100 g protein vardır.",
+          "L; 100 g’da 9 g, K’de 12 g.",
+          "K; 3 g, 9 g’dan küçük."
         ],
-        "correctAnswer": 3,
-        "explanation": "Ağır bir antrenman yapan sporcunun kısa sürede enerji kazanmak için tüketmesi gereken temel besin içeriği ve bulunduğu yiyecek aşağıdakilerden 'Karbonhidrat - Makarna' olarak bilinir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "K için 100 g’ı bulmak üzere 25 g’lık dört parça düşün. Her parçada 3 g protein olduğundan toplam 12 g’dır. L’nin 100 g değeri doğrudan 9 g verilmiştir. 9, 12’den küçüktür.",
+        "image": "images/tests/g4-food-quarter-portions-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu2_besinlerimiz_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "K örneği: 25 g yiyecekte 3 g protein. L örneği: 100 g yiyecekte 9 g protein."
       },
       {
         "id": "T2-G4-FEN -KUVVET-03",
-        "question": "\"Vücudumuzu hastalıklara karşı korurlar ve organlarımızın düzenli çalışmasını sağlarlar. Özellikle taze sebze ve meyvelerde bolca bulunurlar.\" Özellikleri verilen besin içeriği nedir?",
+        "question": "Bir sergi kartında “Portakal örneğinde C vitamini bulundu.” yazıyor. İkinci kartta yalnızca “Elma örneğinde vitamin bulundu.” bilgisi var. Hangi sonuç iki kartın verdiği bilgiyle sınırlıdır?",
         "choices": [
-          "Karbonhidratlar",
-          "Vitaminler",
-          "Yağlar",
-          "Proteinler"
+          "Elmada vitamin bulunmadığı için kartta türü yazılmamıştır.",
+          "İki örnekte de vitamin bulunmuş; elma kartı vitaminin türünü belirtmiyor.",
+          "İki örnekte de kesinlikle aynı miktarda C vitamini bulunmuş.",
+          "Vitamin bulunduğu için iki örnekte de protein yoktur."
         ],
         "correctAnswer": 1,
-        "explanation": "\"Vücudumuzu hastalıklara karşı korurlar ve organlarımızın düzenli çalışmasını sağlarlar. Özellikle taze sebze ve meyvelerde bolca bulunurlar.\" Özellikleri verilen besin içeriği 'Vitaminler' olarak bilinir.",
+        "explanation": "İlk kart vitaminin türünü C vitamini olarak belirtir. İkinci kart tür veya miktar vermez; yalnızca vitamin bulunduğunu söyler. Bu iki örneği tür veya miktar açısından eşit saymak için daha fazla bilgi gerekir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu2_besinlerimiz_3",
@@ -18853,31 +18854,32 @@
       },
       {
         "id": "T2-G4-FEN -KUVVET-04",
-        "question": "Kış aylarında soğuktan korunmak için vücudumuzun sıcak tutulmasını sağlayan ve karbonhidratlardan sonra enerji ihtiyacımızı karşılayan besin içeriği hangisidir?",
+        "question": "İki öğrenci ‘Bir örnekte yağ varsa başka besin içeriği olamaz.’ diyor. Örnek etiketi hangi düzeltmeyi destekler?",
         "choices": [
-          "Yağlar",
-          "Mineraller",
-          "Su",
-          "Proteinler"
+          "Yağ ile karbonhidrat ve protein aynı yiyecekte birlikte bulunabilir.",
+          "Yağ bulunduğunda diğer satırların ilk ikisi okunmaz.",
+          "Ürünün 100 gramı da yağdır.",
+          "100 g, kutunun içindeki yağ ve protein miktarının toplamıdır."
         ],
         "correctAnswer": 0,
-        "explanation": "Kış aylarında soğuktan korunmak için vücudumuzun sıcak tutulmasını sağlayan ve karbonhidratlardan sonra enerji ihtiyacımızı karşılayan besin içeriği 'Yağlar' olarak bilinir.",
-        "image": null,
+        "explanation": "Etikette aynı 100 g örneğe ait yağ, karbonhidrat ve protein ölçümleri ayrı ayrı sıfırdan büyüktür. Örnekte bazılarının miktarı daha az olsa da birden çok içerik birlikte bulunur. 100 g örneğin tümünün kütlesidir.",
+        "image": "images/tests/g4-food-shared-sample-label-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu2_besinlerimiz_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "100 g örnek için ölçüm: 7 g yağ, 11 g karbonhidrat, 3 g protein."
       },
       {
         "id": "T2-G4-FEN -KUVVET-05",
-        "question": "Bütün besin maddelerinde (kuru yemişler dahil) doğal olarak bulunan ve vücut ısısını dengeleyip kanın akışkanlığını sağlayan temel maddeler nelerdir?",
+        "question": "Bir grup, ‘Kuru görünen bütün yiyecekler sıfır gram su içerir.’ diyor. Tek bir ölçüm bile bu iddiayı çürütebilir. Hangi ölçüm bunu yapar?",
         "choices": [
-          "Protein ve Yağ",
-          "Karbonhidrat ve Su",
-          "Su ve Mineraller",
-          "Sadece Vitaminler"
+          "Islak görünen bir örnekte su ölçülmesi",
+          "Kuru görünen bir örneğin kütlesinin kaydedilmesi, suyun ölçülmemesi",
+          "Kuru görünen iki örneğin paket renklerinin karşılaştırılması",
+          "Kuru görünen bir örnekte sıfırdan büyük su değeri ölçülmesi"
         ],
-        "correctAnswer": 2,
-        "explanation": "Besinlerde su ve mineraller bulunabilir; ancak miktarları besine göre değişir. Vücutta su ısı düzenine ve kanın sıvı bölümüne katkı sağlar.",
+        "correctAnswer": 3,
+        "explanation": "‘Bütün’ sözcüğü hiç istisna olmadığı anlamına gelir. Bir kuru görünümlü örnekte su bulunması iddiaya bir karşı örnektir. Yalnız kütleye veya görünüme bakmak su miktarını ölçmez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu2_besinlerimiz_5",
@@ -18885,15 +18887,15 @@
       },
       {
         "id": "T2-G4-FEN -KUVVET-06",
-        "question": "Paketlenmiş hazır bir gıda alırken sağlığımız için kontrol etmemiz gereken **en önemli** bilgi aşağıdakilerden hangisidir?",
+        "question": "Bir kutunun üzerinde ‘Paket 180 g, içindekiler: yulaf ve elma’ yazıyor. Öğrenci pakette kaç gram elma olduğunu öğrenmek istiyor. Hangi ek bilgi bu soruyu yanıtlar?",
         "choices": [
-          "Ambalajın rengi",
-          "Markanın reklamı",
-          "Ürünün fiyatı",
-          "Son kullanma tarihi (SKT)"
+          "Pakette iki ayrı malzeme bulunduğu",
+          "Kutunun üstündeki meyve çiziminin büyüklüğü",
+          "Bu paketteki elmanın gram cinsinden miktarı",
+          "Paketin tasarımcısının adı"
         ],
-        "correctAnswer": 3,
-        "explanation": "Paketlenmiş hazır bir gıda alırken sağlığımız için kontrol etmemiz gereken **en önemli** bilgi aşağıdakilerden 'Son kullanma tarihi (SKT)' olarak bilinir.",
+        "correctAnswer": 2,
+        "explanation": "180 g, iki malzemenin birlikte toplam miktarıdır. Liste elmanın bulunduğunu söyler ama gramını vermez. Tek bir malzemenin miktarı için o malzemeye ait ölçüm gerekir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu2_besinlerimiz_6",
@@ -18901,15 +18903,15 @@
       },
       {
         "id": "T2-G4-FEN -KUVVET-07",
-        "question": "Gereğinden fazla karbonhidrat ve yağ tüketmek, harcanmayan enerjinin vücutta yağ olarak depolanmasına yol açar. Bu durumun sonucunda ortaya çıkan sağlık sorunu nedir?",
+        "question": "Fen panosunda üç kategori var: ‘besin içeriği’, ‘yiyecek’ ve ‘ambalaj bilgisi’. Hangi sıralama bu üç kategoriye doğru örnekler verir?",
         "choices": [
-          "Verem",
-          "Grip",
-          "Obezite",
-          "Kırık ve çıkıklar"
+          "Karbonhidrat, protein, elma",
+          "Protein, mercimek, paket kütlesi",
+          "Mercimek, paket kütlesi, protein",
+          "Paket kütlesi, protein, mercimek"
         ],
-        "correctAnswer": 2,
-        "explanation": "Gereğinden fazla karbonhidrat ve yağ tüketmek, harcanmayan enerjinin vücutta yağ olarak depolanmasına yol açar. Bu durumun sonucunda ortaya çıkan sağlık sorunu 'Obezite' olarak bilinir.",
+        "correctAnswer": 1,
+        "explanation": "Protein yiyeceğin içinde bulunan bir maddedir. Mercimek yiyeceğin adıdır. Paket kütlesi ise ambalaj üzerindeki bir miktar bilgisidir. Aynı üründe bu üç tür bilgi bir arada bulunabilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu2_besinlerimiz_7",
@@ -18917,15 +18919,15 @@
       },
       {
         "id": "T2-G4-FEN -KUVVET-08",
-        "question": "Sigara ve alkol kullanımının insan sağlığı üzerindeki zararlarıyla ilgili verilen bilgilerden hangisi **yanlıştır**?",
+        "question": "Bir okul panosu tütün dumanıyla ilgili bilgi veren bir afiş hazırlıyor. Amaç bir iddianın nereden geldiğini okuyucunun kontrol edebilmesi. Hangi afiş notu bu amaca uygundur?",
         "choices": [
-          "Sigara en çok akciğerlere zarar vererek solunum hastalıklarına yol açar.",
-          "Sigara dumanı, sadece sigara içen kişiye zarar verir, çevresindekileri etkilemez.",
-          "Alkol kullanan kişilerin refleksleri yavaşlar, bu yüzden araç kullanmamalıdırlar.",
-          "Alkol en çok karaciğere zarar vererek organ yetmezliğine sebep olabilir."
+          "İddianın dayandığı kurumun adı ve kullanılan yayının başlığı belirtilmiş.",
+          "Bir sınıf arkadaşının ‘Herkes biliyor’ sözü tek kaynak olarak verilmiş.",
+          "Afişin altına çok sayıda ünlem işareti eklenmiş.",
+          "Bilgi kaynağı yerine yalnızca afişin boyutu yazılmış."
         ],
-        "correctAnswer": 1,
-        "explanation": "Pasif içicilik durumu vardır",
+        "correctAnswer": 0,
+        "explanation": "Kurumun adı ve yayın başlığı, okurun asıl bilgiye ulaşmasına yardımcı olur. Güçlü bir yazım biçimi veya yaygın duyulan bir söz tek başına kanıt değildir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu2_besinlerimiz_8",
@@ -18933,15 +18935,15 @@
       },
       {
         "id": "T2-G4-FEN -KUVVET-09",
-        "question": "Dengeli ve sağlıklı beslenmek isteyen bir öğrencinin tabağında ağırlıklı olarak hangi besinler bulunmalıdır?",
+        "question": "Bir sınıf yiyecekleri meyve, süt ürünü ve tahıl olarak ayırıyor. K listesindeki elma ve armuda ne eklerse listede tam üç farklı grup olur?",
         "choices": [
-          "Sadece makarna ve pilav",
-          "Her öğün hamburger ve asitli içecekler",
-          "Sadece et ürünleri ve bol tuz",
-          "Besin piramidine uygun, her besin grubundan yeterli miktarda"
+          "Üzüm ve erik",
+          "Süt ve peynir",
+          "Ekmek ve yulaf",
+          "Yoğurt ve bulgur"
         ],
         "correctAnswer": 3,
-        "explanation": "Dengeli tabakta tek bir besin grubu yerine yeterli miktarda çeşitli gruplar bulunur. Yalnız fast food ya da yalnız et çeşitlilik sağlamaz.",
+        "explanation": "Elma ve armut zaten meyve grubunda. Yoğurt süt ürünü, bulgur tahıldır. Süt ile peynir aynı grubu, ekmek ile yulaf da aynı grubu ekler; bu ikililer üç farklı gruba ulaşmaz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu2_besinlerimiz_9",
@@ -18949,15 +18951,15 @@
       },
       {
         "id": "T2-G4-FEN -KUVVET-10",
-        "question": "Buzdolabında uzun süre bekleyen ve üzerinde yeşil-gri pamuksu yapılar oluşan bir ekmek için aşağıdakilerden hangisi söylenebilir?",
+        "question": "Fen sergisinde aynı örneğin ilk fotoğrafında yüzey düz; ertesi gün çekilen fotoğrafta gri lekeler var. Öğrenciler yalnız fotoğrafları inceliyor. Hangi not gözlem ile çıkarımı doğru ayırır?",
         "choices": [
-          "Ekmek bayatlamıştır ama kızartılarak yenilebilir.",
-          "Ekmeğin vitamin değeri artmıştır.",
-          "Ekmek küflenmiştir ve kesinlikle tüketilmemelidir.",
-          "Ekmek içindeki su donduğu için renk değiştirmiştir."
+          "İkinci fotoğraf farklı renkteyse örneğin kütlesi kesin artmıştır.",
+          "İlk fotoğrafta leke görünmüyorsa örnekte herhangi bir değişim olması imkânsızdır.",
+          "Yüzeyde sonradan gri lekeler görülmüş; oluşma nedenini fotoğraflar tek başına göstermez.",
+          "Fotoğraf hangi canlının bulunduğunu ve ne zaman geldiğini kesin olarak gösterir."
         ],
         "correctAnswer": 2,
-        "explanation": "Yeşil-gri pamuksu yapı küf belirtisidir. Küflü ekmeğin görünür kısmı çıkarılsa bile tüketilmemesi gerekir.",
+        "explanation": "Fotoğraflardan gördüğümüz şey yüzey görünümünün değişmesidir. Tek başına görüntü, nedenini veya kütle değişimini ölçmez. Gözlemi yazmak, ölçülmemiş bir nedeni kesinmiş gibi söylemekten farklıdır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu2_besinlerimiz_10",
