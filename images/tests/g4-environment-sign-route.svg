@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="278" viewBox="0 0 460 278">
+<rect width="460" height="278" rx="16" fill="#edf5fa"/>
+<g font-family="system-ui, sans-serif" fill="#19344a">
+<text x="22" y="36" font-size="25" font-weight="700">Park girişinden çıkışa</text>
+<rect x="17" y="53" width="427" height="204" rx="10" fill="#fff" stroke="#8ba2b3"/><rect x="139" y="91" width="184" height="102" rx="11" fill="#d8eed6" stroke="#558843" stroke-width="2"/><path d="M63 166H396" fill="none" stroke="#a24933" stroke-width="4" stroke-dasharray="9 6"/><path d="M63 166V220H396V166" fill="none" stroke="#2e6a93" stroke-width="4"/><circle cx="63" cy="166" r="6" fill="#213c56"/><circle cx="396" cy="166" r="6" fill="#213c56"/><text x="158" y="118" font-size="24" font-weight="700">Yeni dikim</text><text x="158" y="145" font-size="21">Girmeyin</text><text x="102" y="156" font-size="21" font-weight="700">A</text><text x="224" y="244" font-size="19" font-weight="700">B · Taş yol</text><text x="35" y="151" font-size="17">Giriş</text><text x="372" y="151" font-size="17">Çıkış</text>
+</g>
+</svg>
