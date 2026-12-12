@@ -11,6 +11,10 @@ for (const width of [375, 390, 1280]) test(`result to matching workshop and back
   await expect(page.locator('#tool-title')).toHaveText('Kesirler');
   await expect(page.locator('#related-tests')).toHaveAttribute('href','/ders/4-sinif-matematik.html');
   await expect(page.locator('#related-tests')).toBeVisible();
+  await page.locator('[data-tool=circuit]').click();
+  await expect(page.locator('#related-tests')).toBeHidden();
+  await page.locator('[data-tool=fraction]').click();
+  await expect(page.locator('#related-tests')).toBeVisible();
 });
 
 test('invalid or unrelated deep link cannot create an arbitrary return link', async ({page}) => {

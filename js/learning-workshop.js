@@ -10,8 +10,9 @@
   const chosen = params.get('arac');
   let current=Object.hasOwn(names, chosen) ? chosen : 'fraction',mode='explore',data=copy(defaults[current]),practiceIndex=0;
   const related = window.TestCozLearningLinks && window.TestCozLearningLinks.workshop(params.get('sinif'), params.get('ders'), params.get('konu'));
-  if (related && chosen === current && new URL(related, location.origin).searchParams.get('arac') === current) {
-    const back = document.getElementById('related-tests');
+  const relatedTool = related && chosen === current ? new URL(related, location.origin).searchParams.get('arac') : null;
+  const back = document.getElementById('related-tests');
+  if (relatedTool === current) {
     back.href = '/ders/' + encodeURIComponent(params.get('sinif')) + '-sinif-' + encodeURIComponent(params.get('ders')) + '.html';
     back.hidden = false;
   }
@@ -68,6 +69,7 @@
     if(mode==='practice'){document.getElementById('check').addEventListener('click',()=>{const input=document.getElementById('answer').value.trim().toLocaleLowerCase('tr-TR').replace(/\s/g,''),correct=answer();const result=document.getElementById('feedback');if(!input){result.className='feedback error';result.textContent='Önce bir cevap yazmayı dene.';return;}let match=input===correct;if(current==='clock'){const m=input.match(/^(\d{1,2}):(\d{2})$/);match=!!m&&Number(m[1])===data.hour&&Number(m[2])===data.minute;}result.className='feedback'+(match?'':' error');result.textContent=match?'Harika, doğru! İstersen yeni bir alıştırma deneyebilirsin.':`Bir daha deneyebilirsin. İpucu: ${hint()}`;});document.getElementById('next').addEventListener('click',()=>{practiceIndex=(practiceIndex+1)%exercises[current].length;data=copy(exercises[current][practiceIndex]);render();});}
   }
   function hint(){if(extra[current])return extra[current].hint;return {fraction:'Boyalı parça sayısı pay, toplam parça sayısı paydadır.',clock:'Kısa ibre saati, uzun ibre dakikayı gösterir.',multiply:'Eş gruplardaki nesneleri say ya da sayıları çarp.',numberline:'Çizgideki sayılar birer birer artar.',place:'Yüzlükleri 100, onlukları 10 ile çarp ve birlikleri ekle.'}[current];}
-  document.querySelectorAll('[data-tool]').forEach(b=>b.addEventListener('click',()=>{current=b.dataset.tool;practiceIndex=0;data=copy(mode==='explore'?defaults[current]:exercises[current][0]);render();document.querySelector('.workspace').scrollIntoView({block:'start',behavior:'instant'});}));
+  document.querySelectorAll('[data-tool]').forEach(b=>b.addEventListener('click',()=>{current=b.dataset.tool;back.hidden = current !== relatedTool;practiceIndex=0;data=copy(mode==='explore'?defaults[current]:exercises[current][0]);render();document.querySelector('.workspace').scrollIntoView({block:'start',behavior:'instant'});}));
   document.getElementById('explore-mode').addEventListener('click',()=>{mode='explore';data=copy(defaults[current]);render();});document.getElementById('practice-mode').addEventListener('click',()=>{mode='practice';practiceIndex=0;data=copy(exercises[current][0]);render();});document.getElementById('reset-tool').addEventListener('click',()=>{practiceIndex=0;data=copy(mode==='explore'?defaults[current]:exercises[current][0]);render();});render();
+  if (relatedTool === current) document.querySelector('.workspace').scrollIntoView({block:'start',behavior:'instant'});
 })();
