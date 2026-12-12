@@ -20,6 +20,9 @@ permissions:
 
 jobs:
   generate:
+    # Paused during the V8 question-bank freeze. Re-enable deliberately when
+    # editorial imports are authorized again. Quality checks remain separate.
+    if: ${{ false }}
     runs-on: ubuntu-latest
 
     steps:
