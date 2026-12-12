@@ -19503,19 +19503,20 @@
     "questions": [
       {
         "id": "T2-G4-FEN -BASITE-01",
-        "question": "Aşağıdaki atıklardan hangisi geri dönüşüm kutusuna atıldığında doğaya veya ekonomiye katkı **sağlamaz**?",
+        "question": "Okuldaki atık kutularının üzerinde kabul ettikleri malzemeler yazıyor. Bir öğrencinin elindeki temiz, boş metal içecek kutusunu nereye bırakması uygun?",
         "choices": [
-          "Kullanılmış defter yaprakları",
-          "Meyve ve sebze kabukları (yiyecek atıkları)",
-          "Bitmiş tükenmez kalemlerin plastik kapakları",
-          "Boş maden suyu şişeleri"
+          "K kutusuna",
+          "L kutusuna",
+          "M kutusuna",
+          "K veya L kutusuna"
         ],
         "correctAnswer": 1,
-        "explanation": "Yiyecek atıkları kompost olabilir ancak klasik plastik/kağıt geri dönüşüm tesislerinde işlenmez, çöptür.",
-        "image": null,
+        "explanation": "K yalnız kâğıt ve karton, M yalnız cam için. L etiketi metal içecek kutularını kabul ettiğini söylüyor. Kutular her yerde aynı olmayabileceği için bu okulun etiketini okumak gerekir.",
+        "image": "images/tests/g4-environment-bin-signs-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu6_insan_ve_cevre_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "K kutusu: Kâğıt ve karton. L kutusu: Temiz metal içecek kutusu. M kutusu: Cam şişe ve kavanoz."
       },
       {
         "id": "T2-G4-FEN -BASITE-02",
@@ -19583,15 +19584,15 @@
       },
       {
         "id": "T2-G4-FEN -BASITE-06",
-        "question": "Pil ve bataryaların (kumanda pilleri, telefon bataryaları) içinde zararlı kimyasal maddeler (ağır metaller) bulunur. Bitmiş pilleri çöpe atmak yerine ne yapmalıyız?",
+        "question": "Okul, kullanılmış pilleri yetişkinlerin gözetiminde ayrı topluyor. Bir öğrenci yerde çatlamış bir pil görüyor. Güvenli ve uygun ilk adım nedir?",
         "choices": [
-          "Atık pil toplama kutularına bırakmalıyız.",
-          "Toprağa gömmeliyiz.",
-          "Denize fırlatmalıyız.",
-          "Sobaya atıp yakmalıyız."
+          "Pile dokunmadan öğretmene veya görevliye haber vermek",
+          "Pili açıp içindeki maddeleri incelemek",
+          "Pili suya atıp okuldan uzaklaştırmak",
+          "Pili başka atıklarla karıştırıp üzerini örtmek"
         ],
         "correctAnswer": 0,
-        "explanation": "Atık pil kutuları pilleri ayrı toplar; böylece zararlı içeriğin toprağa veya suya karışma riski azalır.",
+        "explanation": "Hasarlı bir pile dokunmak veya onu açmak uygun değildir. Öğrenci pile yaklaşmadan bir yetişkine haber verir. Görevli, okulun güvenli toplama yolunu kullanabilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu6_insan_ve_cevre_7",
@@ -19615,15 +19616,15 @@
       },
       {
         "id": "T2-G4-FEN -BASITE-08",
-        "question": "Aşağıdakilerden hangisi çevre kirliliğini önlemek ve doğayı korumak için kurulan sivil toplum kuruluşlarından (STK) biridir?",
+        "question": "Bir çevre kulübü parktaki yerlerde görülen atığı azaltmak istiyor. Çalışmanın yararını anlamak için hangi planı seçmeli?",
         "choices": [
-          "Türk Kızılayı",
-          "Yeşilay",
-          "TEMA (Türkiye Erozyonla Mücadele, Ağaçlandırma ve Doğal Varlıkları Koruma Vakfı)",
-          "AFAD"
+          "Sadece kulübün üye sayısını saymak",
+          "Eskisini saymadan yalnız yeni çöp kutularını fotoğraflamak",
+          "Aynı park bölümünde benzer saatlerde uygulama öncesi ve sonrası yerdeki atığı saymak",
+          "Parkın adını değiştirip tabelayı kontrol etmek"
         ],
         "correctAnswer": 2,
-        "explanation": "TEMA erozyonla mücadele ve doğal varlıkları koruma üzerine çalışır. Diğer kurumların temel görevleri farklıdır.",
+        "explanation": "Ölçülmek istenen şey yerdeki atık miktarının değişimi. Aynı bölüm ve benzer saatlerde yapılan önce-sonra sayımları bunu karşılaştırır. Üye sayısı veya kutu fotoğrafı, yerdeki atığı doğrudan ölçmez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu6_insan_ve_cevre_9",
@@ -19631,31 +19632,32 @@
       },
       {
         "id": "T2-G4-FEN -BASITE-09",
-        "question": "Ulaşımda kendi özel arabamız yerine otobüs, metro, tren gibi toplu taşıma araçlarını kullanmak en çok hangi çevre sorununu azaltmaya yardımcı olur?",
+        "question": "Öğrenci sayısı iki gezi planında da aynı. Ailelerden gelen motorlu araç sayısını azaltmak okulun tek hedefiyse hangi seçim verilerle desteklenir?",
         "choices": [
-          "Hava kirliliği",
-          "Toprak kirliliği",
-          "Ses kirliliği (Gürültü artar)",
-          "Işık kirliliği"
+          "A, çünkü daha fazla araç kullanılır.",
+          "B, çünkü geziye daha az öğrenci gider.",
+          "B, çünkü aynı öğrenci grubu için daha az araç yola çıkar.",
+          "Planlar eşittir, çünkü her ikisinde de araç vardır."
         ],
-        "correctAnswer": 0,
-        "explanation": "Egzoz gazları azaldığı için",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "A’da 12 araç, B’de 1 araç yola çıkıyor. Öğrenci sayısı aynı olduğundan bu planlarda araç sayısı B’de daha azdır. Çevreye etkiyi ayrıntılı karşılaştırmak için yakıt, uzaklık ve araç türü gibi bilgiler de gerekir.",
+        "image": "images/tests/g4-environment-trip-vehicles-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu6_insan_ve_cevre_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A planı: 24 öğrenci, 12 otomobil. B planı: 24 öğrenci, 1 okul otobüsü."
       },
       {
         "id": "T2-G4-FEN -BASITE-10",
-        "question": "Bir okulda kullanılmış piller için ayrı toplama kutusu bulunuyor. Piller neden bu kutuya atılmalıdır?",
+        "question": "Bir gezi sırasında öğrenciler taşların arasındaki küçük canlıları inceleyecek. Taşları kaldırıp canlıları başka yere taşımadan veri toplamak için hangi plan uygundur?",
         "choices": [
-          "Suyla yıkayıp lavaboya dökmek için",
-          "İçeriklerindeki maddelerin çevreye karışmasını önlemek için",
-          "Pilleri yiyeceklerle karıştırmak için",
-          "Pilleri toprağa gömmek için"
+          "Canlıları taşımadan uzaktan gözlemleyip gördüklerini işaretlemek",
+          "Tüm taşları kaldırıp gezi bitiminde başka yere bırakmak",
+          "Yuvanın içine su döküp canlıları çıkarmak",
+          "Gördükleri canlıları tekrar bırakmamak üzere kutuya almak"
         ],
-        "correctAnswer": 1,
-        "explanation": "Atık piller ayrı toplanırsa içlerindeki maddelerin toprağa ve suya yayılması önlenebilir.",
+        "correctAnswer": 0,
+        "explanation": "Gözlem için canlıyı ya da yaşam alanını değiştirmek gerekmez. Uzaktan bakıp saat, yer ve görülenler yazılabilir. Taşları veya canlıları taşımak hem yaşam alanını hem gözlenen durumu değiştirir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu7_elektrik_devreleri_1",
