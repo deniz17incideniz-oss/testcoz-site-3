@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="171" viewBox="0 0 460 171">
+<rect width="460" height="171" rx="16" fill="#ecf4fa"/>
+<g font-family="system-ui, sans-serif" fill="#163147">
+<text x="22" y="36" font-size="24" font-weight="700">Kutuyu iten iki el</text>
+<path d="M25 137h410" stroke="#87a8bc" stroke-width="3"/>
+<rect x="179" y="79" width="102" height="58" rx="8" fill="#efd0a7" stroke="#7e5b38" stroke-width="2"/>
+<g stroke="#175482" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M40 109h132m-13-8 13 8-13 8"/><path d="M420 109H288m13-8-13 8 13 8"/></g>
+<g text-anchor="middle" font-size="20" font-weight="700"><text x="101" y="88">A kişisi</text><text x="359" y="88">B kişisi</text></g>
+</g>
+</svg>

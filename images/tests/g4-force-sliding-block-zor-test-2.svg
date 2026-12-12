@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="277" viewBox="0 0 460 277">
+<rect width="460" height="277" rx="16" fill="#ecf4fa"/>
+<g font-family="system-ui, sans-serif" fill="#163147">
+<text x="22" y="36" font-size="24" font-weight="700">Takozun durma uzaklığı</text>
+<rect x="16" y="52" width="428" height="63" rx="9" fill="#fff" stroke="#87a8bc"/>
+<text x="28" y="76" font-size="20" font-weight="700">Mumlu kâğıt</text>
+<text x="28" y="102" font-size="22">66 cm</text>
+<rect x="16" y="123" width="428" height="63" rx="9" fill="#fff" stroke="#87a8bc"/>
+<text x="28" y="147" font-size="20" font-weight="700">Düz karton</text>
+<text x="28" y="173" font-size="22">44 cm</text>
+<rect x="16" y="194" width="428" height="63" rx="9" fill="#fff" stroke="#87a8bc"/>
+<text x="28" y="218" font-size="20" font-weight="700">Keçe</text>
+<text x="28" y="244" font-size="22">19 cm</text>
+</g>
+</svg>
