@@ -15703,15 +15703,15 @@
       },
       {
         "id": "T2-G4-MATE-ÇIKARM-02",
-        "question": "Ada’nın 2 tam 3/8 metre ipi var. Burak’ın ipi 19/8 metre, Cem’in ipi 21/8 metre. Hangi iki çocuğun ipi aynı uzunluktadır?",
+        "question": "Bileşik kesir kartları ile tam sayılı kesir kartları eşleştiriliyor. 23/6 kartına hangi tam sayılı kesir kartı uyar?",
         "choices": [
-          "Ada ile Cem",
-          "Burak ile Cem",
-          "Hiçbirinin ipi aynı uzunlukta değildir.",
-          "Ada ile Burak"
+          "2 tam 5/6",
+          "3 tam 2/6",
+          "3 tam 5/6",
+          "4 tam 1/6"
         ],
-        "correctAnswer": 3,
-        "explanation": "İki tam 16/8 metredir. 16/8 + 3/8 = 19/8 olduğundan Ada’nın ipi Burak’ınkiyle eşit, Cem’inkinden kısadır.",
+        "correctAnswer": 2,
+        "explanation": "Bir bütün 6 altıda birlik parçadır. 23 parçadan 18’i üç tam oluşturur. Kalan 23 − 18 = 5 parça olduğu için sonuç 3 tam 5/6 olur.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_5_2",
@@ -15719,31 +15719,32 @@
       },
       {
         "id": "T2-G4-MATE-ÇIKARM-03",
-        "question": "Bir sayı doğrusunda 1 ile 2 arasında dört eş aralık var. 1’den sağa doğru sayıldığında birinci işaret mavi, üçüncü işaret kırmızıdır. İki işaretin arasındaki uzaklık kaç birimdir?",
+        "question": "Sayı doğrusunda iki işaretin arası eş aralıklardan oluşuyor. K’den L’ye doğru kaç birim ilerlenir?",
         "choices": [
-          "1/4",
+          "5/4",
           "3/4",
-          "2/4",
-          "4/4"
+          "1/4",
+          "2/4"
         ],
-        "correctAnswer": 2,
-        "explanation": "Her aralık 1/4 birimdir. Birinci işaretten üçüncüye geçmek için iki aralık ilerlenir. Uzaklık 1/4 + 1/4 = 2/4 birimdir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "K, 1’den sonra üçüncü küçük işarette; L, 2’den sonra ikinci küçük işarette. K’den 2’ye bir, oradan L’ye iki aralık daha gideriz. Üç aralığın her biri 1/4 birim, toplam uzaklık 3/4 birimdir.",
+        "image": "images/tests/g4-fraction-cross-whole-fraction-line-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_5_3",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "1 ile 2 ve 2 ile 3 arası ayrı ayrı dört eş aralığa ayrılmış. K, 1’den sonraki üçüncü işarette. L, 2’den sonraki ikinci işarette."
       },
       {
         "id": "T2-G4-MATE-ÇIKARM-04",
-        "question": "Pizzalar 6 dilimlidir. 19 dilim pizza yiyen bir grubun yediği miktar tam sayılı kesir olarak nedir?",
+        "question": "Bir etkinlikte 19 eş kâğıt parçası var. Altı parça bir tam kaplama yapıyor. İki tam kaplama tamamlandıktan sonra elde kalan miktar kaç tam kaplama ve artan parça eder?",
         "choices": [
-          "2 tam 5/6",
-          "4 tam 1/6",
-          "3 tam 2/6",
-          "3 tam 1/6"
+          "1 tam kaplama ve 1 parça",
+          "1 tam kaplama ve 3 parça",
+          "2 tam kaplama ve 1 parça",
+          "7 tam kaplama"
         ],
-        "correctAnswer": 3,
-        "explanation": "19 dilimde 3 tam pizza için 18 dilim ve ayrıca 1 dilim vardır. Her pizza 6 dilim olduğundan miktar 3 tam 1/6’dır.",
+        "correctAnswer": 0,
+        "explanation": "İki tam için 2 × 6 = 12 parça ayrılır. 19 − 12 = 7 parça kalır. Bu yedi parçanın altısıyla bir tam daha yapılır ve geriye bir parça artar.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_5_4",
@@ -15751,15 +15752,15 @@
       },
       {
         "id": "T2-G4-MATE-ÇIKARM-05",
-        "question": "\"3 tam 2/5\" kesrinden 2 tam çıkarıldığında kalan miktarın bileşik kesir hali nedir?",
+        "question": "Bir halının eni 3 tam 2/5 metredir. Aynı başlangıç çizgisinden yerleştirilen 2 metrelik şerit halının tamamını örtmüyor. Örtülmeyen kısmın uzunluğu kaç metredir? Bileşik kesirle yaz.",
         "choices": [
-          "5/5",
-          "6/5",
-          "8/5",
+          "2/5",
+          "12/5",
+          "17/5",
           "7/5"
         ],
         "correctAnswer": 3,
-        "explanation": "3 tam 2/5’ten 2 tam çıkınca 1 tam 2/5 kalır. Bir tam 5/5 olduğundan bileşik kesir 7/5’tir.",
+        "explanation": "3 tam 2/5 metreden 2 tam metre çıkarılırsa 1 tam 2/5 metre kalır. Bir tamı 5/5 olarak yazınca 5/5 + 2/5 = 7/5 metre elde edilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_5_5",
@@ -15783,31 +15784,32 @@
       },
       {
         "id": "T2-G4-MATE-ÇIKARM-07",
-        "question": "12 eş bölmeli bir panonun 5 bölmesi masallara, 3 bölmesi şiirlere ayrılıyor. Masal ve şiir bölmelerinin sayısı eşit olsun diye masallardan bir bölme şiirlere veriliyor. Bu değişiklikten sonra şiirler bütün panonun kaçta kaçını kaplar?",
+        "question": "12 eş bölmeli bir pano kullanılıyor. Masal bölmelerinden biri şiirlere ayrılırsa, güncellenen planda şiirler bütün panonun kaçta kaçını kaplar?",
         "choices": [
-          "3/12",
+          "4/8",
           "4/12",
-          "5/12",
-          "4/8"
+          "3/12",
+          "5/12"
         ],
         "correctAnswer": 1,
-        "explanation": "Şiirlerin üç bölmesine bir bölme eklenince dört bölme olur. Bütün pano hâlâ 12 eş bölmedir; payda değişmez. Şiirler panonun 4/12’sini kaplar.",
-        "image": null,
+        "explanation": "Resimde başlangıçta şiir için 3 bölme var. Masallardan gelen bir bölmeyle 4 olur. Panonun tamamı hâlâ 12 bölmedir; payda değişmez. Şiirlerin payı 4/12’dir.",
+        "image": "images/tests/g4-fraction-board-fraction-transfer-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_5_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Pano 12 eş kutu: beş tanesinde M (masal), üç tanesinde Ş (şiir) ve dört tanesi boş."
       },
       {
         "id": "T2-G4-MATE-ÇIKARM-08",
-        "question": "(A + 4) / 9 basit kesir ise A yerine yazılabilecek doğal sayıların toplamı kaçtır?",
+        "question": "Paydası 9 olan iki kesir yazılıyor. İlki 1’den küçük en büyük basit kesir, ikincisi 1’den büyük en küçük bileşik kesir. Aralarındaki fark nedir?",
         "choices": [
-          "6",
-          "15",
-          "10",
-          "21"
+          "2/9",
+          "1/9",
+          "3/9",
+          "2/18"
         ],
-        "correctAnswer": 2,
-        "explanation": "Basit kesirde pay paydadan küçüktür: A + 4 < 9. A; 0, 1, 2, 3 veya 4 olabilir. Toplam 0 + 1 + 2 + 3 + 4 = 10’dur.",
+        "correctAnswer": 0,
+        "explanation": "1 tam 9/9’dur. 1’in hemen altında 8/9, hemen üstünde 10/9 vardır. 10/9 − 8/9 = 2/9. İki kesrin de paydası aynı kaldığı için yalnız payların farkını alırız.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_5_8",
@@ -15815,15 +15817,15 @@
       },
       {
         "id": "T2-G4-MATE-ÇIKARM-09",
-        "question": "Mavi kutuda 24, yeşil kutuda 18 boncuk var. Mavi kutudaki boncukların 1/4’ü, yeşil kutudakilerin 1/3’ü bir bileklik için ayrılıyor. Hangi ifade doğrudur?",
+        "question": "Mavi kutuda 24, yeşil kutuda 18 boncuk var. Önce mavinin 1/4’ü ve yeşilin 1/3’ü ayrılıyor. Sonra yalnız yeşilden 2 boncuk daha ayrılıyor. Son durumda hangi kutudan kaç boncuk fazla ayrılmış olur?",
         "choices": [
-          "İki kutudan eşit sayıda boncuk ayrılır.",
-          "Yeşil kutudan iki boncuk fazla ayrılır.",
-          "Mavi kutudan iki boncuk fazla ayrılır.",
-          "Yeşil kutudan üç boncuk fazla ayrılır."
+          "Mavi kutudan 2 fazla.",
+          "İkisinden de eşit sayıda ayrılmış olur.",
+          "Yeşil kutudan 6 fazla.",
+          "Yeşil kutudan 2 fazla."
         ],
-        "correctAnswer": 0,
-        "explanation": "Mavi kutudan 24 ÷ 4 = 6, yeşil kutudan 18 ÷ 3 = 6 boncuk ayrılır. Kesirler farklı olsa da kutulardaki toplamlar da farklı olduğu için ayrılan sayılar eşittir.",
+        "correctAnswer": 3,
+        "explanation": "Başta mavi 24 ÷ 4 = 6, yeşil 18 ÷ 3 = 6 boncuk verir. Yalnız yeşile 2 eklenirse yeşilden 8, maviden 6 boncuk ayrılmış olur. 8 − 6 = 2 fark vardır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_5_9",
@@ -15831,19 +15833,20 @@
       },
       {
         "id": "T2-G4-MATE-ÇIKARM-10",
-        "question": "Bir oyunda 6 eş parça bir tam oluşturuyor. Ege üç turda sırasıyla 5, 2 ve 4 parça kazandı. Kazandığı parçaları birleştirince iki tamı tamamlamak için kaç parça daha gerekir?",
+        "question": "Bir oyunda 6 eş parça bir tam oluşturuyor. Ege’nin üç turda kazandığı parçalar görselde. Parçaların hepsini bir araya getirirse iki tamı tamamlamak için kaç parça daha gerekir?",
         "choices": [
+          "5 parça",
+          "6 parça",
           "1 parça",
-          "2 parça",
-          "3 parça",
-          "5 parça"
+          "2 parça"
         ],
-        "correctAnswer": 0,
-        "explanation": "Ege 5 + 2 + 4 = 11 parça kazandı. İki tam 6 + 6 = 12 parçadır. Aradaki fark 12 − 11 = 1 parçadır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "İki tam için 2 × 6 = 12 parça gerekir. Üç tur boyunca 5 + 2 + 4 = 11 parça kazanılmış. İki tamı tamamlamak için 12 − 11 = 1 parça daha gerekir.",
+        "image": "images/tests/g4-fraction-game-parts-two-wholes-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_5_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Üç tur var: 1. tur 5 parça, 2. tur 2 parça, 3. tur 4 parça. Elde edilen parçalar her tur için ayrı grupta."
       }
     ]
   },

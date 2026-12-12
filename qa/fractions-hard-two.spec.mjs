@@ -4,13 +4,17 @@ import { tests } from '../scripts/load-bank.mjs';
 const model = tests.find(t => t.slug === '4-sinif-matematik-kesirler-zor-test-2');
 const revised = new Map([
   [0,['eş uzunluktaki kurdelenin','3/10’u kullanılan kurdeleden','payda büyüdükçe parçalar küçülür']],
-  [1,['2 tam 3/8 metre ipi','Ada ile Burak','16/8 + 3/8 = 19/8']],
-  [2,['dört eş aralık','2/4','iki aralık ilerlenir']],
+  [1,['23/6 kartına','3 tam 5/6','23 − 18 = 5']],
+  [2,['K’den L’ye doğru','3/4','oradan L’ye iki aralık']],
+  [3,['19 eş kâğıt parçası','1 tam kaplama ve 1 parça','19 − 12 = 7']],
+  [4,['3 tam 2/5 metredir','7/5','5/5 + 2/5 = 7/5']],
+  [5,['1 tamdan büyük','12/7','1 tam 7/7']],
   [6,['12 eş bölmeli bir pano','4/12','payda değişmez']],
-  [8,['24, yeşil kutuda 18 boncuk','İki kutudan eşit sayıda boncuk ayrılır.','18 ÷ 3 = 6']],
-  [9,['5, 2 ve 4 parça','1 parça','12 − 11 = 1']],
+  [7,['en küçük bileşik kesir','2/9','10/9 − 8/9 = 2/9']],
+  [8,['yeşilden 2 boncuk daha','Yeşil kutudan 2 fazla.','18 ÷ 3 = 6']],
+  [9,['üç turda kazandığı parçalar','1 parça','12 − 11 = 1']],
 ]);
-test('six distinct hard fraction exercises offer worked feedback on a narrow screen', async ({ page }) => {
+test('all hard fraction exercises offer worked feedback on a narrow screen', async ({ page }) => {
   await page.route('https://**/*', r => r.abort());
   await page.setViewportSize({width:320,height:800});
   await page.goto('/' + model.pageUrl);
