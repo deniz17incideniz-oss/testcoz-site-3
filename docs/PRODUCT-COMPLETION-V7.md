@@ -12,3 +12,13 @@ Soru bankası ve soru görselleri bu çalışma kapsamında donduruldu. Başlang
 | Sürekli | Güvenlik, performans, SEO ve AdSense | Bekliyor: canlı, hesap ve rıza kanıtları ayrı doğrulanmalı | AdSense inceleme başvurusu kullanıcı onayı olmadan yapılmayacak. |
 
 Yerel ve bağlı otomasyon aramasında soru düzenleyen bir zamanlanmış görev bulunmadı. Buna rağmen çalışma sırasında başka bir kaynaktan ana dala soru değişikliği geldi; o kaynağın zamanlaması veya yetkisi bu kontrolden anlaşılamadı.
+
+## V8 — 13 Aralık 2026
+
+| Öncelik | İş | Durum / kanıt / kalan engel |
+|---|---|---|
+| P0 | Beş yeni atölye etkinliği | Bu dalda: geometri, alan-çevre, grafik-veri, sanal elektrik devresi ve hece birleştirme. Önizleme ve canlı yayın durumu PR üzerinden doğrulanmalı. Para, İngilizce ve diğer istenen araçlar henüz yok. |
+| P0 | Yanlış defteri veri çekirdeği | Ayrı geliştirme dalında soru/görsel sürümü ve sunucu tarafında sonuç doğrulaması hazırlanıyor; saklama, tekrarlanan eşzamanlı isteklerde tek kayıt güvencesi ve kullanıcı arayüzü henüz yok. Öğrenci verilerine yazılmadı. |
+| P1 | Favoriler ve diğer V8 istekleri | Henüz uygulanmadı. |
+
+`Generate Test HTML` iş akışının DOCX kaynaklı test üreten işi [PR #109](https://github.com/deniz17incideniz-oss/testcoz-site-3/pull/109) ile koşul kullanılarak duraklatıldı; GitHub ayarlarındaki iş akışı durumu değiştirilmedi. Görünen en son çalışması 10 Haziran 2026 tarihli, bu nedenle Aralık ayındaki değişikliklerin kaynağı olduğu doğrulanmadı. Açık editoryal PR #105 korunuyor. Kalite kontrolleri ve dağıtım iş akışları değiştirilmedi.
