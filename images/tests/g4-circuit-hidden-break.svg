@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="341" viewBox="0 0 460 341">
+<rect width="460" height="341" rx="16" fill="#edf5fa"/>
+<g font-family="system-ui, sans-serif" fill="#19344a">
+<text x="22" y="36" font-size="25" font-weight="700">Bağlantı kontrolü</text>
+<rect x="17" y="55" width="426" height="84" rx="10" fill="#fff" stroke="#8ba2b3"/><text x="29" y="80" font-size="20" font-weight="700">K devresi</text><text x="29" y="106" font-size="21">Anahtar açık.</text><text x="29" y="129" font-size="21">Kablolar bağlı.</text><rect x="17" y="149" width="426" height="84" rx="10" fill="#fff" stroke="#8ba2b3"/><text x="29" y="174" font-size="20" font-weight="700">L devresi</text><text x="29" y="200" font-size="21">Anahtar kapalı.</text><text x="29" y="223" font-size="21">Bir bağlantıda uçlar ayrık.</text><rect x="17" y="243" width="426" height="84" rx="10" fill="#fff" stroke="#8ba2b3"/><text x="29" y="268" font-size="20" font-weight="700">M devresi</text><text x="29" y="294" font-size="21">Anahtar kapalı.</text><text x="29" y="317" font-size="21">Kablolar bağlı.</text>
+</g>
+</svg>

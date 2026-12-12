@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="210" viewBox="0 0 460 210">
+<rect width="460" height="210" rx="16" fill="#edf5fa"/>
+<g font-family="system-ui, sans-serif" fill="#19344a">
+<text x="22" y="36" font-size="25" font-weight="700">Pil devresinde K</text>
+<rect x="16" y="54" width="428" height="141" rx="10" fill="#fff" stroke="#8ba2b3"/><path d="M86 101V80H200 M212 80H327V163H222 M190 163H86V131" fill="none" stroke="#244760" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M200 65v30 M212 71v18" fill="none" stroke="#244760" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="206" cy="163" r="16" fill="#fff" stroke="#244760" stroke-width="3"/><path d="M196 153l20 20m0 -20l-20 20" fill="none" stroke="#244760" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M86 101v30" fill="none" stroke="#244760" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="86" cy="101" r="3" fill="#fff" stroke="#244760" stroke-width="2"/><circle cx="86" cy="131" r="3" fill="#fff" stroke="#244760" stroke-width="2"/><path d="M363 111H329 M339 104L328 111L339 117" fill="none" stroke="#9a531c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="378" cy="111" r="14" fill="#fde7bf" stroke="#8d532a" stroke-width="1.7"/><text x="372" y="117" font-size="18" font-weight="700">K</text>
+</g>
+</svg>

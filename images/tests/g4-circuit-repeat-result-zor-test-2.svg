@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="268" viewBox="0 0 460 268">
+<rect width="460" height="268" rx="16" fill="#edf5fa"/>
+<g font-family="system-ui, sans-serif" fill="#19344a">
+<text x="22" y="36" font-size="25" font-weight="700">Bağlantı noktası</text>
+<rect x="17" y="54" width="426" height="44" rx="10" fill="#fff" stroke="#8ba2b3"/><text x="30" y="83" font-size="21" font-weight="700">1 · Uçlar değiyor</text><text x="210" y="83" font-size="21">Ampul yanıyor</text><rect x="17" y="105" width="426" height="44" rx="10" fill="#fff" stroke="#8ba2b3"/><text x="30" y="134" font-size="21" font-weight="700">2 · Uçlar ayrık</text><text x="210" y="134" font-size="21">Ampul sönük</text><rect x="17" y="156" width="426" height="44" rx="10" fill="#fff" stroke="#8ba2b3"/><text x="30" y="185" font-size="21" font-weight="700">3 · Uçlar değiyor</text><text x="210" y="185" font-size="21">Ampul yanıyor</text><rect x="17" y="207" width="426" height="44" rx="10" fill="#fff" stroke="#8ba2b3"/><text x="30" y="236" font-size="21" font-weight="700">4 · Uçlar ayrık</text><text x="210" y="236" font-size="21">Ampul sönük</text>
+</g>
+</svg>
