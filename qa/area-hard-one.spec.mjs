@@ -4,12 +4,12 @@ import { tests } from '../scripts/load-bank.mjs';
 const slug = '4-sinif-matematik-alan-olcme-zor-test-1';
 const model = tests.find(t => t.slug === slug);
 const expected = [
-  ['yukarıdan aşağıya 2, 4, 6 ve 8','40','2 × 20 = 40'],
-  ['Ortadaki 3 sıra boş','30','6 × 5 = 30'],
+  ['iki aynı merdiven parçası','40','2 × 20 = 40'],
+  ['çarpıyla işaretlenen bölmeler','30','6 × 5 = 30'],
   ['İki kâğıdın masada birlikte kapladığı','42 cm²','48 − 6 = 42'],
-  ['kenarlarından birinin tamamı','44','36 + 8 = 44'],
+  ['bahçenin kısa kenarının tamamına','44','36 + 8 = 44'],
   ['Çizgili ve noktalı bölümler','9 birimkare','3 × 3 = 9'],
-  ['Dörder karoluk 10 paket','2','8 ÷ 4 = 2'],
+  ['3’ü kırık ve kullanılamıyor','3','48 − 37 = 11'],
 ];
 test('the six revised hard area questions provide worked solutions on mobile', async ({ page }) => {
   await page.route('https://**/*', r => r.abort());

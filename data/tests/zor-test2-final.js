@@ -16437,15 +16437,15 @@
       },
       {
         "id": "T2-G4-MATE-GEOMET-04",
-        "question": "Bir dikdörtgen 6 cm × 8 cm’dir. Onunla aynı alana sahip başka bir dikdörtgenin bir kenarı 4 cm ise diğer kenarı kaç santimetredir?",
+        "question": "Bir dikdörtgen 6 cm × 8 cm’dir. Başka bir dikdörtgenin alanı bununla eşit, kısa kenarı ise 4 cm’dir. İkinci dikdörtgenin uzun kenarı kaç santimetredir?",
         "choices": [
-          "8",
+          "14",
           "10",
-          "12",
-          "16"
+          "24",
+          "12"
         ],
-        "correctAnswer": 2,
-        "explanation": "İki dikdörtgenin alanı da 6 × 8 = 48 santimetrekaredir. İkinci dikdörtgenin bilinmeyen kenarı 48 ÷ 4 = 12 santimetredir.",
+        "correctAnswer": 3,
+        "explanation": "İlk dikdörtgen 6 × 8 = 48 santimetrekare kaplar. İkinci dikdörtgende 4 ile uzun kenarın çarpımı yine 48 olmalı. 48 ÷ 4 = 12 cm; 4 × 12 = 48 ile sonucu kontrol edebiliriz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_9_4",
@@ -16453,19 +16453,20 @@
       },
       {
         "id": "T2-G4-MATE-GEOMET-05",
-        "question": "12 cm × 10 cm ölçülerindeki kartonun bir köşesinden 4 cm × 6 cm ölçülerinde bir dikdörtgen kesilip çıkarılıyor. Kalan karton, alanları eşit dört etikete ayrılıyor. Her etiket kaç santimetrekaredir?",
+        "question": "Kartonun köşesindeki kesikli çizgiyle çevrilen parça çıkarılıyor. Kalan karton, alanları eşit dört etikete ayrılıyor. Bir etiketin alanı kaç santimetrekaredir?",
         "choices": [
+          "36",
+          "96",
           "24",
-          "20",
-          "26",
           "30"
         ],
-        "correctAnswer": 0,
-        "explanation": "Başlangıçta 12 × 10 = 120 santimetrekare, kesilen parçada 4 × 6 = 24 santimetrekare vardır. Kalan 120 − 24 = 96 santimetrekare dört etikete bölününce her biri 96 ÷ 4 = 24 santimetrekare olur.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Kartonun ilk alanı 12 × 10 = 120 cm². Köşeden çıkan bölüm 4 × 6 = 24 cm². 120 − 24 = 96 cm² kalır. Dört eş alana bölündüğünde 96 ÷ 4 = 24 cm² bulunur.",
+        "image": "images/tests/g4-area-corner-offcut-labels-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_9_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İlk karton 12 cm eninde ve 10 cm yüksekliğinde. Sağ üst köşedeki kesikli çizgili bölüm 4 cm eninde ve 6 cm yüksekliğinde."
       },
       {
         "id": "T2-G4-MATE-GEOMET-06",
@@ -16485,15 +16486,15 @@
       },
       {
         "id": "T2-G4-MATE-GEOMET-07",
-        "question": "Oyun odasında 5 m × 5 m’lik kare bir alan ve 9 m × 3 m’lik dikdörtgen bir alan var. Hangi alan daha büyüktür ve aradaki fark nedir?",
+        "question": "Oyun odasında 5 m × 5 m’lik kare bir alan ve 9 m × 3 m’lik dikdörtgen bir alan var. Bir ekip, 9 metrelik kenarı daha uzun olduğu için dikdörtgenin alanının 4 metrekare daha büyük olduğunu söylüyor. Doğru karşılaştırma hangisidir?",
         "choices": [
-          "Kare alan 2 metrekare daha büyüktür.",
           "Dikdörtgen alan 2 metrekare daha büyüktür.",
+          "Kare alan 2 metrekare daha büyüktür.",
           "Dikdörtgen alan 4 metrekare daha büyüktür.",
-          "İki alan eşittir."
+          "İki alan birbirine eşittir."
         ],
-        "correctAnswer": 1,
-        "explanation": "Kare alan 5 × 5 = 25, dikdörtgen alan 9 × 3 = 27 metrekaredir. Dikdörtgen alanın farkı 27 − 25 = 2 metrekaredir.",
+        "correctAnswer": 0,
+        "explanation": "Kare 5 × 5 = 25 m², dikdörtgen 9 × 3 = 27 m². Dikdörtgen 27 − 25 = 2 m² daha büyüktür. 9 − 5 = 4 işlemi yalnızca kenar uzunluklarını karşılaştırır; alan farkını vermez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_9_7",
@@ -16501,47 +16502,49 @@
       },
       {
         "id": "T2-G4-MATE-GEOMET-08",
-        "question": "6 × 6 eş kareye bölünmüş bir kâğıdın her kenarındaki dış sıra boyanıyor. Köşedeki kareler yalnızca bir kez boyandığına göre boyasız alan kaç birimkaredir? Her küçük kare 1 birimkaredir.",
+        "question": "Panoda yalnız kesikli çizginin dışındaki bir sıra çerçeve boyanacak. Her küçük kare 1 birimkare olduğuna göre boyasız alan kaç birimkaredir?",
         "choices": [
-          "12",
           "20",
-          "16",
-          "24"
+          "24",
+          "25",
+          "16"
         ],
-        "correctAnswer": 2,
-        "explanation": "Her yandan dıştaki bir sıra çıkarılınca ortada 4 × 4 kare kalır. Boyasız alan 16 birimkaredir.",
-        "image": null,
+        "correctAnswer": 3,
+        "explanation": "Görselde 6 satır ve 6 sütun var. Soldaki ve sağdaki birer sütun çıkınca içeride 4 sütun kalır. Üstteki ve alttaki birer satır da çıkınca içeride 4 satır kalır. 4 × 4 kare, yani 16 birimkare boyasızdır.",
+        "image": "images/tests/g4-area-single-tile-frame-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_9_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Pano 6 × 6 birim kareden oluşuyor. Kesikli çizgi çerçeveyi içten ayırıyor: üst, alt, sol ve sağ kenardaki birer sıra çerçeveye ait."
       },
       {
         "id": "T2-G4-MATE-GEOMET-09",
-        "question": "Bir dikdörtgenin kısa kenarı 3 birim, uzun kenarı 8 birimdir. İki kenar uzunluğu da iki katına çıkarılırsa yeni alan eski alanın kaç katı olur?",
+        "question": "İki dikdörtgenin kenarları planda verilmiştir. B’nin alanı A’nın alanının kaç katıdır?",
         "choices": [
-          "2",
           "3",
           "8",
-          "4"
+          "4",
+          "2"
         ],
-        "correctAnswer": 3,
-        "explanation": "Eski alan 3 × 8 = 24, yeni alan 6 × 16 = 96 birimkaredir. 96 ÷ 24 = 4. İki kenar da iki katına çıktığında alan dört katına çıkar.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "A’nın alanı 8 × 3 = 24 birimkare. B’nin alanı 16 × 6 = 96 birimkare. 96 ÷ 24 = 4. Hem uzun hem kısa kenar ikiye katlandığı için alan 2 × 2 = 4 katına çıkar.",
+        "image": "images/tests/g4-area-area-scale-factor-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_9_9",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A dikdörtgeninin yatay kenarı 8 birim ve dikey kenarı 3 birim. B dikdörtgeninin yatay kenarı 16 birim ve dikey kenarı 6 birim."
       },
       {
         "id": "T2-G4-MATE-GEOMET-10",
-        "question": "Bir sınıfın iki dikdörtgen panosunda kare biçimli eş kâğıtlar kullanılacak. Birinci panoda 5 sıra ve her sırada 7 kâğıt, ikinci panoda 4 sıra ve her sırada 6 kâğıt gerekiyor. Toplam 64 kâğıt varsa iki pano dolduğunda kaç kâğıt artar?",
+        "question": "Birinci pano 5 sıra ve her sıraya 7 eş kare kâğıtla, ikinci pano 4 sıra ve her sıraya 6 eş kare kâğıtla kaplanacak. Toplam 64 kâğıt var. Kalanların hepsiyle her sırasında 3 kâğıt olan üçüncü bir pano yapılacak. En çok kaç tam sıra oluşur ve kaç kâğıt artar?",
         "choices": [
-          "4",
-          "6",
-          "5",
-          "9"
+          "5 sıra, 0 kâğıt",
+          "1 sıra, 2 kâğıt",
+          "2 sıra, 1 kâğıt",
+          "2 sıra, 0 kâğıt"
         ],
-        "correctAnswer": 2,
-        "explanation": "Birinci pano için 5 × 7 = 35, ikinci pano için 4 × 6 = 24 kâğıt gerekir. Toplam 59 kâğıt kullanılır, 64 − 59 = 5 kâğıt artar.",
+        "correctAnswer": 1,
+        "explanation": "İlk iki pano 5 × 7 = 35 ve 4 × 6 = 24 kâğıt, toplam 59 kâğıt kullanır. 64 − 59 = 5 kâğıt kalır. Bunların üçüyle 1 tam sıra yapılabilir. Diğer 2 kâğıt ikinci sıra için yetmez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_9_10",

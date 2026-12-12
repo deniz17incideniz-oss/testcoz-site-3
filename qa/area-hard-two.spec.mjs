@@ -6,13 +6,13 @@ const expected = [
   ['havuzun kaplamadığı alan','40','48 − 8 = 40'],
   ['kısa kenar 2 m artırılırsa','18 metrekare','9 × 2 = 18'],
   ['kaç beyaz kare','22','48 − 26 = 22'],
-  ['aynı alana sahip','12','48 ÷ 4 = 12'],
+  ['alanı bununla eşit','12','48 ÷ 4 = 12'],
   ['alanları eşit dört etikete','24','96 ÷ 4 = 24'],
   ['örtüşmeyen iki dikdörtgen','41','21 + 20 = 41'],
   ['oyun odasında','Dikdörtgen alan 2 metrekare daha büyüktür.','27 − 25 = 2'],
-  ['her kenarındaki dış sıra','16','4 × 4 kare'],
-  ['yeni alan eski alanın','4','96 ÷ 24 = 4'],
-  ['toplam 64 kâğıt','5','64 − 59 = 5'],
+  ['kesikli çizginin dışındaki','16','4 × 4 kare'],
+  ['B’nin alanı A’nın alanının','4','96 ÷ 24 = 4'],
+  ['toplam 64 kâğıt','1 sıra, 2 kâğıt','64 − 59 = 5'],
 ];
 test('ten hard area problems are usable with worked feedback at 320 pixels', async ({ page }) => {
   await page.route('https://**/*', r => r.abort());
