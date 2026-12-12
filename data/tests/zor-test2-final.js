@@ -16206,15 +16206,15 @@
     "questions": [
       {
         "id": "T2-G4-MATE-KESIRL-01",
-        "question": "Bir kutunun bütün yüzleri eş karelerden oluşur. Bu kutu için hangisi doğrudur?",
+        "question": "Bir kutu aynı yüzü masaya değecek biçimde tezgâh üzerinde çevriliyor. Damga için masa değen yüz kullanılıyor. Bu yüzün verdiği izle ilgili ne kesin olarak değişmez?",
         "choices": [
-          "6 yüzü ve 8 köşesi vardır.",
-          "8 yüzü ve 6 köşesi vardır.",
-          "6 yüzü ve 6 köşesi vardır.",
-          "4 yüzü ve 8 köşesi vardır."
+          "İzin kâğıt üzerindeki yönü",
+          "Kâğıda basıldığı yer",
+          "Kâğıdın kutuya göre yönü",
+          "İzin kenar uzunlukları"
         ],
-        "correctAnswer": 0,
-        "explanation": "Bütün yüzleri eş kare olan kutu küptür. Küpün 6 yüzü ve 8 köşesi bulunur.",
+        "correctAnswer": 3,
+        "explanation": "Aynı yüz kullanılıyorsa o yüzün kenarları değişmez. İz farklı yöne bakabilir ya da kâğıtta başka bir yerde olabilir. Uzunluk değişikliği olmaz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_8_1",
@@ -16222,31 +16222,32 @@
       },
       {
         "id": "T2-G4-MATE-KESIRL-02",
-        "question": "Bir öğrenci aynı büyüklükte iki küpü birer yüzleri tamamen çakışacak biçimde yapıştırıyor. Dışarıdan görülebilen toplam kare yüz sayısı kaçtır?",
+        "question": "Üstten görünüşte kareler boş olmayan yerleri, karelerdeki sayılar o yerde üst üste konan küp sayısını gösteriyor. Dolu yer sayısı ile toplam küp sayısı için hangi ikili doğrudur?",
         "choices": [
-          "6",
-          "10",
-          "12",
-          "8"
+          "5 dolu yer, 8 küp",
+          "6 dolu yer, 9 küp",
+          "4 dolu yer, 8 küp",
+          "4 dolu yer, 4 küp"
         ],
-        "correctAnswer": 1,
-        "explanation": "İki küpte toplam 12 yüz vardır. Yapıştırılan iki yüz içeride kalır; dışarıda 10 kare yüz görünür.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Krokide sayı olan dört kare var, yani dört yer dolu. Bu yerlerdeki küpleri toplarız: 2 + 1 + 3 + 2 = 8. Boş iki kareyi eklemeyiz.",
+        "image": "images/tests/g4-solid-stack-height-map-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_8_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Üstten görünüş 2 satır ve 3 sütundan oluşuyor. Üst sıra soldan sağa 2, boş, 1. Alt sıra soldan sağa 3, 2, boş. Sayılar o yerde üst üste dizilen küpleri gösteriyor."
       },
       {
         "id": "T2-G4-MATE-KESIRL-03",
-        "question": "Bir cismin iki düz yüzü daire biçimindedir ve bir eğri yüzeyi vardır. Hangi nesne bu cisme örnektir?",
+        "question": "Bir sergi kartında ‘yandan bakınca dikdörtgen, tam üstünden bakınca daire’ notu var. Düz bir dairesel tabanı üzerinde duran hangi cisim bu iki ipucuna birlikte uyar?",
         "choices": [
-          "Futbol topu",
-          "Sivri külah",
-          "Düz kenarlı konserve kutusu",
-          "Oyun zarı"
+          "Küre",
+          "Silindir",
+          "Küp",
+          "Koni"
         ],
-        "correctAnswer": 2,
-        "explanation": "İki dairesel yüz ve bir eğri yüzey silindirin özellikleridir. Konserve kutusu silindire benzer.",
+        "correctAnswer": 1,
+        "explanation": "Düz duran silindir üstten daire, yandan dikdörtgen görünür. Koni de üstten daire görünür ama yandan görünüşü üçgen biçimindedir. Yalnızca tek görünüşe bakmak bu ikisini ayırmaya yetmez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_8_3",
@@ -16254,31 +16255,32 @@
       },
       {
         "id": "T2-G4-MATE-KESIRL-04",
-        "question": "Bir kutunun yüz çiftleri 3 cm × 4 cm, 3 cm × 5 cm ve 4 cm × 5 cm dikdörtgenlerdir. Bu cismin adı nedir?",
+        "question": "Kutunun iki karşılıklı yüzü, yani alt ve üst kapakları hazır. Kutunun çevresine dört dikdörtgen panel dizilecek. Önde ve arkada 8 cm genişliğinde panel kullanılırsa, yandaki panellerin ölçüsü ne olmalı?",
         "choices": [
-          "Küp",
-          "Silindir",
-          "Küre",
-          "Dikdörtgenler prizması"
+          "3 cm × 5 cm",
+          "8 cm × 3 cm",
+          "8 cm × 5 cm",
+          "5 cm × 5 cm"
         ],
-        "correctAnswer": 3,
-        "explanation": "Verilen farklı kenar uzunlukları dikdörtgen yüzlü bir kutu oluşturur. Bütün kenarlar eşit olmadığı için küp değildir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Yan yüzün bir kenarı önden arkaya giden 3 cm’lik derinliktir. Öteki kenarı alttan üste giden 5 cm’lik yüksekliktir. 8 cm, ön ve arka yüzün genişliğidir.",
+        "image": "images/tests/g4-solid-side-panel-measure-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_8_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Kutunun enine ölçüsü 8 cm, ön yüzden arka yüze derinliği 3 cm, yüksekliği 5 cm. Şemada sağ yan yüz işaretli."
       },
       {
         "id": "T2-G4-MATE-KESIRL-05",
-        "question": "Küp biçimindeki bir kutunun 12 ayrıtının her birine 4 cm kurdele yapıştırılıyor. Üst üste bindirme yapılmazsa toplam kaç cm kurdele gerekir?",
+        "question": "Kare tabanlı bir prizmanın taban kenarı 4 cm, yüksekliği 7 cm. Bir öğrenci iskelet için yalnız iki tabanın çevresine yetecek kadar çubuk alıyor. İskeleti bitirmek için bunlara ek olarak kaç santimetre çubuk gerekir?",
         "choices": [
-          "48 cm",
-          "24 cm",
-          "36 cm",
-          "16 cm"
+          "16 cm",
+          "32 cm",
+          "60 cm",
+          "28 cm"
         ],
-        "correctAnswer": 0,
-        "explanation": "Küpün 12 ayrıtı vardır. Her biri 4 cm olduğundan 12 × 4 = 48 cm kurdele gerekir.",
+        "correctAnswer": 3,
+        "explanation": "İki tabanın çevresindeki ayrıtlar zaten karşılanmış. Dört taban köşesinin her biri karşı tabandaki köşesine 7 cm’lik bir ayrıtla bağlanır. Eksik miktar 4 × 7 = 28 cm’dir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_8_5",
@@ -16286,31 +16288,32 @@
       },
       {
         "id": "T2-G4-MATE-KESIRL-06",
-        "question": "Bir küpün bütün yüzlerine birer çıkartma yapıştırılacak. Üç yüze çıkartma konduğuna göre kaç yüz kalmıştır?",
+        "question": "Üç eş küpün her bir yüzü daha önce boyanmış. Görseldeki biçimde birbirine tamamen değen yüzler artık dışarıdan görülmüyor. Yapıyı masadan kaldırıp altını da sayarsak dışarıda kaç boyalı küçük kare yüz kalır?",
         "choices": [
-          "2",
-          "3",
-          "5",
-          "4"
+          "16",
+          "18",
+          "14",
+          "12"
         ],
-        "correctAnswer": 1,
-        "explanation": "Küpün 6 yüzünden 3’ü kaplandıysa 6 − 3 = 3 yüz kalır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "A ile B’nin birleşmesi iki yüzü, A ile C’nin birleşmesi iki yüzü gizler. B ve C yalnız bir ayrıt boyunca karşılaştığı için aralarında gizlenen tam bir yüz yoktur. Toplam 3 × 6 − 4 = 14 yüz dışarıda kalır.",
+        "image": "images/tests/g4-solid-corner-join-cubes-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_8_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Üç eş küp masada tek katlı L biçiminde. Üstten görünüşte A sol üstte, B A’nın sağında, C A’nın altında. A–B ve A–C birer tam yüz paylaşıyor. B ve C çapraz konumda."
       },
       {
         "id": "T2-G4-MATE-KESIRL-07",
-        "question": "Bir kutunun alt ve üst yüzleri eş kare, yan yüzleri dikdörtgendir. Yüksekliği kare kenarından farklıdır. En özel adı nedir?",
+        "question": "Dikdörtgenler prizması biçimindeki bir kutunun üstten görünüşü kare. Ayşe yalnız bu görüntüye bakıp kesinlikle küp olduğunu söylüyor. Kutunun küp olup olmadığını anlamak için hangi ek bilgi yararlı olur?",
         "choices": [
-          "Küre",
-          "Koni",
-          "Kare prizma",
-          "Küp"
+          "Karenin karşılıklı kenarlarının paralel olması",
+          "Kutunun yüksekliğinin kare tabanın kenarına eşit olup olmadığı",
+          "Kutunun üst kenarında kullanılan renk",
+          "Kutunun açık bir masada mı yoksa rafta mı durduğu"
         ],
-        "correctAnswer": 2,
-        "explanation": "Kare tabanlı ve dikdörtgen yan yüzlü bu cisim kare prizmadır. Yüksekliği taban kenarına eşit olmadığı için küp değildir.",
+        "correctAnswer": 1,
+        "explanation": "Kare tabanlı kutunun boy ve eni eşittir. Küp olması için üçüncü yön olan yükseklik de bu kenar uzunluğuyla aynı olmalıdır. Üst görünüş yüksekliği tek başına göstermez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_8_7",
@@ -16318,31 +16321,32 @@
       },
       {
         "id": "T2-G4-MATE-KESIRL-08",
-        "question": "Küre ile küpü karşılaştıran bir öğrenci hangi doğru sonuca ulaşır?",
+        "question": "Bir küp açınımında T yüzü işaretli. Katlanınca T yüzü ile bir ayrıt paylaşacak dört yüzü seç. Görseldeki açınımda hangi grup gerekir?",
         "choices": [
-          "İkisinin de 8 köşesi vardır.",
-          "Kürenin düz kare yüzleri vardır.",
-          "Küpün bütün yüzeyleri eğridir.",
-          "Küpün köşeleri vardır; kürenin köşesi yoktur."
+          "K, M, P ve R",
+          "K, L, P ve R",
+          "K, L, M ve R",
+          "L, M, P ve R"
         ],
-        "correctAnswer": 3,
-        "explanation": "Küp düz kare yüzlere ve 8 köşeye sahiptir. Kürenin yüzeyi eğridir ve köşesi yoktur.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Yatay dört kare K–T–M–L küpün yanlarını sarar. K ve M, T’nin sol ve sağ komşusudur. P ve R katlanınca üst ve alt kapak olur; ikisi de T’ye değen bir ayrıt taşır. L, T’nin karşısına gelir.",
+        "image": "images/tests/g4-solid-cube-net-neighbors-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_8_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Açınımda soldan sağa K, T, M, L kareleri bir sırada. P karesi en soldaki K’nın üstünde, R karesi M’nin altında. T işaretli."
       },
       {
         "id": "T2-G4-MATE-KESIRL-09",
-        "question": "Küp biçimindeki bir kutunun her köşesine bir boncuk takılıyor. İki ayrı kutu için kaç boncuk gerekir?",
+        "question": "Bir küp ile bir üçgen prizmanın modelleri ayrı ayrı duruyor. Deniz yalnız iki modelin üçgen ve kare biçimindeki yüzlerine birer etiket takıyor. Üçgen prizmanın üç yan yüzü kare olmayan dikdörtgenler. Kaç etiket kullanılır?",
         "choices": [
-          "16",
-          "12",
-          "24",
+          "6",
+          "11",
+          "9",
           "8"
         ],
-        "correctAnswer": 0,
-        "explanation": "Bir küpte 8 köşe vardır. İki kutu için 2 × 8 = 16 boncuk gerekir.",
+        "correctAnswer": 3,
+        "explanation": "Küpün altı yüzü de karedir. Üçgen prizmanın iki ucu üçgen, üç yan yüzü ise kare değildir. Bu yüzden 6 + 2 = 8 etiket kullanılır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_8_9",
@@ -16350,15 +16354,15 @@
       },
       {
         "id": "T2-G4-MATE-KESIRL-10",
-        "question": "Bir cisim hem düz dairesel bir tabana hem de sivri bir tepeye sahiptir. Hangisi bu özellikleri taşır?",
+        "question": "Sınıf iki kart hazırlıyor. İlk kart ‘Koni ile silindirin ikisi de tek bir daire izi bırakabilir.’ diyor. İkinci kartta bu cisimleri birbirinden ayıran bir gözlem olmalı. Hangi gözlem uygundur?",
         "choices": [
-          "Dikdörtgenler prizması",
-          "Koni",
-          "Silindir",
-          "Küre"
+          "Her ikisi de daire biçiminde bir tabana sahiptir.",
+          "İkisine de yandan bakılabilir.",
+          "Koninin sivri tepesi vardır, silindirin üstü düz dairesel yüzdür.",
+          "Her ikisi de tabanı üzerine konabilir."
         ],
-        "correctAnswer": 1,
-        "explanation": "Koni bir dairesel tabana ve sivri bir tepeye sahiptir. Silindirin iki dairesel yüzü, kürenin ise düz tabanı yoktur.",
+        "correctAnswer": 2,
+        "explanation": "Daire izi iki cisimde de görülebilir ve onları ayırmaz. Sivri tepe konide bulunur. Silindirin öteki ucunda sivri tepe yerine düz dairesel bir yüz vardır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_8_10",
