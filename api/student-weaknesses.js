@@ -1,5 +1,7 @@
 import { getRowsFromSheet, getSheetsConfigurationIssues } from "./_lib/sheets.js";
 import { requireSessionUser } from "./_lib/session-user.js";
+import { loadTests } from "./_lib/test-data.js";
+import { buildPanelProgress } from "./_lib/panel-progress.js";
 
 const WEAKNESSES_SHEET = process.env.GOOGLE_SHEETS_WEAKNESSES_SHEET_NAME || "OgrenciEksikleri";
 const RESULTS_SHEET = process.env.GOOGLE_SHEETS_RESULTS_SHEET_NAME || "TestSonuclari";
@@ -33,7 +35,8 @@ export default async function handler(req, res) {
       date: row[0], classLevel: row[3], subject: row[4], topic: row[5], difficulty: row[6], testSlug: row[7],
       correctCount: Number(row[8]) || 0, wrongCount: Number(row[9]) || 0, blankCount: Number(row[10]) || 0, percentage: Number(row[11]) || 0
     }));
-    return res.status(200).json({ success: true, user, weaknesses, recentTests, hasEnoughData: weaknesses.length > 0 });
+    const progress = buildPanelProgress(resultSheet.rows, user.email, loadTests().testsBySlug);
+    return res.status(200).json({ success: true, user, weaknesses, recentTests, progress, hasEnoughData: weaknesses.length > 0 });
   } catch (error) {
     console.error("student-weaknesses api error:", error?.code || error?.name || "UNKNOWN");
     return res.status(error?.status || 500).json({ success: false, message: "Öneriler alınamadı." });
