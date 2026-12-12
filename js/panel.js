@@ -11,6 +11,40 @@
   const weaknessList = document.getElementById("weaknessList");
   const createButton = document.getElementById("createPersonalTest");
   const hint = document.getElementById("personalTestHint");
+  const progressSummary = document.getElementById("progressSummary");
+  const subjectProgress = document.getElementById("subjectProgress");
+  const goalProgress = document.getElementById("goalProgress");
+
+  function renderProgress(progress, user) {
+    if (!progress || !Array.isArray(progress.entries)) {
+      progressSummary.textContent = "Çalışma özeti şu anda kullanılamıyor.";
+      subjectProgress.textContent = "Konu bilgileri şu anda kullanılamıyor.";
+      return;
+    }
+    const cards = [["Bugün çözülen", progress.todayAnswered + " soru"], ["Son 7 günde", progress.weekAnswered + " soru"], ["Tamamlanan test", progress.completedTests], ["Doğru cevap oranı", progress.accuracy === null ? "Henüz veri yok" : "%" + progress.accuracy]];
+    progressSummary.innerHTML = cards.map(([label, value]) => '<div class="progress-card"><span>' + esc(label) + '</span><strong>' + esc(value) + '</strong></div>').join('');
+    const target = Number(user.dailyGoal);
+    goalProgress.textContent = Number.isFinite(target) && target > 0 ? (progress.todayAnswered >= target ? "Bugünkü " + target + " soruluk hedefine ulaştın." : "Bugünkü " + target + " soruluk hedefine ulaşmak için " + (target - progress.todayAnswered) + " soru daha çözebilirsin.") : "Günlük hedef bilgisi bulunamadı.";
+    const grade = window.TESTCOZ_CATALOG && window.TESTCOZ_CATALOG.grades[Number(user.classLevel)];
+    if (!grade) { subjectProgress.textContent = "Sınıf konuları bulunamadı."; return; }
+    subjectProgress.innerHTML = grade.subjects.map(function (subject) {
+      const entries = progress.entries.filter(item => item.classLevel === Number(user.classLevel) && item.subject === subject.id);
+      const studied = new Set(entries.map(item => item.topic).filter(id => subject.topics.some(topic => topic.id === id)));
+      const topics = subject.topics.map(function (topic) {
+        const results = entries.filter(item => item.topic === topic.id);
+        if (!results.length) return '<li><strong>' + esc(topic.name) + '</strong><span>Henüz çalışılmadı</span></li>';
+        const answered = results.reduce((total, item) => total + item.correctCount + item.wrongCount, 0);
+        const last = results[0];
+        const total = last.correctCount + last.wrongCount + last.blankCount;
+        const latest = total ? Math.round(100 * last.correctCount / total) : 0;
+        const date = new Intl.DateTimeFormat('tr-TR', { timeZone: 'Europe/Istanbul', dateStyle: 'medium' }).format(new Date(last.date));
+        const note = results.length < 2 ? 'Çalışmaya başlandı; değerlendirme için daha fazla sonuç gerekli' : latest < 60 ? 'Tekrar yapmayı deneyebilirsin' : 'Son test sonucu';
+        const link = last.testSlug ? '<a href="tests/' + encodeURIComponent(last.testSlug) + '.html">Son teste git →</a>' : '';
+        return '<li><strong>' + esc(topic.name) + '</strong><span>' + esc(note) + ' · ' + answered + ' soru · ' + results.length + ' test · Son test %' + latest + ' · ' + esc(date) + '</span>' + link + '</li>';
+      }).join('');
+      return '<details class="subject-progress"><summary><strong>' + esc(subject.name) + '</strong><span>' + studied.size + ' / ' + subject.topics.length + ' konuda çalışma</span></summary><ul>' + topics + '</ul><a href="ders/' + encodeURIComponent(user.classLevel) + '-sinif-' + encodeURIComponent(subject.id) + '.html">Ders testlerine git →</a></details>';
+    }).join('');
+  }
 
   function show(message, type) {
     status.textContent = message;
@@ -52,6 +86,7 @@
       goal.textContent = user.dailyGoal + " soru";
       welcome.textContent = "Hoş geldin, " + user.studentName + "! Bugünkü çalışma hedefin hazır.";
       start.href = "sinif-" + user.classLevel + ".html";
+      renderProgress(result.progress, user);
       renderRecent(result.recentTests || []);
       renderWeaknesses(result.weaknesses || []);
     } catch (error) {
