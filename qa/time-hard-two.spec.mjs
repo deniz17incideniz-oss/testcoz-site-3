@@ -3,15 +3,18 @@ import { tests } from '../scripts/load-bank.mjs';
 
 const model = tests.find(t => t.slug === '4-sinif-matematik-zaman-olcme-zor-test-2');
 const revised = new Map([
-  [0,['feribot 00.25’te','Bir önceki gün 22.35’te','önceki gün 22.35']],
+  [0,['kapısına 17.42’de','Y, 6 dakika','17.50’de varılır']],
   [1,['27 Şubat 2025','9 Mart 2025','10 − 2 = 8']],
-  [2,['1 dakika 38 saniyelik','5 dakika 13 saniye','45 + 38 + 50 = 133']],
-  [5,['Atölye 10.30’da bitti','50 dakika','100 − 35 − 15 = 50']],
-  [6,['her 25 dakikada bir','18 dakika','10.07’den 10.25’e']],
-  [7,['tadilat 15 Eylül 2022','15 Şubat 2025','15 Eylül 2024']],
-  [8,['uzun kolu 7’nin üzerinde','10.15','7 × 5 = 35']],
+  [2,['yalnız ilk 50 saniyesi','4 dakika 30 saniye','40 + 50 = 90 saniye']],
+  [3,['Üç istasyonun ayrı birimlerle','35 saniye','125 ve en küçük 90']],
+  [4,['28 Kasım’da','7 gün','3 + 4 = 7 gün']],
+  [5,['A ve B atölyelerinde','80 dakika','35 + 45 = 80 dakika']],
+  [6,['her 18 dakikada bir','17 dakika','08.42 ile 08.59 arasında']],
+  [7,['12 Ekim 2024’te','12 Mayıs 2026','19 ayı 12 ay ve 7 ay olarak ayır']],
+  [8,['her tam saatte 2 dakika','11.04','3 × 2 = 6 dakika']],
+  [9,['ilk 1 saat ücretsizdir','70','başlayan 2 saat']],
 ]);
-test('seven distinct hard time exercises offer worked feedback on a narrow screen', async ({ page }) => {
+test('all hard time exercises offer worked feedback on a narrow screen', async ({ page }) => {
   await page.route('https://**/*', r => r.abort());
   await page.setViewportSize({width:320,height:800});
   await page.goto('/' + model.pageUrl);
