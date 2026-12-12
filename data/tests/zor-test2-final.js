@@ -19340,19 +19340,20 @@
       },
       {
         "id": "T2-G4-FEN -INSANV-02",
-        "question": "Thomas Alva Edison, aşağıdaki aydınlatma araçlarından hangisini icat ederek insanlık tarihine büyük bir katkıda bulunmuştur?",
+        "question": "Müzedeki iki örneği karşılaştır. Akşamları bir yazıyı aydınlatmak için açık alev kullanmak istemeyen görevli hangi örneği seçmeli?",
         "choices": [
-          "Ampul",
-          "Mum",
-          "Meşale",
-          "Floresan Lamba"
+          "A, çünkü fitilin yanması gerekmez.",
+          "B, çünkü elektrikle ışık verir ve açık alevi yoktur.",
+          "İkisi de, çünkü ikisinin de yakıtı yağdır.",
+          "Hiçbiri, çünkü ikisi de ışık üretmez."
         ],
-        "correctAnswer": 0,
-        "explanation": "Sorunun okul düzeyi anlatımında Edison elektrikli ampulü kullanışlı hâle getiren çalışmalarıyla anılır. Mum ve meşale elektriksiz ışık verir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "A örneğinde fitil yanar ve alev ışık verir. B’de ışık elektrikle oluşur ve açık alev bulunmaz. Görevlinin aradığı koşulu B karşılar.",
+        "image": "images/tests/g4-light-sound-museum-lights-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu5_aydinlatma_ses_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Müzede iki araç. A yağ lambası: fitil yanar, açık alev var. B elektrikli ampul: elektrikle ışık verir, açık alev yok."
       },
       {
         "id": "T2-G4-FEN -INSANV-03",
@@ -19372,15 +19373,15 @@
       },
       {
         "id": "T2-G4-FEN -INSANV-04",
-        "question": "Işığın yanlış yerde, yanlış zamanda, yanlış yönde ve gereğinden fazla kullanılmasına ne ad verilir?",
+        "question": "Spor alanının lambası gece yarısı alan boşken açık; ışığın bir kısmı gökyüzüne, bir kısmı yola gidiyor. Hem zaman hem yön bakımından gereksiz ışığı azaltan hangi plan?",
         "choices": [
-          "Küresel Isınma",
-          "Çevre Kirliliği",
-          "Işık Kirliliği",
-          "Ses Kirliliği"
+          "Yalnız kullanım saatlerinde, yalnız gerekli alan ve yola yöneltmek",
+          "Boş saatlerde açık bırakıp daha güçlü lamba takmak",
+          "Kullanım saatlerinde gökyüzüne çevirmek",
+          "Gereken saatlerde yolu karanlık bırakıp boş saatlerde gökyüzünü aydınlatmak"
         ],
-        "correctAnswer": 2,
-        "explanation": "Işığın gereksiz miktarda ve yanlış yönde kullanılması gökyüzünü ve çevreyi de aydınlatır. Bu duruma ışık kirliliği denir.",
+        "correctAnswer": 0,
+        "explanation": "Alan boşken gereksiz lambaları kapatmak zaman sorununu çözer. Kullanım sırasında ışığı gerekli yere yöneltmek gökyüzüne kaçan ışığı azaltır. Doğru plan iki önlemi birlikte içerir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu5_aydinlatma_ses_4",
@@ -19388,15 +19389,15 @@
       },
       {
         "id": "T2-G4-FEN -INSANV-05",
-        "question": "Geçmişte sesleri kaydetmek ve dinlemek için icat edilen ilk araç olan \"fonograf\" kim tarafından icat edilmiştir?",
+        "question": "Bir müzede eski bir kayıt aracı sesi bir yüzeye iz olarak kaydediyor; sonra izler okunup ses dinletiliyor. Yeni bir araç konuşmayı dosya olarak saklıyor. İki aracın ortak işlevi nedir?",
         "choices": [
-          "Alexander Graham Bell",
-          "Thomas Edison",
-          "Guglielmo Marconi",
-          "Isaac Newton"
+          "Sesi sonra tekrar dinlemek üzere saklamak",
+          "Yalnız o anda duyulan sesi yükseltmek",
+          "Hiç değişmeden aynı tür yüzeye yazmak",
+          "Konuşmayı ışık huzmesine çevirmek"
         ],
-        "correctAnswer": 1,
-        "explanation": "Fonograf Edison icadıdır",
+        "correctAnswer": 0,
+        "explanation": "Eski araç sesi fiziksel izlerle, yeni araç dosyayla saklıyor. Saklama yöntemleri farklı ama ikisi de sesin daha sonra yeniden dinlenebilmesini sağlıyor.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu5_aydinlatma_ses_6",
@@ -19420,15 +19421,15 @@
       },
       {
         "id": "T2-G4-FEN -INSANV-07",
-        "question": "Ses kirliliği (gürültü) ile ilgili aşağıdakilerden hangisi insan sağlığını etkileyen bir durum **değildir**?",
+        "question": "Okul iki deneme yapıyor. Teneffüste yakındaki sınıfın kapısı açıkken içeriye daha çok gürültü geliyor, kapı kapalıyken daha az geliyor. Ders sırasında da dışarıda konuşma olduğunda hangi öneri bu kanıttan yararlanır?",
         "choices": [
-          "İşitme kaybına neden olabilir.",
-          "Aşırı stres, sinirlilik ve dikkat dağınıklığı yapar.",
-          "Görme bozukluklarına sebep olur.",
-          "Kalp atışının hızlanmasına ve uykusuzluğa neden olur."
+          "Kapatmak güvenliyse kapıyı kapatıp sınıftaki gürültüyü yeniden kontrol etmek",
+          "Dışarıdaki konuşma çok duyulsun diye kapıyı açık tutmak",
+          "Sınıfın aydınlatmasını güçlendirip sesin kendiliğinden azalmasını beklemek",
+          "Bütün dış seslerin tamamen yok olacağını varsaymak"
         ],
-        "correctAnswer": 2,
-        "explanation": "Yüksek gürültü işitme ve uyku üzerinde etkili olabilir; doğrudan görme bozukluğu ses kirliliğinin tipik etkisi değildir.",
+        "correctAnswer": 0,
+        "explanation": "Denemede kapı kapalıyken içeriye ulaşan ses azalmış. Bu düzenleme ders sırasında da denenebilir; etkisi yeniden ölçülmeli. Kapıyı kapatmak her sesi bütünüyle yok edecek demek değildir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu5_aydinlatma_ses_8",
@@ -19452,19 +19453,20 @@
       },
       {
         "id": "T2-G4-FEN -INSANV-09",
-        "question": "Yarasa ve yunus gibi hayvanların yönlerini ve avlarını bulma yeteneklerinden esinlenerek icat edilen, denizaltılarda kullanılan ses teknolojisi nedir?",
+        "question": "Bir araştırma teknesi suya ses gönderiyor. Ses bir cisimden yansıyor ve tekneye geri dönüyor. Sesin suda yayılma hızı iki denemede aynıysa hangi cisim tekneden daha uzaktadır?",
         "choices": [
-          "Fonograf",
-          "Radar",
-          "Sonar",
-          "Gramofon"
+          "A, çünkü yankısı daha erken döndü.",
+          "B, çünkü kendi sesini üretti.",
+          "B, çünkü sesin gidip dönmesi daha uzun sürdü.",
+          "İkisi aynı uzaklıkta, çünkü aynı ses gönderildi."
         ],
         "correctAnswer": 2,
-        "explanation": "Yarasa ve yunus gibi hayvanların yönlerini ve avlarını bulma yeteneklerinden esinlenerek icat edilen, denizaltılarda kullanılan ses teknolojisi 'Sonar' olarak bilinir.",
-        "image": null,
+        "explanation": "Yankı süresi sesin cisme gidip geri dönmesini kapsar. Hız aynıyken süre uzarsa toplam yol uzar. B’nin yankısı 4 birimde, A’nınki 2 birimde dönmüş; B daha uzaktadır.",
+        "image": "images/tests/g4-light-sound-echo-times-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_fen_konu5_aydinlatma_ses_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Teknede gönderilen sesin yankı süreleri: A cisminden 2 birim, B cisminden 4 birim."
       },
       {
         "id": "T2-G4-FEN -INSANV-10",
