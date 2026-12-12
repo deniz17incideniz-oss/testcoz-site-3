@@ -22,3 +22,7 @@ Yerel ve bağlı otomasyon aramasında soru düzenleyen bir zamanlanmış görev
 | P1 | Favoriler ve diğer V8 istekleri | Henüz uygulanmadı. |
 
 `Generate Test HTML` iş akışının DOCX kaynaklı test üreten işi [PR #109](https://github.com/deniz17incideniz-oss/testcoz-site-3/pull/109) ile koşul kullanılarak duraklatıldı; GitHub ayarlarındaki iş akışı durumu değiştirilmedi. Görünen en son çalışması 10 Haziran 2026 tarihli, bu nedenle Aralık ayındaki değişikliklerin kaynağı olduğu doğrulanmadı. Açık editoryal PR #105 korunuyor. Kalite kontrolleri ve dağıtım iş akışları değiştirilmedi.
+
+## V9 — bağlantılı öğrenme
+
+Test sonuçlarından aynı testin çalışma kâğıdına, eşleşen konularda atölyeye ve paneldeki konu kartlarından ilgili araca bağlantı ekleniyor. Atölye bağlantısı doğru aracı açıp ilgili ders sayfasına dönüş sunuyor. Eşleşmeler merkezî ve sınırlı; bulunmayan eşleşmeler gösterilmiyor. Yayın durumu ilgili PR ve deployment üzerinden doğrulanmalı. Yanlış defteri, favoriler, diğer araçlar ve V9'un kalan kapsamı bu değişiklikle tamamlanmış değildir.

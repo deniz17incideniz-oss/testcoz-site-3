@@ -6,7 +6,15 @@
   const exercises={fraction:[{whole:4,part:3},{whole:5,part:2},{whole:8,part:5}],clock:[{hour:3,minute:30},{hour:9,minute:15},{hour:12,minute:45}],multiply:[{groups:3,each:4},{groups:5,each:2},{groups:4,each:6}],numberline:[{start:0,value:4},{start:10,value:17},{start:20,value:23}],place:[{hundreds:2,tens:4,ones:3},{hundreds:5,tens:0,ones:8},{hundreds:1,tens:9,ones:2}]};
   const extra=window.TestCozExtraWorkshop || {};
   Object.entries(extra).forEach(([id, tool])=>{names[id]=[tool.name,tool.description];defaults[id]=tool.defaults;exercises[id]=tool.exercises;});
-  let current='fraction',mode='explore',data=copy(defaults.fraction),practiceIndex=0;
+  const params = new URLSearchParams(location.search);
+  const chosen = params.get('arac');
+  let current=Object.hasOwn(names, chosen) ? chosen : 'fraction',mode='explore',data=copy(defaults[current]),practiceIndex=0;
+  const related = window.TestCozLearningLinks && window.TestCozLearningLinks.workshop(params.get('sinif'), params.get('ders'), params.get('konu'));
+  if (related && chosen === current && new URL(related, location.origin).searchParams.get('arac') === current) {
+    const back = document.getElementById('related-tests');
+    back.href = '/ders/' + encodeURIComponent(params.get('sinif')) + '-sinif-' + encodeURIComponent(params.get('ders')) + '.html';
+    back.hidden = false;
+  }
   function copy(x){return {...x};}
   function numberControl(id,label,value,min,max,step=1){return `<div class="control"><label for="${id}">${label}</label><input id="${id}" data-field="${id}" type="number" min="${min}" max="${max}" step="${step}" value="${value}" inputmode="numeric"></div>`;}
   function fractionVisual(d,hide){
