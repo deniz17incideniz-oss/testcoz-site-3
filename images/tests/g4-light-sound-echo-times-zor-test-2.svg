@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="192" viewBox="0 0 460 192">
+<rect width="460" height="192" rx="16" fill="#edf5fa"/>
+<g font-family="system-ui, sans-serif" fill="#19344a">
+<text x="22" y="36" font-size="25" font-weight="700">Yankının dönüş süresi (birim)</text>
+<rect x="18" y="54" width="424" height="54" rx="10" fill="#fff" stroke="#8ba2b3"/><text x="30" y="88" font-size="20" font-weight="700">A cismi</text><rect x="131" y="73" width="116" height="18" rx="4" fill="#3a6a92"/><text x="256" y="89" font-size="20" font-weight="700">2</text><rect x="18" y="118" width="424" height="54" rx="10" fill="#fff" stroke="#8ba2b3"/><text x="30" y="152" font-size="20" font-weight="700">B cismi</text><rect x="131" y="137" width="232" height="18" rx="4" fill="#2a765b"/><text x="372" y="153" font-size="20" font-weight="700">4</text>
+</g>
+</svg>

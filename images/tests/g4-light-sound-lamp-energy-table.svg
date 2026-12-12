@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="247" viewBox="0 0 460 247">
+<rect width="460" height="247" rx="16" fill="#edf5fa"/>
+<g font-family="system-ui, sans-serif" fill="#19344a">
+<text x="22" y="36" font-size="25" font-weight="700">Aydınlatma: güç ve süre</text>
+<rect x="17" y="55" width="426" height="84" rx="10" fill="#fff" stroke="#8ba2b3"/><text x="29" y="80" font-size="20" font-weight="700">P lambası</text><text x="29" y="106" font-size="21">Güç: 8 W</text><text x="29" y="129" font-size="21">Açık kalma: 3 saat</text><rect x="17" y="149" width="426" height="84" rx="10" fill="#fff" stroke="#8ba2b3"/><text x="29" y="174" font-size="20" font-weight="700">R lambası</text><text x="29" y="200" font-size="21">Güç: 12 W</text><text x="29" y="223" font-size="21">Açık kalma: 2 saat</text>
+</g>
+</svg>

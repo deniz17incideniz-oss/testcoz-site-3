@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="313" viewBox="0 0 460 313">
+<rect width="460" height="313" rx="16" fill="#edf5fa"/>
+<g font-family="system-ui, sans-serif" fill="#19344a">
+<text x="22" y="36" font-size="25" font-weight="700">Fener ve reflektör</text>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#aa511a"/></marker></defs><rect x="17" y="54" width="426" height="116" rx="10" fill="#fff" stroke="#8ba2b3"/><rect x="17" y="178" width="426" height="116" rx="10" fill="#fff" stroke="#8ba2b3"/><text x="30" y="78" font-size="21" font-weight="700">Fener açık</text><text x="30" y="203" font-size="21" font-weight="700">Fener kapalı</text><path d="M77 114h32l12 -9h13v34h-13l-12 -9h-32z" fill="#34627a" stroke="#19344a" stroke-width="2"/><path d="M134 105v34" stroke="#ffd876" stroke-width="6"/><path d="M77 237h32l12 -9h13v34h-13l-12 -9h-32z" fill="#34627a" stroke="#19344a" stroke-width="2"/><path d="M134 228v34" stroke="#5d6b75" stroke-width="6"/><rect x="355" y="96" width="15" height="56" rx="5" fill="#ffd171" stroke="#773f28" stroke-width="3"/><rect x="355" y="218" width="15" height="56" rx="5" fill="#9ba3ab" stroke="#773f28" stroke-width="3"/><path d="M144 111l204 13" stroke="#aa511a" stroke-width="3" fill="none" marker-end="url(#a)"/><path d="M348 124l-202 19" stroke="#aa511a" stroke-width="3" fill="none" marker-end="url(#a)"/><text x="194" y="163" font-size="18">Geri dönen ışık</text><text x="312" y="289" font-size="18">Reflektör</text>
+</g>
+</svg>
