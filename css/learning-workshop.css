@@ -8,3 +8,6 @@
 .workshop-guide h2{margin:0 0 12px;color:#27304a;font-size:1.35rem}
 .workshop-guide p{margin:10px 0}.workshop-guide ul{padding-left:22px}.workshop-guide li{margin:8px 0}
 .tool-categories section{margin:20px 0}.tool-categories h2{font-size:1.15rem;margin:0 0 10px;color:#353078}.tool-nav{grid-template-columns:repeat(4,minmax(0,1fr))}.tool-nav button{text-align:left;padding:15px;display:flex;flex-direction:column;gap:6px;align-items:flex-start}.tool-nav button .tool-icon{font-size:1.5rem;background:#eeedff;border-radius:10px;min-width:42px;text-align:center}.tool-nav button span{font-size:1rem}.tool-nav button small{font-size:.78rem;font-weight:500;color:#475569;line-height:1.4}.tool-nav button b{font-size:.82rem;color:#5145c3;margin-top:auto}.tool-nav button[aria-pressed=true]{background:#f3f1ff}@media(max-width:700px){.tool-nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.practice-counter{margin:0 0 .45rem;color:#45446c;font-size:.875rem;font-weight:700}
+.feedback.guided{background:#edf4ff;color:#243c63}
+#practice-form .actions button{min-height:44px}
