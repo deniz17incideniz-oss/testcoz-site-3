@@ -27,5 +27,6 @@ test('panel displays catalogue topics and does not claim mastery from one result
   const topic = page.locator('.subject-progress li').filter({ hasText: 'Kesirler' });
   await expect(topic).toContainText('daha fazla sonuç gerekli');
   await expect(topic).toContainText('7 soru');
+  await expect(topic.getByRole('link', { name:'Atölyede keşfet' })).toHaveAttribute('href', /arac=fraction.*konu=kesirler/);
   await expect(page.locator('.subject-progress li').filter({ hasText: 'Doğal Sayılar' })).toContainText('Henüz çalışılmadı');
 });

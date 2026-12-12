@@ -202,7 +202,11 @@
     const nextLevel = {kolay:"orta", orta:"zor"}[difficulty];
     const next = tests.find(t => t.classLevel === classLevel && t.subject === test.subject && t.topic === test.topic && t.difficulty === nextLevel);
     const similar = tests.find(t => t.classLevel === classLevel && t.subject === test.subject && t.topic !== test.topic && t.difficulty === difficulty);
-    return (next ? '<a class="btn btn-outline" href="'+utils.escapeHtml(next.pageUrl)+'">Bir Üst Seviyeyi Dene</a>' : '') +
+    const workshop = window.TestCozLearningLinks && window.TestCozLearningLinks.workshop(classLevel, test.subject, test.topic);
+    const worksheet = 'calisma-kagidi.html?' + new URLSearchParams({sinif:classLevel, ders:test.subject, konu:test.topic, zorluk:difficulty, test:testNumber});
+    return (workshop ? '<a class="btn btn-outline" href="' + utils.escapeHtml(workshop) + '">Konuyu atölyede keşfet</a>' : '') +
+      '<a class="btn btn-outline" href="' + utils.escapeHtml(worksheet) + '">Bu testin çalışma kâğıdı</a>' +
+      (next ? '<a class="btn btn-outline" href="'+utils.escapeHtml(next.pageUrl)+'">Bir Üst Seviyeyi Dene</a>' : '') +
       (similar ? '<a class="btn btn-outline" href="'+utils.escapeHtml(similar.pageUrl)+'">Benzer Test Çöz</a>' : '') +
       '<a class="btn btn-outline" href="'+utils.escapeHtml(test.pageUrl)+'">Konuya Dön</a>';
   }

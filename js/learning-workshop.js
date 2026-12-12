@@ -6,7 +6,16 @@
   const exercises={fraction:[{whole:4,part:3},{whole:5,part:2},{whole:8,part:5},{whole:6,part:1,model:"circle"},{whole:4,part:4,model:"chocolate"}],clock:[{hour:3,minute:30},{hour:9,minute:15},{hour:12,minute:45},{hour:6,minute:0},{hour:2,minute:5}],multiply:[{groups:3,each:4},{groups:5,each:2},{groups:4,each:6},{groups:2,each:7},{groups:6,each:3}],numberline:[{start:0,value:4},{start:10,value:17},{start:20,value:23},{start:30,value:38},{start:50,value:50}],place:[{hundreds:2,tens:4,ones:3},{hundreds:5,tens:0,ones:8},{hundreds:1,tens:9,ones:2},{hundreds:8,tens:0,ones:0},{hundreds:0,tens:7,ones:5}]};
   const extra=window.TestCozExtraWorkshop || {};
   Object.entries(extra).forEach(([id, tool])=>{names[id]=[tool.name,tool.description];defaults[id]=tool.defaults;exercises[id]=tool.exercises;});
-  let current='fraction',mode='explore',data=copy(defaults.fraction),practiceIndex=0;
+  const params = new URLSearchParams(location.search);
+  const chosen = params.get('arac');
+  let current=Object.hasOwn(names, chosen) ? chosen : 'fraction',mode='explore',data=copy(defaults[current]),practiceIndex=0;
+  const related = window.TestCozLearningLinks && window.TestCozLearningLinks.workshop(params.get('sinif'), params.get('ders'), params.get('konu'));
+  const relatedTool = related && chosen === current ? new URL(related, location.origin).searchParams.get('arac') : null;
+  const back = document.getElementById('related-tests');
+  if (relatedTool === current) {
+    back.href = '/ders/' + encodeURIComponent(params.get('sinif')) + '-sinif-' + encodeURIComponent(params.get('ders')) + '.html';
+    back.hidden = false;
+  }
   function copy(x){return {...x};}
   function numberControl(id,label,value,min,max,step=1){return `<div class="control"><label for="${id}">${label}</label><input id="${id}" data-field="${id}" type="number" min="${min}" max="${max}" step="${step}" value="${value}" inputmode="numeric"></div>`;}
   function fractionVisual(d,hide){
@@ -115,6 +124,7 @@
     }
   }
   function hint(){if(extra[current])return typeof extra[current].hint==='function'?extra[current].hint(data):extra[current].hint;return {fraction:'Boyalı parça sayısı pay, toplam parça sayısı paydadır.',clock:'Kısa ibre saati, uzun ibre dakikayı gösterir.',multiply:'Eş gruplardaki nesneleri say ya da sayıları çarp.',numberline:'Çizgideki sayılar birer birer artar.',place:'Yüzlükleri 100, onlukları 10 ile çarp ve birlikleri ekle.'}[current];}
-  document.querySelectorAll('[data-tool]').forEach(b=>b.addEventListener('click',()=>{current=b.dataset.tool;practiceIndex=0;data=copy(mode==='explore'?defaults[current]:exercises[current][0]);render();document.querySelector('.workspace').scrollIntoView({block:'start',behavior:'instant'});}));
+  document.querySelectorAll('[data-tool]').forEach(b=>b.addEventListener('click',()=>{current=b.dataset.tool;back.hidden = current !== relatedTool;practiceIndex=0;data=copy(mode==='explore'?defaults[current]:exercises[current][0]);render();document.querySelector('.workspace').scrollIntoView({block:'start',behavior:'instant'});}));
   document.getElementById('explore-mode').addEventListener('click',()=>{mode='explore';data=copy(defaults[current]);render();});document.getElementById('practice-mode').addEventListener('click',()=>{mode='practice';practiceIndex=0;data=copy(exercises[current][0]);render();});document.getElementById('reset-tool').addEventListener('click',()=>{practiceIndex=0;data=copy(mode==='explore'?defaults[current]:exercises[current][0]);render();});render();
+  if (relatedTool === current) document.querySelector('.workspace').scrollIntoView({block:'start',behavior:'instant'});
 })();
