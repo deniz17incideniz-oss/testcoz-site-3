@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="341" viewBox="0 0 460 341">
+<rect width="460" height="341" rx="16" fill="#edf5fa"/>
+<g font-family="system-ui, sans-serif" fill="#19344a">
+<text x="22" y="36" font-size="25" font-weight="700">Bir taş, üç ölçüm</text>
+<rect x="17" y="55" width="426" height="84" rx="10" fill="#fff" stroke="#8ba2b3"/><text x="29" y="80" font-size="20" font-weight="700">1. ölçüm</text><text x="29" y="106" font-size="21">Yalnız taş: 42 g</text><rect x="17" y="149" width="426" height="84" rx="10" fill="#fff" stroke="#8ba2b3"/><text x="29" y="174" font-size="20" font-weight="700">2. ölçüm</text><text x="29" y="200" font-size="21">Yalnız taş: 42 g</text><rect x="17" y="243" width="426" height="84" rx="10" fill="#fff" stroke="#8ba2b3"/><text x="29" y="268" font-size="20" font-weight="700">3. ölçüm</text><text x="29" y="294" font-size="21">Taş ve tabak: 57 g</text>
+</g>
+</svg>
