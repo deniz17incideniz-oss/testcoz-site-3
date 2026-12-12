@@ -18455,31 +18455,32 @@
     "questions": [
       {
         "id": "T2-G4-FEN -YERKAB-01",
-        "question": "Bir pil, kablo ve ampulle kurulan devrede ampul yanmıyor. Kablonun bir ucu pile değmiyorsa ne yapılmalıdır?",
+        "question": "Pilli okul maketindeki K anahtarı kapalı. Çizimde hangi boşluk ampulün devresini kesiyor?",
         "choices": [
-          "Kabloyu pilin kutbuna bağlamak",
-          "Pili masadan uzaklaştırmak",
-          "Ampulün camını boyamak",
-          "Kabloyu kesip atmak"
+          "Anahtarın uçları arasındaki boşluk",
+          "Ampulün sağ ucu ile pile dönen kablonun ucu arasındaki boşluk",
+          "Pilin iki ucu arasında çizilen enerji kaynağı sembolü",
+          "Ampulün yuvarlak sembolünün içindeki çizgiler"
         ],
-        "correctAnswer": 0,
-        "explanation": "Açık bağlantıda elektrik akımı dolaşamaz. Kablonun pile bağlanması devre yolunu tamamlar.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Anahtarın iki ucu birleşik, yani orada devre kesilmiyor. Ampulün sağ tarafında iki uç birbirine değmiyor. Bu boşluk, ampulden pilin öteki ucuna dönen yolu keser.",
+        "image": "images/tests/g4-circuit-return-gap-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_fen_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Pil üstte, ampul altta. Soldaki K anahtarı kapalı. Ampulün sağ ucu ile pile dönen sağ kablo arasında boşluk var."
       },
       {
         "id": "T2-G4-FEN -YERKAB-02",
-        "question": "Bir ampulün yanması için basit elektrik devresinde hangi parçalar arasında kesintisiz yol olmalıdır?",
+        "question": "Bir pilli devre şemasını okurken önce pilin bir ucundan çizgiyi takip ediyorsun. Bir ampulün kapalı yol üzerinde olduğunu göstermek için ne bulmalısın?",
         "choices": [
-          "Kablo ve kâğıt arasında",
-          "Pil, kablo ve ampul arasında",
-          "Yalnız pil ve masa arasında",
-          "Ampul ve pencere arasında"
+          "Çizgi ampulden geçip pilin öteki ucuna kesintisiz dönmeli.",
+          "Yol, ampule ulaşmadan önce açık anahtarda bitmeli.",
+          "Çizgi ampulün tek ucuna ulaşınca durmalı.",
+          "Çizgi yalnızca ampulün adının yanından geçmeli."
         ],
-        "correctAnswer": 1,
-        "explanation": "Pil, kablo ve ampul uygun biçimde bağlanınca akımın dolaşabileceği kapalı yol oluşur.",
+        "correctAnswer": 0,
+        "explanation": "Pilin bir ucundan başla, yol üzerinden ampule ulaş ve ampulün öteki ucundan pilin diğer ucuna dön. Açık anahtar ya da değmeyen bağlantı bu yolu keser.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_fen_2",
@@ -18487,15 +18488,15 @@
       },
       {
         "id": "T2-G4-FEN -YERKAB-03",
-        "question": "Aynı pil ve ampul kullanılan iki devreden birinde anahtar açık, diğerinde kapalıdır. Hangisinde ampul yanar?",
+        "question": "Aynı pilli devre için iki şema var. Birinde ampul sembolü solda, diğerinde sağda; ancak iki çizimde de pilin bir ucundan geçilen sıra pil, kapalı anahtar, ampul ve pilin öteki ucu. Hangisinde ampulün yanması beklenir?",
         "choices": [
-          "İkisinde de kesinlikle yanmaz",
-          "Anahtarın konumu önemli değildir",
-          "Anahtarı kapalı olan devrede",
-          "Anahtarı açık olan devrede"
+          "Yalnız sembolü sağda olan şemadaki devrede",
+          "Yalnız sembolü solda olan şemadaki devrede",
+          "Her ikisinde; parça yerlerinin çizimde değişmesi yolu bozmaz.",
+          "Hiçbirinde; ampulün çizimde mutlaka ortada olması gerekir."
         ],
         "correctAnswer": 2,
-        "explanation": "Kapalı anahtar devre yolunu tamamlar. Açık anahtar akım yolunu keser.",
+        "explanation": "Şemada önemli olan sembolün sayfadaki yeri değil, parçaların nasıl bağlandığıdır. İki yolda da anahtar kapalı ve yol ampul üzerinden pilin öteki ucuna dönüyor. Bu yüzden sağlam parçalarla ikisi de çalışır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_fen_3",
@@ -18551,31 +18552,32 @@
       },
       {
         "id": "T2-G4-FEN -YERKAB-07",
-        "question": "Basit bir devrede iki kablonun uçları birbirine değmiyor. Ampulün yanması için hangisi gereklidir?",
+        "question": "Masadaki pilli maketin lambası bazen yanıp bazen sönüyor. Anahtar hep kapalı ve başka parça değişmiyor. Bu kayıtlardan hangi sonuç çıkarılabilir?",
         "choices": [
-          "Ampulü kâğıda sarmak",
-          "Pili ters çevirmeden çıkarmak",
-          "Uçları uygun biçimde birleştirip devreyi tamamlamak",
-          "Kabloları birbirinden daha da ayırmak"
+          "Ampul bir kez söndüğünde bir daha yanmamıştır.",
+          "Ampulün yanması temasın kurulup kesilmesiyle birlikte değişmiştir.",
+          "Pil her adımda değiştirilmiştir.",
+          "Anahtar açıldığı için ampul sönmüştür."
         ],
-        "correctAnswer": 2,
-        "explanation": "Kablo uçları arasında boşluk varsa kapalı yol oluşmaz. Uygun bağlantı yapıldığında yol tamamlanır.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Temas varken ilk ve üçüncü gözlemde ışık var. Temas kesilince ikinci ve dördüncü gözlemde ışık yok. Anahtar değişmediği için bu kayıt, ışığın bağlantı noktasındaki temasla birlikte değiştiğini gösterir.",
+        "image": "images/tests/g4-circuit-repeat-result-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_fen_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Dört gözlem: 1 uçlar değiyor, ampul yanıyor; 2 uçlar ayrık, ampul sönük; 3 uçlar değiyor, ampul yanıyor; 4 uçlar ayrık, ampul sönük."
       },
       {
         "id": "T2-G4-FEN -YERKAB-08",
-        "question": "Bir çocuk devrede ampulü çıkarıp yerine plastik silgi koyuyor. Ampulün eski yerinde ışık görülür mü?",
+        "question": "Bir öğretmen aynı pilli devrede ampulün ışık vermesini sağlayan bölüm olarak yalnızca ampulün ince telini gösteriyor. Tel kopmuşsa ve dış bağlantılar sağlamsa ne olur?",
         "choices": [
-          "Evet, silgi ampul gibi yanar.",
-          "Yalnız gündüz yanar.",
-          "Pilin rengi değişirse yanar.",
-          "Hayır, silgi ışık veren ampul değildir."
+          "Ampul yanmaz, çünkü içteki tel de akım yolunun parçasıdır.",
+          "Ampul daha güçlü yanar, çünkü içte daha çok boşluk vardır.",
+          "Ampul kesinlikle yanar, çünkü yalnızca dış kablolar önemlidir.",
+          "Ampulün yerine pil ışık vermeye başlar."
         ],
-        "correctAnswer": 3,
-        "explanation": "Plastik silgi ampulün ışık üreten kısmına sahip değildir. Devre yolunda ışık kaynağı kalmaz.",
+        "correctAnswer": 0,
+        "explanation": "Akım yolunun yalnız dış kablolarda değil, ampulün içinde de tamamlanması gerekir. İnce tel kopunca yol ampulün içinde kesilir. Dış bağlantılar sağlam olsa bile ampul ışık vermez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_fen_8",

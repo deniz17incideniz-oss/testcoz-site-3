@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="226" viewBox="0 0 460 226">
+<rect width="460" height="226" rx="16" fill="#edf5fa"/>
+<g font-family="system-ui, sans-serif" fill="#19344a">
+<text x="22" y="36" font-size="25" font-weight="700">Ampulün dönüş yolu</text>
+<rect x="17" y="54" width="426" height="153" rx="10" fill="#fff" stroke="#8ba2b3"/><path d="M94 111V90H223 M235 90H364V178H278 M213 178H94V141" fill="none" stroke="#244760" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M223 75v30 M235 81v18" fill="none" stroke="#244760" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="229" cy="178" r="16" fill="#fff" stroke="#244760" stroke-width="3"/><path d="M219 168l20 20m0 -20l-20 20" fill="none" stroke="#244760" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M94 111v30" fill="none" stroke="#244760" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="94" cy="111" r="3" fill="#fff" stroke="#244760" stroke-width="2"/><circle cx="94" cy="141" r="3" fill="#fff" stroke="#244760" stroke-width="2"/><text x="61" y="137" font-size="20" font-weight="700">K</text><circle cx="278" cy="178" r="3" fill="#244760"/>
+</g>
+</svg>
