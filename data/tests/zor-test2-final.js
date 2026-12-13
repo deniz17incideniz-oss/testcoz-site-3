@@ -17442,19 +17442,20 @@
     "questions": [
       {
         "id": "T2-G4-MATE-SIVIÖL-01",
-        "question": "Bir kapta 3 L meyve suyu vardır. Her biri 250 mL alan 7 bardak dolduruluyor. Kapta kaç mililitre meyve suyu kalır?",
+        "question": "Öğrenciler, çizelgedeki her saatte bir ölçü kabını suyla doldurup aynı depoya boşaltıyor. Depo başta boşsa son eklemeden sonra 2 L suya kaç mililitre kalır?",
         "choices": [
-          "1250 mL",
-          "1750 mL",
-          "2250 mL",
-          "750 mL"
+          "330 mL",
+          "650 mL",
+          "350 mL",
+          "680 mL"
         ],
-        "correctAnswer": 0,
-        "explanation": "3 L = 3000 mL. Bardaklara 7 × 250 = 1750 mL konur; kalan 1250 mL olur.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Çizelgede 09.00, 09.10, 09.20, 09.30 ve 09.40 olmak üzere beş dolum var. 5 × 330 = 1.650 mL. 2.000 − 1.650 = 350 mL kalır. Dört zaman aralığı vardır ama beş dolum yapılır.",
+        "image": "images/tests/g4-liquid-timed-pours-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Dolum saatleri 09.00, 09.10, 09.20, 09.30, 09.40. Kullanılan su kabı bir tam dolumda 330 mL taşır."
       },
       {
         "id": "T2-G4-MATE-SIVIÖL-02",
@@ -17474,19 +17475,20 @@
       },
       {
         "id": "T2-G4-MATE-SIVIÖL-03",
-        "question": "Bir sürahide 1 L 200 mL süt vardır. Sürahiye 650 mL süt eklenip 900 mL süt kullanılıyor. Kaç mililitre süt kalır?",
+        "question": "Görselde su seviyesi güvenli çizgiyi geçmeyecek. Kaptan 450 mL su alındıktan sonra en çok kaç mililitre eklenebilir?",
         "choices": [
-          "1050 mL",
-          "1850 mL",
-          "950 mL",
+          "1.050 mL",
+          "1.500 mL",
+          "600 mL",
           "850 mL"
         ],
-        "correctAnswer": 2,
-        "explanation": "1200 + 650 = 1850 mL süt olur. 1850 − 900 = 950 mL kalır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Kaptan 450 mL alınırsa 1.900 − 450 = 1.450 mL kalır. Güvenli çizgi 2.500 mL olduğundan en çok 2.500 − 1.450 = 1.050 mL eklenir. Kabın 3.000 mL’ye kadar su alması bu sınırı değiştirmez.",
+        "image": "images/tests/g4-liquid-usable-fill-line-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Kabın toplam kapasitesi 3 L. Güvenli üst çizgi 2 L 500 mL. Başlangıçtaki su 1 L 900 mL hizasında."
       },
       {
         "id": "T2-G4-MATE-SIVIÖL-04",
@@ -17506,31 +17508,32 @@
       },
       {
         "id": "T2-G4-MATE-SIVIÖL-05",
-        "question": "Dört eş şişe toplam 6 L su alıyor. Bu şişelerden üçü tamamen doluyken içlerindeki su toplam kaç mililitredir?",
+        "question": "Eş kaplardaki su tek bir boş kaba dökülüyor. Hiç su dökülmeden aktarılırsa toplam kaç mililitre su olur?",
         "choices": [
-          "4500 mL",
-          "1500 mL",
-          "3000 mL",
-          "6000 mL"
+          "1.250 mL",
+          "2.000 mL",
+          "1.750 mL",
+          "1.500 mL"
         ],
-        "correctAnswer": 0,
-        "explanation": "Bir şişe 6000 ÷ 4 = 1500 mL alır. Üç şişede 4500 mL su vardır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Her kap 2.000 mL alır. A’nın sekizde biri 2.000 ÷ 8 = 250 mL; A’da üç pay, yani 750 mL var. B yarı dolu, 1.000 mL var. 750 + 1.000 = 1.750 mL.",
+        "image": "images/tests/g4-liquid-same-jugs-part-fractions-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "İki kabın her birinin kapasitesi 2 L. A’nın sekiz eş miktarından alttaki üçü suyla dolu. B’nin dört eş miktarından alttaki ikisi dolu."
       },
       {
         "id": "T2-G4-MATE-SIVIÖL-06",
-        "question": "Bir akvaryumda 24 L su vardır. Suyun 8 litresi alınıp yerine 11 L 500 mL temiz su konuyor. Akvaryumda kaç mililitre su olur?",
+        "question": "Bir çeşmeden 1 L 250 mL su dolduruluyor. Bunun 400 mL’si bir kaba aktarılıyor, ardından çeşmeden 650 mL daha su alınıp ilk şişeye konuyor. İlk şişe kaç mililitre su içerir?",
         "choices": [
-          "16500 mL",
-          "27500 mL",
-          "19500 mL",
-          "35500 mL"
+          "850 mL",
+          "1.500 mL",
+          "1.900 mL",
+          "1.100 mL"
         ],
         "correctAnswer": 1,
-        "explanation": "24000 − 8000 + 11500 = 27500 mL su olur.",
+        "explanation": "Şişede ilk başta 1.250 mL vardı. Aktarımdan sonra 1.250 − 400 = 850 mL kalır. Yeniden eklenen 650 mL ile toplam 850 + 650 = 1.500 mL olur.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -17538,19 +17541,20 @@
       },
       {
         "id": "T2-G4-MATE-SIVIÖL-07",
-        "question": "Bir aile her gün 2 L 500 mL içme suyu kullanıyor. 20 litrelik bir bidon, üç gün sonra kaç litre su içerir?",
+        "question": "Her musluktan bir dakikada gelen su miktarı kendi içinde değişmiyor. Aynı süreyle açıldıklarında hangi musluk bir dakikada kaç mililitre daha fazla su verir?",
         "choices": [
-          "7 L 500 mL",
-          "15 L",
-          "12 L 500 mL",
-          "17 L 500 mL"
+          "B, 20 mL",
+          "A, 20 mL",
+          "B, 60 mL",
+          "İkisi eşit miktarda verir."
         ],
-        "correctAnswer": 2,
-        "explanation": "Üç günde 3 × 2500 = 7500 mL kullanılır. 20000 − 7500 = 12500 mL, yani 12 L 500 mL kalır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Süreler eşit değil, bu yüzden önce bir dakikaya indirgeriz. A: 360 ÷ 3 = 120 mL; B: 280 ÷ 2 = 140 mL. B bir dakikada 140 − 120 = 20 mL daha fazla su verir.",
+        "image": "images/tests/g4-liquid-equal-time-taps-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "A musluğundan 3 dakikada 360 mL, B musluğundan 2 dakikada 280 mL su ölçüldü."
       },
       {
         "id": "T2-G4-MATE-SIVIÖL-08",
@@ -17586,15 +17590,15 @@
       },
       {
         "id": "T2-G4-MATE-SIVIÖL-10",
-        "question": "Bir market 12 adet 500 mL ve 8 adet 750 mL meyve suyu sattı. Toplam kaç litre meyve suyu satıldı?",
+        "question": "Bir etkinlikte 500 mL’lik 12 şişenin her biri yarısına kadar, 750 mL’lik 8 şişenin her biri tamamen dolu. Şişelerde toplam kaç litre su var?",
         "choices": [
-          "20 L",
+          "7 L",
+          "9 L",
           "12 L",
-          "10 L",
-          "15 L"
+          "6 L"
         ],
         "correctAnswer": 1,
-        "explanation": "12 × 500 = 6000 mL ve 8 × 750 = 6000 mL. Toplam 12000 mL = 12 L.",
+        "explanation": "Yarım şişeler 500 ÷ 2 = 250 mL su içerir. 12 × 250 = 3.000 mL; tam şişelerde 8 × 750 = 6.000 mL. 9.000 mL, 9 L eder.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
