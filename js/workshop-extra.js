@@ -37,5 +37,19 @@
       prompt:'Heceleri sırayla birleştir. Oluşan kelimeyi yaz.', answer:d=>words[d.word-1].join(''), hint:'Heceleri soldan sağa boşluk bırakmadan birleştir.', explanation:d=>`Heceler sırayla ${words[d.word-1].join(' ve ')}. Birleştirince ${words[d.word-1].join('')} kelimesi oluşur.`
     }
   };
+  const vocabulary = [
+    {en:'red', tr:'kırmızı', drawing:'<circle cx="160" cy="110" r="65" fill="#d92d45"/>'},
+    {en:'blue', tr:'mavi', drawing:'<circle cx="160" cy="110" r="65" fill="#2563eb"/>'},
+    {en:'apple', tr:'elma', drawing:'<path d="M160 76 C120 40 84 85 100 135 C111 175 136 181 160 169 C184 181 209 175 220 135 C236 85 200 40 160 76Z" fill="#dc3545"/><path d="M160 76 Q160 48 180 35" fill="none" stroke="#375b32" stroke-width="8"/><ellipse cx="187" cy="47" rx="20" ry="10" fill="#4d994e" transform="rotate(-25 187 47)"/>'},
+    {en:'book', tr:'kitap', drawing:'<path d="M160 70 Q125 52 80 65 V155 Q125 143 160 160 Q195 143 240 155 V65 Q195 52 160 70Z" fill="#e7e9ff" stroke="#5145c3" stroke-width="6"/><path d="M160 70 V160 M98 88 H140 M180 88 H222 M98 108 H140 M180 108 H222" stroke="#5145c3" stroke-width="4"/>'},
+    {en:'pencil', tr:'kalem', drawing:'<g transform="rotate(-35 160 110)"><rect x="138" y="35" width="44" height="125" fill="#fbbf24" stroke="#92400e" stroke-width="4"/><path d="M138 160 L160 193 L182 160Z" fill="#f5ca9b" stroke="#92400e" stroke-width="4"/><path d="M154 185 L160 193 L166 185Z" fill="#334155"/><rect x="138" y="25" width="44" height="20" rx="5" fill="#fb7185" stroke="#92400e" stroke-width="4"/></g>'}
+  ];
+  tools.english = {
+    name:'İngilizce kelime kartları', description:'Renkleri ve günlük nesneleri görsellerle öğren.', subject:'İNGİLİZCE',
+    defaults:{card:1}, exercises:vocabulary.map((_,i)=>({card:i+1})),
+    content(d) { const word=vocabulary[d.card-1]; return {controls:controls('card','Kart numarası',d.card,1,vocabulary.length),visual:svg(word.tr,word.drawing),summary:`İngilizce: <strong lang="en">${word.en}</strong> · Türkçe: ${word.tr}`}; },
+    prompt:'Görseldekinin İngilizcesini yaz.', answer:d=>vocabulary[d.card-1].en,
+    hint:d=>`Türkçesi: ${vocabulary[d.card-1].tr}.`, explanation:d=>`${vocabulary[d.card-1].tr} İngilizcede ${vocabulary[d.card-1].en} demektir.`
+  };
   window.TestCozExtraWorkshop = tools;
 })();
