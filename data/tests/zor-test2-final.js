@@ -6050,29 +6050,30 @@
     "questions": [
       {
         "id": "T2-G2-MATE-SAYILA-11",
-        "question": "Bir çiftlikte 36 inek, ineklerden 18 fazla koyun vardır. Bu çiftlikte toplam kaç hayvan vardır?",
+        "question": "Aynı bütün şeritten ayrılan boyalı bölümün miktarını değiştirmeden hangi değişiklik yapılabilir?",
         "choices": [
-          "54",
-          "84",
-          "90"
+          "K’daki boyalı yarımı L’deki gibi iki boyalı çeyrek yapmak",
+          "K’daki boyalı bölümü tek çeyrek yapmak",
+          "K’daki boyalı kısmı üç çeyreğe çıkarmak"
         ],
-        "correctAnswer": 2,
-        "explanation": "Koyun: 36+18=54. Toplam: 36+54=90",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "K iki eş parçalı ve bir yarımı boyalı. L’ye bakınca aynı uzunluğun iki eş çeyrek kapladığını görürüz. Çizgi eklendi ama boyalı uzunluk değişmedi.",
+        "image": "images/tests/g2-num2-split-without-loss-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu2_toplama_cikarma_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "K ve L aynı uzunlukta. K’da iki eş parçanın biri, L’de dört eş parçanın ikisi boyalı. Boyalı kısımlar aynı hizada bitiyor."
       },
       {
         "id": "T2-G2-MATE-SAYILA-12",
-        "question": "Ayşe 65 sayfalık bir hikaye kitabının 1. gün 24 sayfasını, 2. gün 19 sayfasını okudu. Ayşe'nin kitabı bitirmesi için kaç sayfası kalmıştır?",
+        "question": "Bir kâğıt şerit dört eş parçaya ayrıldı. Ayşe bir parçayı, Efe iki parçayı aldı. Kalan bölümün büyüklüğü nedir?",
         "choices": [
-          "43",
-          "32",
-          "22"
+          "Yarım",
+          "Bir çeyrek",
+          "Bir bütün"
         ],
-        "correctAnswer": 2,
-        "explanation": "Okunan: 24+19=43. Kalan: 65-43=22",
+        "correctAnswer": 1,
+        "explanation": "Başta dört çeyrek vardı. Öğrenciler bir ve iki çeyrek, toplam üç parça aldı. Dört parçadan biri kaldı; o da bir çeyrektir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu2_toplama_cikarma_2",
@@ -6080,29 +6081,30 @@
       },
       {
         "id": "T2-G2-MATE-SAYILA-13",
-        "question": "\" 45 + ? = 82 \" işleminde \"?\" yerine yazılması gereken sayı kaçtır?",
+        "question": "Ece’nin aldığı ürün 1 TL 25 kuruş. Cüzdanındaki paralarla ürünü alırsa kaç kuruşu kalır?",
         "choices": [
-          "47",
-          "27",
-          "37"
+          "50 kuruş",
+          "100 kuruş",
+          "75 kuruş"
         ],
         "correctAnswer": 2,
-        "explanation": "Toplananı bulmak için 82 - 45 = 37",
-        "image": null,
+        "explanation": "Cüzdanda 1 TL + 50 kr + 25 kr + 25 kr, yani 200 kuruş var. Ürün 125 kuruş. Bir lira ve 25 kuruşu verince 50 + 25 = 75 kuruş kalır.",
+        "image": "images/tests/g2-num2-wallet-remainder-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu2_toplama_cikarma_3",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Cüzdanda bir 1 TL, bir 50 kuruş ve iki 25 kuruş var."
       },
       {
         "id": "T2-G2-MATE-SAYILA-14",
-        "question": "Eksilenin 74, çıkanın 28 olduğu bir çıkarma işleminde fark (kalan) kaçtır?",
+        "question": "Atlas iki tane 50 kuruşu dört tane 25 kuruşla değiştirdi. Değişimden sonra ne oldu?",
         "choices": [
-          "54",
-          "56",
-          "46"
+          "Para sayısı arttı, toplam değeri değişmedi.",
+          "Toplam değer iki katına çıktı.",
+          "Para sayısı ve değer azaldı."
         ],
-        "correctAnswer": 2,
-        "explanation": "74 - 28 = 46",
+        "correctAnswer": 0,
+        "explanation": "Önce 50 + 50, sonra 25 + 25 + 25 + 25 kuruş var. İkisi de 100 kuruş, yani 1 TL. Yalnız parça sayısı 2’den 4’e çıktı.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu2_toplama_cikarma_4",
@@ -6110,29 +6112,30 @@
       },
       {
         "id": "T2-G2-MATE-SAYILA-15",
-        "question": "Bir otobüste 42 yolcu vardır. İlk durakta otobüsten 15 kişi inmiş, 8 kişi binmiştir. Otobüs hareket ettiğinde içinde kaç yolcu vardır?",
+        "question": "Ders A saatinde başladı, B saatinde bitti. Dersten geçen süre için hangisi doğrudur?",
         "choices": [
-          "27",
-          "35",
-          "49"
+          "Bir tam saat geçti.",
+          "Bir çeyrek saat geçti.",
+          "Yarım saat geçti."
         ],
         "correctAnswer": 1,
-        "explanation": "42 - 15 = 27 (kalan). 27 + 8 = 35 (son durum)",
-        "image": null,
+        "explanation": "A saati 10.45, B saati 11.00. Yelkovan 9’dan 12’ye gidene kadar 15 dakika, yani çeyrek saat geçer.",
+        "image": "images/tests/g2-num2-quarter-cross-hour-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu2_toplama_cikarma_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A saatinde uzun yelkovan 9’da, kısa akrep 11’e yakın. B saatinde uzun yelkovan 12’de, kısa akrep tam 11’de."
       },
       {
         "id": "T2-G2-MATE-SAYILA-16",
-        "question": "5_\n-24\n----\n32\nYukarıdaki çıkarma işleminde \"_\" yerine hangi rakam gelmelidir?",
+        "question": "Bir görev çarşamba başlıyor ve bir hafta sonra, aynı gün bitiyor. Bir öğrenci bitişe salı yazmış. Nasıl düzeltmeli?",
         "choices": [
-          "6",
-          "7",
-          "8"
+          "Perşembe yapmalı.",
+          "Pazartesi yapmalı.",
+          "Çarşamba yapmalı."
         ],
-        "correctAnswer": 0,
-        "explanation": "Eksilenin birler basamağı: _ - 4 = 2 ise _ = 6",
+        "correctAnswer": 2,
+        "explanation": "Bir hafta yedi gün sürer. Çarşambadan yedi gün ileri gidilince haftanın aynı gününe, sonraki çarşambaya ulaşılır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu2_toplama_cikarma_6",
@@ -6140,29 +6143,30 @@
       },
       {
         "id": "T2-G2-MATE-SAYILA-17",
-        "question": "Ahmet'in 50 TL'si vardı. 24 TL'ye defter, 12 TL'ye boya kalemi aldı. Ahmet'in geriye kaç TL'si kaldı?",
+        "question": "Cetvelde A şeridi 0’dan, B şeridi 3’ten başlıyor. Bitiş noktalarını da incele. Hangi sonuç doğrudur?",
         "choices": [
-          "14",
-          "36",
-          "26"
+          "B’nin boyu 9 cm’dir.",
+          "A, B’den 1 cm uzundur.",
+          "İkisi de 7 cm’dir."
         ],
-        "correctAnswer": 0,
-        "explanation": "Harcanan: 24+12=36. Kalan: 50-36=14",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "A 0’dan 7’ye kadar 7 cm. B 3’ten 9’a kadar 9 − 3 = 6 cm. B daha büyük sayıda bitse de A 1 cm daha uzundur.",
+        "image": "images/tests/g2-num2-compare-rulers-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu2_toplama_cikarma_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A şeridi 0 ile 7, B şeridi 3 ile 9 çizgileri arasındadır. Aynı santimetre birimi kullanılmış."
       },
       {
         "id": "T2-G2-MATE-SAYILA-18",
-        "question": "40 sayısından hangi sayıyı çıkarırsak 2 düzine kalem sayısına eşit olur?",
+        "question": "Bir kitabı Ada 4 karış, Ege 5 karış ölçtü. İkisi de boşluk bırakmadı. Bu fark için en uygun açıklama nedir?",
         "choices": [
-          "20",
-          "16",
-          "24"
+          "Ege’nin karışı daha kısa olabilir.",
+          "Kitap Ege ölçünce uzar.",
+          "Ada metre, Ege santimetre kullanmıştır."
         ],
-        "correctAnswer": 1,
-        "explanation": "2 düzine = 24. 40 - ? = 24. Çıkan = 40-24 = 16",
+        "correctAnswer": 0,
+        "explanation": "Kitabın boyu değişmedi. Ölçü birimi kısalınca aynı boyu kapatmak için daha çok birim gerekir. Karşılaştırmayı cetvelle yaparlarsa aynı birimi kullanırlar.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu2_toplama_cikarma_8",
@@ -6170,33 +6174,35 @@
       },
       {
         "id": "T2-G2-MATE-SAYILA-19",
-        "question": "Zihinden 60 - 20 işlemini yapan bir çocuk, bu işlem yerine 6 onluktan 2 onluğu çıkararak 4 onluk (40) bulmuştur. Çocuğun yaptığı bu zihinden işlem stratejisi aşağıdakilerden hangisidir?",
+        "question": "Tartı sonucu gösteriliyor. Hangi öğrenci kütleyi olduğundan az tahmin etmiş ve ölçüme daha yakın kalmıştır?",
         "choices": [
-          "Onlukları çıkararak işlem yapma",
-          "Üzerine sayma",
-          "Sayıları yuvarlama"
+          "A",
+          "B",
+          "C"
         ],
         "correctAnswer": 0,
-        "explanation": "60 ve 20 sayıları 6 onluk ile 2 onluk olarak düşünülmüştür. 6 − 2 = 4 onluk, yani 40 bulunur.",
-        "image": null,
+        "explanation": "Sonuç 550 g. A 500 g ile 50 g az tahmin etti. B 650 g ile fazla, C 400 g ile 150 g az tahmin etti. Az tahmin edenlerden A daha yakın.",
+        "image": "images/tests/g2-num2-nearer-underestimate-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu2_toplama_cikarma_9",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A 500 g, B 650 g, C 400 g tahmin etti. Tartı 550 g gösteriyor."
       },
       {
         "id": "T2-G2-MATE-SAYILA-20",
-        "question": "İki sayının toplamı 85'tir. Büyük sayı 53 olduğuna göre küçük sayı kaçtır?",
+        "question": "Pazartesi 7 Haziran’da başlayan bir hafta çizilmiş. Görselde işaretli son etkinlikten iki gün önceki tarih hangisidir?",
         "choices": [
-          "22",
-          "32",
-          "42"
+          "8 Haziran",
+          "9 Haziran",
+          "10 Haziran"
         ],
         "correctAnswer": 1,
-        "explanation": "85 - 53 = 32",
-        "image": null,
+        "explanation": "Son etkinlik 11 Haziran Cuma. Bir gün geri 10 Haziran Perşembe, iki gün geri 9 Haziran Çarşamba olur.",
+        "image": "images/tests/g2-num2-calendar-back-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu2_toplama_cikarma_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Pazartesi 7, salı 8, çarşamba 9, perşembe 10 ve cuma 11 Haziran. Cuma kutusu koyu çerçeveli."
       }
     ]
   },
