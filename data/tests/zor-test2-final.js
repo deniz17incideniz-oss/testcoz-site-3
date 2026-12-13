@@ -2049,29 +2049,30 @@
       },
       {
         "id": "T2-G1-MATE-KONUMV-03",
-        "question": "Kağıt paralarımızdan hangisi \"mavi\" renklidir ve üzerinde 100 yazar?",
+        "question": "Resim kâğıdı alınacak. Kutulardan hangisindeki para tam yetmez ama fiyatı ödemek için yalnızca 1 TL daha gerekir?",
         "choices": [
-          "10 Lira",
-          "50 Lira",
-          "100 Lira"
+          "A kutusu",
+          "C kutusu",
+          "B kutusu"
         ],
         "correctAnswer": 2,
-        "explanation": "Soruda banknotun üzerinde 100 yazdığı belirtilir. Bu sayı banknotun 100 lira değerinde olduğunu gösterir.",
-        "image": null,
+        "explanation": "Fiyat 12 TL. 1 TL eksik olan tutar 11 TL’dir. A’da 10 TL, B’de 11 TL, C’de 12 TL, D’de 15 TL var. Yalnız B, 1 TL eksik kalır.",
+        "image": "images/tests/g1-money-one-lira-short-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu5_paralar_3",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Resim kâğıdı 12 TL. A kutusunda 10 TL, B’de 11 TL, C’de 12 TL, D’de 15 TL var."
       },
       {
         "id": "T2-G1-MATE-KONUMV-04",
-        "question": "Kumbarasında iki tane 5 Lira olan Zeynep'in toplam kaç lirası vardır?",
+        "question": "Sena’da bir 10 TL ve bir 5 TL oyun kartı var. 10 TL’lik kartıyla defter alırsa elinde hangi kart kalır?",
         "choices": [
-          "15 Lira",
-          "10 Lira",
-          "20 Lira"
+          "15 TL",
+          "5 TL",
+          "10 TL"
         ],
         "correctAnswer": 1,
-        "explanation": "5 + 5 = 10",
+        "explanation": "Sena defteri almak için 10 TL kartını verir. Verilmeyen 5 TL kartı elinde kalır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu5_paralar_4",
@@ -2109,29 +2110,30 @@
       },
       {
         "id": "T2-G1-MATE-KONUMV-07",
-        "question": "Aşağıdakilerden hangisi madeni (bozuk) paralarımızdan biri **değildir**?",
+        "question": "Sepetteki iki ürünü almak için eldeki para yeter mi?",
         "choices": [
-          "5 Kuruş",
-          "25 Kuruş",
-          "10 Lira"
+          "Hayır, 1 TL eksik.",
+          "Evet, tam yeter.",
+          "Evet, 3 TL artar."
         ],
-        "correctAnswer": 2,
-        "explanation": "10 Lira kağıt paradır.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Yapıştırıcı 5 TL, etiket 6 TL: ikisinin toplamı 11 TL. Para kartları 10 + 1 = 11 TL eder. Para fiyata eşit olduğundan tam yeter.",
+        "image": "images/tests/g1-money-basket-exact-total-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu5_paralar_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Sepette 5 TL’lik yapıştırıcı ve 6 TL’lik etiket var. Elde 10 TL ve 1 TL oyun kartı var."
       },
       {
         "id": "T2-G1-MATE-KONUMV-08",
-        "question": "Efe, kantinden 7 liraya tost, 3 liraya ayran aldı. Efe kantine toplam ne kadar ödeyecektir?",
+        "question": "Sınıf marketinde Ömer 12 TL’lik bir kâğıt setine 15 TL verir. Satıcı kaç TL geri vermelidir?",
         "choices": [
-          "9 Lira",
-          "10 Lira",
-          "11 Lira"
+          "3 TL",
+          "2 TL",
+          "5 TL"
         ],
-        "correctAnswer": 1,
-        "explanation": "7 + 3 = 10",
+        "correctAnswer": 0,
+        "explanation": "12 TL’ye kaç TL eklenirse 15 TL olur? 12 + 3 = 15 olduğundan satıcı 3 TL geri verir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu5_paralar_8",
@@ -2139,33 +2141,35 @@
       },
       {
         "id": "T2-G1-MATE-KONUMV-09",
-        "question": "Paralarımızın (hem madeni hem kağıt) ön yüzünde kimin resmi bulunur?",
+        "question": "Hangi iki öğrencinin kartlarının toplam değeri aynıdır?",
         "choices": [
-          "Mustafa Kemal Atatürk'ün",
-          "Padişahların",
-          "Meclis binasının"
+          "Ada ve Ece",
+          "Can ve Ece",
+          "Ada ve Can"
         ],
-        "correctAnswer": 0,
-        "explanation": "Türk lirası banknotlarının ve dolaşımdaki standart madeni paraların ön yüzünde Atatürk portresi bulunur.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Ada’da 10 TL ve 1 TL, toplam 11 TL var. Can’da 5 + 5 + 1 = 11 TL var. Ece’de 10 + 5 = 15 TL var. Aynı değeri Ada ve Can oluşturur.",
+        "image": "images/tests/g1-money-equal-wallets-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu5_paralar_9",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Ada’nın kartları 10 TL ve 1 TL. Can’ın kartları 5 TL, 5 TL ve 1 TL. Ece’nin kartları 10 TL ve 5 TL."
       },
       {
         "id": "T2-G1-MATE-KONUMV-10",
-        "question": "Bozuk para cüzdanında üç tane 1 Lira, iki tane 50 Kuruş olan birinin toplam ne kadar parası vardır? (İpucu: İki tane 50 kuruş 1 Lira eder).",
+        "question": "Fiyatlar ucuzdan pahalıya sıralanacak. Kalem hangi iki ürünün arasına gelir?",
         "choices": [
-          "4 Lira",
-          "3 Lira",
-          "5 Lira"
+          "Silgi ile boya",
+          "Ayraç ile boya",
+          "Ayraç ile silgi"
         ],
-        "correctAnswer": 0,
-        "explanation": "3 Lira + 1 Lira (iki 50 kr) = 4 Lira",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Fiyatlar artan sırayla 4, 7, 10 ve 15 TL’dir. Kalem 10 TL; 7 TL’lik ayraçtan pahalı, 15 TL’lik boyadan ucuzdur.",
+        "image": "images/tests/g1-money-price-neighbors-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu5_paralar_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bir panoda dört fiyat var: boya 15 TL, silgi 4 TL, kalem 10 TL, ayraç 7 TL."
       }
     ]
   },
