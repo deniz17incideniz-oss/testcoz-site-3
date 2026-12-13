@@ -1325,18 +1325,19 @@
     "questions": [
       {
         "id": "T2-G1-MATE-SAYILA-01",
-        "question": "Masanın üstünde bir vazo, masanın altında ise bir kedi vardır. Sandalye ise masanın sağındadır.\nBuna göre kedi nerededir?",
+        "question": "Üstteki şablonun içini hangi parçalar boşluk bırakmadan ve üst üste gelmeden doldurur?",
         "choices": [
-          "Masanın üstünde",
-          "Masanın sağında",
-          "Masanın altında"
+          "A",
+          "C",
+          "B"
         ],
         "correctAnswer": 2,
-        "explanation": "Soruda kedinin masanın altında olduğu açıkça belirtilmiştir. Üstte vazo, sağda sandalye vardır.",
-        "image": null,
+        "explanation": "Şablon kare bir gövde ve üzerine oturan bir üçgen çatıdan oluşur. B’de gövdeyle aynı boyda kare, çatıyla aynı boyda üçgen vardır. A’da çatı, C’de kare gövde eksiktir.",
+        "image": "images/tests/g1-shape-fill-house-outline-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu1_uzamsal_geometri_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Üstte kare gövdeli ve üçgen çatılı ev şablonu var. A’da şablon gövdesi kadar iki kare, B’de şablon gövdesi kadar bir kare ve çatısı kadar bir üçgen, C’de şablon çatısı kadar iki üçgen var."
       },
       {
         "id": "T2-G1-MATE-SAYILA-02",
@@ -1355,14 +1356,14 @@
       },
       {
         "id": "T2-G1-MATE-SAYILA-03",
-        "question": "Üç köşesi ve üç kenarı olan, çatıya benzeyen geometrik şeklin adı nedir?",
+        "question": "Elif kapalı bir üçgen çizmek için üç çubuk kullanır. Bir çubuğu kaldırırsa çizimde ne değişir?",
         "choices": [
-          "Kare",
-          "Çember",
-          "Üçgen"
+          "Şekil açık kalır.",
+          "Bir köşe eklenir.",
+          "Kare oluşur."
         ],
-        "correctAnswer": 2,
-        "explanation": "Üçgenin üç kenarı ve üç köşesi vardır. Karenin dört köşesi bulunur; çemberin köşesi yoktur.",
+        "correctAnswer": 0,
+        "explanation": "Bir çubuk kaldırılınca iki uç arasında boşluk kalır. Bu yüzden kalan çizgiler kapalı bir üçgen oluşturmaz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu1_uzamsal_geometri_3",
@@ -1385,14 +1386,14 @@
       },
       {
         "id": "T2-G1-MATE-SAYILA-05",
-        "question": "Dört kenarı ve dört köşesi olan, ancak kenarlarının hepsi birbirine **eşit olmayan** (ikisi uzun, ikisi kısa) şeklin adı nedir?",
+        "question": "Bir kartın her köşesi defter köşesi gibi. Karşılıklı kenarların boyu aynı; üst ve alt kenar öteki ikisinden daha uzun. Kart neye benzer?",
         "choices": [
-          "Dikdörtgen",
-          "Kare",
-          "Üçgen"
+          "Üçgen",
+          "Kare olmayan bir dikdörtgen",
+          "Kare"
         ],
-        "correctAnswer": 0,
-        "explanation": "İkişer uzun ve kısa kenarı bulunan şekil dikdörtgendir. Karenin dört kenarı eşittir; üçgenin üç kenarı vardır.",
+        "correctAnswer": 1,
+        "explanation": "Defter köşesine benzeyen dört köşe var. Üst ve alt kenar daha uzun, yan kenarlar daha kısa. Dolayısıyla şekil dikdörtgendir ama kare değildir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu1_uzamsal_geometri_5",
@@ -1400,18 +1401,19 @@
       },
       {
         "id": "T2-G1-MATE-SAYILA-06",
-        "question": "Ali, kağıda bir madeni para (1 lira) koyup etrafından kalemiyle çiziyor. Ali kağıda hangi şekli çizmiş olur?",
+        "question": "Hangi kartta yuvarlak sınırın içi de boyanmıştır?",
         "choices": [
-          "Çember (Daire)",
-          "Kare",
-          "Üçgen"
+          "B",
+          "A",
+          "İkisinde de"
         ],
         "correctAnswer": 0,
-        "explanation": "Paranın yalnız çevresi çizilince çember oluşur. Çemberin iç bölgesiyle birlikte oluşturduğu şekle daire denir.",
-        "image": null,
+        "explanation": "A’da yalnız yuvarlak sınır çizilidir; bu çizgi çemberdir. B’de sınırın içi de doludur; içiyle birlikte bu şekle daire denir.",
+        "image": "images/tests/g1-shape-border-or-fill-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu1_uzamsal_geometri_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A kartında yalnız yuvarlak bir sınır çizilmiş, içi boyasız. B kartında aynı biçimdeki yuvarlak sınırın içi maviyle boyanmış."
       },
       {
         "id": "T2-G1-MATE-SAYILA-07",
@@ -1438,29 +1440,30 @@
       },
       {
         "id": "T2-G1-MATE-SAYILA-08",
-        "question": "Şekil örüntüsü: \"Üçgen - Kare - Çember - Üçgen - Kare - ?\"\nÖrüntüde soru işareti olan yere hangi şekil gelmelidir?",
+        "question": "Aynı üçlü grup baştan sona tekrar ediyor. Yıldızlı yere hangi şekil gelmelidir?",
         "choices": [
           "Çember",
           "Üçgen",
           "Kare"
         ],
-        "correctAnswer": 0,
-        "explanation": "Üçgen, kare, çember sırası tekrar eder. İkinci üçgende başlayan grubun karesinden sonra çember gelir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "İlk grupta kareden sonra üçgen, sonra çember geliyor. İkinci grupta da yıldız kareden sonra ve çemberden önce. O yere üçgen gelir.",
+        "image": "images/tests/g1-shape-find-middle-pattern-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu1_uzamsal_geometri_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İlk grup soldan sağa kare, üçgen, çember. İkinci grup kare, yıldızla işaretli boş yer, çember."
       },
       {
         "id": "T2-G1-MATE-SAYILA-09",
-        "question": "Aşağıdaki şekillerin hangisinde köşe sayısı en azdır?",
+        "question": "Bir kare ve bir üçgen kartta toplam yedi köşe var. Köşesiz bir kart daha eklenirse toplam kaç köşe olur?",
         "choices": [
-          "Kare",
-          "Üçgen",
-          "Dikdörtgen"
+          "7",
+          "8",
+          "10"
         ],
-        "correctAnswer": 1,
-        "explanation": "Üçgenin 3 köşesi vardır.",
+        "correctAnswer": 0,
+        "explanation": "Karede dört, üçgende üç köşe var. Eklenen kartın köşesi yok. Toplam 4 + 3 = 7 olarak kalır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu1_uzamsal_geometri_9",
@@ -1468,18 +1471,19 @@
       },
       {
         "id": "T2-G1-MATE-SAYILA-10",
-        "question": "Öğretmen, Zeynep'ten tahtaya birbirine tamamen benzeyen 4 düz çizgiyi uç uca birleştirerek bir şekil yapmasını istedi. Zeynep'in çizdiği bu şekil hangisidir?",
+        "question": "İki kartın köşeleri de defter köşesi gibi. Kenar uzunluklarını karşılaştır. Hangi kart kareye benzer?",
         "choices": [
-          "Çember",
-          "Üçgen",
-          "Kare"
+          "Yalnız B",
+          "A ve B",
+          "Yalnız A"
         ],
         "correctAnswer": 2,
-        "explanation": "Seçeneklerde dört eşit kenarlı şekil karedir. Üçgen üç kenarlıdır; çember düz çizgilerden oluşmaz.",
-        "image": null,
+        "explanation": "İki kartta da dört köşe var, üstelik köşeleri aynı biçimde. Ancak kare olmak için dört kenar da aynı boyda olmalı; bu koşulu yalnız A sağlar.",
+        "image": "images/tests/g1-shape-square-clues-two-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu1_uzamsal_geometri_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A kartında dört kenarı eşit ve köşeleri dik bir şekil. B kartında aynı tür dört köşe; üst ve alt kenar, yan kenarlardan uzun."
       }
     ]
   },
@@ -2049,29 +2053,30 @@
       },
       {
         "id": "T2-G1-MATE-KONUMV-03",
-        "question": "Kağıt paralarımızdan hangisi \"mavi\" renklidir ve üzerinde 100 yazar?",
+        "question": "Resim kâğıdı alınacak. Kutulardan hangisindeki para tam yetmez ama fiyatı ödemek için yalnızca 1 TL daha gerekir?",
         "choices": [
-          "10 Lira",
-          "50 Lira",
-          "100 Lira"
+          "A kutusu",
+          "C kutusu",
+          "B kutusu"
         ],
         "correctAnswer": 2,
-        "explanation": "Soruda banknotun üzerinde 100 yazdığı belirtilir. Bu sayı banknotun 100 lira değerinde olduğunu gösterir.",
-        "image": null,
+        "explanation": "Fiyat 12 TL. 1 TL eksik olan tutar 11 TL’dir. A’da 10 TL, B’de 11 TL, C’de 12 TL, D’de 15 TL var. Yalnız B, 1 TL eksik kalır.",
+        "image": "images/tests/g1-money-one-lira-short-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu5_paralar_3",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Resim kâğıdı 12 TL. A kutusunda 10 TL, B’de 11 TL, C’de 12 TL, D’de 15 TL var."
       },
       {
         "id": "T2-G1-MATE-KONUMV-04",
-        "question": "Kumbarasında iki tane 5 Lira olan Zeynep'in toplam kaç lirası vardır?",
+        "question": "Sena’da bir 10 TL ve bir 5 TL oyun kartı var. 10 TL’lik kartıyla defter alırsa elinde hangi kart kalır?",
         "choices": [
-          "15 Lira",
-          "10 Lira",
-          "20 Lira"
+          "15 TL",
+          "5 TL",
+          "10 TL"
         ],
         "correctAnswer": 1,
-        "explanation": "5 + 5 = 10",
+        "explanation": "Sena defteri almak için 10 TL kartını verir. Verilmeyen 5 TL kartı elinde kalır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu5_paralar_4",
@@ -2109,29 +2114,30 @@
       },
       {
         "id": "T2-G1-MATE-KONUMV-07",
-        "question": "Aşağıdakilerden hangisi madeni (bozuk) paralarımızdan biri **değildir**?",
+        "question": "Sepetteki iki ürünü almak için eldeki para yeter mi?",
         "choices": [
-          "5 Kuruş",
-          "25 Kuruş",
-          "10 Lira"
+          "Hayır, 1 TL eksik.",
+          "Evet, tam yeter.",
+          "Evet, 3 TL artar."
         ],
-        "correctAnswer": 2,
-        "explanation": "10 Lira kağıt paradır.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Yapıştırıcı 5 TL, etiket 6 TL: ikisinin toplamı 11 TL. Para kartları 10 + 1 = 11 TL eder. Para fiyata eşit olduğundan tam yeter.",
+        "image": "images/tests/g1-money-basket-exact-total-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu5_paralar_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Sepette 5 TL’lik yapıştırıcı ve 6 TL’lik etiket var. Elde 10 TL ve 1 TL oyun kartı var."
       },
       {
         "id": "T2-G1-MATE-KONUMV-08",
-        "question": "Efe, kantinden 7 liraya tost, 3 liraya ayran aldı. Efe kantine toplam ne kadar ödeyecektir?",
+        "question": "Sınıf marketinde Ömer 12 TL’lik bir kâğıt setine 15 TL verir. Satıcı kaç TL geri vermelidir?",
         "choices": [
-          "9 Lira",
-          "10 Lira",
-          "11 Lira"
+          "3 TL",
+          "2 TL",
+          "5 TL"
         ],
-        "correctAnswer": 1,
-        "explanation": "7 + 3 = 10",
+        "correctAnswer": 0,
+        "explanation": "12 TL’ye kaç TL eklenirse 15 TL olur? 12 + 3 = 15 olduğundan satıcı 3 TL geri verir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu5_paralar_8",
@@ -2139,33 +2145,35 @@
       },
       {
         "id": "T2-G1-MATE-KONUMV-09",
-        "question": "Paralarımızın (hem madeni hem kağıt) ön yüzünde kimin resmi bulunur?",
+        "question": "Hangi iki öğrencinin kartlarının toplam değeri aynıdır?",
         "choices": [
-          "Mustafa Kemal Atatürk'ün",
-          "Padişahların",
-          "Meclis binasının"
+          "Ada ve Ece",
+          "Can ve Ece",
+          "Ada ve Can"
         ],
-        "correctAnswer": 0,
-        "explanation": "Türk lirası banknotlarının ve dolaşımdaki standart madeni paraların ön yüzünde Atatürk portresi bulunur.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Ada’da 10 TL ve 1 TL, toplam 11 TL var. Can’da 5 + 5 + 1 = 11 TL var. Ece’de 10 + 5 = 15 TL var. Aynı değeri Ada ve Can oluşturur.",
+        "image": "images/tests/g1-money-equal-wallets-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu5_paralar_9",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Ada’nın kartları 10 TL ve 1 TL. Can’ın kartları 5 TL, 5 TL ve 1 TL. Ece’nin kartları 10 TL ve 5 TL."
       },
       {
         "id": "T2-G1-MATE-KONUMV-10",
-        "question": "Bozuk para cüzdanında üç tane 1 Lira, iki tane 50 Kuruş olan birinin toplam ne kadar parası vardır? (İpucu: İki tane 50 kuruş 1 Lira eder).",
+        "question": "Fiyatlar ucuzdan pahalıya sıralanacak. Kalem hangi iki ürünün arasına gelir?",
         "choices": [
-          "4 Lira",
-          "3 Lira",
-          "5 Lira"
+          "Silgi ile boya",
+          "Ayraç ile boya",
+          "Ayraç ile silgi"
         ],
-        "correctAnswer": 0,
-        "explanation": "3 Lira + 1 Lira (iki 50 kr) = 4 Lira",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Fiyatlar artan sırayla 4, 7, 10 ve 15 TL’dir. Kalem 10 TL; 7 TL’lik ayraçtan pahalı, 15 TL’lik boyadan ucuzdur.",
+        "image": "images/tests/g1-money-price-neighbors-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu5_paralar_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bir panoda dört fiyat var: boya 15 TL, silgi 4 TL, kalem 10 TL, ayraç 7 TL."
       }
     ]
   },
@@ -2182,29 +2190,30 @@
     "questions": [
       {
         "id": "T2-G1-MATE-GEOMET-01",
-        "question": "Kitap masanın üstünde, çanta masanın altında duruyor. Çanta kitaba göre nerededir?",
+        "question": "Oyuncak yalnız boş karelerden gidebilir. Hedefe ulaşan yönerge hangisidir?",
         "choices": [
-          "Aşağıdadır.",
-          "Yukarıdadır.",
-          "Aynı yerdedir."
+          "Sağa, sağa, yukarı",
+          "Yukarı, sola, sola",
+          "Yukarı, sağa, sağa"
         ],
-        "correctAnswer": 0,
-        "explanation": "Çanta masanın altında, kitap üstündedir; çanta kitaba göre aşağıdadır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Başla’nın hemen sağında kapalı bir kare var. Önce yukarı çıkıp üst sırada iki kere sağa gidince Hedef’e ulaşılır.",
+        "image": "images/tests/g1-position-go-around-closed-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu6_zaman_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İki sıra, üç sütun. Üst sıra boş, boş, Hedef. Alt sıra Başla, kapalı kare, boş."
       },
       {
         "id": "T2-G1-MATE-GEOMET-02",
-        "question": "Yan yana duran üç kutudan kırmızı kutu solda, mavi kutu ortada, yeşil kutu sağdadır. Mavi kutunun sağında hangisi vardır?",
+        "question": "Üç kutudan mavi kutu kırmızının solunda, yeşil kutu kırmızının sağında. İki uçtaki kutular yer değiştirirse ortada hangi renk kalır?",
         "choices": [
-          "Hiçbiri",
-          "Yeşil kutu",
-          "Kırmızı kutu"
+          "Yeşil",
+          "Kırmızı",
+          "Mavi"
         ],
         "correctAnswer": 1,
-        "explanation": "Sıra kırmızı, mavi, yeşildir; mavinin sağında yeşil vardır.",
+        "explanation": "İlk sıra mavi, kırmızı, yeşil. Yalnız uçtaki mavi ile yeşil değişir. Ortadaki kırmızı yerinde kalır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu6_zaman_2",
@@ -2212,29 +2221,30 @@
       },
       {
         "id": "T2-G1-MATE-GEOMET-03",
-        "question": "İki aynı kalemden biri masanın sağında, diğeri solundadır. Kalemlerin hangi özelliği aynıdır?",
+        "question": "Örnek çizimin eşi aranırken boy ve biçim aynı olmalı, renk farklı olmalı. Hangi kart seçilir?",
         "choices": [
-          "Konumları",
-          "Masaya uzaklıkları",
-          "Şekilleri"
+          "A",
+          "B",
+          "C"
         ],
-        "correctAnswer": 2,
-        "explanation": "Kalemler aynı olarak tanımlanmıştır, bu yüzden şekilleri eş; sağ ve sol konumları farklıdır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Örnek büyük mavi yıldızdır. A, aynı boyda ve biçimde ama turuncu. B küçüktür, C’nin biçimi farklıdır; yalnız A iki koşulu da karşılar.",
+        "image": "images/tests/g1-position-same-outline-new-color-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu6_zaman_3",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Örnek büyük mavi yıldız. A aynı boyda turuncu yıldız, B küçük turuncu yıldız, C büyük turuncu yuvarlak."
       },
       {
         "id": "T2-G1-MATE-GEOMET-04",
-        "question": "Ece kapının önünde, Can kapının arkasında bekliyor. Kapının arkasında kim vardır?",
+        "question": "Can kapının bir yanında, Ece karşı yanında. Can, Ece’nin yanına geçiyor. Son durumda hangisi doğru?",
         "choices": [
-          "Can",
-          "Ece",
-          "İkisi de"
+          "Aralarında hâlâ kapı var.",
+          "Can başladığı yerde.",
+          "İkisi kapının aynı yanında."
         ],
-        "correctAnswer": 0,
-        "explanation": "Soruda Can’ın kapının arkasında olduğu açıkça söyleniyor.",
+        "correctAnswer": 2,
+        "explanation": "Başta kapı ikisinin arasındadır. Can kapının öbür tarafına, Ece’nin yanına geçer. Ece yerinde kaldığı için artık aynı taraftadırlar.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu6_zaman_4",
@@ -2242,44 +2252,46 @@
       },
       {
         "id": "T2-G1-MATE-GEOMET-05",
-        "question": "Üç eş fincandan biri diğerlerinin arasında duruyor. Ortadaki fincanın iki yanında kaç fincan vardır?",
+        "question": "Kutudaki fincanlar iki sıraya kondu. Üst sıradaki fincan, alttakilerden hangisiyle aynı boyda?",
         "choices": [
-          "3",
-          "2",
-          "1"
+          "B",
+          "C",
+          "A"
         ],
         "correctAnswer": 1,
-        "explanation": "Üç fincanın ortasındaki seçilince solda bir, sağda bir fincan kalır: toplam 2.",
-        "image": null,
+        "explanation": "A’nın boyu örnekten kısa, B’ninki daha uzun. C’nin altı ve üstü örneğin altı ve üstüyle aynı hizalanıyor. Bu yüzden boyları eşit.",
+        "image": "images/tests/g1-position-compare-cup-heights-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu6_zaman_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Örnek fincan 3 eş aralık yüksekliğinde. A fincanı 2, B fincanı 4 ve C fincanı 3 eş aralık yüksekliğinde."
       },
       {
         "id": "T2-G1-MATE-GEOMET-06",
-        "question": "Bir oyuncak arabanın önünde bir top, arkasında bir küp vardır. Top arabaya göre nerededir?",
+        "question": "Arabanın burnu önce topa doğru bakıyor. Araba yerinde tam ters yöne çevrilince burnu neye bakar?",
         "choices": [
-          "Arkasındadır.",
-          "Altındadır.",
-          "Önündedir."
+          "Küpe",
+          "Topa",
+          "Hem topa hem küpe"
         ],
-        "correctAnswer": 2,
-        "explanation": "Konum soruda verilmiştir: top arabanın önünde durur.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "İlk durumda top önde, küp arkadadır. Araba yerinde ters yöne döndüğünde ön tarafı eski arka tarafa döner, yani küpe bakar.",
+        "image": "images/tests/g1-position-turn-car-opposite-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu6_zaman_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Soldan sağa küp, araba, top. Arabanın burnunu gösteren ok sağa, topa dönük."
       },
       {
         "id": "T2-G1-MATE-GEOMET-07",
-        "question": "Aynı biçimdeki iki kaşık farklı renklere boyanmıştır. Hangi özellikleri yine eş kalır?",
+        "question": "İki kart önce bütünüyle aynı. Bir kartın yalnız kırmızı noktası maviye boyanıyor. Kartların hangi iki özelliği değişmeden kalır?",
         "choices": [
-          "Biçimleri",
-          "Renkleri",
-          "Yerleri"
+          "Rengi ve boyu",
+          "Rengi ve biçimi",
+          "Boyu ve biçimi"
         ],
-        "correctAnswer": 0,
-        "explanation": "Boyama yalnız rengi değiştirir; iki kaşığın biçimi aynı kalır.",
+        "correctAnswer": 2,
+        "explanation": "Boyama yalnız noktanın rengini değiştirir. Karta parça eklenmez, kart kesilmez. Kartların boyu ve biçimi aynı kalır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu6_zaman_7",
@@ -2287,14 +2299,14 @@
       },
       {
         "id": "T2-G1-MATE-GEOMET-08",
-        "question": "Bir sıra soldan sağa Ali, Ece, Can biçimindedir. Ece kimin arasındadır?",
+        "question": "Sırada Ece bir yer sola geçmek için solundaki kişiyle yer değiştiriyor. Ortada şimdi kim var?",
         "choices": [
-          "Can ile kapının",
-          "Ali ile Can’ın",
-          "Ali ile masanın"
+          "Can",
+          "Ali",
+          "Ece"
         ],
         "correctAnswer": 1,
-        "explanation": "Sırada Ece’nin solunda Ali, sağında Can vardır.",
+        "explanation": "Görselde soldan sağa Ali, Ece, Can var. Ece solunda duran Ali’yle yer değiştirir. Yeni sıra Ece, Ali, Can olur; ortada Ali vardır.",
         "image": "images/tests/1-sinif-matematik-konum-ve-es-nesneler-zor-test-2-soru-8.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu6_zaman_8",
@@ -2320,18 +2332,18 @@
             ]
           }
         },
-        "imageAlt": "Soldan sağa Ali, Ece ve Can sıralanmıştır"
+        "imageAlt": "Soldan sağa Ali, Ece, Can dizilmiş; her birinin adı kendi yerinde yazıyor."
       },
       {
         "id": "T2-G1-MATE-GEOMET-09",
-        "question": "İki eş küpün biri kutunun içinde, diğeri kutunun dışındadır. Hangisi farklıdır?",
+        "question": "Kutunun içine konmuş bir küp dışarı çıkarılıp eşinin yanına konuyor. Bu küpün hangi özelliği değişmiştir?",
         "choices": [
-          "Şekilleri",
-          "Köşe sayıları",
-          "Bulundukları yer"
+          "Yeri",
+          "Boyu",
+          "Biçimi"
         ],
-        "correctAnswer": 2,
-        "explanation": "Küpler eş olduğundan şekilleri ve köşe sayıları aynıdır; konumları farklıdır.",
+        "correctAnswer": 0,
+        "explanation": "Küp yalnız kutunun içinden dışına taşındı. Kesilmedi, büyümedi ve biçimi değişmedi. Değişen özelliği bulunduğu yerdir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu6_zaman_9",
@@ -2339,14 +2351,14 @@
       },
       {
         "id": "T2-G1-MATE-GEOMET-10",
-        "question": "Kırmızı kitap mavi kitabın üstünde, sarı kitap mavi kitabın altındadır. En altta hangisi vardır?",
+        "question": "Rafa alttan üste sarı, mavi ve kırmızı kitap dizildi. Bir kitap alındı; şimdi kırmızı kitap sarının hemen üstünde. Hangi kitap alındı?",
         "choices": [
-          "Sarı kitap",
-          "Mavi kitap",
-          "Kırmızı kitap"
+          "Sarı",
+          "Kırmızı",
+          "Mavi"
         ],
-        "correctAnswer": 0,
-        "explanation": "Üstten alta kırmızı, mavi ve sarı sıralanır; en altta sarı kitap vardır.",
+        "correctAnswer": 2,
+        "explanation": "Başta sıra aşağıdan yukarı sarı, mavi, kırmızı. Sarı ve kırmızı rafta kaldığına göre aralarından alınan tek kitap mavidir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu6_zaman_10",
@@ -6521,29 +6533,30 @@
     "questions": [
       {
         "id": "T2-G2-MATE-NESNEL-11",
-        "question": "Bir bütün elmayı ortadan tam iki eşit parçaya bölersek ne elde ederiz?",
+        "question": "Ege B’den H’ye daha az adımda gitmek istiyor fakat X’e basamaz. Hangi yolu seçmelidir?",
         "choices": [
-          "4 çeyrek elma",
-          "2 yarım elma",
-          "2 bütün elma"
+          "A yolunu",
+          "B yolunu",
+          "Her iki yol da uygundur"
         ],
-        "correctAnswer": 1,
-        "explanation": "Bütünün iki eş parçasından her biri yarımdır. Bir elma iki eş parçaya bölününce iki yarım elma elde edilir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "B yolu daha az adımla H’ye varır ama X’in üzerinden geçer. A, X’e basmadan hedefe ulaştıran tek çizili yoldur.",
+        "image": "images/tests/g2-geo2-open-route-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu5_kesirler_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A düz çizgisi 2 aşağı, 4 sağa ve 2 yukarı gidiyor. B kesik çizgisi 4 sağa gidiyor. X, B ile H’nin aynı sırasında, B’nin 2 aralık sağında."
       },
       {
         "id": "T2-G2-MATE-NESNEL-12",
-        "question": "Ayşe, doğum günü pastasını 4 eşit parçaya bölmüş ve 1 parçasını yemiştir. Ayşe pastanın ne kadarını yemiştir?",
+        "question": "B’den H’ye giden bir yolun adım sayısı 7. Aynı B ve H arasında farklı bir yol çizilirse ne kesin olarak aynı kalır?",
         "choices": [
-          "Tamamını",
-          "Yarısını",
-          "Çeyreğini"
+          "Dönüş sayısı",
+          "Gidilen adım sayısı",
+          "Başlangıç ve bitiş noktaları"
         ],
         "correctAnswer": 2,
-        "explanation": "Dört eş parçadan birine çeyrek denir. Ayşe bu parçalardan birini yediği için pastanın çeyreğini yemiştir.",
+        "explanation": "İki yol da B’den başlayıp H’de biter. Araya başka bölümler eklenebilir; bu yüzden adım ve dönüş sayıları değişebilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu5_kesirler_2",
@@ -6551,29 +6564,30 @@
       },
       {
         "id": "T2-G2-MATE-NESNEL-13",
-        "question": "Masada 2 bütün portakal ve 4 yarım portakal vardır. Masadaki portakalların tamamı kaç \"bütün\" portakal eder?",
+        "question": "Üstteki okun ayna görüntüsü hangi noktaya ve hangi yöne çizilmelidir?",
         "choices": [
-          "4",
-          "3",
-          "6"
+          "L’de yukarı bakan ok çizmek",
+          "K’de aşağı bakan ok çizmek",
+          "M’de aşağı bakan ok çizmek"
         ],
-        "correctAnswer": 0,
-        "explanation": "4 yarım portakal = 2 bütün portakal. 2 bütün + 2 bütün = 4 bütün.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Ok üstte çizgiye bir aralık uzakta. Alt tarafta aynı sütunun birinci noktası K’dır. Katlayınca yukarı oku aşağı döner.",
+        "image": "images/tests/g2-geo2-reflect-up-arrow-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu5_kesirler_3",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Yatay çizginin üstünde soldan ilk sütunun birinci noktasında yukarı bakan ok var. Alt tarafta K ilk sütunun birinci, L ilk sütunun ikinci, M ikinci sütunun birinci noktasında."
       },
       {
         "id": "T2-G2-MATE-NESNEL-14",
-        "question": "8 çeyrek dilim karpuz, kaç \"yarım\" dilim karpuz yapar?",
+        "question": "B’den H’ye giden rota önce iki sağa, sonra üç yukarı, en son bir sola gidiyor. H’den B’ye aynı rota izlenirse son hareket nedir?",
         "choices": [
-          "4",
-          "2",
-          "6"
+          "İki sola",
+          "Üç aşağı",
+          "Bir sağa"
         ],
         "correctAnswer": 0,
-        "explanation": "2 çeyrek = 1 yarım. 8 çeyrek = 4 yarım eder.",
+        "explanation": "Dönüşte önce son hareket geri alınır: bir sağa. Ardından üç aşağı gidilir. En son, başlangıçtaki iki sağ adım iki sola yürünerek geri alınır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu5_kesirler_4",
@@ -6581,29 +6595,30 @@
       },
       {
         "id": "T2-G2-MATE-NESNEL-15",
-        "question": "Aşağıdaki geometrik şekillerden hangisi tam olarak \"yarım\"ı gösterecek şekilde boyanmıştır?",
+        "question": "Ece kapıdan çıkınca önce K’ye, sonra H’ye uğrayacak. Bunun için en kısa çizili yol hangisi?",
         "choices": [
-          "Sadece 1 parçası (çeyreği) boyanmış kare",
-          "Tam ortadan iki eşit parçaya ayrılıp 1 parçası boyanmış daire",
-          "Tamamı boyanmış üçgen"
+          "A yolu",
+          "B yolu",
+          "İkisi de geçerli"
         ],
-        "correctAnswer": 1,
-        "explanation": "Yarımı göstermek için bütün iki eş parçaya ayrılıp biri boyanır. Dörtte bir çeyrektir; tamamını boyamak bütünü gösterir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "A düz çizgisi üst sırada K’den geçer ve sonra H’ye iner. B kesik çizgisi alt sıradan geçerek H’ye gider ama K’ye uğramaz.",
+        "image": "images/tests/g2-geo2-visit-k-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu5_kesirler_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "B ile aynı sırada 2 adım sağda K var. A düz çizgisi B’den 4 sağa, 1 aşağı gidiyor. B kesik çizgisi B’den 2 aşağı, 4 sağa, 1 yukarı gidiyor. İkisi de H’de bitiyor."
       },
       {
         "id": "T2-G2-MATE-NESNEL-16",
-        "question": "Ali'nin 12 tane misketi vardır. Misketlerinin yarısını kardeşine vermiştir. Ali'nin kaç misketi kalmıştır?",
+        "question": "Sol tarafa iki kare ve bir daire konmuş. Sağ tarafa ise iki daire ve bir kare konmuş. Noktalar tam karşılıklı olsa da katlama neden deseni çakıştırmaz?",
         "choices": [
-          "4",
-          "8",
-          "6"
+          "Şekil türleri aynı noktalarda eşleşmez.",
+          "Toplam şekil sayıları farklıdır.",
+          "Kesik çizgiye olan uzaklıkların hepsi eşittir."
         ],
-        "correctAnswer": 2,
-        "explanation": "12'nin yarısı 6'dır. 12 - 6 = 6",
+        "correctAnswer": 0,
+        "explanation": "Her iki tarafta üç şekil var ama kare ve dairelerin sayıları aynı değil. Noktalar karşılıklı olsa bile en az bir kare daireye denk gelir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu5_kesirler_6",
@@ -6611,29 +6626,30 @@
       },
       {
         "id": "T2-G2-MATE-NESNEL-17",
-        "question": "Efe'nin 20 lirası vardır. Parasının çeyreği ile dondurma almıştır. Dondurmanın fiyatı kaç liradır?",
+        "question": "Karta bir kare daha ekleyebilirsin. Hangi nokta seçilirse desen kesik çizgiye göre simetrik olur?",
         "choices": [
-          "15",
-          "10",
-          "5"
+          "M",
+          "K",
+          "L"
         ],
-        "correctAnswer": 2,
-        "explanation": "20'nin çeyreğini bulmak için 4'e böleriz. 20 / 4 = 5 TL",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Üst sıradaki iki daire zaten karşılıklı. Altta sol kare çizgiden iki nokta uzakta. Sağda alt sıranın ikinci noktası M’ye kare konursa o da eşleşir.",
+        "image": "images/tests/g2-geo2-add-single-square-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu5_kesirler_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Üst sırada her iki yanda çizgiden bir nokta uzakta daire var. Kare, solda alt sıranın ikinci noktasında. K sağda alt sıranın birinci, L orta sıranın ikinci, M alt sıranın ikinci noktasında."
       },
       {
         "id": "T2-G2-MATE-NESNEL-18",
-        "question": "Aşağıdaki büyüklük sıralamalarından hangisi doğrudur?",
+        "question": "Öğretmen iki yolun da tam 8 adım olduğunu söylüyor. A dört kez yön değiştiriyor, B iki kez. Bir öğrenci ‘B adım bakımından daha kısa’ diyor. Doğru açıklama hangisi?",
         "choices": [
-          "Yarım > Bütün > Çeyrek",
-          "Bütün > Yarım > Çeyrek",
-          "Çeyrek > Yarım > Bütün"
+          "B daha çok adım gerektirir.",
+          "B’nin daha az dönüşü var, adım sayıları aynı.",
+          "A’nın daha az dönüşü var."
         ],
         "correctAnswer": 1,
-        "explanation": "Aynı bütün karşılaştırıldığında bütün iki yarım, yarım iki çeyrek içerir. Bu yüzden bütün > yarım > çeyrek olur.",
+        "explanation": "Dönüş sayısı yolun kaç köşesi olduğunu, adım sayısı ne kadar yüründüğünü söyler. B’de iki dönüş, A’da dört dönüş var; ikisi de sekiz adım.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu5_kesirler_8",
@@ -6641,29 +6657,30 @@
       },
       {
         "id": "T2-G2-MATE-NESNEL-19",
-        "question": "Annem fırından 3 tam ekmek, 2 yarım ekmek ve 4 çeyrek ekmek aldı. Fırından alınan ekmekler toplam kaç \"tam (bütün)\" ekmek eder?",
+        "question": "Mira düz yol yerine kesik yolu izliyor. Başlangıçta hangi hareketi yapar?",
         "choices": [
-          "4",
-          "6",
-          "5"
+          "İki adım yukarı",
+          "Dört adım sağa",
+          "İki adım aşağı"
         ],
-        "correctAnswer": 2,
-        "explanation": "4 çeyrek=1 bütün. 2 yarım=1 bütün. 3 + 1 + 1 = 5 bütün.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Kesik yol B’den doğrudan iki aralık yukarı çıkar. Sonra dört aralık sağa gittiğinde H’ye ulaşır.",
+        "image": "images/tests/g2-geo2-change-first-step-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu5_kesirler_9",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Düz yol B’den 4 sağa, 2 yukarı gidiyor. Kesik yol B’den 2 yukarı çıkıp 4 sağa gidiyor. İkisi de H’de bitiyor."
       },
       {
         "id": "T2-G2-MATE-NESNEL-20",
-        "question": "Bir saatin çeyreği kaç dakikadır? (1 saat = 60 dakika)",
+        "question": "Kâğıt katlandığında biri çizginin sağında, diğeri solunda olan iki işaret üst üste geliyor. Kâğıt açıkken işaretler için hangisi doğrudur?",
         "choices": [
-          "15",
-          "30",
-          "45"
+          "Kat izine uzaklıklarının eşit olması",
+          "İkisinin de kat izinin aynı yanında olması",
+          "İki işaretin de mutlaka çizgi üstünde olması"
         ],
         "correctAnswer": 0,
-        "explanation": "Çeyrek dört eş parçadan biridir. Bir saatin 60 dakikası dörde bölünür: 60 ÷ 4 = 15 dakika.",
+        "explanation": "Çizgi üzerinde olmayan eş işaretler iki ayrı taraftadır. Katlama birini öbürüne taşıdığı için çizgiye olan uzaklıkları eşittir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu5_kesirler_10",
@@ -6684,14 +6701,14 @@
     "questions": [
       {
         "id": "T2-G2-MATE-VERIYE-01",
-        "question": "6 eşit karesel yüzü, 8 köşesi ve 12 ayrıtı (kenarı) olan geometrik cisim hangisidir?",
+        "question": "Sınıf, sınıf panosunda hangi etkinliğin afişine daha çok yer ayıracağını araştırıyor. Hangi soru, öğrencilerden işine yarayan veri toplar?",
         "choices": [
-          "Küre",
-          "Küp",
-          "Silindir"
+          "Afişi hangi renk kalemle yazdın?",
+          "Sınıf panosu kaç metre?",
+          "Panoda hangi etkinliğin afişini daha çok görmek istersin?"
         ],
-        "correctAnswer": 1,
-        "explanation": "Küpün altı yüzü de eş karedir; 8 köşesi ve 12 ayrıtı vardır. Küre ve silindirin bu özellikleri yoktur.",
+        "correctAnswer": 2,
+        "explanation": "Panaya konacak etkinlik afişi seçilecek. Etkinlik adlarını sorup seçimleri saymak işe yarar. Kalem rengi ve panonun boyu bu tercihi ölçmez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu6_geometri_1",
@@ -6699,44 +6716,46 @@
       },
       {
         "id": "T2-G2-MATE-VERIYE-02",
-        "question": "Aşağıdaki geometrik cisimlerden hangisinin hiç köşesi ve ayrıtı (kenarı) **yoktur**?",
+        "question": "Tablodaki sayılar ve kareler aynı oylamayı gösteriyor. Her kare iki oysa boş yere hangi sayı gelmeli?",
         "choices": [
-          "Küre",
-          "Üçgen prizma",
-          "Küp"
+          "10",
+          "8",
+          "4"
         ],
-        "correctAnswer": 0,
-        "explanation": "Kürenin yüzeyi eğridir; köşesi veya ayrıtı yoktur. Küpün ve üçgen prizmanın köşeleri ve ayrıtları bulunur.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Bisiklet satırında dört kare var. Her kare iki oy olduğundan 2 + 2 + 2 + 2 = 8 oy yazılır.",
+        "image": "images/tests/g2-data-complete-square-table-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu6_geometri_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bir kare iki oy. Bisiklet satırında dört kare ve tablo değeri boş. Yürüyüş üç kare ve 6 oy, Paten beş kare ve 10 oy."
       },
       {
         "id": "T2-G2-MATE-VERIYE-03",
-        "question": "Parti şapkası ve dondurma külahı aşağıdaki geometrik cisimlerden hangisine benzer?",
+        "question": "Okulda her öğrenci bir yemiş seçti. Şekil grafiğini hazırlayan kişi bir Fındık seçimini yanlışlıkla Ceviz’e yazdı. Hata düzeltilince hangi seçim öne geçer?",
         "choices": [
-          "Küp",
-          "Silindir",
-          "Koni"
+          "Fındık",
+          "Ceviz",
+          "İkisi eşit kalır"
         ],
-        "correctAnswer": 2,
-        "explanation": "Parti şapkası ve külah, dairesel tabandan tek tepeye daralır. Bu biçim koniye benzer.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "İlk durumda Ceviz 6, Fındık 5. Yanlış oy Ceviz’den silinince 5, Fındık’a eklenince 6 olur. Böylece Fındık öne geçer.",
+        "image": "images/tests/g2-data-move-one-symbol-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu6_geometri_3",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bir kare bir seçim. Ceviz satırında altı kare, Fındık satırında beş kare var."
       },
       {
         "id": "T2-G2-MATE-VERIYE-04",
-        "question": "Bir kare ile bir dikdörtgenin ortak özelliği aşağıdakilerden hangisidir?",
+        "question": "Ece hangi sınıfın daha çok kitap getirdiğini bulmak istiyor. İki sınıf için farklı gün sayılarında kayıt tutmuş. Aynı günleri karşılaştırmak için ilk ne yapmalı?",
         "choices": [
-          "İkisinin de 4 köşesi ve 4 kenarı olması",
-          "Bütün kenar uzunluklarının aynı olması",
-          "İkisinin de hiç köşesinin olmaması"
+          "Sınıf adlarını tablodan silmeli.",
+          "Daha çok kayıt olan sınıfı doğrudan seçmeli.",
+          "Aynı günlere ait kayıtları ayırmalı."
         ],
-        "correctAnswer": 0,
-        "explanation": "Kare de dikdörtgen de dört kenarlı ve dört köşelidir. Dikdörtgenin tüm kenarlarının eşit olması gerekmez.",
+        "correctAnswer": 2,
+        "explanation": "Farklı günleri toplamak karşılaştırmayı değiştirebilir. Her iki sınıf için ortak günlerin kayıtları ayrılırsa aynı süreler karşılaştırılır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu6_geometri_4",
@@ -6744,44 +6763,46 @@
       },
       {
         "id": "T2-G2-MATE-VERIYE-05",
-        "question": "Kibrit çöpleri kullanarak bir üçgen yapmak isteyen Ali, çöpleri kırmadan kullanacaktır. Ali'nin en az kaç kibrit çöpüne ihtiyacı vardır?",
+        "question": "İki grup tabloda birleştiriliyor. En çok oy alan meyve hangisi?",
         "choices": [
-          "2",
-          "4",
-          "3"
+          "Muz",
+          "Armut",
+          "Elma"
         ],
-        "correctAnswer": 2,
-        "explanation": "Üçgenin 3 kenarı vardır.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Elma 5 + 2 = 7, armut 4 + 5 = 9, muz 3 + 4 = 7. En büyük toplam 9 olduğu için armut öndedir.",
+        "image": "images/tests/g2-data-combine-classes-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu6_geometri_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Elma için A 5, B 2; Armut için A 4, B 5; Muz için A 3, B 4 oy verdi."
       },
       {
         "id": "T2-G2-MATE-VERIYE-06",
-        "question": "Pil ve konserve kutusu hangi geometrik cisme örnek olarak gösterilebilir?",
+        "question": "Herkes yalnız bir seçim yaptı. Öğrenci ‘En çok oyu park aldı, demek ki herkes parkı seçti’ diyor. Grafikten hangi cevap verilebilir?",
         "choices": [
-          "Küre",
-          "Silindir",
-          "Kare prizma"
+          "Park birinci ama başka seçimler de var.",
+          "Herkes parkı seçti.",
+          "Kütüphane parktan fazla oy aldı."
         ],
-        "correctAnswer": 1,
-        "explanation": "Silindir biçimindeki pil ve konserve kutusunda iki dairesel taban ve eğri yan yüzey görülür. Kürenin düz tabanı yoktur.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Park altı kareyle birinci. Kütüphane ve müze satırlarında da kareler var. Bu nedenle en yüksek sayı, bütün öğrencilerin tek bir yeri seçtiği anlamına gelmez.",
+        "image": "images/tests/g2-data-leading-not-everyone-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu6_geometri_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bir kare bir oy. Park altı kare; Müze iki kare; Kütüphane üç kare."
       },
       {
         "id": "T2-G2-MATE-VERIYE-07",
-        "question": "\"Geometrik Şekil Örüntüsü: Üçgen - Kare - Daire - Üçgen - Kare - ?\"\nYukarıdaki örüntüde soru işareti olan yere hangi şekil gelmelidir?",
+        "question": "Oy pusulasında seçenekler ‘Resim’ ve ‘Müzik, spor veya başka bir şey’ olarak yazılmış. Kaç öğrencinin müziği seçtiğini bulmak için ne değişmeli?",
         "choices": [
-          "Üçgen",
-          "Kare",
-          "Daire"
+          "Resim daha büyük harfle yazılmalı.",
+          "Müzik ile spor yine aynı satırda kalmalı.",
+          "Müzik ayrı bir seçenek olmalı."
         ],
         "correctAnswer": 2,
-        "explanation": "Üçgen-kare-daire grubu tekrar eder. İkinci grubun üçüncü şekli de daire olmalıdır.",
+        "explanation": "Aynı cevap içinde müzik, spor ve başka seçimler karışır. Müziğin oyu ayrı sayılacaksa müzik için ayrı kutu olmalı.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu6_geometri_7",
@@ -6789,44 +6810,46 @@
       },
       {
         "id": "T2-G2-MATE-VERIYE-08",
-        "question": "4 kenarı vardır. Karşılıklı kenarları birbirine eşittir (ikisi uzun, ikisi kısadır). 4 köşesi vardır.\nÖzellikleri verilen geometrik şekil hangisidir?",
+        "question": "İki grubun çeteleleri gösteriliyor. Hangi cümle doğrudur?",
         "choices": [
-          "Kare",
-          "Üçgen",
-          "Dikdörtgen"
+          "İkinci grup birinci gruptan iki fazla gözlem yaptı.",
+          "Birinci grup ikinci gruptan iki fazla gözlem yaptı.",
+          "İki grup aynı sayıda gözlem yaptı."
         ],
-        "correctAnswer": 2,
-        "explanation": "Dört köşeli, karşılıklı kenarları eşit olan ve iki farklı kenar uzunluğu verilen şekil dikdörtgendir. Karede tüm kenarlar eşittir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Birinci grupta 5 + 3 = 8, ikinci grupta 5 + 1 = 6 gözlem var. 8 − 6 = 2 olduğundan birinci grup iki fazla gözlem yaptı.",
+        "image": "images/tests/g2-data-compare-group-tally-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu6_geometri_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Grup 1: beşlik çetele grubu ve üç ayrı çizgi. Grup 2: beşlik çetele grubu ve bir ayrı çizgi."
       },
       {
         "id": "T2-G2-MATE-VERIYE-09",
-        "question": "Aşağıdaki nesnelerden hangisinin yüzeyi kullanılarak bir \"daire\" çizilebilir?",
+        "question": "Bir kütüphane araştırması ‘Kaç kişi masal seçti?’ sorusu için yapıldı. Tablodaki her kişi bir seçim yaptı. Eldeki tablodan hangi bilgi bulunamaz?",
         "choices": [
-          "Madeni Para (Silindir tabanı)",
-          "Zar (Küp)",
-          "Kibrit Kutusu (Dikdörtgen prizma)"
+          "Masal seçenlerin adları",
+          "Toplam seçim sayısı",
+          "Masal ile şiir arasındaki sayı farkı"
         ],
         "correctAnswer": 0,
-        "explanation": "Paranın düz yüzü daire biçimindedir. Zarın yüzü kare, kibrit kutusunun yüzü dikdörtgendir.",
-        "image": null,
+        "explanation": "Tabloda türlere göre sayılar var. Sayılar toplanabilir veya karşılaştırılabilir, ama isimler yazılmadığı için masalı kimin seçtiği bulunamaz.",
+        "image": "images/tests/g2-data-no-person-names-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu6_geometri_9",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Kitap türlerine göre seçim sayıları: Masal 7, Şiir 4, Öykü 5. Kişilerin adları yazılmamış."
       },
       {
         "id": "T2-G2-MATE-VERIYE-10",
-        "question": "Bir çember ile bir üçgenin toplam köşe sayısı kaçtır?",
+        "question": "Öğrenciler su şişesi getirenleri sayacak. Yanlışlıkla bir öğrenciyi iki kez yazmamak için hangi kayıt yolu daha uygun?",
         "choices": [
-          "4",
-          "3",
-          "0"
+          "Birini her gördüklerinde yeniden bir çizgi çekmek",
+          "Günün sonunda sayıyı tahmin etmek",
+          "Her öğrenci için tek kutu açıp bir kez işaretlemek"
         ],
-        "correctAnswer": 1,
-        "explanation": "Çemberin köşesi 0, üçgenin köşesi 3'tür. 0+3=3",
+        "correctAnswer": 2,
+        "explanation": "Her öğrenci için bir kutu varsa işaretlenmiş öğrenci ikinci kez sayılmaz. Birini yeniden gördükçe çizgi eklemek aynı öğrenciyi iki kez sayabilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu6_geometri_10",
@@ -16581,31 +16604,32 @@
       },
       {
         "id": "T2-G4-MATE-UZUNLU-02",
-        "question": "Bir yolun 2 km 350 m’lik bölümü ve ardından 875 m’si yürünüyor. Toplam kaç metre yürünmüştür?",
+        "question": "A ile C arasında levhada gösterilen yolu kullanacak bir bisikletli, önce B’ye uğruyor. Doğrudan A’dan C’ye giden arkadaşına göre kaç metre daha fazla yol gider?",
         "choices": [
-          "2.350",
-          "3.225",
-          "2.425",
-          "3.125"
+          "1.375 m",
+          "375 m",
+          "325 m",
+          "875 m"
         ],
         "correctAnswer": 1,
-        "explanation": "2 km 350 m = 2.350 m’dir. 875 m eklenince 3.225 m olur.",
-        "image": null,
+        "explanation": "B üzerinden yol 2 km 350 m + 875 m = 2.350 + 875 = 3.225 m. Doğrudan yol 2 km 850 m = 2.850 m. Fark 3.225 − 2.850 = 375 m’dir.",
+        "image": "images/tests/g4-length-detour-distance-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_10_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A–B yolu 2 km 350 m, B–C yolu 875 m, doğrudan A–C yolu 2 km 850 m."
       },
       {
         "id": "T2-G4-MATE-UZUNLU-03",
-        "question": "5 metre kurdele, her biri 25 cm olan parçalara ayrılıyor. Kaç parça elde edilir?",
+        "question": "Bir atölyede 5 m kurdeleden önce 90 cm ayrılıyor. Kalan bölüm 25 cm’lik eş parçalara ayrılacak. Kaç tam parça çıkar ve kaç santimetre artar?",
         "choices": [
-          "15",
-          "125",
-          "20",
-          "25"
+          "16 parça, 10 cm",
+          "16 parça, 15 cm",
+          "17 parça, 10 cm",
+          "20 parça, 0 cm"
         ],
-        "correctAnswer": 2,
-        "explanation": "5 m = 500 cm’dir. 500 ÷ 25 = 20 parça elde edilir.",
+        "correctAnswer": 0,
+        "explanation": "5 m = 500 cm. 90 cm ayrılınca 410 cm kalır. 16 × 25 = 400 cm kullanılır ve 10 cm artar. 17. parça için 25 cm gerektiğinden 10 cm yetmez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_10_3",
@@ -16613,15 +16637,15 @@
       },
       {
         "id": "T2-G4-MATE-UZUNLU-04",
-        "question": "Bir koşucu 800 metrelik parkuru 4 kez dolaşıyor. 5 kilometreye ulaşması için kaç metre daha koşmalıdır?",
+        "question": "Bir koşucu, uzunluğu 800 m olan parkurda 4 tur koşuyor. Sonra parkur boyunca 1 km daha koşuyor. 5 km hedef için geriye kaç metre kalır?",
         "choices": [
-          "3.200",
-          "1.200",
-          "2.800",
-          "1.800"
+          "1.800 m",
+          "600 m",
+          "4.200 m",
+          "800 m"
         ],
         "correctAnswer": 3,
-        "explanation": "Koşulan mesafe 4 × 800 = 3.200 m’dir. 5 km = 5.000 m olduğundan 1.800 m kalır.",
+        "explanation": "Dört tur 4 × 800 = 3.200 m. Buna 1.000 m daha eklenir ve toplam 4.200 m olur. 5 km = 5.000 m; kalan 5.000 − 4.200 = 800 m.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_10_4",
@@ -16629,19 +16653,20 @@
       },
       {
         "id": "T2-G4-MATE-UZUNLU-05",
-        "question": "Bir kalem 145 mm, başka bir kalem 12 cm uzunluğundadır. Uzun olan kalem kaç milimetre daha uzundur?",
+        "question": "Etiketlerdeki iki çubuğa aynı başlangıçtan ölçüm yapılıyor. Kısa olana 1 cm 5 mm uzunluğunda bir parça uç uca eklenirse, öteki çubukla aralarında kaç milimetre fark kalır?",
         "choices": [
-          "25",
-          "133",
-          "13",
-          "265"
+          "25 mm",
+          "40 mm",
+          "10 mm",
+          "15 mm"
         ],
-        "correctAnswer": 0,
-        "explanation": "12 cm = 120 mm’dir. Fark 145 − 120 = 25 mm olur.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Kısa çubuk 12 cm = 120 mm. Ek 1 cm 5 mm = 15 mm, yeni uzunluk 120 + 15 = 135 mm. Diğer çubuk 145 mm olduğundan fark 145 − 135 = 10 mm’dir.",
+        "image": "images/tests/g4-length-compare-after-addition-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_10_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "K çubuğunun etiketinde 145 mm, L çubuğunun etiketinde 12 cm yazıyor; başlangıçları aynı hizaya çizilmiş."
       },
       {
         "id": "T2-G4-MATE-UZUNLU-06",
@@ -16677,19 +16702,20 @@
       },
       {
         "id": "T2-G4-MATE-UZUNLU-08",
-        "question": "Haritadaki bir yürüyüş yolu üç bölümden oluşuyor: 750 m, 1 km 200 m ve 650 m. Yolun toplam uzunluğu hangisidir?",
+        "question": "Çizelgedeki yürüyüşün başlangıçtan son durağa kadar uzunluğu ne kadardır?",
         "choices": [
-          "2 km 500 m",
-          "3 km 600 m",
-          "1 km 600 m",
-          "2 km 600 m"
+          "1 km 800 m",
+          "2 km 800 m",
+          "3 km 500 m",
+          "2 km 100 m"
         ],
         "correctAnswer": 3,
-        "explanation": "Toplam 750 + 1.200 + 650 = 2.600 m, yani 2 km 600 m’dir.",
-        "image": null,
+        "explanation": "A ve B’den geçildiği için üç yol bölümü toplanır. 1 km 200 m = 1.200 m. 750 + 1.200 + 150 = 2.100 m, yani 2 km 100 m. 700 m’lik su noktası bir rota bölümü değildir.",
+        "image": "images/tests/g4-length-route-note-vs-segment-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_10_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Rota sırasıyla başlangıçtan A’ya 750 m, A’dan B’ye 1 km 200 m, B’den bitişe 150 m. A–B bölümü içinde A’dan 700 m sonra bir su noktası var."
       },
       {
         "id": "T2-G4-MATE-UZUNLU-09",
@@ -16709,19 +16735,20 @@
       },
       {
         "id": "T2-G4-MATE-UZUNLU-10",
-        "question": "Bir rafın uzunluğu 120 cm’dir. Genişliği 18 cm olan 6 kutu yan yana dizilince rafta kaç santimetre boşluk kalır?",
+        "question": "Plana göre kutular yerleştirildikten sonra boşluklara eş uzunlukta iki ayraç konacak. Boşluğun tamamını doldurmak için her ayraç kaç santimetre olmalıdır?",
         "choices": [
-          "108",
-          "12",
-          "18",
-          "24"
+          "18 cm",
+          "6 cm",
+          "12 cm",
+          "9 cm"
         ],
         "correctAnswer": 1,
-        "explanation": "Kutular 6 × 18 = 108 cm yer kaplar. Boşluk 120 − 108 = 12 cm’dir.",
-        "image": null,
+        "explanation": "Altı kutunun toplam genişliği 6 × 18 = 108 cm. 120 − 108 = 12 cm boşluk kalır. İki eş ayraç için 12 ÷ 2 = 6 cm gerekir.",
+        "image": "images/tests/g4-length-two-equal-shelf-gaps-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_10_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Raf 120 cm uzunluğunda. Yan yana altı eş kutunun her biri 18 cm genişliğinde. Solda ve sağda eş genişlikte iki ayraç boşluğu işaretli."
       }
     ]
   },
@@ -16754,19 +16781,20 @@
       },
       {
         "id": "T2-G4-MATE-ÇEVREÖ-02",
-        "question": "Çevresi 96 cm olan karenin bir kenarı 3 cm artırılıyor. Yeni çevre kaç santimetredir?",
+        "question": "Şekildeki karenin bütün kenarları, gösterilen miktarda uzatılarak daha büyük bir kare elde ediliyor. Yeni çevre kaç santimetredir?",
         "choices": [
-          "120",
+          "102",
+          "96",
           "108",
-          "99",
-          "102"
+          "99"
         ],
-        "correctAnswer": 1,
-        "explanation": "İlk kenar 96 ÷ 4 = 24 cm, yeni kenar 27 cm’dir. Yeni çevre 4 × 27 = 108 cm olur.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "İlk çevre 96 cm olduğundan eski bir kenar 96 ÷ 4 = 24 cm’dir. Her kenar 3 cm uzar; yeni kenar 27 cm olur. 4 × 27 = 108 cm. Yalnız bir kenarı uzatmak kareyi korumaz.",
+        "image": "images/tests/g4-perimeter-expand-all-square-sides-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_11_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İlk karede çevre 96 cm yazıyor. Yeni karenin her kenarı ilkinden 3 cm daha uzun; bir kenardaki artış 3 cm olarak işaretli."
       },
       {
         "id": "T2-G4-MATE-ÇEVREÖ-03",
@@ -16786,19 +16814,20 @@
       },
       {
         "id": "T2-G4-MATE-ÇEVREÖ-04",
-        "question": "Bir kenarı 35 m olan kare bahçenin çevresine, 4 m genişliğindeki kapı dışında bir sıra tel çekiliyor. Kaç metre tel gerekir?",
+        "question": "Kare koruluğun iki açıklığına tel çekilmeyecek. Diğer yerlerin tamamı boyunca bir sıra tel gerilirse kaç metre tel kullanılır?",
         "choices": [
-          "140",
-          "144",
-          "132",
-          "136"
+          "131",
+          "136",
+          "135",
+          "122"
         ],
-        "correctAnswer": 3,
-        "explanation": "Bahçe çevresi 4 × 35 = 140 m’dir. Kapı boşluğu çıkarılınca 136 m tel gerekir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Kare 35 m kenarlıdır; tam çevre 4 × 35 = 140 m. Açıklıkların toplamı 4 + 5 = 9 m. Kalan sınır 140 − 9 = 131 m’dir.",
+        "image": "images/tests/g4-perimeter-two-openings-square-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_11_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Kare koruluğun her kenarı 35 m. Alt kenarda 4 m’lik, sağ kenarda 5 m’lik iki kesikli açıklık var."
       },
       {
         "id": "T2-G4-MATE-ÇEVREÖ-05",
@@ -16818,31 +16847,32 @@
       },
       {
         "id": "T2-G4-MATE-ÇEVREÖ-06",
-        "question": "Kenarları 14, 17 ve 19 cm olan üçgen çerçevenin çevresine iki kez şerit sarılıyor. Kaç santimetre şerit kullanılır?",
+        "question": "Üçgen çerçeveye iki tur şerit sarılacak. Her turda şeridin uçları birleştiği yerde ayrıca 2 cm üst üste bindiriliyor. Toplam kaç santimetre şerit gerekir?",
         "choices": [
-          "114",
           "100",
-          "50",
-          "86"
+          "98",
+          "104",
+          "102"
         ],
-        "correctAnswer": 1,
-        "explanation": "Üçgenin çevresi 14 + 17 + 19 = 50 cm’dir. İki tur için 2 × 50 = 100 cm gerekir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Bir tam tur 14 + 17 + 19 = 50 cm. Uçları 2 cm üst üste bindirmek için her turda 50 + 2 = 52 cm şerit kullanılır. İki turda 2 × 52 = 104 cm gerekir.",
+        "image": "images/tests/g4-perimeter-double-triangle-wrap-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_11_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Üçgen çerçevenin sol kenarı 14 cm, sağ kenarı 17 cm, alt kenarı 19 cm. Uçların üst üste gelen kısmı 2 cm olarak şemada ayrıca gösterilmiştir."
       },
       {
         "id": "T2-G4-MATE-ÇEVREÖ-07",
-        "question": "Bir dikdörtgenin iki uzun kenarı 5’er cm artırılıp kısa kenarları değiştirilmezse çevresi nasıl değişir?",
+        "question": "Bir pano çerçevesinde karşılıklı uzun kenarlar 3’er cm uzatılıyor; karşılıklı kısa kenarlar 3’er cm kısaltılıyor. Kısa kenarlar sıfırdan büyük kalıyor. Çevre nasıl değişir?",
         "choices": [
-          "20 cm artar.",
-          "Değişmez.",
-          "10 cm artar.",
-          "5 cm artar."
+          "12 cm azalır.",
+          "Aynı kalır.",
+          "6 cm artar.",
+          "6 cm azalır."
         ],
-        "correctAnswer": 2,
-        "explanation": "Çevrede iki uzun kenar bulunur. Her biri 5 cm uzayınca toplam artış 10 cm olur.",
+        "correctAnswer": 1,
+        "explanation": "İki uzun kenar toplam 3 + 3 = 6 cm artar. İki kısa kenar toplam 3 + 3 = 6 cm azalır. Aynı miktar eklenip çıkarıldığı için çevre değişmez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_11_7",
@@ -16882,19 +16912,20 @@
       },
       {
         "id": "T2-G4-MATE-ÇEVREÖ-10",
-        "question": "Kenarları 6 cm ve 10 cm olan iki eş dikdörtgen, 6 cm’lik kenarları tamamen birleşecek şekilde yan yana konuyor. Oluşan büyük dikdörtgenin çevresi kaç santimetredir?",
+        "question": "Alt alta duran üç eş levha, plandaki gibi tam kenarları boyunca birleştirilmiş. Levhalar arasındaki ek yerlerine ip çekilmezse birleşik şeklin dışına kaç santimetre ip gerekir?",
         "choices": [
-          "40",
-          "52",
-          "64",
-          "32"
+          "72",
+          "96",
+          "56",
+          "64"
         ],
-        "correctAnswer": 1,
-        "explanation": "Yeni dikdörtgenin kenarları 6 cm ve 20 cm olur. Çevresi 2 × (6 + 20) = 52 cm’dir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Her levhanın çevresi 2 × (10 + 6) = 32 cm. Ayrı ayrı toplam 3 × 32 = 96 cm. Çizimde her biri 10 cm olan iki ortak kenar var. İkisi de toplamda iki kez sayıldığı için 96 − 2 × (10 + 10) = 56 cm dış sınır kalır.",
+        "image": "images/tests/g4-perimeter-three-stacked-plates-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_11_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Her levha 10 cm yatay ve 6 cm düşey. Üç levha alt alta hizalı. İçte 10 cm uzunluğunda iki yatay ortak kenar kesikli çizilmiş."
       }
     ]
   },
@@ -17273,35 +17304,37 @@
       },
       {
         "id": "T2-G4-MATE-TARTMA-02",
-        "question": "Bir manav 12 kg elmanın 3 kg 750 gramını sabah, 4 kg 500 gramını öğleden sonra sattı. Kaç gram elma kaldı?",
+        "question": "Araç tartım kaydına göre B durağında indirilen yük, A durağında eklenen yükten kaç kilogram daha ağırdır?",
         "choices": [
-          "8250 g",
-          "3750 g",
-          "4250 g",
-          "4750 g"
+          "285 kg",
+          "45 kg",
+          "55 kg",
+          "165 kg"
         ],
         "correctAnswer": 1,
-        "explanation": "12 kg = 12000 g. Satılan 3750 + 4500 = 8250 g; kalan 12000 − 8250 = 3750 g.",
-        "image": null,
+        "explanation": "A’da 1.360 − 1.240 = 120 kg eklendi. B’de 1.360 − 1.195 = 165 kg indirildi. Fark 165 − 120 = 45 kg. Aracın kendi kütlesi değişmediği için her adımda iki ölçümü çıkarırız.",
+        "image": "images/tests/g4-mass-vehicle-record-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Aynı aracın tartım kaydı: Başlangıç 1.240 kg; A’da yük eklendikten sonra 1.360 kg; B’de yük indirildikten sonra 1.195 kg."
       },
       {
         "id": "T2-G4-MATE-TARTMA-03",
-        "question": "Beş eş un paketi toplam 7 kg 500 g geliyor. Bu paketlerden üçü kaç gram gelir?",
+        "question": "Görseldeki paketler açılmadan yeşil kutuya tam 1 kg, mavi kutuya tam 1 kg 200 g konacaktır. Dört paketin her biri yalnız bir kez kullanılacak. Yeşil kutuya hangi paketler konmalıdır?",
         "choices": [
-          "5000 g",
-          "6000 g",
-          "4500 g",
-          "2500 g"
+          "K ve M",
+          "K ve L",
+          "L ve M",
+          "M ve N"
         ],
-        "correctAnswer": 2,
-        "explanation": "7500 ÷ 5 = 1500 g bir paketin kütlesidir. Üç paket 1500 × 3 = 4500 g gelir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "K ile M toplamı 420 + 580 = 1.000 g. Kalan L ile N toplamı 470 + 730 = 1.200 g. Böylece iki kutu da tam istenen kütlede dolar.",
+        "image": "images/tests/g4-mass-two-box-targets-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Dört paketin kütleleri K 420 g, L 470 g, M 580 g, N 730 g."
       },
       {
         "id": "T2-G4-MATE-TARTMA-04",
@@ -17321,19 +17354,20 @@
       },
       {
         "id": "T2-G4-MATE-TARTMA-05",
-        "question": "İki eş kavanozdan biri boşken 180 g geliyor. Her kavanoza 750 g bal konuyor. Dolu iki kavanoz birlikte kaç gramdır?",
+        "question": "Aynı tür küpler kendi aralarında, aynı tür silindirler de kendi aralarında eş kütleli. İki tartım kaydına göre bir küp ile bir silindir birlikte kaç gramdır?",
         "choices": [
-          "1860 g",
-          "1680 g",
-          "1500 g",
-          "1110 g"
+          "620 g",
+          "720 g",
+          "460 g",
+          "360 g"
         ],
-        "correctAnswer": 0,
-        "explanation": "Bir dolu kavanoz 180 + 750 = 930 g; ikisi 930 × 2 = 1860 g gelir.",
-        "image": null,
+        "correctAnswer": 3,
+        "explanation": "İkinci tartımda ilkine göre yalnız bir silindir fazla var. Silindir 720 − 620 = 100 g. İlk tartımdaki silindiri çıkarırsak iki küp 620 − 100 = 520 g, bir küp 260 g eder. Bir küp ile bir silindir 260 + 100 = 360 g gelir.",
+        "image": "images/tests/g4-mass-matched-weighings-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "İlk tartım: 2 küp ve 1 silindir toplam 620 g. İkinci tartım: 2 küp ve 2 silindir toplam 720 g."
       },
       {
         "id": "T2-G4-MATE-TARTMA-06",
@@ -17353,15 +17387,15 @@
       },
       {
         "id": "T2-G4-MATE-TARTMA-07",
-        "question": "Bir aşçı 4 kg pirinci, her biri 125 g pirinç alan kaplara paylaştırdı. 9 kap kullanıldıktan sonra kaç dolu kap kalır?",
+        "question": "Bir depoda 5 kg kumdan her biri tam 360 g alan torbalar dolduruluyor. Dolu torbalardan dördü götürülüyor. Geriye kaç dolu torba ve torbaya konmamış kaç gram kum kalır?",
         "choices": [
-          "27",
-          "19",
-          "23",
-          "32"
+          "9 torba ve 320 g",
+          "10 torba ve 320 g",
+          "9 torba ve 180 g",
+          "13 torba ve 320 g"
         ],
-        "correctAnswer": 2,
-        "explanation": "4000 ÷ 125 = 32 kap doldurulur. Dokuzu kullanılırsa 32 − 9 = 23 kap kalır.",
+        "correctAnswer": 0,
+        "explanation": "5.000 g kumun 13 × 360 = 4.680 gramı 13 torbayı doldurur. 14 torba 5.040 g gerektirdiğinden dolmaz. Dışarıda 5.000 − 4.680 = 320 g kum kalır. Dört dolu torba gidince 13 − 4 = 9 dolu torba kalır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -17369,31 +17403,32 @@
       },
       {
         "id": "T2-G4-MATE-TARTMA-08",
-        "question": "Bir çanta 1 kg 200 g geliyor. İçine 350 gramlık iki kitap ve 180 gramlık bir kalemlik kondu. Çantanın son kütlesi kaç gramdır?",
+        "question": "Paketler, çizelgedeki kütleleri küçükten büyüğe dizilerek rafa konacak. Soldan ikinci ve üçüncü sıradaki paketlerin toplam kütlesi nedir?",
         "choices": [
-          "1730 g",
-          "1980 g",
-          "2280 g",
-          "2080 g"
+          "2 kg 180 g",
+          "2 kg 250 g",
+          "1 kg 990 g",
+          "2 kg 120 g"
         ],
         "correctAnswer": 3,
-        "explanation": "İki kitap 700 g gelir. 1200 + 700 + 180 = 2080 g.",
-        "image": null,
+        "explanation": "Gramla sıralama: N 990, L 1.020, M 1.100, K 1.150. İkinci ve üçüncü L ile M’dir. 1.020 + 1.100 = 2.120 g = 2 kg 120 g.",
+        "image": "images/tests/g4-mass-sort-middle-packs-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Paket etiketleri: K 1 kg 150 g, L 1.020 g, M 1 kg 100 g, N 990 g."
       },
       {
         "id": "T2-G4-MATE-TARTMA-09",
-        "question": "Bir çiftçi 3 ton buğdayın 1250 kilogramını sattı. Kalanı 25 kilogramlık çuvallara koydu. Kaç çuval doldurdu?",
+        "question": "Bir atölyede 2 kg 700 g kilden kütlesi 380 g olan altı eş parça yapılıyor. Artan kil iki eş parçaya ayrılırsa bu küçük parçaların biri kaç gram olur?",
         "choices": [
-          "70",
-          "50",
-          "75",
-          "120"
+          "190 g",
+          "230 g",
+          "210 g",
+          "420 g"
         ],
-        "correctAnswer": 0,
-        "explanation": "3 ton = 3000 kg. Kalan 1750 kg; 1750 ÷ 25 = 70 çuvaldır.",
+        "correctAnswer": 2,
+        "explanation": "Altı parça 6 × 380 = 2.280 g kullanır. 2.700 − 2.280 = 420 g kalır. Kalan kil ikiye eşit ayrılınca bir küçük parça 420 ÷ 2 = 210 g olur.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -17430,19 +17465,20 @@
     "questions": [
       {
         "id": "T2-G4-MATE-SIVIÖL-01",
-        "question": "Bir kapta 3 L meyve suyu vardır. Her biri 250 mL alan 7 bardak dolduruluyor. Kapta kaç mililitre meyve suyu kalır?",
+        "question": "Öğrenciler, çizelgedeki her saatte bir ölçü kabını suyla doldurup aynı depoya boşaltıyor. Depo başta boşsa son eklemeden sonra 2 L suya kaç mililitre kalır?",
         "choices": [
-          "1250 mL",
-          "1750 mL",
-          "2250 mL",
-          "750 mL"
+          "330 mL",
+          "650 mL",
+          "350 mL",
+          "680 mL"
         ],
-        "correctAnswer": 0,
-        "explanation": "3 L = 3000 mL. Bardaklara 7 × 250 = 1750 mL konur; kalan 1250 mL olur.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Çizelgede 09.00, 09.10, 09.20, 09.30 ve 09.40 olmak üzere beş dolum var. 5 × 330 = 1.650 mL. 2.000 − 1.650 = 350 mL kalır. Dört zaman aralığı vardır ama beş dolum yapılır.",
+        "image": "images/tests/g4-liquid-timed-pours-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Dolum saatleri 09.00, 09.10, 09.20, 09.30, 09.40. Kullanılan su kabı bir tam dolumda 330 mL taşır."
       },
       {
         "id": "T2-G4-MATE-SIVIÖL-02",
@@ -17462,19 +17498,20 @@
       },
       {
         "id": "T2-G4-MATE-SIVIÖL-03",
-        "question": "Bir sürahide 1 L 200 mL süt vardır. Sürahiye 650 mL süt eklenip 900 mL süt kullanılıyor. Kaç mililitre süt kalır?",
+        "question": "Görselde su seviyesi güvenli çizgiyi geçmeyecek. Kaptan 450 mL su alındıktan sonra en çok kaç mililitre eklenebilir?",
         "choices": [
-          "1050 mL",
-          "1850 mL",
-          "950 mL",
+          "1.050 mL",
+          "1.500 mL",
+          "600 mL",
           "850 mL"
         ],
-        "correctAnswer": 2,
-        "explanation": "1200 + 650 = 1850 mL süt olur. 1850 − 900 = 950 mL kalır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Kaptan 450 mL alınırsa 1.900 − 450 = 1.450 mL kalır. Güvenli çizgi 2.500 mL olduğundan en çok 2.500 − 1.450 = 1.050 mL eklenir. Kabın 3.000 mL’ye kadar su alması bu sınırı değiştirmez.",
+        "image": "images/tests/g4-liquid-usable-fill-line-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Kabın toplam kapasitesi 3 L. Güvenli üst çizgi 2 L 500 mL. Başlangıçtaki su 1 L 900 mL hizasında."
       },
       {
         "id": "T2-G4-MATE-SIVIÖL-04",
@@ -17494,31 +17531,32 @@
       },
       {
         "id": "T2-G4-MATE-SIVIÖL-05",
-        "question": "Dört eş şişe toplam 6 L su alıyor. Bu şişelerden üçü tamamen doluyken içlerindeki su toplam kaç mililitredir?",
+        "question": "Eş kaplardaki su tek bir boş kaba dökülüyor. Hiç su dökülmeden aktarılırsa toplam kaç mililitre su olur?",
         "choices": [
-          "4500 mL",
-          "1500 mL",
-          "3000 mL",
-          "6000 mL"
+          "1.250 mL",
+          "2.000 mL",
+          "1.750 mL",
+          "1.500 mL"
         ],
-        "correctAnswer": 0,
-        "explanation": "Bir şişe 6000 ÷ 4 = 1500 mL alır. Üç şişede 4500 mL su vardır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Her kap 2.000 mL alır. A’nın sekizde biri 2.000 ÷ 8 = 250 mL; A’da üç pay, yani 750 mL var. B yarı dolu, 1.000 mL var. 750 + 1.000 = 1.750 mL.",
+        "image": "images/tests/g4-liquid-same-jugs-part-fractions-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "İki kabın her birinin kapasitesi 2 L. A’nın sekiz eş miktarından alttaki üçü suyla dolu. B’nin dört eş miktarından alttaki ikisi dolu."
       },
       {
         "id": "T2-G4-MATE-SIVIÖL-06",
-        "question": "Bir akvaryumda 24 L su vardır. Suyun 8 litresi alınıp yerine 11 L 500 mL temiz su konuyor. Akvaryumda kaç mililitre su olur?",
+        "question": "Bir çeşmeden 1 L 250 mL su dolduruluyor. Bunun 400 mL’si bir kaba aktarılıyor, ardından çeşmeden 650 mL daha su alınıp ilk şişeye konuyor. İlk şişe kaç mililitre su içerir?",
         "choices": [
-          "16500 mL",
-          "27500 mL",
-          "19500 mL",
-          "35500 mL"
+          "850 mL",
+          "1.500 mL",
+          "1.900 mL",
+          "1.100 mL"
         ],
         "correctAnswer": 1,
-        "explanation": "24000 − 8000 + 11500 = 27500 mL su olur.",
+        "explanation": "Şişede ilk başta 1.250 mL vardı. Aktarımdan sonra 1.250 − 400 = 850 mL kalır. Yeniden eklenen 650 mL ile toplam 850 + 650 = 1.500 mL olur.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -17526,19 +17564,20 @@
       },
       {
         "id": "T2-G4-MATE-SIVIÖL-07",
-        "question": "Bir aile her gün 2 L 500 mL içme suyu kullanıyor. 20 litrelik bir bidon, üç gün sonra kaç litre su içerir?",
+        "question": "Her musluktan bir dakikada gelen su miktarı kendi içinde değişmiyor. Aynı süreyle açıldıklarında hangi musluk bir dakikada kaç mililitre daha fazla su verir?",
         "choices": [
-          "7 L 500 mL",
-          "15 L",
-          "12 L 500 mL",
-          "17 L 500 mL"
+          "B, 20 mL",
+          "A, 20 mL",
+          "B, 60 mL",
+          "İkisi eşit miktarda verir."
         ],
-        "correctAnswer": 2,
-        "explanation": "Üç günde 3 × 2500 = 7500 mL kullanılır. 20000 − 7500 = 12500 mL, yani 12 L 500 mL kalır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Süreler eşit değil, bu yüzden önce bir dakikaya indirgeriz. A: 360 ÷ 3 = 120 mL; B: 280 ÷ 2 = 140 mL. B bir dakikada 140 − 120 = 20 mL daha fazla su verir.",
+        "image": "images/tests/g4-liquid-equal-time-taps-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "A musluğundan 3 dakikada 360 mL, B musluğundan 2 dakikada 280 mL su ölçüldü."
       },
       {
         "id": "T2-G4-MATE-SIVIÖL-08",
@@ -17574,15 +17613,15 @@
       },
       {
         "id": "T2-G4-MATE-SIVIÖL-10",
-        "question": "Bir market 12 adet 500 mL ve 8 adet 750 mL meyve suyu sattı. Toplam kaç litre meyve suyu satıldı?",
+        "question": "Bir etkinlikte 500 mL’lik 12 şişenin her biri yarısına kadar, 750 mL’lik 8 şişenin her biri tamamen dolu. Şişelerde toplam kaç litre su var?",
         "choices": [
-          "20 L",
+          "7 L",
+          "9 L",
           "12 L",
-          "10 L",
-          "15 L"
+          "6 L"
         ],
         "correctAnswer": 1,
-        "explanation": "12 × 500 = 6000 mL ve 8 × 750 = 6000 mL. Toplam 12000 mL = 12 L.",
+        "explanation": "Yarım şişeler 500 ÷ 2 = 250 mL su içerir. 12 × 250 = 3.000 mL; tam şişelerde 8 × 750 = 6.000 mL. 9.000 mL, 9 L eder.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,

@@ -130,8 +130,8 @@
       question("Her biri 15 gram olan 24 bilezik yapıldıktan sonra 40 gram altın artıyor. Aynı toplam altınla 20 gramlık en fazla kaç kolye yapılabilir?", ["18", "19", "20", "21"], "20", "Toplam altın 24 × 15 + 40 = 400 gramdır. 400 ÷ 20 = 20 kolye yapılabilir.", "10.10")
     ],
     "sivi-olcme": [
-      question("150 mililitrelik şurup 10 gün boyunca günde iki kez 5 mililitre kullanılıyor. Kalan şurup başlangıç miktarının kaçta kaçıdır?", ["1/3", "2/3", "1/4", "3/4"], "1/3", "Toplam 10 × 2 × 5 = 100 ml kullanılır. 50 ml kalır; 50/150 = 1/3'tür.", "10.3"),
-      question("45,5 litre sütün 12 litresi ayrılıyor. Kalan süt 250 mililitrelik şişelere dolduruluyor. Kaç şişe gerekir?", ["130", "132", "134", "136"], "134", "45,5 − 12 = 33,5 litre, yani 33.500 ml kalır. 33.500 ÷ 250 = 134 şişe gerekir.", "10.5"),
+      question("Resim atölyesi, 3 L durulama suyunun bir bölümünü ayırıyor. Dört masanın her birine 500 mL su ayrıldıktan sonra geriye başlangıçtaki suyun kaçta kaçı kalır?", ["2/3", "1/4", "1/2", "1/3"], "1/3", "3 L = 3.000 mL. Dört masa için 4 × 500 = 2.000 mL ayrılır. Kalan 1.000 mL, başlangıçtaki 3.000 mL’nin üçte biridir.", "10.3"),
+      question("Bir kulübün 5 L 400 mL suyu var. Suyun 1 L 100 mL’si ayrıldıktan sonra, kalan suyla 600 mL’lik şişeler sırayla dolduruluyor. Kaç şişe tam dolar, son tam dolmayan şişede kaç mililitre kalır?", ["8 şişe, 100 mL", "6 şişe, 100 mL", "7 şişe, 100 mL", "7 şişe, 300 mL"], "7 şişe, 100 mL", "5.400 − 1.100 = 4.300 mL su kaldı. Yedi şişeye 7 × 600 = 4.200 mL konabilir. Geriye 100 mL kalır. Sekiz tam şişe için 4.800 mL gerekirdi.", "10.5"),
       question("Dakikada 25 mililitre su damlatan bir musluk 4 saatte kaç litre su biriktirir?", ["4", "5", "6", "7"], "6", "4 saat 240 dakikadır. 240 × 25 = 6.000 ml, yani 6 litre su birikir.", "10.8")
     ],
     veri: [
