@@ -6219,48 +6219,51 @@
     "questions": [
       {
         "id": "T2-G2-MATE-IŞLEML-01",
-        "question": "\"5 + 5 + 5 + 5 = 20\" toplama işleminin çarpma işlemi olarak gösterimi aşağıdakilerden hangisidir?",
+        "question": "Hangi kutu düzeni toplamı tek bir çarpma ile, eş grup sayısı ve her gruptaki nesne sayısı olarak gösterir?",
         "choices": [
-          "5 x 5 = 25",
-          "4 x 5 = 20",
-          "4 x 4 = 16"
+          "Yalnız B",
+          "A ve B",
+          "Yalnız A"
         ],
-        "correctAnswer": 1,
-        "explanation": "4 tane 5",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "İki düzen de 12 nesne içerir. A’da üç kutunun her birinde 4 var: 3 × 4 = 12. B’de 5, 4 ve 3 olduğu için kutular eş grup değildir.",
+        "image": "images/tests/g2-ops-evidence-zor-test-2-1.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu3_carpma_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A’nın üç kutusunda sırasıyla 4, 4 ve 4 nesne. B’nin üç kutusunda 5, 4 ve 3 nesne var."
       },
       {
         "id": "T2-G2-MATE-IŞLEML-02",
-        "question": "Bir masada 6 vazo, her vazonun içinde 3 çiçek vardır. Masadaki toplam çiçek sayısını bulmak için hangi işlemi yapmalıyız?",
+        "question": "Gösterilen iki paylaşımda da başlangıçtaki kart sayısı aynı. Hangi sonuç doğrudur?",
         "choices": [
-          "6 + 3",
-          "6 x 3",
-          "6 - 3"
+          "B’de her öğrenci bir kart daha çok alır.",
+          "A’da her öğrenci bir kart daha çok alır.",
+          "Her öğrenci iki planda da aynı sayıda kart alır."
         ],
         "correctAnswer": 1,
-        "explanation": "Her biri 3 çiçekli 6 eş grup vardır. 3'ü altı kez toplamak yerine 6 × 3 işlemi yapılır; toplam 18 çiçektir.",
-        "image": null,
+        "explanation": "A’da 12 ÷ 3 = 4 kart, B’de 12 ÷ 4 = 3 kart düşer. Aynı toplam daha az kişiye paylaştırılınca her kişi daha çok alır.",
+        "image": "images/tests/g2-ops-evidence-zor-test-2-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu3_carpma_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Eşit paylaşım için 12 kart var. A planında 3 öğrenci, B planında 4 öğrenci var."
       },
       {
         "id": "T2-G2-MATE-IŞLEML-03",
-        "question": "Bir kırtasiyeden tanesi 4 TL olan kalemlerden 5 tane alan Ali, kasaya kaç TL öder?",
+        "question": "Kutuların eşit olması için sağdaki sayılardan hangisi boş kutuya yazılmalı?",
         "choices": [
-          "16",
           "24",
-          "20"
+          "16",
+          "8"
         ],
-        "correctAnswer": 2,
-        "explanation": "4 x 5 = 20",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Solda 4 × 5 = 20. Sağda boşluğa yazılacak sayıya 4 eklenince 20 olmalı. 20 − 4 = 16; 16 + 4 = 20.",
+        "image": "images/tests/g2-ops-evidence-zor-test-2-3.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu3_carpma_3",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Sol taraf 4 çarpı 5. Sağ taraf boş kutu artı 4."
       },
       {
         "id": "T2-G2-MATE-IŞLEML-04",
@@ -6279,14 +6282,14 @@
       },
       {
         "id": "T2-G2-MATE-IŞLEML-05",
-        "question": "Bir çarpma işleminde çarpanlardan biri 1, diğeri 8 ise çarpım (sonuç) kaçtır?",
+        "question": "Bir bantta 5 kutu var. Her kutuya 2 işaret konduğunda bantta toplam kaç işaret olur?",
         "choices": [
-          "1",
-          "9",
-          "8"
+          "7",
+          "12",
+          "10"
         ],
         "correctAnswer": 2,
-        "explanation": "1 etkisiz elemandır, 1 x 8 = 8",
+        "explanation": "İkişerli beş eş grup oluşturulur. 2 + 2 + 2 + 2 + 2 = 10. Grup sayısıyla bir gruptaki işaret sayısını toplamak değil, çarpmak gerekir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu3_carpma_5",
@@ -6294,29 +6297,30 @@
       },
       {
         "id": "T2-G2-MATE-IŞLEML-06",
-        "question": "\"8 x 0\" işleminin sonucu ile \"0 x 5\" işleminin sonucunun toplamı kaçtır?",
+        "question": "A ve B’nin toplamları karşılaştırılıyor. Kutulara bakınca hangisi doğru?",
         "choices": [
-          "13",
-          "8",
-          "0"
+          "A’da 5 tane var, B’de 0.",
+          "A ve B’de eşit sayıda nesne var.",
+          "B’de 5 tane var, A’da 0."
         ],
-        "correctAnswer": 2,
-        "explanation": "0 yutan elemandır. 0 + 0 = 0",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "A’da 3 boş kutunun her birinde 0 nesne var: 3 × 0 = 0. B’de 5 boş kutunun her birinde yine 0 var: 5 × 0 = 0. Boş kutu sayısı değişse de nesne toplamı değişmez.",
+        "image": "images/tests/g2-ops-evidence-zor-test-2-6.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu3_carpma_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A düzeninde üç boş kutu, B düzeninde beş boş kutu var. İki düzende de hiçbir kutuda nesne yok."
       },
       {
         "id": "T2-G2-MATE-IŞLEML-07",
-        "question": "Bir çiftlikte 4 koyun ve 3 tavuk vardır. Bu çiftlikteki hayvanların ayak sayılarının toplamı kaçtır?",
+        "question": "20 kurdele dörderli gruplanıyor. Ada 4 grup, Ege 5 grup çıkacağını düşünüyor. Kimin tahmini neden doğru?",
         "choices": [
-          "14",
-          "22",
-          "28"
+          "Ada, çünkü 4 + 4 = 8.",
+          "Ege, çünkü 5 × 4 = 20.",
+          "Ada, çünkü 4 × 4 = 16."
         ],
         "correctAnswer": 1,
-        "explanation": "Koyun: 4x4=16. Tavuk: 3x2=6. Toplam: 16+6=22",
+        "explanation": "Ada’nın 4 grubu 16 kurdele alır, 4 kurdele artar. Ege’nin 5 grubu toplam 20 kurdele alır, hiç artmaz. Ege’nin tahmini doğrudur.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu3_carpma_7",
@@ -6324,33 +6328,35 @@
       },
       {
         "id": "T2-G2-MATE-IŞLEML-08",
-        "question": "Hangi çarpma işleminin sonucu **yanlıştır**?",
+        "question": "Hangi satırda iki işlemin sonucu birbirine eşit değildir?",
         "choices": [
-          "4 x 6 = 22",
-          "3 x 6 = 18",
-          "5 x 4 = 20"
+          "B",
+          "C",
+          "A"
         ],
-        "correctAnswer": 0,
-        "explanation": "4 x 6 = 24 olmalıdır.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "A’da 3 × 4 = 12 ve 10 + 2 = 12. B’de 20 ÷ 4 = 5 ve 9 − 4 = 5. C’de 2 × 5 = 10 fakat 14 − 3 = 11, bu yüzden eşit değiller.",
+        "image": "images/tests/g2-ops-evidence-zor-test-2-8.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu3_carpma_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A satırında 3 × 4 = 10 + 2; B’de 20 ÷ 4 = 9 − 4; C’de 2 × 5 = 14 − 3 yazıyor."
       },
       {
         "id": "T2-G2-MATE-IŞLEML-09",
-        "question": "Tanesi 3 lira olan silgilerden 4 tane, tanesi 5 lira olan kalemlerden 2 tane alan Zeynep kırtasiyeye toplam kaç lira öder?",
+        "question": "Görseldeki taşların tamamı 4 çocuğa eşit dağıtılacak. Dağıtımı hangi çarpma ile kontrol edebilirsin?",
         "choices": [
-          "22",
-          "20",
-          "24"
+          "4 × 3 = 12",
+          "4 × 5 = 20",
+          "4 × 4 = 16"
         ],
         "correctAnswer": 0,
-        "explanation": "Silgi: 3x4=12. Kalem: 5x2=10. Toplam: 12+10=22",
-        "image": null,
+        "explanation": "Görseldeki iki sırada altışar, toplam 12 taş var. Dört çocuğa eşit dağıtılınca her çocuk 3 taş alır; 4 × 3 = 12 başlangıçtaki toplamı geri verir.",
+        "image": "images/tests/g2-ops-evidence-zor-test-2-9.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu3_carpma_9",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Taş görselinde iki yatay sıra var; her sırada altı taş çizilmiş."
       },
       {
         "id": "T2-G2-MATE-IŞLEML-10",
