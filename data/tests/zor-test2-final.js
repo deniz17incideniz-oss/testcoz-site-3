@@ -6370,29 +6370,30 @@
     "questions": [
       {
         "id": "T2-G2-MATE-NESNEL-01",
-        "question": "Ayşe dikdörtgen bir kartın çevresini kalemle kâğıda çiziyor. Kartı çevirip yeniden çizdiğinde hangi özellik aynı kalır?",
+        "question": "Köprü modelinin alttaki parçası üst parçayı taşırken yuvarlanıyor. Modeli duvara dayamadan sağlamlaştırmak için alttaki parçanın yerine hangisi konmalı?",
         "choices": [
-          "Uzun kenarın kâğıttaki yönü",
-          "Şeklin kenar ve köşe sayısı",
-          "Kartın kâğıt üzerindeki yeri"
+          "A",
+          "B",
+          "C"
         ],
         "correctAnswer": 1,
-        "explanation": "Kartı çevirmek uzun kenarın yönünü değiştirebilir. Çizilen iki dikdörtgenin de dört kenarı ve dört köşesi vardır.",
-        "image": null,
+        "explanation": "B’nin altı ve üstü düzdür; model yere ve üst parçaya düz yüzle temas eder. A top gibi her yönde eğridir. C yana yatırılmıştır; zemine eğri yanıyla değer.",
+        "image": "images/tests/g2-geo1-stable-base-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu4_bolme_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A top gibi yuvarlak. B düz zemine düz yüzüyle oturan ve üstü düz bir kutu. C, yan yatırılmış, eğri yüzü altta olan yuvarlak uçlu parça."
       },
       {
         "id": "T2-G2-MATE-NESNEL-02",
-        "question": "Bir küpün bir yüzü ve yuvarlak bir kapağın düz yüzü kâğıda çiziliyor. Hangi iki şekil oluşur?",
+        "question": "Bir öğrenci kareyi döndürdü, ardından köşelerinden birini keserek küçük bir üçgeni çıkardı. Hangisi şeklin artık kare olmamasına yol açtı?",
         "choices": [
-          "Kare ve çember",
-          "Kare ve üçgen",
-          "Dikdörtgen ve üçgen"
+          "Yalnız döndürmesi",
+          "Üçgen parçayı kesip çıkarması",
+          "İkisi de şekli değiştirmedi"
         ],
-        "correctAnswer": 0,
-        "explanation": "Küpün bir yüzünde dört eş kenar vardır ve çizilen şekil karedir. Yuvarlak kapağın çevresinden çember çizilir.",
+        "correctAnswer": 1,
+        "explanation": "Döndürme yalnız yönü değiştirir. Köşeden küçük bir üçgeni çıkarınca onun iki kenarı kısalır ve kesilen yere yeni bir kenar eklenir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu4_bolme_2",
@@ -6400,29 +6401,30 @@
       },
       {
         "id": "T2-G2-MATE-NESNEL-03",
-        "question": "Bir kutunun kapağı kare, ön yüzü uzun bir dikdörtgendir. Hangisi her iki düz yüzde de vardır?",
+        "question": "İki öğrenci aynı bardakla sıvı ölçüyor. Her ikisi de suyu kesikli çizgiye kadar dolduracağını söylemiş. Görselde hangi öğrenci doldurma yüksekliğini değiştirmelidir?",
         "choices": [
-          "Dört eş uzunlukta kenar",
-          "Dört köşe",
-          "Bir eğri kenar"
+          "İkisi de",
+          "A",
+          "B"
         ],
-        "correctAnswer": 1,
-        "explanation": "Karede ve dikdörtgende dört köşe vardır. Dikdörtgenin uzun kenarları kısa kenarlarından farklı uzunluktadır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "A’nın suyu kesikli çizgide; B’nin suyu çizginin altında. Aynı bardağı kullanmak tek başına yetmez, her dolduruşta su aynı çizgide olmalı.",
+        "image": "images/tests/g2-geo1-fill-level-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu4_bolme_3",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A ve B aynı boyda, aynı yükseklikte kesik çizgili iki bardak. A’nın su yüzeyi çizgide; B’nin su seviyesi çizginin altında."
       },
       {
         "id": "T2-G2-MATE-NESNEL-04",
-        "question": "Zeynep bir şekil çiziyor. Şeklin üç köşesi var ve iki kenarı aynı uzunlukta. Çizdiği şekil hangisidir?",
+        "question": "A ve B kavanozlarında ölçüm sonucu 4 kap çıktı. Fakat A küçük, B büyük kapla ölçüldü ve tüm kaplar tam doluydu. Hangi sonuç doğru?",
         "choices": [
-          "Üçgen",
-          "Kare",
-          "Çember"
+          "A’da daha çok su vardı.",
+          "B’de daha çok su vardı.",
+          "Kap sayıları eşit, su miktarları da eşit."
         ],
-        "correctAnswer": 0,
-        "explanation": "Üçgenin üç kenarı ve üç köşesi vardır. Kenarlarının ikisi eşit olsa da üç köşeli olduğu için kare olamaz.",
+        "correctAnswer": 1,
+        "explanation": "Her iki ölçümde dört kap var. Büyük kabın her dolusu küçük kabın dolusundan daha çok su alır. Aynı sayıda büyük kap, daha çok su demektir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu4_bolme_4",
@@ -6430,29 +6432,30 @@
       },
       {
         "id": "T2-G2-MATE-NESNEL-05",
-        "question": "Mert kare bir kâğıdı bir köşesinden karşı köşesine doğru düz kesiyor. Hangi iki parça oluşur?",
+        "question": "İki parça, her birinin birer kenarı çakışacak biçimde birleştirildi. Kesikli ortak çizgiyi saymadan şeklin dış kenarlarının sayısı kaçtır?",
         "choices": [
-          "İki dikdörtgen",
-          "Bir kare ve bir üçgen",
-          "İki üçgen"
+          "6",
+          "5",
+          "7"
         ],
-        "correctAnswer": 2,
-        "explanation": "Kesim çizgisi, karenin karşılıklı iki köşesini birleştirir. Bu çizgi ve karenin iki kenarı her parçada üçgenin üç kenarını oluşturur.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Alt parçanın 4, üst parçanın 3 kenarı var. Birer kenar içte kaldı. Dış sınır 3 alt kenar ve 2 çatı kenarından oluşur: 3 + 2 = 5.",
+        "image": "images/tests/g2-geo1-outside-sides-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu4_bolme_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Alt parça dört, üst parça üç düz kenarlı. Üst parçanın alt kenarı ile alt parçanın üst kenarı tamamen çakışıyor; ortak çizgi kesikli."
       },
       {
         "id": "T2-G2-MATE-NESNEL-06",
-        "question": "Ece dikdörtgen bir kâğıdı iki kısa kenarı üst üste gelecek şekilde katlıyor. Kat çizgisi kâğıdın iki uzun kenarına değiyor. Kat izinden keserse ne elde eder?",
+        "question": "Boş sürahi 8 küçük kap su alıyor. Bir büyük kap su, 3 küçük kaba eşit. Önce 2 büyük kap su dökersen sürahiyi taşırmadan kaç küçük kap daha ekleyebilirsin?",
         "choices": [
-          "Bir dikdörtgen ve bir üçgen",
-          "Aynı boyda iki dört köşeli parça",
-          "Her biri üç köşeli iki parça"
+          "3",
+          "2",
+          "6"
         ],
         "correctAnswer": 1,
-        "explanation": "Kısa kenarlar üst üste gelince kat çizgisi iki uzun kenarı ortadan böler. Oluşan iki parça aynı boydadır ve her birinin dört köşesi vardır.",
+        "explanation": "İki büyük kap 3 + 3 = 6 küçük kap eder. Sürahinin aldığı 8 küçük kaptan 6’sı doldu. 8 − 6 = 2 küçük kap daha sığar.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu4_bolme_6",
@@ -6460,29 +6463,30 @@
       },
       {
         "id": "T2-G2-MATE-NESNEL-07",
-        "question": "Bir pulun çevresi çiziliyor. Çizgide köşe yok ve merkezden çevreye olan uzaklık her yönde aynı. Çizilen şekil hangisidir?",
+        "question": "Hangi parça boşluğu doldurur ve panonun dış çizgisini dikdörtgene tamamlar?",
         "choices": [
-          "Çember",
-          "Üçgen",
-          "Kare"
+          "A",
+          "C",
+          "B"
         ],
         "correctAnswer": 0,
-        "explanation": "Çemberin köşesi yoktur. Merkezinden çember üzerindeki her noktaya olan uzaklık aynıdır.",
-        "image": null,
+        "explanation": "Boşluğa bakan kenar eğik; boş yer dik köşeli bir üçgen. A’nın iki dik kenarı aynı boydadır ve boşluğa uyar. B dört kenarlı, C’nin boyu farklıdır.",
+        "image": "images/tests/g2-geo1-panel-piece-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu4_bolme_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Panonun boş yeri soldaki düşey ve alttaki yatay kenarda eş uzunluğa sahip, üçüncü kenarı eğik. A da bu uzunluklarda bir dik ve bir yatay kenar içeriyor. B dört kenarlı. C’nin tepesi tabanın ortasının üstünde."
       },
       {
         "id": "T2-G2-MATE-NESNEL-08",
-        "question": "Elif bir kare ile bir eşkenar üçgeni, aynı uzunluktaki birer kenarı tam çakışacak biçimde yan yana koyuyor. Ortak kenar içeride kalıyor. Dış sınırda kaç kenar sayar?",
+        "question": "Bir denemede çevresi çizilen küp yüzünün izi, ikinci denemede cisim döndürülüp başka yüzü kullanılarak çıkarılıyor. Yeni iz için ne kesinlikle söylenebilir?",
         "choices": [
-          "7",
-          "6",
-          "5"
+          "Yeni iz yine karedir.",
+          "Yeni iz çemberdir.",
+          "Yeni izde üç köşe vardır."
         ],
-        "correctAnswer": 2,
-        "explanation": "Karenin dört, üçgenin üç kenarı vardır. Birer kenar birleşme yerinde içeride kaldığı için dış sınırda 3 + 2 = 5 kenar sayılır.",
+        "correctAnswer": 0,
+        "explanation": "Küpün hangi yüzü seçilirse seçilsin dört eş kenarlı ve dört dik köşeli bir yüz vardır. Döndürme bir yüzü üste getirir ama yüzlerin şeklini değiştirmez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu4_bolme_8",
@@ -6490,33 +6494,35 @@
       },
       {
         "id": "T2-G2-MATE-NESNEL-09",
-        "question": "Öğretmen bir şekli tarif ediyor: Dört köşesi var, karşılıklı kenarları eşit ve bir kenarı komşu kenarından daha uzun. Hangi şekli tarif ediyor?",
+        "question": "Ceren’in tahmini ölçümden 1 bardak uzakta. Bir öğrenci Ceren’in tahmininin ölçümden fazla olduğunu söylüyor. Görsele göre nasıl yanıt verirsin?",
         "choices": [
-          "Kare",
-          "Üçgen",
-          "Dikdörtgen"
+          "Doğru; Ceren 4 yerine 5 bardak düşündü.",
+          "Yanlış; Ceren 4 yerine 3 bardak düşündü.",
+          "Yanlış; Ceren ölçümü tam bildi."
         ],
-        "correctAnswer": 2,
-        "explanation": "Dikdörtgenin karşılıklı kenarları eşittir. Bir kenarı komşusundan uzunsa dört kenarın eşit olması gereken kareye uymaz.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Tahmin sırasında üç bardak, gerçek ölçümde dört bardak var. Fark bir ama 3 sayısı 4’ten küçük olduğundan tahmin fazladan değil eksiktir.",
+        "image": "images/tests/g2-geo1-estimate-below-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu4_bolme_9",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Ceren’in tahmin satırında üç, ölçüm satırında dört tam bardak simgesi var. Bardakların boyları eşit."
       },
       {
         "id": "T2-G2-MATE-NESNEL-10",
-        "question": "Deniz bir karenin karşılıklı iki kenarının orta noktalarını birleştiriyor ve bu çizgiden kesiyor. Parçalar için hangisi doğrudur?",
+        "question": "Görseldeki uzun kutu önce yan yatırılmış, sonra ayağa kaldırılmış. Yerle temas eden dikdörtgen yüz artık daha küçük. Hangi özellik yine aynı kaldı?",
         "choices": [
-          "İki parça da üçgendir.",
-          "Bir parça diğerinden büyüktür.",
-          "İki parça da dikdörtgendir."
+          "Cismin bütün yüzlerinin sayısı",
+          "Yerden yüksekliği",
+          "Yere değen yüzün büyüklüğü"
         ],
-        "correctAnswer": 2,
-        "explanation": "Kesim ortadan ve karenin iki kenarına paralel geçer. Oluşan iki eş parçada karşılıklı kenarlar eşittir ve dört köşe vardır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Yalnız kutunun duruşu değişti, kutuya parça eklenmedi veya kutudan parça çıkarılmadı. Zemine başka yüzü değiyor ve yerden yüksekliği değişiyor; yüz sayısı aynı.",
+        "image": "images/tests/g2-geo1-turned-box-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu4_bolme_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İlk çizimde aynı uzun kutu yatay, ikinci çizimde 90 derece döndürülüp dikey gösteriliyor. Her iki görüntüde de cisim bütün."
       }
     ]
   },
