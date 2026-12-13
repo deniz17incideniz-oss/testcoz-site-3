@@ -6696,14 +6696,14 @@
     "questions": [
       {
         "id": "T2-G2-MATE-VERIYE-01",
-        "question": "6 eşit karesel yüzü, 8 köşesi ve 12 ayrıtı (kenarı) olan geometrik cisim hangisidir?",
+        "question": "Sınıf, sınıf panosunda hangi etkinliğin afişine daha çok yer ayıracağını araştırıyor. Hangi soru, öğrencilerden işine yarayan veri toplar?",
         "choices": [
-          "Küre",
-          "Küp",
-          "Silindir"
+          "Afişi hangi renk kalemle yazdın?",
+          "Sınıf panosu kaç metre?",
+          "Panoda hangi etkinliğin afişini daha çok görmek istersin?"
         ],
-        "correctAnswer": 1,
-        "explanation": "Küpün altı yüzü de eş karedir; 8 köşesi ve 12 ayrıtı vardır. Küre ve silindirin bu özellikleri yoktur.",
+        "correctAnswer": 2,
+        "explanation": "Panaya konacak etkinlik afişi seçilecek. Etkinlik adlarını sorup seçimleri saymak işe yarar. Kalem rengi ve panonun boyu bu tercihi ölçmez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu6_geometri_1",
@@ -6711,44 +6711,46 @@
       },
       {
         "id": "T2-G2-MATE-VERIYE-02",
-        "question": "Aşağıdaki geometrik cisimlerden hangisinin hiç köşesi ve ayrıtı (kenarı) **yoktur**?",
+        "question": "Tablodaki sayılar ve kareler aynı oylamayı gösteriyor. Her kare iki oysa boş yere hangi sayı gelmeli?",
         "choices": [
-          "Küre",
-          "Üçgen prizma",
-          "Küp"
+          "10",
+          "8",
+          "4"
         ],
-        "correctAnswer": 0,
-        "explanation": "Kürenin yüzeyi eğridir; köşesi veya ayrıtı yoktur. Küpün ve üçgen prizmanın köşeleri ve ayrıtları bulunur.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Bisiklet satırında dört kare var. Her kare iki oy olduğundan 2 + 2 + 2 + 2 = 8 oy yazılır.",
+        "image": "images/tests/g2-data-complete-square-table-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu6_geometri_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bir kare iki oy. Bisiklet satırında dört kare ve tablo değeri boş. Yürüyüş üç kare ve 6 oy, Paten beş kare ve 10 oy."
       },
       {
         "id": "T2-G2-MATE-VERIYE-03",
-        "question": "Parti şapkası ve dondurma külahı aşağıdaki geometrik cisimlerden hangisine benzer?",
+        "question": "Okulda her öğrenci bir yemiş seçti. Şekil grafiğini hazırlayan kişi bir Fındık seçimini yanlışlıkla Ceviz’e yazdı. Hata düzeltilince hangi seçim öne geçer?",
         "choices": [
-          "Küp",
-          "Silindir",
-          "Koni"
+          "Fındık",
+          "Ceviz",
+          "İkisi eşit kalır"
         ],
-        "correctAnswer": 2,
-        "explanation": "Parti şapkası ve külah, dairesel tabandan tek tepeye daralır. Bu biçim koniye benzer.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "İlk durumda Ceviz 6, Fındık 5. Yanlış oy Ceviz’den silinince 5, Fındık’a eklenince 6 olur. Böylece Fındık öne geçer.",
+        "image": "images/tests/g2-data-move-one-symbol-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu6_geometri_3",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bir kare bir seçim. Ceviz satırında altı kare, Fındık satırında beş kare var."
       },
       {
         "id": "T2-G2-MATE-VERIYE-04",
-        "question": "Bir kare ile bir dikdörtgenin ortak özelliği aşağıdakilerden hangisidir?",
+        "question": "Ece hangi sınıfın daha çok kitap getirdiğini bulmak istiyor. İki sınıf için farklı gün sayılarında kayıt tutmuş. Aynı günleri karşılaştırmak için ilk ne yapmalı?",
         "choices": [
-          "İkisinin de 4 köşesi ve 4 kenarı olması",
-          "Bütün kenar uzunluklarının aynı olması",
-          "İkisinin de hiç köşesinin olmaması"
+          "Sınıf adlarını tablodan silmeli.",
+          "Daha çok kayıt olan sınıfı doğrudan seçmeli.",
+          "Aynı günlere ait kayıtları ayırmalı."
         ],
-        "correctAnswer": 0,
-        "explanation": "Kare de dikdörtgen de dört kenarlı ve dört köşelidir. Dikdörtgenin tüm kenarlarının eşit olması gerekmez.",
+        "correctAnswer": 2,
+        "explanation": "Farklı günleri toplamak karşılaştırmayı değiştirebilir. Her iki sınıf için ortak günlerin kayıtları ayrılırsa aynı süreler karşılaştırılır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu6_geometri_4",
@@ -6756,44 +6758,46 @@
       },
       {
         "id": "T2-G2-MATE-VERIYE-05",
-        "question": "Kibrit çöpleri kullanarak bir üçgen yapmak isteyen Ali, çöpleri kırmadan kullanacaktır. Ali'nin en az kaç kibrit çöpüne ihtiyacı vardır?",
+        "question": "İki grup tabloda birleştiriliyor. En çok oy alan meyve hangisi?",
         "choices": [
-          "2",
-          "4",
-          "3"
+          "Muz",
+          "Armut",
+          "Elma"
         ],
-        "correctAnswer": 2,
-        "explanation": "Üçgenin 3 kenarı vardır.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Elma 5 + 2 = 7, armut 4 + 5 = 9, muz 3 + 4 = 7. En büyük toplam 9 olduğu için armut öndedir.",
+        "image": "images/tests/g2-data-combine-classes-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu6_geometri_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Elma için A 5, B 2; Armut için A 4, B 5; Muz için A 3, B 4 oy verdi."
       },
       {
         "id": "T2-G2-MATE-VERIYE-06",
-        "question": "Pil ve konserve kutusu hangi geometrik cisme örnek olarak gösterilebilir?",
+        "question": "Herkes yalnız bir seçim yaptı. Öğrenci ‘En çok oyu park aldı, demek ki herkes parkı seçti’ diyor. Grafikten hangi cevap verilebilir?",
         "choices": [
-          "Küre",
-          "Silindir",
-          "Kare prizma"
+          "Park birinci ama başka seçimler de var.",
+          "Herkes parkı seçti.",
+          "Kütüphane parktan fazla oy aldı."
         ],
-        "correctAnswer": 1,
-        "explanation": "Silindir biçimindeki pil ve konserve kutusunda iki dairesel taban ve eğri yan yüzey görülür. Kürenin düz tabanı yoktur.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Park altı kareyle birinci. Kütüphane ve müze satırlarında da kareler var. Bu nedenle en yüksek sayı, bütün öğrencilerin tek bir yeri seçtiği anlamına gelmez.",
+        "image": "images/tests/g2-data-leading-not-everyone-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu6_geometri_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bir kare bir oy. Park altı kare; Müze iki kare; Kütüphane üç kare."
       },
       {
         "id": "T2-G2-MATE-VERIYE-07",
-        "question": "\"Geometrik Şekil Örüntüsü: Üçgen - Kare - Daire - Üçgen - Kare - ?\"\nYukarıdaki örüntüde soru işareti olan yere hangi şekil gelmelidir?",
+        "question": "Oy pusulasında seçenekler ‘Resim’ ve ‘Müzik, spor veya başka bir şey’ olarak yazılmış. Kaç öğrencinin müziği seçtiğini bulmak için ne değişmeli?",
         "choices": [
-          "Üçgen",
-          "Kare",
-          "Daire"
+          "Resim daha büyük harfle yazılmalı.",
+          "Müzik ile spor yine aynı satırda kalmalı.",
+          "Müzik ayrı bir seçenek olmalı."
         ],
         "correctAnswer": 2,
-        "explanation": "Üçgen-kare-daire grubu tekrar eder. İkinci grubun üçüncü şekli de daire olmalıdır.",
+        "explanation": "Aynı cevap içinde müzik, spor ve başka seçimler karışır. Müziğin oyu ayrı sayılacaksa müzik için ayrı kutu olmalı.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu6_geometri_7",
@@ -6801,44 +6805,46 @@
       },
       {
         "id": "T2-G2-MATE-VERIYE-08",
-        "question": "4 kenarı vardır. Karşılıklı kenarları birbirine eşittir (ikisi uzun, ikisi kısadır). 4 köşesi vardır.\nÖzellikleri verilen geometrik şekil hangisidir?",
+        "question": "İki grubun çeteleleri gösteriliyor. Hangi cümle doğrudur?",
         "choices": [
-          "Kare",
-          "Üçgen",
-          "Dikdörtgen"
+          "İkinci grup birinci gruptan iki fazla gözlem yaptı.",
+          "Birinci grup ikinci gruptan iki fazla gözlem yaptı.",
+          "İki grup aynı sayıda gözlem yaptı."
         ],
-        "correctAnswer": 2,
-        "explanation": "Dört köşeli, karşılıklı kenarları eşit olan ve iki farklı kenar uzunluğu verilen şekil dikdörtgendir. Karede tüm kenarlar eşittir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Birinci grupta 5 + 3 = 8, ikinci grupta 5 + 1 = 6 gözlem var. 8 − 6 = 2 olduğundan birinci grup iki fazla gözlem yaptı.",
+        "image": "images/tests/g2-data-compare-group-tally-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu6_geometri_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Grup 1: beşlik çetele grubu ve üç ayrı çizgi. Grup 2: beşlik çetele grubu ve bir ayrı çizgi."
       },
       {
         "id": "T2-G2-MATE-VERIYE-09",
-        "question": "Aşağıdaki nesnelerden hangisinin yüzeyi kullanılarak bir \"daire\" çizilebilir?",
+        "question": "Bir kütüphane araştırması ‘Kaç kişi masal seçti?’ sorusu için yapıldı. Tablodaki her kişi bir seçim yaptı. Eldeki tablodan hangi bilgi bulunamaz?",
         "choices": [
-          "Madeni Para (Silindir tabanı)",
-          "Zar (Küp)",
-          "Kibrit Kutusu (Dikdörtgen prizma)"
+          "Masal seçenlerin adları",
+          "Toplam seçim sayısı",
+          "Masal ile şiir arasındaki sayı farkı"
         ],
         "correctAnswer": 0,
-        "explanation": "Paranın düz yüzü daire biçimindedir. Zarın yüzü kare, kibrit kutusunun yüzü dikdörtgendir.",
-        "image": null,
+        "explanation": "Tabloda türlere göre sayılar var. Sayılar toplanabilir veya karşılaştırılabilir, ama isimler yazılmadığı için masalı kimin seçtiği bulunamaz.",
+        "image": "images/tests/g2-data-no-person-names-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu6_geometri_9",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Kitap türlerine göre seçim sayıları: Masal 7, Şiir 4, Öykü 5. Kişilerin adları yazılmamış."
       },
       {
         "id": "T2-G2-MATE-VERIYE-10",
-        "question": "Bir çember ile bir üçgenin toplam köşe sayısı kaçtır?",
+        "question": "Öğrenciler su şişesi getirenleri sayacak. Yanlışlıkla bir öğrenciyi iki kez yazmamak için hangi kayıt yolu daha uygun?",
         "choices": [
-          "4",
-          "3",
-          "0"
+          "Birini her gördüklerinde yeniden bir çizgi çekmek",
+          "Günün sonunda sayıyı tahmin etmek",
+          "Her öğrenci için tek kutu açıp bir kez işaretlemek"
         ],
-        "correctAnswer": 1,
-        "explanation": "Çemberin köşesi 0, üçgenin köşesi 3'tür. 0+3=3",
+        "correctAnswer": 2,
+        "explanation": "Her öğrenci için bir kutu varsa işaretlenmiş öğrenci ikinci kez sayılmaz. Birini yeniden gördükçe çizgi eklemek aynı öğrenciyi iki kez sayabilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu6_geometri_10",
