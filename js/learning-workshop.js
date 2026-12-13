@@ -9,11 +9,11 @@
   const params = new URLSearchParams(location.search);
   const chosen = params.get('arac');
   let current=Object.hasOwn(names, chosen) ? chosen : 'fraction',mode='explore',data=copy(defaults[current]),practiceIndex=0;
-  const related = window.TestCozLearningLinks && window.TestCozLearningLinks.workshop(params.get('sinif'), params.get('ders'), params.get('konu'));
-  const relatedTool = related && chosen === current ? new URL(related, location.origin).searchParams.get('arac') : null;
+  const related = chosen === current && window.TestCozLearningLinks?.topicTests(params.get('sinif'), params.get('ders'), params.get('konu'), chosen);
+  const relatedTool = related ? chosen : null;
   const back = document.getElementById('related-tests');
   if (relatedTool === current) {
-    back.href = '/ders/' + encodeURIComponent(params.get('sinif')) + '-sinif-' + encodeURIComponent(params.get('ders')) + '.html';
+    back.href = related;
     back.hidden = false;
   }
   function copy(x){return {...x};}
