@@ -5881,29 +5881,30 @@
     "questions": [
       {
         "id": "T2-G2-MATE-SAYILA-01",
-        "question": "3 onluk ve 8 birlikten oluşan doğal sayının okunuşu aşağıdakilerden hangisidir?",
+        "question": "Her çubuk 10 küpü bir arada tutuyor. Sol modeldeki bir çubuğu çözüp küplerini tek tek koyarsan sol model için ne değişir?",
         "choices": [
-          "Seksen üç",
-          "Otuz sekiz",
-          "Kırk sekiz"
+          "Çubuk sayısı azalır, toplam küp sayısı değişmez.",
+          "Toplam küp sayısı 10 artar.",
+          "Tek küp sayısı 10 azalır."
         ],
-        "correctAnswer": 1,
-        "explanation": "3 onluk 30, 8 birlik 8 eder. 30 + 8 = 38 sayısı otuz sekiz diye okunur.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Solda 4 onluk ve 2 birlik, yani 42 küp var. Çubuğu açınca 3 onluk ve 12 birlik olur: 30 + 12 = 42. Sayı aynı, gösterim farklıdır.",
+        "image": "images/tests/g2-num1-open-bundle-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu1_dogal_sayilar_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Sol modelde dört onluk çubuk, iki tek küp var; sağda üç onluk çubuk, on iki tek küp var."
       },
       {
         "id": "T2-G2-MATE-SAYILA-02",
-        "question": "Onlar basamağı 6 olan en küçük iki basamaklı doğal sayı kaçtır?",
+        "question": "Sena 0 ve 7’yi birer kez kullanıp iki basamaklı bir sayı yazıyor. Neden 07 yerine 70 yazmalıdır?",
         "choices": [
-          "69",
-          "61",
-          "60"
+          "07’de onlar basamağındaki 0, sayıyı iki basamaklı yapmaz.",
+          "70’teki 7 yalnız yedi birlik gösterir.",
+          "07 ve 70 eşit miktardır."
         ],
-        "correctAnswer": 2,
-        "explanation": "Onlar basamağı 6 olan sayılar 60 ile 69 arasındadır. Birler basamağındaki en küçük rakam 0 olduğu için yanıt 60'tır.",
+        "correctAnswer": 0,
+        "explanation": "07’de hiç onluk yok, yalnız 7 birlik var; sayı 7’dir. 70’te yedi onluk ve sıfır birlik vardır. İki basamaklı uygun sayı 70’tir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu1_dogal_sayilar_2",
@@ -5911,29 +5912,30 @@
       },
       {
         "id": "T2-G2-MATE-SAYILA-03",
-        "question": "\"45\" sayısında bulunan \"4\" rakamının basamak değeri ile \"5\" rakamının sayı değerinin toplamı kaçtır?",
+        "question": "Bir öğrenci 30’dan başlayıp üçer geri sayıyor. Çerçeveli kutulardan biri yanlış işaretlenmiş. Hangi kutu kaldırılmalı?",
         "choices": [
-          "45",
-          "9",
-          "54"
+          "27",
+          "22",
+          "21"
         ],
-        "correctAnswer": 0,
-        "explanation": "4'ün basamak değeri 40, 5'in sayı değeri 5'tir. 40 + 5 = 45",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "30’dan üçer çıkarınca 27, 24, 21 ve 18 gelir. 22 bu sırada söylenmez; tabloda fazladan çerçevelenmiştir.",
+        "image": "images/tests/g2-num1-wrong-grid-frame-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu1_dogal_sayilar_3",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Tabloda 11’den 30’a kadar sayılar var. 18, 21, 22, 24, 27 ve 30 kutuları koyu çerçeveli."
       },
       {
         "id": "T2-G2-MATE-SAYILA-04",
-        "question": "Bir kutuda 2 düzine kalem vardır. Bu kalemlerden 1 destesi satılmıştır. Geriye kaç kalem kalmıştır?",
+        "question": "Bir sayı 80’den küçüktür ve onlar basamağında 7 vardır. Birler basamağı en büyük rakam olursa hangi sayı yazılır?",
         "choices": [
-          "12",
-          "14",
-          "10"
+          "70",
+          "97",
+          "79"
         ],
-        "correctAnswer": 1,
-        "explanation": "2 düzine=24, 1 deste=10. 24 - 10 = 14",
+        "correctAnswer": 2,
+        "explanation": "Onlar basamağındaki 7 sayıya 70 verir. En büyük rakam 9’dur, 70 + 9 = 79. 79, 80’den küçüktür.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu1_dogal_sayilar_4",
@@ -5941,29 +5943,30 @@
       },
       {
         "id": "T2-G2-MATE-SAYILA-05",
-        "question": "\"12 - 15 - 18 - ? - 24 - 27\" sayı örüntüsünde \"?\" işareti olan yere hangi sayı gelmelidir?",
+        "question": "İki öğrenci kutudaki boncuk sayısını tahmin etti. A 25, B 30 dedi. Görseli kullan: Hangi tahmin gerçek sayıya daha yakın?",
         "choices": [
-          "21",
-          "20",
-          "22"
+          "B’nin tahmini",
+          "A’nın tahmini",
+          "İkisi de aynı uzaklıkta"
         ],
         "correctAnswer": 0,
-        "explanation": "Örüntü 3'er 3'er artmaktadır. 18+3 = 21",
-        "image": null,
+        "explanation": "Üç gözdeki 10 + 9 + 9 ve boş gözdeki 0 toplam 28 eder. 25’in farkı 3, 30’un farkı 2. 30 daha yakın.",
+        "image": "images/tests/g2-num1-verify-estimate-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu1_dogal_sayilar_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Birinci göz iki sıra beşer, ikinci ve üçüncü gözler beşer ve dörder boncuk gösteriyor. Dördüncü göz boş."
       },
       {
         "id": "T2-G2-MATE-SAYILA-06",
-        "question": "64 sayısı en yakın onluğa yuvarlandığında A sayısı, 78 sayısı en yakın onluğa yuvarlandığında B sayısı elde ediliyor. Buna göre A ve B sayılarının toplamı kaçtır?",
+        "question": "12, 16, 20 diye dörder artan örüntüde biri girdikten sonra 25, 28 yazdı. Bu örüntüyü düzelten tek değişiklik nedir?",
         "choices": [
-          "140",
-          "150",
-          "160"
+          "25’i 24 yapmak",
+          "28’i 29 yapmak",
+          "20’yi 21 yapmak"
         ],
         "correctAnswer": 0,
-        "explanation": "64 -> 60 (A). 78 -> 80 (B). 60 + 80 = 140",
+        "explanation": "20’den dört ileri gidilince 24, 24’ten dört ileri gidilince 28 olur. Yalnız yanlış olan 25’i değiştirince bütün adımlar dört olur.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu1_dogal_sayilar_6",
@@ -5971,44 +5974,46 @@
       },
       {
         "id": "T2-G2-MATE-SAYILA-07",
-        "question": "Aşağıdaki sayılardan hangisinin onlar basamağındaki rakamın basamak değeri en büyüktür?",
+        "question": "Üç kart da aynı yönde küçükten büyüğe dizilecek. En sonda hangi kart olmalıdır?",
         "choices": [
-          "81",
-          "79",
-          "92"
+          "M",
+          "K",
+          "L"
         ],
-        "correctAnswer": 2,
-        "explanation": "92'nin onlar basamağında 9 (90) vardır.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "K 7 onluk ve 0 birlikten, yani 70’ten oluşur. L 69, M 67’dir. 7 onluk, 6 onluktan fazla; bu yüzden en büyük K’dir.",
+        "image": "images/tests/g2-num1-mixed-order-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu1_dogal_sayilar_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "K: 7 onluk, 0 birlik. L: 6 onluk, 9 birlik. M: 6 onluk, 7 birlik."
       },
       {
         "id": "T2-G2-MATE-SAYILA-08",
-        "question": "4'ten başlayarak ileriye doğru dörder dörder ritmik sayarken 5. sırada hangi sayıyı söyleriz?",
+        "question": "Görseldeki sıraya göre ok yönünde ilk kartı da sayan kişi üçüncü kartı alacak. Aldığı kartın numarası kaçtır?",
         "choices": [
-          "16",
-          "24",
-          "20"
+          "15",
+          "17",
+          "16"
         ],
         "correctAnswer": 2,
-        "explanation": "4, 8, 12, 16, 20. (5. sayı 20)",
-        "image": null,
+        "explanation": "Ok sola bakıyor. Sağ uçtan sayınca 18 birinci, 17 ikinci ve 16 üçüncü karttır. Bu yüzden 16 alınır.",
+        "image": "images/tests/g2-num1-ordinal-from-right-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu1_dogal_sayilar_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Kartlar soldan sağa 14, 15, 16, 17, 18. Altlarındaki ok sola bakıyor."
       },
       {
         "id": "T2-G2-MATE-SAYILA-09",
-        "question": "Onlar basamağı 5, birler basamağı 7 olan sayıdan bir önce gelen sayı kaçtır?",
+        "question": "Bir çocuğun tuttuğu sayı 50 ile 70 arasında. Onlar basamağı ile birler basamağındaki rakamların ikisi de aynı. Çocuk 60’tan daha büyük bir sayı tuttuğunu söylüyor. Bu sayı nedir?",
         "choices": [
-          "58",
           "55",
-          "56"
+          "60",
+          "66"
         ],
         "correctAnswer": 2,
-        "explanation": "Sayı 57'dir. Bir önce gelen sayı 56'dır.",
+        "explanation": "Aralıktaki eş rakamlı sayılar 55 ve 66’dır. 60’ın rakamları aynı değil; 55 de 60’tan büyük değil. Bu yüzden sayı 66.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu1_dogal_sayilar_9",
@@ -6016,18 +6021,19 @@
       },
       {
         "id": "T2-G2-MATE-SAYILA-10",
-        "question": "78, 45, 92, 63 sayılarını büyükten küçüğe doğru sıraladığımızda baştan 3. sayı hangisi olur?",
+        "question": "Koyu çerçeveli kutular bir sayma kuralı gösteriyor. Son koyu kutudan aynı kuralla iki adım ileri gidilirse hangi kutuya ulaşılır?",
         "choices": [
-          "78",
-          "63",
-          "45"
+          "65",
+          "70",
+          "75"
         ],
         "correctAnswer": 1,
-        "explanation": "Sıralama: 92 > 78 > 63 > 45. Üçüncü sayı 63'tür.",
-        "image": null,
+        "explanation": "Koyu kutular 45, 50, 55 ve 60: kural her adımda 5 eklemek. Son koyu kutu 60’tan birinci adım 65, ikinci adım 70’tir.",
+        "image": "images/tests/g2-num1-two-more-jumps-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu1_dogal_sayilar_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Tabloda 41 ile 70 arası sayılar var. 45, 50, 55 ve 60 koyu çerçeveli. 65 ve 70 kutuları da okunabiliyor."
       }
     ]
   },
