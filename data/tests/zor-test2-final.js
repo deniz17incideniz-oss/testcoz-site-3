@@ -17281,35 +17281,37 @@
       },
       {
         "id": "T2-G4-MATE-TARTMA-02",
-        "question": "Bir manav 12 kg elmanın 3 kg 750 gramını sabah, 4 kg 500 gramını öğleden sonra sattı. Kaç gram elma kaldı?",
+        "question": "Araç tartım kaydına göre B durağında indirilen yük, A durağında eklenen yükten kaç kilogram daha ağırdır?",
         "choices": [
-          "8250 g",
-          "3750 g",
-          "4250 g",
-          "4750 g"
+          "285 kg",
+          "45 kg",
+          "55 kg",
+          "165 kg"
         ],
         "correctAnswer": 1,
-        "explanation": "12 kg = 12000 g. Satılan 3750 + 4500 = 8250 g; kalan 12000 − 8250 = 3750 g.",
-        "image": null,
+        "explanation": "A’da 1.360 − 1.240 = 120 kg eklendi. B’de 1.360 − 1.195 = 165 kg indirildi. Fark 165 − 120 = 45 kg. Aracın kendi kütlesi değişmediği için her adımda iki ölçümü çıkarırız.",
+        "image": "images/tests/g4-mass-vehicle-record-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Aynı aracın tartım kaydı: Başlangıç 1.240 kg; A’da yük eklendikten sonra 1.360 kg; B’de yük indirildikten sonra 1.195 kg."
       },
       {
         "id": "T2-G4-MATE-TARTMA-03",
-        "question": "Beş eş un paketi toplam 7 kg 500 g geliyor. Bu paketlerden üçü kaç gram gelir?",
+        "question": "Görseldeki paketler açılmadan yeşil kutuya tam 1 kg, mavi kutuya tam 1 kg 200 g konacaktır. Dört paketin her biri yalnız bir kez kullanılacak. Yeşil kutuya hangi paketler konmalıdır?",
         "choices": [
-          "5000 g",
-          "6000 g",
-          "4500 g",
-          "2500 g"
+          "K ve M",
+          "K ve L",
+          "L ve M",
+          "M ve N"
         ],
-        "correctAnswer": 2,
-        "explanation": "7500 ÷ 5 = 1500 g bir paketin kütlesidir. Üç paket 1500 × 3 = 4500 g gelir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "K ile M toplamı 420 + 580 = 1.000 g. Kalan L ile N toplamı 470 + 730 = 1.200 g. Böylece iki kutu da tam istenen kütlede dolar.",
+        "image": "images/tests/g4-mass-two-box-targets-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Dört paketin kütleleri K 420 g, L 470 g, M 580 g, N 730 g."
       },
       {
         "id": "T2-G4-MATE-TARTMA-04",
@@ -17329,19 +17331,20 @@
       },
       {
         "id": "T2-G4-MATE-TARTMA-05",
-        "question": "İki eş kavanozdan biri boşken 180 g geliyor. Her kavanoza 750 g bal konuyor. Dolu iki kavanoz birlikte kaç gramdır?",
+        "question": "Aynı tür küpler kendi aralarında, aynı tür silindirler de kendi aralarında eş kütleli. İki tartım kaydına göre bir küp ile bir silindir birlikte kaç gramdır?",
         "choices": [
-          "1860 g",
-          "1680 g",
-          "1500 g",
-          "1110 g"
+          "620 g",
+          "720 g",
+          "460 g",
+          "360 g"
         ],
-        "correctAnswer": 0,
-        "explanation": "Bir dolu kavanoz 180 + 750 = 930 g; ikisi 930 × 2 = 1860 g gelir.",
-        "image": null,
+        "correctAnswer": 3,
+        "explanation": "İkinci tartımda ilkine göre yalnız bir silindir fazla var. Silindir 720 − 620 = 100 g. İlk tartımdaki silindiri çıkarırsak iki küp 620 − 100 = 520 g, bir küp 260 g eder. Bir küp ile bir silindir 260 + 100 = 360 g gelir.",
+        "image": "images/tests/g4-mass-matched-weighings-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "İlk tartım: 2 küp ve 1 silindir toplam 620 g. İkinci tartım: 2 küp ve 2 silindir toplam 720 g."
       },
       {
         "id": "T2-G4-MATE-TARTMA-06",
@@ -17361,15 +17364,15 @@
       },
       {
         "id": "T2-G4-MATE-TARTMA-07",
-        "question": "Bir aşçı 4 kg pirinci, her biri 125 g pirinç alan kaplara paylaştırdı. 9 kap kullanıldıktan sonra kaç dolu kap kalır?",
+        "question": "Bir depoda 5 kg kumdan her biri tam 360 g alan torbalar dolduruluyor. Dolu torbalardan dördü götürülüyor. Geriye kaç dolu torba ve torbaya konmamış kaç gram kum kalır?",
         "choices": [
-          "27",
-          "19",
-          "23",
-          "32"
+          "9 torba ve 320 g",
+          "10 torba ve 320 g",
+          "9 torba ve 180 g",
+          "13 torba ve 320 g"
         ],
-        "correctAnswer": 2,
-        "explanation": "4000 ÷ 125 = 32 kap doldurulur. Dokuzu kullanılırsa 32 − 9 = 23 kap kalır.",
+        "correctAnswer": 0,
+        "explanation": "5.000 g kumun 13 × 360 = 4.680 gramı 13 torbayı doldurur. 14 torba 5.040 g gerektirdiğinden dolmaz. Dışarıda 5.000 − 4.680 = 320 g kum kalır. Dört dolu torba gidince 13 − 4 = 9 dolu torba kalır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -17377,31 +17380,32 @@
       },
       {
         "id": "T2-G4-MATE-TARTMA-08",
-        "question": "Bir çanta 1 kg 200 g geliyor. İçine 350 gramlık iki kitap ve 180 gramlık bir kalemlik kondu. Çantanın son kütlesi kaç gramdır?",
+        "question": "Paketler, çizelgedeki kütleleri küçükten büyüğe dizilerek rafa konacak. Soldan ikinci ve üçüncü sıradaki paketlerin toplam kütlesi nedir?",
         "choices": [
-          "1730 g",
-          "1980 g",
-          "2280 g",
-          "2080 g"
+          "2 kg 180 g",
+          "2 kg 250 g",
+          "1 kg 990 g",
+          "2 kg 120 g"
         ],
         "correctAnswer": 3,
-        "explanation": "İki kitap 700 g gelir. 1200 + 700 + 180 = 2080 g.",
-        "image": null,
+        "explanation": "Gramla sıralama: N 990, L 1.020, M 1.100, K 1.150. İkinci ve üçüncü L ile M’dir. 1.020 + 1.100 = 2.120 g = 2 kg 120 g.",
+        "image": "images/tests/g4-mass-sort-middle-packs-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Paket etiketleri: K 1 kg 150 g, L 1.020 g, M 1 kg 100 g, N 990 g."
       },
       {
         "id": "T2-G4-MATE-TARTMA-09",
-        "question": "Bir çiftçi 3 ton buğdayın 1250 kilogramını sattı. Kalanı 25 kilogramlık çuvallara koydu. Kaç çuval doldurdu?",
+        "question": "Bir atölyede 2 kg 700 g kilden kütlesi 380 g olan altı eş parça yapılıyor. Artan kil iki eş parçaya ayrılırsa bu küçük parçaların biri kaç gram olur?",
         "choices": [
-          "70",
-          "50",
-          "75",
-          "120"
+          "190 g",
+          "230 g",
+          "210 g",
+          "420 g"
         ],
-        "correctAnswer": 0,
-        "explanation": "3 ton = 3000 kg. Kalan 1750 kg; 1750 ÷ 25 = 70 çuvaldır.",
+        "correctAnswer": 2,
+        "explanation": "Altı parça 6 × 380 = 2.280 g kullanır. 2.700 − 2.280 = 420 g kalır. Kalan kil ikiye eşit ayrılınca bir küçük parça 420 ÷ 2 = 210 g olur.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
