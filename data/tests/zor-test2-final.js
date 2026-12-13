@@ -1325,18 +1325,19 @@
     "questions": [
       {
         "id": "T2-G1-MATE-SAYILA-01",
-        "question": "Masanın üstünde bir vazo, masanın altında ise bir kedi vardır. Sandalye ise masanın sağındadır.\nBuna göre kedi nerededir?",
+        "question": "Üstteki şablonun içini hangi parçalar boşluk bırakmadan ve üst üste gelmeden doldurur?",
         "choices": [
-          "Masanın üstünde",
-          "Masanın sağında",
-          "Masanın altında"
+          "A",
+          "C",
+          "B"
         ],
         "correctAnswer": 2,
-        "explanation": "Soruda kedinin masanın altında olduğu açıkça belirtilmiştir. Üstte vazo, sağda sandalye vardır.",
-        "image": null,
+        "explanation": "Şablon kare bir gövde ve üzerine oturan bir üçgen çatıdan oluşur. B’de gövdeyle aynı boyda kare, çatıyla aynı boyda üçgen vardır. A’da çatı, C’de kare gövde eksiktir.",
+        "image": "images/tests/g1-shape-fill-house-outline-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu1_uzamsal_geometri_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Üstte kare gövdeli ve üçgen çatılı ev şablonu var. A’da şablon gövdesi kadar iki kare, B’de şablon gövdesi kadar bir kare ve çatısı kadar bir üçgen, C’de şablon çatısı kadar iki üçgen var."
       },
       {
         "id": "T2-G1-MATE-SAYILA-02",
@@ -1355,14 +1356,14 @@
       },
       {
         "id": "T2-G1-MATE-SAYILA-03",
-        "question": "Üç köşesi ve üç kenarı olan, çatıya benzeyen geometrik şeklin adı nedir?",
+        "question": "Elif kapalı bir üçgen çizmek için üç çubuk kullanır. Bir çubuğu kaldırırsa çizimde ne değişir?",
         "choices": [
-          "Kare",
-          "Çember",
-          "Üçgen"
+          "Şekil açık kalır.",
+          "Bir köşe eklenir.",
+          "Kare oluşur."
         ],
-        "correctAnswer": 2,
-        "explanation": "Üçgenin üç kenarı ve üç köşesi vardır. Karenin dört köşesi bulunur; çemberin köşesi yoktur.",
+        "correctAnswer": 0,
+        "explanation": "Bir çubuk kaldırılınca iki uç arasında boşluk kalır. Bu yüzden kalan çizgiler kapalı bir üçgen oluşturmaz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu1_uzamsal_geometri_3",
@@ -1385,14 +1386,14 @@
       },
       {
         "id": "T2-G1-MATE-SAYILA-05",
-        "question": "Dört kenarı ve dört köşesi olan, ancak kenarlarının hepsi birbirine **eşit olmayan** (ikisi uzun, ikisi kısa) şeklin adı nedir?",
+        "question": "Bir kartın her köşesi defter köşesi gibi. Karşılıklı kenarların boyu aynı; üst ve alt kenar öteki ikisinden daha uzun. Kart neye benzer?",
         "choices": [
-          "Dikdörtgen",
-          "Kare",
-          "Üçgen"
+          "Üçgen",
+          "Kare olmayan bir dikdörtgen",
+          "Kare"
         ],
-        "correctAnswer": 0,
-        "explanation": "İkişer uzun ve kısa kenarı bulunan şekil dikdörtgendir. Karenin dört kenarı eşittir; üçgenin üç kenarı vardır.",
+        "correctAnswer": 1,
+        "explanation": "Defter köşesine benzeyen dört köşe var. Üst ve alt kenar daha uzun, yan kenarlar daha kısa. Dolayısıyla şekil dikdörtgendir ama kare değildir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu1_uzamsal_geometri_5",
@@ -1400,18 +1401,19 @@
       },
       {
         "id": "T2-G1-MATE-SAYILA-06",
-        "question": "Ali, kağıda bir madeni para (1 lira) koyup etrafından kalemiyle çiziyor. Ali kağıda hangi şekli çizmiş olur?",
+        "question": "Hangi kartta yuvarlak sınırın içi de boyanmıştır?",
         "choices": [
-          "Çember (Daire)",
-          "Kare",
-          "Üçgen"
+          "B",
+          "A",
+          "İkisinde de"
         ],
         "correctAnswer": 0,
-        "explanation": "Paranın yalnız çevresi çizilince çember oluşur. Çemberin iç bölgesiyle birlikte oluşturduğu şekle daire denir.",
-        "image": null,
+        "explanation": "A’da yalnız yuvarlak sınır çizilidir; bu çizgi çemberdir. B’de sınırın içi de doludur; içiyle birlikte bu şekle daire denir.",
+        "image": "images/tests/g1-shape-border-or-fill-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu1_uzamsal_geometri_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A kartında yalnız yuvarlak bir sınır çizilmiş, içi boyasız. B kartında aynı biçimdeki yuvarlak sınırın içi maviyle boyanmış."
       },
       {
         "id": "T2-G1-MATE-SAYILA-07",
@@ -1438,29 +1440,30 @@
       },
       {
         "id": "T2-G1-MATE-SAYILA-08",
-        "question": "Şekil örüntüsü: \"Üçgen - Kare - Çember - Üçgen - Kare - ?\"\nÖrüntüde soru işareti olan yere hangi şekil gelmelidir?",
+        "question": "Aynı üçlü grup baştan sona tekrar ediyor. Yıldızlı yere hangi şekil gelmelidir?",
         "choices": [
           "Çember",
           "Üçgen",
           "Kare"
         ],
-        "correctAnswer": 0,
-        "explanation": "Üçgen, kare, çember sırası tekrar eder. İkinci üçgende başlayan grubun karesinden sonra çember gelir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "İlk grupta kareden sonra üçgen, sonra çember geliyor. İkinci grupta da yıldız kareden sonra ve çemberden önce. O yere üçgen gelir.",
+        "image": "images/tests/g1-shape-find-middle-pattern-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu1_uzamsal_geometri_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İlk grup soldan sağa kare, üçgen, çember. İkinci grup kare, yıldızla işaretli boş yer, çember."
       },
       {
         "id": "T2-G1-MATE-SAYILA-09",
-        "question": "Aşağıdaki şekillerin hangisinde köşe sayısı en azdır?",
+        "question": "Bir kare ve bir üçgen kartta toplam yedi köşe var. Köşesiz bir kart daha eklenirse toplam kaç köşe olur?",
         "choices": [
-          "Kare",
-          "Üçgen",
-          "Dikdörtgen"
+          "7",
+          "8",
+          "10"
         ],
-        "correctAnswer": 1,
-        "explanation": "Üçgenin 3 köşesi vardır.",
+        "correctAnswer": 0,
+        "explanation": "Karede dört, üçgende üç köşe var. Eklenen kartın köşesi yok. Toplam 4 + 3 = 7 olarak kalır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu1_uzamsal_geometri_9",
@@ -1468,18 +1471,19 @@
       },
       {
         "id": "T2-G1-MATE-SAYILA-10",
-        "question": "Öğretmen, Zeynep'ten tahtaya birbirine tamamen benzeyen 4 düz çizgiyi uç uca birleştirerek bir şekil yapmasını istedi. Zeynep'in çizdiği bu şekil hangisidir?",
+        "question": "İki kartın köşeleri de defter köşesi gibi. Kenar uzunluklarını karşılaştır. Hangi kart kareye benzer?",
         "choices": [
-          "Çember",
-          "Üçgen",
-          "Kare"
+          "Yalnız B",
+          "A ve B",
+          "Yalnız A"
         ],
         "correctAnswer": 2,
-        "explanation": "Seçeneklerde dört eşit kenarlı şekil karedir. Üçgen üç kenarlıdır; çember düz çizgilerden oluşmaz.",
-        "image": null,
+        "explanation": "İki kartta da dört köşe var, üstelik köşeleri aynı biçimde. Ancak kare olmak için dört kenar da aynı boyda olmalı; bu koşulu yalnız A sağlar.",
+        "image": "images/tests/g1-shape-square-clues-two-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu1_uzamsal_geometri_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A kartında dört kenarı eşit ve köşeleri dik bir şekil. B kartında aynı tür dört köşe; üst ve alt kenar, yan kenarlardan uzun."
       }
     ]
   },
