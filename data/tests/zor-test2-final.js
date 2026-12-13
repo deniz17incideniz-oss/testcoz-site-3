@@ -16581,31 +16581,32 @@
       },
       {
         "id": "T2-G4-MATE-UZUNLU-02",
-        "question": "Bir yolun 2 km 350 m’lik bölümü ve ardından 875 m’si yürünüyor. Toplam kaç metre yürünmüştür?",
+        "question": "A ile C arasında levhada gösterilen yolu kullanacak bir bisikletli, önce B’ye uğruyor. Doğrudan A’dan C’ye giden arkadaşına göre kaç metre daha fazla yol gider?",
         "choices": [
-          "2.350",
-          "3.225",
-          "2.425",
-          "3.125"
+          "1.375 m",
+          "375 m",
+          "325 m",
+          "875 m"
         ],
         "correctAnswer": 1,
-        "explanation": "2 km 350 m = 2.350 m’dir. 875 m eklenince 3.225 m olur.",
-        "image": null,
+        "explanation": "B üzerinden yol 2 km 350 m + 875 m = 2.350 + 875 = 3.225 m. Doğrudan yol 2 km 850 m = 2.850 m. Fark 3.225 − 2.850 = 375 m’dir.",
+        "image": "images/tests/g4-length-detour-distance-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_10_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A–B yolu 2 km 350 m, B–C yolu 875 m, doğrudan A–C yolu 2 km 850 m."
       },
       {
         "id": "T2-G4-MATE-UZUNLU-03",
-        "question": "5 metre kurdele, her biri 25 cm olan parçalara ayrılıyor. Kaç parça elde edilir?",
+        "question": "Bir atölyede 5 m kurdeleden önce 90 cm ayrılıyor. Kalan bölüm 25 cm’lik eş parçalara ayrılacak. Kaç tam parça çıkar ve kaç santimetre artar?",
         "choices": [
-          "15",
-          "125",
-          "20",
-          "25"
+          "16 parça, 10 cm",
+          "16 parça, 15 cm",
+          "17 parça, 10 cm",
+          "20 parça, 0 cm"
         ],
-        "correctAnswer": 2,
-        "explanation": "5 m = 500 cm’dir. 500 ÷ 25 = 20 parça elde edilir.",
+        "correctAnswer": 0,
+        "explanation": "5 m = 500 cm. 90 cm ayrılınca 410 cm kalır. 16 × 25 = 400 cm kullanılır ve 10 cm artar. 17. parça için 25 cm gerektiğinden 10 cm yetmez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_10_3",
@@ -16613,15 +16614,15 @@
       },
       {
         "id": "T2-G4-MATE-UZUNLU-04",
-        "question": "Bir koşucu 800 metrelik parkuru 4 kez dolaşıyor. 5 kilometreye ulaşması için kaç metre daha koşmalıdır?",
+        "question": "Bir koşucu, uzunluğu 800 m olan parkurda 4 tur koşuyor. Sonra parkur boyunca 1 km daha koşuyor. 5 km hedef için geriye kaç metre kalır?",
         "choices": [
-          "3.200",
-          "1.200",
-          "2.800",
-          "1.800"
+          "1.800 m",
+          "600 m",
+          "4.200 m",
+          "800 m"
         ],
         "correctAnswer": 3,
-        "explanation": "Koşulan mesafe 4 × 800 = 3.200 m’dir. 5 km = 5.000 m olduğundan 1.800 m kalır.",
+        "explanation": "Dört tur 4 × 800 = 3.200 m. Buna 1.000 m daha eklenir ve toplam 4.200 m olur. 5 km = 5.000 m; kalan 5.000 − 4.200 = 800 m.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_10_4",
@@ -16629,19 +16630,20 @@
       },
       {
         "id": "T2-G4-MATE-UZUNLU-05",
-        "question": "Bir kalem 145 mm, başka bir kalem 12 cm uzunluğundadır. Uzun olan kalem kaç milimetre daha uzundur?",
+        "question": "Etiketlerdeki iki çubuğa aynı başlangıçtan ölçüm yapılıyor. Kısa olana 1 cm 5 mm uzunluğunda bir parça uç uca eklenirse, öteki çubukla aralarında kaç milimetre fark kalır?",
         "choices": [
-          "25",
-          "133",
-          "13",
-          "265"
+          "25 mm",
+          "40 mm",
+          "10 mm",
+          "15 mm"
         ],
-        "correctAnswer": 0,
-        "explanation": "12 cm = 120 mm’dir. Fark 145 − 120 = 25 mm olur.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Kısa çubuk 12 cm = 120 mm. Ek 1 cm 5 mm = 15 mm, yeni uzunluk 120 + 15 = 135 mm. Diğer çubuk 145 mm olduğundan fark 145 − 135 = 10 mm’dir.",
+        "image": "images/tests/g4-length-compare-after-addition-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_10_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "K çubuğunun etiketinde 145 mm, L çubuğunun etiketinde 12 cm yazıyor; başlangıçları aynı hizaya çizilmiş."
       },
       {
         "id": "T2-G4-MATE-UZUNLU-06",
@@ -16677,19 +16679,20 @@
       },
       {
         "id": "T2-G4-MATE-UZUNLU-08",
-        "question": "Haritadaki bir yürüyüş yolu üç bölümden oluşuyor: 750 m, 1 km 200 m ve 650 m. Yolun toplam uzunluğu hangisidir?",
+        "question": "Çizelgedeki yürüyüşün başlangıçtan son durağa kadar uzunluğu ne kadardır?",
         "choices": [
-          "2 km 500 m",
-          "3 km 600 m",
-          "1 km 600 m",
-          "2 km 600 m"
+          "1 km 800 m",
+          "2 km 800 m",
+          "3 km 500 m",
+          "2 km 100 m"
         ],
         "correctAnswer": 3,
-        "explanation": "Toplam 750 + 1.200 + 650 = 2.600 m, yani 2 km 600 m’dir.",
-        "image": null,
+        "explanation": "A ve B’den geçildiği için üç yol bölümü toplanır. 1 km 200 m = 1.200 m. 750 + 1.200 + 150 = 2.100 m, yani 2 km 100 m. 700 m’lik su noktası bir rota bölümü değildir.",
+        "image": "images/tests/g4-length-route-note-vs-segment-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_10_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Rota sırasıyla başlangıçtan A’ya 750 m, A’dan B’ye 1 km 200 m, B’den bitişe 150 m. A–B bölümü içinde A’dan 700 m sonra bir su noktası var."
       },
       {
         "id": "T2-G4-MATE-UZUNLU-09",
@@ -16709,19 +16712,20 @@
       },
       {
         "id": "T2-G4-MATE-UZUNLU-10",
-        "question": "Bir rafın uzunluğu 120 cm’dir. Genişliği 18 cm olan 6 kutu yan yana dizilince rafta kaç santimetre boşluk kalır?",
+        "question": "Plana göre kutular yerleştirildikten sonra boşluklara eş uzunlukta iki ayraç konacak. Boşluğun tamamını doldurmak için her ayraç kaç santimetre olmalıdır?",
         "choices": [
-          "108",
-          "12",
-          "18",
-          "24"
+          "18 cm",
+          "6 cm",
+          "12 cm",
+          "9 cm"
         ],
         "correctAnswer": 1,
-        "explanation": "Kutular 6 × 18 = 108 cm yer kaplar. Boşluk 120 − 108 = 12 cm’dir.",
-        "image": null,
+        "explanation": "Altı kutunun toplam genişliği 6 × 18 = 108 cm. 120 − 108 = 12 cm boşluk kalır. İki eş ayraç için 12 ÷ 2 = 6 cm gerekir.",
+        "image": "images/tests/g4-length-two-equal-shelf-gaps-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_web_test_konu_10_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Raf 120 cm uzunluğunda. Yan yana altı eş kutunun her biri 18 cm genişliğinde. Solda ve sağda eş genişlikte iki ayraç boşluğu işaretli."
       }
     ]
   },
