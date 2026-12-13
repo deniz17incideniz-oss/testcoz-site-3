@@ -78,7 +78,7 @@
     };
     document.getElementById('practice-form').addEventListener('submit', event => {
       event.preventDefault();
-      const input = field.value.trim().toLocaleLowerCase('tr-TR').replace(/\s/g, '');
+      const input = field.value.trim().toLocaleLowerCase(current === 'english' ? 'en-US' : 'tr-TR').replace(/\s/g, '');
       if (!input) {
         show('Önce bir cevap yazmayı dene.', 'error');
         field.focus({preventScroll:true});

@@ -13,7 +13,7 @@ for (const width of [375, 390, 1280]) test(`visual vocabulary practice at ${widt
   await page.locator('#practice-mode').click();
   for (const [answer, turkish] of [['red','kırmızı'],['blue','mavi'],['apple','elma'],['book','kitap'],['pencil','kalem']]) {
     await expect(page.locator('.visual svg')).toHaveAttribute('aria-label',turkish);
-    await page.locator('#answer').fill(answer);
+    await page.locator('#answer').fill(answer.toUpperCase());
     await page.locator('#check').click();
     await expect(page.locator('#feedback')).toContainText('doğru');
     await page.locator('#next').click();
