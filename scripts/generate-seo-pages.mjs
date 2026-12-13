@@ -12,6 +12,7 @@ vm.createContext(context);
 for (const file of [
   "js/utils.js",
   "data/catalog.js",
+  "js/learning-links.js",
   ...fs.readdirSync("data/tests").filter((name) => name.endsWith(".js")).sort().map((name) => `data/tests/${name}`),
 ]) {
   vm.runInContext(fs.readFileSync(file, "utf8"), context);
@@ -150,7 +151,11 @@ function subjectPage(level, grade, subject) {
     const actions = available.length
       ? available.map((test) => `<a class="difficulty-link badge-${test.difficulty}" href="../${test.pageUrl}">${cap(test.difficulty)} · Test ${test.testNumber}<small>10 Soru</small></a>`).join("")
       : `<div class="topic-explanation"><strong>Çalışma önerisi:</strong> ${esc(topicText(topic, subject))}</div>`;
-    return `<article class="topic-card topic-card-with-levels"><div class="topic-card-left"><div class="topic-num">${index + 1}</div><div class="topic-info"><h3>${esc(topic.name)}</h3><p>${esc(topicText(topic, subject))}</p></div></div><div class="difficulty-actions">${actions}</div></article>`;
+    const links = context.window.TestCozLearningLinks;
+    const target = available.length && links.toolFor(level, subject.id, topic.id)
+      ? ` id="${esc(links.topicAnchor(topic.id))}" tabindex="-1"`
+      : "";
+    return `<article class="topic-card topic-card-with-levels"${target}><div class="topic-card-left"><div class="topic-num">${index + 1}</div><div class="topic-info"><h3>${esc(topic.name)}</h3><p>${esc(topicText(topic, subject))}</p></div></div><div class="difficulty-actions">${actions}</div></article>`;
   }).join("");
   return page({
     prefix: "../",
