@@ -6533,29 +6533,30 @@
     "questions": [
       {
         "id": "T2-G2-MATE-NESNEL-11",
-        "question": "Bir bütün elmayı ortadan tam iki eşit parçaya bölersek ne elde ederiz?",
+        "question": "Ege B’den H’ye daha az adımda gitmek istiyor fakat X’e basamaz. Hangi yolu seçmelidir?",
         "choices": [
-          "4 çeyrek elma",
-          "2 yarım elma",
-          "2 bütün elma"
+          "A yolunu",
+          "B yolunu",
+          "Her iki yol da uygundur"
         ],
-        "correctAnswer": 1,
-        "explanation": "Bütünün iki eş parçasından her biri yarımdır. Bir elma iki eş parçaya bölününce iki yarım elma elde edilir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "B yolu daha az adımla H’ye varır ama X’in üzerinden geçer. A, X’e basmadan hedefe ulaştıran tek çizili yoldur.",
+        "image": "images/tests/g2-geo2-open-route-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu5_kesirler_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A düz çizgisi 2 aşağı, 4 sağa ve 2 yukarı gidiyor. B kesik çizgisi 4 sağa gidiyor. X, B ile H’nin aynı sırasında, B’nin 2 aralık sağında."
       },
       {
         "id": "T2-G2-MATE-NESNEL-12",
-        "question": "Ayşe, doğum günü pastasını 4 eşit parçaya bölmüş ve 1 parçasını yemiştir. Ayşe pastanın ne kadarını yemiştir?",
+        "question": "B’den H’ye giden bir yolun adım sayısı 7. Aynı B ve H arasında farklı bir yol çizilirse ne kesin olarak aynı kalır?",
         "choices": [
-          "Tamamını",
-          "Yarısını",
-          "Çeyreğini"
+          "Dönüş sayısı",
+          "Gidilen adım sayısı",
+          "Başlangıç ve bitiş noktaları"
         ],
         "correctAnswer": 2,
-        "explanation": "Dört eş parçadan birine çeyrek denir. Ayşe bu parçalardan birini yediği için pastanın çeyreğini yemiştir.",
+        "explanation": "İki yol da B’den başlayıp H’de biter. Araya başka bölümler eklenebilir; bu yüzden adım ve dönüş sayıları değişebilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu5_kesirler_2",
@@ -6563,29 +6564,30 @@
       },
       {
         "id": "T2-G2-MATE-NESNEL-13",
-        "question": "Masada 2 bütün portakal ve 4 yarım portakal vardır. Masadaki portakalların tamamı kaç \"bütün\" portakal eder?",
+        "question": "Üstteki okun ayna görüntüsü hangi noktaya ve hangi yöne çizilmelidir?",
         "choices": [
-          "4",
-          "3",
-          "6"
+          "L’de yukarı bakan ok çizmek",
+          "K’de aşağı bakan ok çizmek",
+          "M’de aşağı bakan ok çizmek"
         ],
-        "correctAnswer": 0,
-        "explanation": "4 yarım portakal = 2 bütün portakal. 2 bütün + 2 bütün = 4 bütün.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Ok üstte çizgiye bir aralık uzakta. Alt tarafta aynı sütunun birinci noktası K’dır. Katlayınca yukarı oku aşağı döner.",
+        "image": "images/tests/g2-geo2-reflect-up-arrow-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu5_kesirler_3",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Yatay çizginin üstünde soldan ilk sütunun birinci noktasında yukarı bakan ok var. Alt tarafta K ilk sütunun birinci, L ilk sütunun ikinci, M ikinci sütunun birinci noktasında."
       },
       {
         "id": "T2-G2-MATE-NESNEL-14",
-        "question": "8 çeyrek dilim karpuz, kaç \"yarım\" dilim karpuz yapar?",
+        "question": "B’den H’ye giden rota önce iki sağa, sonra üç yukarı, en son bir sola gidiyor. H’den B’ye aynı rota izlenirse son hareket nedir?",
         "choices": [
-          "4",
-          "2",
-          "6"
+          "İki sola",
+          "Üç aşağı",
+          "Bir sağa"
         ],
         "correctAnswer": 0,
-        "explanation": "2 çeyrek = 1 yarım. 8 çeyrek = 4 yarım eder.",
+        "explanation": "Dönüşte önce son hareket geri alınır: bir sağa. Ardından üç aşağı gidilir. En son, başlangıçtaki iki sağ adım iki sola yürünerek geri alınır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu5_kesirler_4",
@@ -6593,29 +6595,30 @@
       },
       {
         "id": "T2-G2-MATE-NESNEL-15",
-        "question": "Aşağıdaki geometrik şekillerden hangisi tam olarak \"yarım\"ı gösterecek şekilde boyanmıştır?",
+        "question": "Ece kapıdan çıkınca önce K’ye, sonra H’ye uğrayacak. Bunun için en kısa çizili yol hangisi?",
         "choices": [
-          "Sadece 1 parçası (çeyreği) boyanmış kare",
-          "Tam ortadan iki eşit parçaya ayrılıp 1 parçası boyanmış daire",
-          "Tamamı boyanmış üçgen"
+          "A yolu",
+          "B yolu",
+          "İkisi de geçerli"
         ],
-        "correctAnswer": 1,
-        "explanation": "Yarımı göstermek için bütün iki eş parçaya ayrılıp biri boyanır. Dörtte bir çeyrektir; tamamını boyamak bütünü gösterir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "A düz çizgisi üst sırada K’den geçer ve sonra H’ye iner. B kesik çizgisi alt sıradan geçerek H’ye gider ama K’ye uğramaz.",
+        "image": "images/tests/g2-geo2-visit-k-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu5_kesirler_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "B ile aynı sırada 2 adım sağda K var. A düz çizgisi B’den 4 sağa, 1 aşağı gidiyor. B kesik çizgisi B’den 2 aşağı, 4 sağa, 1 yukarı gidiyor. İkisi de H’de bitiyor."
       },
       {
         "id": "T2-G2-MATE-NESNEL-16",
-        "question": "Ali'nin 12 tane misketi vardır. Misketlerinin yarısını kardeşine vermiştir. Ali'nin kaç misketi kalmıştır?",
+        "question": "Sol tarafa iki kare ve bir daire konmuş. Sağ tarafa ise iki daire ve bir kare konmuş. Noktalar tam karşılıklı olsa da katlama neden deseni çakıştırmaz?",
         "choices": [
-          "4",
-          "8",
-          "6"
+          "Şekil türleri aynı noktalarda eşleşmez.",
+          "Toplam şekil sayıları farklıdır.",
+          "Kesik çizgiye olan uzaklıkların hepsi eşittir."
         ],
-        "correctAnswer": 2,
-        "explanation": "12'nin yarısı 6'dır. 12 - 6 = 6",
+        "correctAnswer": 0,
+        "explanation": "Her iki tarafta üç şekil var ama kare ve dairelerin sayıları aynı değil. Noktalar karşılıklı olsa bile en az bir kare daireye denk gelir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu5_kesirler_6",
@@ -6623,29 +6626,30 @@
       },
       {
         "id": "T2-G2-MATE-NESNEL-17",
-        "question": "Efe'nin 20 lirası vardır. Parasının çeyreği ile dondurma almıştır. Dondurmanın fiyatı kaç liradır?",
+        "question": "Karta bir kare daha ekleyebilirsin. Hangi nokta seçilirse desen kesik çizgiye göre simetrik olur?",
         "choices": [
-          "15",
-          "10",
-          "5"
+          "M",
+          "K",
+          "L"
         ],
-        "correctAnswer": 2,
-        "explanation": "20'nin çeyreğini bulmak için 4'e böleriz. 20 / 4 = 5 TL",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Üst sıradaki iki daire zaten karşılıklı. Altta sol kare çizgiden iki nokta uzakta. Sağda alt sıranın ikinci noktası M’ye kare konursa o da eşleşir.",
+        "image": "images/tests/g2-geo2-add-single-square-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu5_kesirler_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Üst sırada her iki yanda çizgiden bir nokta uzakta daire var. Kare, solda alt sıranın ikinci noktasında. K sağda alt sıranın birinci, L orta sıranın ikinci, M alt sıranın ikinci noktasında."
       },
       {
         "id": "T2-G2-MATE-NESNEL-18",
-        "question": "Aşağıdaki büyüklük sıralamalarından hangisi doğrudur?",
+        "question": "Öğretmen iki yolun da tam 8 adım olduğunu söylüyor. A dört kez yön değiştiriyor, B iki kez. Bir öğrenci ‘B adım bakımından daha kısa’ diyor. Doğru açıklama hangisi?",
         "choices": [
-          "Yarım > Bütün > Çeyrek",
-          "Bütün > Yarım > Çeyrek",
-          "Çeyrek > Yarım > Bütün"
+          "B daha çok adım gerektirir.",
+          "B’nin daha az dönüşü var, adım sayıları aynı.",
+          "A’nın daha az dönüşü var."
         ],
         "correctAnswer": 1,
-        "explanation": "Aynı bütün karşılaştırıldığında bütün iki yarım, yarım iki çeyrek içerir. Bu yüzden bütün > yarım > çeyrek olur.",
+        "explanation": "Dönüş sayısı yolun kaç köşesi olduğunu, adım sayısı ne kadar yüründüğünü söyler. B’de iki dönüş, A’da dört dönüş var; ikisi de sekiz adım.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu5_kesirler_8",
@@ -6653,29 +6657,30 @@
       },
       {
         "id": "T2-G2-MATE-NESNEL-19",
-        "question": "Annem fırından 3 tam ekmek, 2 yarım ekmek ve 4 çeyrek ekmek aldı. Fırından alınan ekmekler toplam kaç \"tam (bütün)\" ekmek eder?",
+        "question": "Mira düz yol yerine kesik yolu izliyor. Başlangıçta hangi hareketi yapar?",
         "choices": [
-          "4",
-          "6",
-          "5"
+          "İki adım yukarı",
+          "Dört adım sağa",
+          "İki adım aşağı"
         ],
-        "correctAnswer": 2,
-        "explanation": "4 çeyrek=1 bütün. 2 yarım=1 bütün. 3 + 1 + 1 = 5 bütün.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Kesik yol B’den doğrudan iki aralık yukarı çıkar. Sonra dört aralık sağa gittiğinde H’ye ulaşır.",
+        "image": "images/tests/g2-geo2-change-first-step-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu5_kesirler_9",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Düz yol B’den 4 sağa, 2 yukarı gidiyor. Kesik yol B’den 2 yukarı çıkıp 4 sağa gidiyor. İkisi de H’de bitiyor."
       },
       {
         "id": "T2-G2-MATE-NESNEL-20",
-        "question": "Bir saatin çeyreği kaç dakikadır? (1 saat = 60 dakika)",
+        "question": "Kâğıt katlandığında biri çizginin sağında, diğeri solunda olan iki işaret üst üste geliyor. Kâğıt açıkken işaretler için hangisi doğrudur?",
         "choices": [
-          "15",
-          "30",
-          "45"
+          "Kat izine uzaklıklarının eşit olması",
+          "İkisinin de kat izinin aynı yanında olması",
+          "İki işaretin de mutlaka çizgi üstünde olması"
         ],
         "correctAnswer": 0,
-        "explanation": "Çeyrek dört eş parçadan biridir. Bir saatin 60 dakikası dörde bölünür: 60 ÷ 4 = 15 dakika.",
+        "explanation": "Çizgi üzerinde olmayan eş işaretler iki ayrı taraftadır. Katlama birini öbürüne taşıdığı için çizgiye olan uzaklıkları eşittir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_matematik_konu5_kesirler_10",
