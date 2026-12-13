@@ -26,3 +26,5 @@ Yerel ve bağlı otomasyon aramasında soru düzenleyen bir zamanlanmış görev
 ## V9 — bağlantılı öğrenme
 
 Test sonuçlarından aynı testin çalışma kâğıdına, eşleşen konularda atölyeye ve paneldeki konu kartlarından ilgili araca bağlantı ekleniyor. Atölye bağlantısı doğru aracı açıp ilgili ders sayfasına dönüş sunuyor. Eşleşmeler merkezî ve sınırlı; bulunmayan eşleşmeler gösterilmiyor. Yayın durumu ilgili PR ve deployment üzerinden doğrulanmalı. Yanlış defteri, favoriler, diğer araçlar ve V9'un kalan kapsamı bu değişiklikle tamamlanmış değildir.
+
+İngilizce görselli kelime kartlarının ilk sürümü beş kelimeyle sınırlıdır: red, blue, apple, book, pencil. Yerel mobil/masaüstü, klavye ve erişilebilirlik testleri ile soru bankası doğrulaması yapıldı. Hayvanlar, aile, sayılar, ses ve ayrı eşleştirme oyunu henüz eklenmedi; Preview ve production durumu PR ve deployment üzerinden doğrulanmalıdır.
