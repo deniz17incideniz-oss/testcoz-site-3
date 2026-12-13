@@ -2190,29 +2190,30 @@
     "questions": [
       {
         "id": "T2-G1-MATE-GEOMET-01",
-        "question": "Kitap masanın üstünde, çanta masanın altında duruyor. Çanta kitaba göre nerededir?",
+        "question": "Oyuncak yalnız boş karelerden gidebilir. Hedefe ulaşan yönerge hangisidir?",
         "choices": [
-          "Aşağıdadır.",
-          "Yukarıdadır.",
-          "Aynı yerdedir."
+          "Sağa, sağa, yukarı",
+          "Yukarı, sola, sola",
+          "Yukarı, sağa, sağa"
         ],
-        "correctAnswer": 0,
-        "explanation": "Çanta masanın altında, kitap üstündedir; çanta kitaba göre aşağıdadır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Başla’nın hemen sağında kapalı bir kare var. Önce yukarı çıkıp üst sırada iki kere sağa gidince Hedef’e ulaşılır.",
+        "image": "images/tests/g1-position-go-around-closed-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu6_zaman_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İki sıra, üç sütun. Üst sıra boş, boş, Hedef. Alt sıra Başla, kapalı kare, boş."
       },
       {
         "id": "T2-G1-MATE-GEOMET-02",
-        "question": "Yan yana duran üç kutudan kırmızı kutu solda, mavi kutu ortada, yeşil kutu sağdadır. Mavi kutunun sağında hangisi vardır?",
+        "question": "Üç kutudan mavi kutu kırmızının solunda, yeşil kutu kırmızının sağında. İki uçtaki kutular yer değiştirirse ortada hangi renk kalır?",
         "choices": [
-          "Hiçbiri",
-          "Yeşil kutu",
-          "Kırmızı kutu"
+          "Yeşil",
+          "Kırmızı",
+          "Mavi"
         ],
         "correctAnswer": 1,
-        "explanation": "Sıra kırmızı, mavi, yeşildir; mavinin sağında yeşil vardır.",
+        "explanation": "İlk sıra mavi, kırmızı, yeşil. Yalnız uçtaki mavi ile yeşil değişir. Ortadaki kırmızı yerinde kalır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu6_zaman_2",
@@ -2220,29 +2221,30 @@
       },
       {
         "id": "T2-G1-MATE-GEOMET-03",
-        "question": "İki aynı kalemden biri masanın sağında, diğeri solundadır. Kalemlerin hangi özelliği aynıdır?",
+        "question": "Örnek çizimin eşi aranırken boy ve biçim aynı olmalı, renk farklı olmalı. Hangi kart seçilir?",
         "choices": [
-          "Konumları",
-          "Masaya uzaklıkları",
-          "Şekilleri"
+          "A",
+          "B",
+          "C"
         ],
-        "correctAnswer": 2,
-        "explanation": "Kalemler aynı olarak tanımlanmıştır, bu yüzden şekilleri eş; sağ ve sol konumları farklıdır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Örnek büyük mavi yıldızdır. A, aynı boyda ve biçimde ama turuncu. B küçüktür, C’nin biçimi farklıdır; yalnız A iki koşulu da karşılar.",
+        "image": "images/tests/g1-position-same-outline-new-color-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu6_zaman_3",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Örnek büyük mavi yıldız. A aynı boyda turuncu yıldız, B küçük turuncu yıldız, C büyük turuncu yuvarlak."
       },
       {
         "id": "T2-G1-MATE-GEOMET-04",
-        "question": "Ece kapının önünde, Can kapının arkasında bekliyor. Kapının arkasında kim vardır?",
+        "question": "Can kapının bir yanında, Ece karşı yanında. Can, Ece’nin yanına geçiyor. Son durumda hangisi doğru?",
         "choices": [
-          "Can",
-          "Ece",
-          "İkisi de"
+          "Aralarında hâlâ kapı var.",
+          "Can başladığı yerde.",
+          "İkisi kapının aynı yanında."
         ],
-        "correctAnswer": 0,
-        "explanation": "Soruda Can’ın kapının arkasında olduğu açıkça söyleniyor.",
+        "correctAnswer": 2,
+        "explanation": "Başta kapı ikisinin arasındadır. Can kapının öbür tarafına, Ece’nin yanına geçer. Ece yerinde kaldığı için artık aynı taraftadırlar.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu6_zaman_4",
@@ -2250,44 +2252,46 @@
       },
       {
         "id": "T2-G1-MATE-GEOMET-05",
-        "question": "Üç eş fincandan biri diğerlerinin arasında duruyor. Ortadaki fincanın iki yanında kaç fincan vardır?",
+        "question": "Kutudaki fincanlar iki sıraya kondu. Üst sıradaki fincan, alttakilerden hangisiyle aynı boyda?",
         "choices": [
-          "3",
-          "2",
-          "1"
+          "B",
+          "C",
+          "A"
         ],
         "correctAnswer": 1,
-        "explanation": "Üç fincanın ortasındaki seçilince solda bir, sağda bir fincan kalır: toplam 2.",
-        "image": null,
+        "explanation": "A’nın boyu örnekten kısa, B’ninki daha uzun. C’nin altı ve üstü örneğin altı ve üstüyle aynı hizalanıyor. Bu yüzden boyları eşit.",
+        "image": "images/tests/g1-position-compare-cup-heights-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu6_zaman_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Örnek fincan 3 eş aralık yüksekliğinde. A fincanı 2, B fincanı 4 ve C fincanı 3 eş aralık yüksekliğinde."
       },
       {
         "id": "T2-G1-MATE-GEOMET-06",
-        "question": "Bir oyuncak arabanın önünde bir top, arkasında bir küp vardır. Top arabaya göre nerededir?",
+        "question": "Arabanın burnu önce topa doğru bakıyor. Araba yerinde tam ters yöne çevrilince burnu neye bakar?",
         "choices": [
-          "Arkasındadır.",
-          "Altındadır.",
-          "Önündedir."
+          "Küpe",
+          "Topa",
+          "Hem topa hem küpe"
         ],
-        "correctAnswer": 2,
-        "explanation": "Konum soruda verilmiştir: top arabanın önünde durur.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "İlk durumda top önde, küp arkadadır. Araba yerinde ters yöne döndüğünde ön tarafı eski arka tarafa döner, yani küpe bakar.",
+        "image": "images/tests/g1-position-turn-car-opposite-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu6_zaman_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Soldan sağa küp, araba, top. Arabanın burnunu gösteren ok sağa, topa dönük."
       },
       {
         "id": "T2-G1-MATE-GEOMET-07",
-        "question": "Aynı biçimdeki iki kaşık farklı renklere boyanmıştır. Hangi özellikleri yine eş kalır?",
+        "question": "İki kart önce bütünüyle aynı. Bir kartın yalnız kırmızı noktası maviye boyanıyor. Kartların hangi iki özelliği değişmeden kalır?",
         "choices": [
-          "Biçimleri",
-          "Renkleri",
-          "Yerleri"
+          "Rengi ve boyu",
+          "Rengi ve biçimi",
+          "Boyu ve biçimi"
         ],
-        "correctAnswer": 0,
-        "explanation": "Boyama yalnız rengi değiştirir; iki kaşığın biçimi aynı kalır.",
+        "correctAnswer": 2,
+        "explanation": "Boyama yalnız noktanın rengini değiştirir. Karta parça eklenmez, kart kesilmez. Kartların boyu ve biçimi aynı kalır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu6_zaman_7",
@@ -2295,14 +2299,14 @@
       },
       {
         "id": "T2-G1-MATE-GEOMET-08",
-        "question": "Bir sıra soldan sağa Ali, Ece, Can biçimindedir. Ece kimin arasındadır?",
+        "question": "Sırada Ece bir yer sola geçmek için solundaki kişiyle yer değiştiriyor. Ortada şimdi kim var?",
         "choices": [
-          "Can ile kapının",
-          "Ali ile Can’ın",
-          "Ali ile masanın"
+          "Can",
+          "Ali",
+          "Ece"
         ],
         "correctAnswer": 1,
-        "explanation": "Sırada Ece’nin solunda Ali, sağında Can vardır.",
+        "explanation": "Görselde soldan sağa Ali, Ece, Can var. Ece solunda duran Ali’yle yer değiştirir. Yeni sıra Ece, Ali, Can olur; ortada Ali vardır.",
         "image": "images/tests/1-sinif-matematik-konum-ve-es-nesneler-zor-test-2-soru-8.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu6_zaman_8",
@@ -2328,18 +2332,18 @@
             ]
           }
         },
-        "imageAlt": "Soldan sağa Ali, Ece ve Can sıralanmıştır"
+        "imageAlt": "Soldan sağa Ali, Ece, Can dizilmiş; her birinin adı kendi yerinde yazıyor."
       },
       {
         "id": "T2-G1-MATE-GEOMET-09",
-        "question": "İki eş küpün biri kutunun içinde, diğeri kutunun dışındadır. Hangisi farklıdır?",
+        "question": "Kutunun içine konmuş bir küp dışarı çıkarılıp eşinin yanına konuyor. Bu küpün hangi özelliği değişmiştir?",
         "choices": [
-          "Şekilleri",
-          "Köşe sayıları",
-          "Bulundukları yer"
+          "Yeri",
+          "Boyu",
+          "Biçimi"
         ],
-        "correctAnswer": 2,
-        "explanation": "Küpler eş olduğundan şekilleri ve köşe sayıları aynıdır; konumları farklıdır.",
+        "correctAnswer": 0,
+        "explanation": "Küp yalnız kutunun içinden dışına taşındı. Kesilmedi, büyümedi ve biçimi değişmedi. Değişen özelliği bulunduğu yerdir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu6_zaman_9",
@@ -2347,14 +2351,14 @@
       },
       {
         "id": "T2-G1-MATE-GEOMET-10",
-        "question": "Kırmızı kitap mavi kitabın üstünde, sarı kitap mavi kitabın altındadır. En altta hangisi vardır?",
+        "question": "Rafa alttan üste sarı, mavi ve kırmızı kitap dizildi. Bir kitap alındı; şimdi kırmızı kitap sarının hemen üstünde. Hangi kitap alındı?",
         "choices": [
-          "Sarı kitap",
-          "Mavi kitap",
-          "Kırmızı kitap"
+          "Sarı",
+          "Kırmızı",
+          "Mavi"
         ],
-        "correctAnswer": 0,
-        "explanation": "Üstten alta kırmızı, mavi ve sarı sıralanır; en altta sarı kitap vardır.",
+        "correctAnswer": 2,
+        "explanation": "Başta sıra aşağıdan yukarı sarı, mavi, kırmızı. Sarı ve kırmızı rafta kaldığına göre aralarından alınan tek kitap mavidir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu6_zaman_10",
