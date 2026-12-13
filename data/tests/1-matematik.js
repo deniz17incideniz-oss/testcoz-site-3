@@ -13,6 +13,10 @@
     return { question: question, choices: choices, correctAnswer: correctAnswer, explanation: explanation, image: null, visual: picture || null };
   }
 
+  function moneyCardQuestion(name, alt, question, choices, correct, explanation) {
+    return { ...q(question, choices, correct, explanation), image: "images/tests/g1-money-" + name + ".svg", imageAlt: alt };
+  }
+
   const banks = {
     "sayilar-ve-nicelikler": {
       kolay: [
@@ -94,40 +98,40 @@
 
     "paralarimiz": {
       kolay: [
-        q("Okul kantinindeki alışveriş oyununda üzerinde '5 TL' yazan para kartı seçiliyor. Bu kart hangi değeri gösterir?", ["1 TL", "5 TL", "10 TL", "20 TL"], "5 TL", "Kartın üzerinde yazan 5 TL, paranın değeridir."),
+        q("Sınıf marketinde bir kalemin etiketi 10 TL. Ela tek bir kartla, para üstü almadan ödeyecek. Hangi kartı seçmeli?", ["5 TL", "1 TL", "20 TL", "10 TL"], "10 TL", "Etikette 10 TL yazıyor. Tam ödemek için aynı değerde bir kart gerekir. 1 TL ve 5 TL yetmez, 20 TL ise 10 TL’den fazladır."),
         q("Görseldeki para kartlarından hangisinin değeri en büyüktür?", ["5 TL", "10 TL", "20 TL", "50 TL"], "50 TL", "5, 10, 20 ve 50 arasında en büyük değer 50'dir.", visual("coins", "Para kartları", { values: [5, 10, 20, 50] })),
-        q("Ece'nin kumbarasında bir 10 TL ve bir 5 TL para resmi var. Hangi para tek başına daha değerlidir?", ["5 TL", "10 TL", "İkisi eşit", "Belli değil"], "10 TL", "10 TL, 5 TL'den daha büyük bir değeri gösterir."),
-        q("Bir para kartında '1 TL' yazıyor. Bu kartı değeri küçükten büyüğe dizilen 1, 5, 10 TL kartlarının neresine koymalıyız?", ["En başa", "5 ile 10 arasına", "En sona", "Hiçbir yere"], "En başa", "1 TL, 5 TL ve 10 TL'den küçüktür."),
+        q("Ece’nin 5 TL, Can’ın 1 TL değerinde birer oyun parası var. Ece’nin parası Can’ınkinden kaç TL fazladır?", ["5 TL", "6 TL", "1 TL", "4 TL"], "4 TL", "5 TL ile 1 TL arasındaki farkı buluruz: 5 − 1 = 4. Ece’nin parası 4 TL daha fazladır."),
+        moneyCardQuestion("insert-price-card", "Soldan sağa 1 TL yazan kart, boş yer ve 10 TL yazan kart var.", "Kartlar küçük değerden büyük değere diziliyor. Boş yere hangi kart konabilir?", ["5 TL", "1 TL", "10 TL", "20 TL"], "5 TL", "Boş yer 1 TL’den sonra, 10 TL’den önce. 5 TL, 1 TL’den büyük ve 10 TL’den küçüktür."),
         q("Görselde iki para değeri karşılaştırılıyor. Hangi ifade doğrudur?", ["20 TL, 10 TL'den küçüktür", "20 TL, 10 TL'den büyüktür", "İkisi eşittir", "10 TL yoktur"], "20 TL, 10 TL'den büyüktür", "20 sayısı 10'dan büyüktür.", visual("coins", "Değerleri karşılaştır", { values: [10, 20] })),
-        q("Market oyununda kasiyer 100 TL yazan kartı arıyor. Hangi kartı seçmelidir?", ["10 TL", "20 TL", "50 TL", "100 TL"], "100 TL", "İstenen değer doğrudan 100 TL yazan karttır."),
-        q("Aşağıdaki para değerlerinden hangisi diğerlerinden daha küçüktür?", ["5 TL", "20 TL", "50 TL", "100 TL"], "5 TL", "5, verilen değerlerin en küçüğüdür."),
+        moneyCardQuestion("two-equal-payment-cards", "Silginin fiyat etiketi 10 TL. Ödeme alanında aynı değerde iki boş kart yeri var.", "Sınıf marketindeki silgiyi tam ödemek için iki tane aynı değerli kart kullanılacak. Her kart kaç TL olmalı?", ["10 TL", "20 TL", "5 TL", "1 TL"], "5 TL", "Silginin fiyatı 10 TL. 5 TL’ye bir 5 TL daha eklenince 10 TL olur. İki 10 TL ise 20 TL eder ve fiyatı aşar."),
+        q("Sınıf marketinde ayraç 4 TL, kalem 7 TL. 5 TL kartı olan Arda hangisini tek başına alabilir?", ["Hiçbirini", "Yalnız ayraç", "Yalnız kalem", "İkisini birden"], "Yalnız ayraç", "Ayraç 4 TL ve Arda’nın 5 TL’si buna yeter. Kalem 7 TL, yani parasından fazla. Bu yüzden yalnız ayracı alabilir."),
         q("Görselde üç para kartı küçükten büyüğe dizilecektir. Doğru sıra hangisidir?", ["20-10-5", "5-10-20", "10-5-20", "20-5-10"], "5-10-20", "5 TL < 10 TL < 20 TL sıralaması doğrudur.", visual("coins", "Küçükten büyüğe", { values: [5, 10, 20] })),
-        q("Bir 50 TL kartı ile bir 50 TL kartı karşılaştırılıyor. Değerleri için hangisi doğrudur?", ["Birincisi büyük", "İkincisi büyük", "Değerleri eşit", "İkisi de 5 TL"], "Değerleri eşit", "İki kart da 50 TL değerindedir."),
+        moneyCardQuestion("card-size-not-value", "A kartı daha büyük çizilmiş ve üstünde 5 TL yazıyor. B kartı daha küçük çizilmiş ve üstünde 10 TL yazıyor.", "Çizimde A kartı B kartından daha büyük basılmış. Hangi kartın para değeri daha fazladır?", ["A kartı", "İkisi eşit", "Belli değil", "B kartı"], "B kartı", "Kartın boyuna değil, üstündeki sayıya bakarız. A’da 5 TL, B’de 10 TL yazıyor. 10 TL daha büyük bir değerdir."),
         q("Görseldeki değerlerden hangisi 200 TL'yi gösterir?", ["20", "50", "100", "200"], "200", "Üzerinde 200 yazan para kartı 200 TL değerindedir.", visual("coins", "Para değerini bul", { values: [20, 50, 100, 200] } ))
       ],
       orta: [
-        q("Sınıf marketinde 10 TL, 20 TL ve 5 TL kartları karışık duruyor. Küçükten büyüğe doğru diziliş hangisidir?", ["5-10-20", "10-5-20", "20-10-5", "5-20-10"], "5-10-20", "5, 10 ve 20'nin doğru artan sırası 5-10-20'dir."),
+        moneyCardQuestion("shop-two-picked-items", "Fiyat panosu: resim kâğıdı 8 TL, silgi 5 TL, ayraç 4 TL. Sepette resim kâğıdı ile silgi var.", "Sınıf marketindeki resim kâğıdı ve silgiyi birlikte alan biri toplam kaç TL öder?", ["10 TL", "17 TL", "13 TL", "8 TL"], "13 TL", "Resim kâğıdı 8 TL, silgi 5 TL. İkisi alındığı için 8 + 5 = 13 TL ödenir. 4 TL’lik ayraç sepette yoktur."),
         q("Görselde iki cüzdanda birer para kartı var. Mor cüzdandaki değer, sarı cüzdaktakinden kaç TL daha büyüktür?", ["5 TL", "10 TL", "15 TL", "20 TL"], "10 TL", "Mor cüzdanda 20 TL, sarıda 10 TL vardır; fark 10 TL'dir.", visual("coins", "İki cüzdan", { labeled: [{ label: "Mor", value: 20 }, { label: "Sarı", value: 10 }] })),
-        q("Bir çocuk 50 TL kartından daha küçük, 10 TL kartından daha büyük bir para değeri seçiyor. Hangisini seçmiş olabilir?", ["5 TL", "20 TL", "50 TL", "100 TL"], "20 TL", "20 TL, 10 TL'den büyük ve 50 TL'den küçüktür."),
-        q("Para panosunda 1, 5, 10, 20, 50, 100, 200 TL değerleri vardır. 20 TL'den hemen sonra gelen daha büyük değer hangisidir?", ["10 TL", "25 TL", "50 TL", "100 TL"], "50 TL", "Verilen para değerleri sıralamasında 20 TL'den sonra 50 TL gelir."),
+        q("Ada’da iki 5 TL kartı var. Kutudan 5 TL karşılığı bir ayraç alırsa geriye kaç TL değerinde kartı kalır?", ["5 TL", "0 TL", "10 TL", "15 TL"], "5 TL", "İki 5 TL’nin toplamı 10 TL’dir. Ayracı almak için kartlardan biri verilir. Geriye bir 5 TL kartı kalır."),
+        moneyCardQuestion("match-funds-to-tag", "Oyun paraları: 10 TL ve 5 TL. Etiketler: boya 15 TL, defter 14 TL, silgi 6 TL, ayraç 4 TL.", "Masadaki oyun paralarının tamamı kullanılacak. Hangi ürünün fiyatı bu paraların toplamına eşit?", ["Defter", "Silgi", "Ayraç", "Boya"], "Boya", "10 TL ve 5 TL kartların toplamı 15 TL. Boyanın fiyatı 15 TL olduğu için ödeme tam olur. Defter 14 TL, silgi 6 TL ve ayraç 4 TL’dir."),
         q("Görseldeki dört para değerinden en küçük ve en büyük olanlar hangileridir?", ["5 ve 20", "10 ve 100", "5 ve 100", "20 ve 50"], "5 ve 100", "En küçük 5 TL, en büyük 100 TL'dir.", visual("coins", "En küçük ve en büyük", { values: [5, 10, 20, 100] })),
-        q("Kasadaki iki karttan biri 100 TL, diğeri 50 TL'dir. 50 TL kartının değeri için hangisi doğrudur?", ["100 TL'den büyüktür", "100 TL'den küçüktür", "100 TL'ye eşittir", "200 TL'dir"], "100 TL'den küçüktür", "50, 100'den küçüktür."),
-        q("Bir para değeri 5 TL'den büyük, 20 TL'den küçüktür ve panoda bulunan resmî değerlerden biridir. Bu değer hangisidir?", ["7 TL", "10 TL", "15 TL", "25 TL"], "10 TL", "Verilen resmî para değerleri içinde koşula uyan 10 TL'dir."),
+        q("Sınıf marketinde bir ayraç 6 TL. Kerem 10 TL kart verirse kaç TL değerinde para üstü alır?", ["16 TL", "4 TL", "6 TL", "10 TL"], "4 TL", "6 TL ayracın fiyatıdır. 6 TL’nin üzerine 4 TL eklenince 10 TL olur: 6 + 4 = 10. Kerem 4 TL para üstü alır."),
+        moneyCardQuestion("choose-exact-tray", "A tepsisinde 10 TL ve 1 TL; B’de iki 5 TL; C’de 10 TL ve iki 1 TL; D’de 10 TL ve 5 TL var.", "12 TL olan kâğıt kutusunu almak için hangi ödeme tepsisindeki oyun paraları tam yeter?", ["C", "A", "B", "D"], "C", "A’da 10 + 1 = 11 TL, B’de 5 + 5 = 10 TL, C’de 10 + 1 + 1 = 12 TL, D’de 10 + 5 = 15 TL var. Kutunun fiyatına yalnız C eşittir."),
         q("Görselde 5 TL, 50 TL ve 10 TL kartları var. Ortanca değerdeki kart hangisidir?", ["5 TL", "10 TL", "50 TL", "Hepsi eşit"], "10 TL", "5 < 10 < 50 olduğundan ortadaki değer 10 TL'dir.", visual("coins", "Ortanca değeri bul", { values: [5, 50, 10] })),
-        q("Oyunda Defne 20 TL kartını, Aras 10 TL kartını seçti. Defne'nin kartı Aras'ın kartının kaç katı değerindedir?", ["Aynı", "2 katı", "3 katı", "10 katı"], "2 katı", "İki tane 10 TL, 20 TL eder; 20 TL iki katıdır."),
-        q("Görselde değerleri kapatılan kartların altında sırasıyla 10, 20, 50 yazıyor. En sağdaki kartın değeri hangisidir?", ["10 TL", "20 TL", "50 TL", "100 TL"], "50 TL", "En sağdaki kartın altında 50 yazmaktadır.", visual("coins", "Kart sırası", { values: [10, 20, 50] } ))
+        q("Sınıf marketinde önce 6 TL’lik bir defter alınacak. Ekin’in başlangıçta 18 TL’si var. Kalan parası 13 TL’lik boyaya yeter mi?", ["Hayır, 2 TL eksik.", "Evet, 1 TL artar.", "Hayır, 1 TL eksik.", "Evet, tam yeter."], "Hayır, 1 TL eksik.", "Defteri alınca 18 − 6 = 12 TL kalır. Boya 13 TL, yani kalan 12 TL’den 1 TL daha pahalıdır."),
+        q("Banu soldaki ve ortadaki kartları, Cenk ise en sağdaki kartı alıyor. Kimin kartlarının toplam değeri daha fazladır?", ["Belli değil", "Cenk’in", "Banu’nun", "İkisinin toplamı eşit"], "Cenk’in", "Banu 10 TL ve 20 TL alır: 10 + 20 = 30 TL. Cenk 50 TL’lik bir kart alır. 50 TL, 30 TL’den büyük olduğu için Cenk’in kartının değeri daha fazladır.", { ...visual("coins", "Kart sırası", { values: [10, 20, 50] }), alt: "Soldan sağa 10 TL, 20 TL ve 50 TL değerinde üç para kartı." })
       ],
       zor: [
-        q("Para kartları 5, 10, 20, 50 diye büyüyor. Bu dizide 10 TL ile 50 TL arasında kaç farklı kart vardır?", ["1", "2", "3", "4"], "1", "10 TL ile 50 TL arasında yalnız 20 TL kartı vardır."),
+        moneyCardQuestion("order-three-price-tags", "Fiyat kartları: kalem 10 TL, silgi 5 TL, boya 15 TL.", "Fiyatı en yüksek olandan en düşük olana doğru ürünleri hangi sırayla dizeriz?", ["Silgi, kalem, boya", "Boya, silgi, kalem", "Kalem, boya, silgi", "Boya, kalem, silgi"], "Boya, kalem, silgi", "Boya 15 TL, kalem 10 TL, silgi 5 TL. 15 en büyük, 5 en küçük. Büyükten küçüğe boya, kalem, silgi gelir."),
         q("Görselde A kartı 20 TL, B kartı 50 TL, C kartı 10 TL'dir. B'den küçük ama C'den büyük kart hangisidir?", ["A", "B", "C", "Hiçbiri"], "A", "20 TL, 50 TL'den küçük ve 10 TL'den büyüktür.", visual("coins", "Hangi kart arada?", { labeled: [{ label: "A", value: 20 }, { label: "B", value: 50 }, { label: "C", value: 10 }] })),
-        q("Bir kutudaki para kartının değeri 100 TL'den küçük, 20 TL'den büyük ve listede 20'den sonraki ilk resmî değerdir. Kart kaç TL'dir?", ["25 TL", "40 TL", "50 TL", "75 TL"], "50 TL", "Resmî değerler sıralamasında 20 TL'den sonra 50 TL gelir."),
+        q("Sınıf marketinde karton 7 TL. Mina’nın 6 TL’si var. Mina’nın kartonu almak için kaç TL daha bulması gerekir?", ["13 TL", "1 TL", "6 TL", "7 TL"], "1 TL", "Mina’nın 6 TL’sine 1 TL eklenirse 7 TL olur. Bu yüzden 1 TL eksiği vardır."),
         q("İki tane 10 TL kartının toplam değeriyle aynı olan tek para kartı hangisidir?", ["5 TL", "10 TL", "20 TL", "50 TL"], "20 TL", "10 TL + 10 TL = 20 TL'dir."),
         q("Görselde 5 TL'lik iki kart ve 10 TL'lik bir kart bulunuyor. Hangi iki kart birlikte 10 TL değerindedir?", ["İki 5 TL", "5 TL ve 10 TL", "İki 10 TL", "Hiçbiri"], "İki 5 TL", "5 TL + 5 TL = 10 TL'dir.", visual("coins", "Eş değeri bul", { values: [5, 5, 10] })),
-        q("Bir 50 TL kartı, kaç tane 10 TL kartıyla aynı değerdedir?", ["2", "3", "4", "5"], "5", "Beş tane 10 TL'nin toplamı 50 TL'dir."),
-        q("Ela'nın kartı 20 TL'den büyük, 100 TL'den küçüktür. Mert'in kartı Ela'nınkinden küçüktür ve 20 TL'dir. Ela'nın kartı hangisi olabilir?", ["10 TL", "20 TL", "50 TL", "100 TL"], "50 TL", "50 TL, 20'den büyük ve 100'den küçüktür."),
+        moneyCardQuestion("swap-three-cards", "Sarı kutuda 10 TL, 5 TL ve 5 TL değerinde üç oyun kartı var.", "Oyunda Aras, sarı kutudaki kartların tamamını veriyor. Satıcının hangi kartı aynı değerdedir?", ["5 TL kartı", "1 TL kartı", "20 TL kartı", "10 TL kartı"], "20 TL kartı", "Sarı kutudaki kartlar 10 TL, 5 TL ve 5 TL. Önce 5 + 5 = 10 TL, sonra 10 + 10 = 20 TL. Tek bir 20 TL kartının değeri bu üç kartın toplamına eşittir."),
+        q("Sınıf marketinde defter 12 TL, kalem 5 TL. Asya’nın 15 TL’si var. İkisini birden almak için kaç TL daha gerekir?", ["17 TL", "2 TL", "3 TL", "7 TL"], "2 TL", "Defter ve kalem toplam 12 + 5 = 17 TL. Asya’nın 15 TL’sine 2 TL eklenirse 17 TL olur: 15 + 2 = 17."),
         q("Görselde 100 TL bir tarafta, iki eş 50 TL kartı diğer taraftadır. Değerler için hangisi doğrudur?", ["100 TL daha büyük", "İki 50 TL daha büyük", "Değerleri eşit", "Karşılaştırılamaz"], "Değerleri eşit", "50 TL + 50 TL = 100 TL'dir.", visual("balance", "Eş para değerleri", { left: { label: "100 TL", value: 100 }, right: { label: "50+50 TL", value: 100 } })),
-        q("200 TL değerine ulaşmak için 100 TL'lik kaç eş kart gerekir?", ["1", "2", "3", "4"], "2", "100 TL + 100 TL = 200 TL'dir."),
-        q("Görselde 10, 20, 50 ve 100 TL kartları küçükten büyüğe dizilmiş. 20 TL kartı soldan kaçıncıdır?", ["1.", "2.", "3.", "4."], "2.", "Dizi 10, 20, 50, 100 olduğundan 20 TL ikinci sıradadır.", visual("coins", "Para sırası", { values: [10, 20, 50, 100] } ))
+        moneyCardQuestion("spot-missed-card", "Tepside 10 TL, 1 TL ve 1 TL kartları var. Ece 11 TL, Deniz 12 TL saydığını söylüyor.", "Tepsideki 1 TL’lik kartlardan biri sayılmazsa hangi öğrencinin söylediği sonuç çıkar?", ["Deniz", "İkisi de", "Hiçbiri", "Ece"], "Ece", "Tepside 10 TL ve iki 1 TL var. Hepsi 10 + 1 + 1 = 12 TL eder. Bir 1 TL sayılmazsa 10 + 1 = 11 TL çıkar. Bu, Ece’nin söylediği sonuçtur."),
+        q("Kartlar büyükten küçüğe yeniden dizilirse 20 TL kartı soldan kaçıncı olur?", ["İkinci", "Dördüncü", "Üçüncü", "Birinci"], "Üçüncü", "Büyükten küçüğe sıra 100, 50, 20, 10 TL’dir. Soldan sayınca 20 TL kartı üçüncü gelir.", { ...visual("coins", "Dört sıralı kart", { values: [10, 20, 50, 100] }), alt: "Soldan sağa 10 TL, 20 TL, 50 TL ve 100 TL yazan kartlar." })
       ]
     },
 
@@ -306,7 +310,7 @@
         question.id = index + 1;
         if (question.visual) {
           question.image = "images/tests/" + slug + "-soru-" + (index + 1) + ".svg";
-          question.imageAlt = question.visual.title;
+          question.imageAlt = question.visual.alt || question.visual.title;
         }
         return question;
       });
