@@ -7723,44 +7723,46 @@
     "questions": [
       {
         "id": "T2-G2-HAYA-BILIM,-01",
-        "question": "Sabah erken kalktığımızda, Güneş'in doğduğu yöne sağ kolumuzu uzatırsak yüzümüz hangi yönü gösterir?",
+        "question": "Haritaya bakan çocuk, gün batımına en uzak işaretli duraktan yola çıkacak. Hangi durağı seçmeli?",
         "choices": [
-          "Batı",
-          "Güney",
-          "Kuzey"
+          "Fidan",
+          "Çeşme",
+          "Bank"
         ],
-        "correctAnswer": 2,
-        "explanation": "Sağ kol Doğu, Sol kol Batı, Yüzümüz (önümüz) Kuzey olur.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Gün batımı solda, bankın yakınında. Çeşme bu çizimde sol kenardaki batım noktasına banktan ve ortanın altındaki fidandan daha uzak.",
+        "image": "images/tests/g2-nature-far-stop-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayat_konu6_dogada_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Akşam Güneş’i sol kenarda, Bank onun altında, Çeşme sağ kenarda, Fidan ortanın altında."
       },
       {
         "id": "T2-G2-HAYA-BILIM,-02",
-        "question": "Aşağıdakilerden hangisi bir bitkinin büyüyüp gelişmesi için **gerekli değildir**?",
+        "question": "İki gözlemci aynı okulda aynı saatte not aldı. Hangi gün yazdıkları farklı?",
         "choices": [
-          "Güneş ışığı",
-          "Karanlık ve susuz ortam",
-          "Su ve toprak"
+          "Salı",
+          "Çarşamba",
+          "Pazartesi"
         ],
-        "correctAnswer": 1,
-        "explanation": "Bitkinin yaşamı için suya ve uygun ışığa ihtiyacı vardır. Sürekli karanlık ve susuz bırakmak büyümeyi destekleyen bir koşul değildir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Pazartesi A ‘Yağmur’, B ‘Bulutlu’ yazmış. Salı ve çarşamba kayıtları eşleşiyor. Pazartesi farkını açıklamak için ayrıntı sorulabilir.",
+        "image": "images/tests/g2-nature-two-observers-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayat_konu6_dogada_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A pazartesi yağmur, salı açık, çarşamba bulutlu yazmış. B pazartesi bulutlu, salı açık, çarşamba bulutlu yazmış."
       },
       {
         "id": "T2-G2-HAYA-BILIM,-03",
-        "question": "Kullanılmış kağıt, plastik şişe ve cam kavanoz gibi atıkları yeniden kullanıma kazandırmak için nereye atmalıyız?",
+        "question": "Öğretmen ‘Yeniden kullan, sonra gerekirse ayır’ dedi. Kutulardaki kâğıtlardan hangisi yeni etiket yazmak için önce uygun?",
         "choices": [
-          "Denizlere ve göllere",
-          "Normal ev çöpüne",
-          "Geri dönüşüm kutularına"
+          "Bir yüzü temiz ve boş olan",
+          "İki yüzü yazılı olan",
+          "Üzeri ıslak ve yırtık olan"
         ],
-        "correctAnswer": 2,
-        "explanation": "Kâğıt, plastik ve cam uygun geri dönüşüm kutularında ayrı toplanır. Suya atmak kirliliğe, karışık çöpe atmak geri kazanımın zorlaşmasına yol açar.",
+        "correctAnswer": 0,
+        "explanation": "Temiz boş yüz, üzerine yeni etiket yazmaya hazırdır. Kullanılabilir kâğıdı yeniden değerlendirmek yeni yaprak harcamayı önler.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayat_konu6_dogada_3",
@@ -7768,29 +7770,30 @@
       },
       {
         "id": "T2-G2-HAYA-BILIM,-04",
-        "question": "Arıların çiçeklerden öz toplayarak ürettiği, kahvaltılarda yediğimiz faydalı besin aşağıdakilerden hangisidir?",
+        "question": "Sınıf boşken gereksiz yanan lambaları kapatmak istiyor. Çizelgeye göre önce hangi odayı seçmeli?",
         "choices": [
-          "Süt",
-          "Yumurta",
-          "Bal"
+          "B odası",
+          "C odası",
+          "A odası"
         ],
-        "correctAnswer": 2,
-        "explanation": "Arılar çiçeklerden topladıkları nektarı işleyerek bal üretir. Süt ve yumurta arılar tarafından üretilmez.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "A’da ışık yanıyor ama oda kullanılıyor. B boş ama ışığı zaten kapalı. C hem boş hem ışığı açık; yalnız C iki koşulu karşılıyor.",
+        "image": "images/tests/g2-nature-three-rooms-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayat_konu6_dogada_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A dolu ve ışık açık. B boş ve ışık kapalı. C boş ve ışık açık."
       },
       {
         "id": "T2-G2-HAYA-BILIM,-05",
-        "question": "Aşağıdaki hayvanlardan hangisi süt, peynir ve yoğurt yapımında faydalandığımız bir canlıdır?",
+        "question": "İki sulama kartının üzerine su puanı yazılmamış. İkisine de aynı miktarda su kullanıldığını hangi kanıt gösterir?",
         "choices": [
-          "Tavuk",
-          "İnek",
-          "Kedi"
+          "İki kullanımın aynı gün yapılması",
+          "Saksıların biçiminin aynı olması",
+          "Eş ölçü kabının aynı çizgiye kadar doldurulması"
         ],
-        "correctAnswer": 1,
-        "explanation": "İnekten elde edilen süt, peynir ve yoğurt yapımında kullanılabilir. Tavuk yumurta verir; bu süt ürünlerinin kaynağı değildir.",
+        "correctAnswer": 2,
+        "explanation": "Gün ve saksı biçimi miktarı söylemez. Eş ölçü kabında aynı doluluk çizgisi aynı su ölçüsünü gösterir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayat_konu6_dogada_5",
@@ -7798,18 +7801,19 @@
       },
       {
         "id": "T2-G2-HAYA-BILIM,-06",
-        "question": "Havada aniden soğuma olduğunda, bulutlardaki su damlacıklarının donarak yeryüzüne buz parçaları şeklinde düşmesine ne ad verilir?",
+        "question": "Hava çizelgesinde bir simge açıklamaya uymuyor. Hangi satır düzeltilmeli?",
         "choices": [
-          "Dolu",
-          "Sis",
-          "Yağmur"
+          "Salı",
+          "Pazartesi",
+          "Çarşamba"
         ],
         "correctAnswer": 0,
-        "explanation": "Buz taneleri hâlinde düşen yağış doludur. Yağmur sıvı damlacıklar, sis ise yere yakın havada asılı damlacıklardır.",
-        "image": null,
+        "explanation": "Salı satırında damlasız bulut çizilmiş ama ‘Yağmurlu’ yazılmış. Diğer iki yazı, yanlarındaki simgeye uyuyor.",
+        "image": "images/tests/g2-nature-check-label-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayat_konu6_dogada_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Pazartesi Güneş simgesi ve Güneşli yazısı; salı damlasız bulut ve Yağmurlu yazısı; çarşamba bulut altında kar taneleri ve Karlı yazısı var."
       },
       {
         "id": "T2-G2-HAYA-BILIM,-07",
@@ -7828,29 +7832,30 @@
       },
       {
         "id": "T2-G2-HAYA-BILIM,-08",
-        "question": "Doğayı korumak ve havanın daha temiz olmasını sağlamak için yapabileceğimiz en güzel etkinlik nedir?",
+        "question": "İki hazırlık notundan hangisi, daha yeni olduğu kesin olarak bilinen bir belgeden alınmış?",
         "choices": [
-          "Ağaç kesmek",
-          "Yerlere çöp atmak",
-          "Fidan dikmek"
+          "A",
+          "B",
+          "Kartlardan anlaşılamaz."
         ],
         "correctAnswer": 2,
-        "explanation": "Doğayı korumak ve havanın daha temiz olmasını sağlamak için yapabileceğimiz en güzel etkinlik 'Fidan dikmek' olarak bilinir.",
-        "image": null,
+        "explanation": "A’nın tarihi biliniyor, B’nin tarihi yazmıyor. İkisinin tarihini bilmeden hangisinin daha yeni olduğunu söyleyemeyiz. Resmî kaynağında B’nin tarihi araştırılabilir.",
+        "image": "images/tests/g2-nature-missing-date-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayat_konu6_dogada_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A okulun hazırlık notu ve tarihi 10 Ekim. B başka bir hazırlık notu ve tarihi belirtilmemiş."
       },
       {
         "id": "T2-G2-HAYA-BILIM,-09",
-        "question": "Aşırı yağmurların yağması ve eriyen karların sularının aniden taşarak etrafa zarar vermesi olayına ne denir?",
+        "question": "Çocuk sel öncesi hazırlıkla ilgili bir görsel buldu. Görselin resmî bir kurumdan geldiği söylenmiş ama nerede yayımlandığı belli değil. Hangi adım güvenilirliğini araştırır?",
         "choices": [
-          "Çığ",
-          "Sel",
-          "Hortum"
+          "Bir yetişkinle kurumun kendi rehberinde görseli aramak",
+          "Resmin rengini güvenilirlik işareti saymak",
+          "İlk gönderenin kesin doğru söylediğini düşünmek"
         ],
-        "correctAnswer": 1,
-        "explanation": "Taşan suların çevreyi kaplaması seldir. Çığ kar kütlesinin kayması, hortum ise dönerek ilerleyen hava olayıdır.",
+        "correctAnswer": 0,
+        "explanation": "Görselin kurumun yayımladığı rehberde bulunup bulunmadığı kontrol edilebilir. Renk veya bir mesajdaki iddia kaynağın doğruluğunu göstermez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayat_konu6_dogada_9",
@@ -7858,18 +7863,19 @@
       },
       {
         "id": "T2-G2-HAYA-BILIM,-10",
-        "question": "Gökyüzündeki su buharının yoğunlaşıp yere su damlaları halinde düşmesi olayına ne ad verilir?",
+        "question": "Yağmurlu kayıtların sayısı ne zaman arttı? İşaretli iki haftayı karşılaştır.",
         "choices": [
-          "Yağmur",
-          "Kar",
-          "Rüzgar"
+          "İkinci haftada, bir kayıt arttı.",
+          "İkinci haftada, iki kayıt arttı.",
+          "İlk haftada, iki kayıt fazlaydı."
         ],
-        "correctAnswer": 0,
-        "explanation": "Bulutlardaki su damlalarının sıvı olarak yere düşmesi yağmurdur. Kar buz kristalleri biçiminde, rüzgâr ise havanın hareketi olarak görülür.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Birinci haftada bir yağmur simgesi, ikinci haftada üç yağmur simgesi var. 3 − 1 = 2; kayıtlarda ikinci hafta iki daha fazla.",
+        "image": "images/tests/g2-nature-week-count-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayat_konu6_dogada_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Birinci hafta satırında bir; ikinci hafta satırında üç damla işareti var."
       }
     ]
   },
