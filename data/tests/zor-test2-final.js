@@ -7228,44 +7228,46 @@
     "questions": [
       {
         "id": "T2-G2-HAYA-AILEMV-01",
-        "question": "Kişisel bakımımızı yaparken sağlığımızı korumak için en önemli kural nedir?",
+        "question": "Sıra kartlarını oku. Çocuk yiyeceğe dokunmadan önce neyi düzeltmeli?",
         "choices": [
-          "Sadece bayramlarda banyo yapmak",
-          "Başkalarının diş fırçasını kullanmak",
-          "Yemeklerden önce ve sonra ellerimizi sabunla yıkamak"
+          "Ellerini yeniden su ve sabunla yıkamalı.",
+          "İlk yıkama yeterli olduğu için hemen başlamalı.",
+          "Yalnız topun üstünü kurulamalı."
         ],
-        "correctAnswer": 2,
-        "explanation": "Kişisel bakımımızı yaparken sağlığımızı korumak için en önemli kural 'Yemeklerden önce ve sonra ellerimizi sabunla yıkamak' olarak bilinir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "El yıkama ilk sıradaydı ama daha sonra kirli topa dokundu. Yiyeceğe dokunmadan önce ellerini yeniden yıkaması gerekir.",
+        "image": "images/tests/g2-safety-evidence-zor-test-2-1.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu3_saglikli_hayat_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İlk kart ellerini sabunla yıkadığını, ikinci kart kirli topu çantasına koyduğunu, üçüncü kart yiyeceğe dokunacağını gösteriyor."
       },
       {
         "id": "T2-G2-HAYA-AILEMV-02",
-        "question": "Hangi seçenekteki beslenme şekli büyümemiz ve sağlıklı olmamız için **doğrudur**?",
+        "question": "Bu örnek mesajın hangi isteği kişisel alanı aşar?",
         "choices": [
-          "Her öğün hamburger, cips ve asitli içecekler tüketmek",
-          "Et, süt, sebze ve meyvelerden yeteri kadar, dengeli tüketmek",
-          "Bütün gün sadece çikolata yemek"
+          "Oyundaki takım adını sorması",
+          "Çocuğun fotoğrafını istemesi",
+          "Hangi bölümü oynadığını sorması"
         ],
         "correctAnswer": 1,
-        "explanation": "Farklı besin grupları farklı ihtiyaçları karşılar. Yalnız çikolata veya cips tüketmek çeşitlilik sağlamaz; dengeli beslenme farklı grupları içerir.",
-        "image": null,
+        "explanation": "Takım ve bölüm oyunla ilgili. Fotoğraf ise kişisel bilgidir. Tanımadığı kişiye fotoğraf göndermek yerine çocuk güvendiği yetişkine danışabilir.",
+        "image": "images/tests/g2-safety-evidence-zor-test-2-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu3_saglikli_hayat_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bir oyuncu sırayla takım adını, oyun bölümünü ve çocuğun fotoğrafını soruyor."
       },
       {
         "id": "T2-G2-HAYA-AILEMV-03",
-        "question": "Meyve ve sebzeleri mevsiminde tüketmek sağlığımız için daha faydalıdır. Aşağıdakilerden hangisi bir **kış** meyvesidir?",
+        "question": "Sınıf etkinliğinde 112’yle konuşmanın provası yapılıyor. Gerçek arama yapmadan nasıl prova edilebilir?",
         "choices": [
-          "Portakal",
-          "Kiraz",
-          "Karpuz"
+          "Telefonla arayıp sessiz kalınabilir.",
+          "Bir öğrenci görevli rolüne girip karttaki soruları sorabilir.",
+          "Hattın meşgul olup olmadığı denetlenebilir."
         ],
-        "correctAnswer": 0,
-        "explanation": "Portakal kış meyveleri arasında sayılır. Kiraz ve karpuz ise ülkemizde genel olarak yaz mevsiminde yetişir.",
+        "correctAnswer": 1,
+        "explanation": "Rol oyunu gerçek hattı meşgul etmeden bilgi vermeyi öğretir. 112 yalnız gerçek acil durumlarda aranır; prova için numara çevrilmez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu3_saglikli_hayat_3",
@@ -7273,29 +7275,30 @@
       },
       {
         "id": "T2-G2-HAYA-AILEMV-04",
-        "question": "Hastalandığımızda bizi muayene edip reçetemizi yazan meslek sahibi kimdir?",
+        "question": "İki yaya ışığındaki simgelere bak. Hangi ışık yanarken karşıya geçmeye kesinlikle başlanmaz?",
         "choices": [
-          "Eczacı",
-          "Doktor (Hekim)",
-          "Hemşire"
+          "Yalnız A",
+          "Yalnız B",
+          "İkisinde de."
         ],
         "correctAnswer": 1,
-        "explanation": "Hastalandığımızda bizi muayene edip reçetemizi yazan meslek sahibi 'Doktor (Hekim)' olarak bilinir.",
-        "image": null,
+        "explanation": "B’de duran kırmızı insan var. Bu işaret geçişe başlanmayacağını gösterir. A’daki yürüyen yeşil insan geçişe izin verir, fakat önce trafik kontrol edilir.",
+        "image": "images/tests/g2-safety-evidence-zor-test-2-4.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu3_saglikli_hayat_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A’da bir ayağı öne uzanan yeşil insan figürü, B’de kolları ve bacakları aşağıda duran kırmızı insan figürü var."
       },
       {
         "id": "T2-G2-HAYA-AILEMV-05",
-        "question": "Doktorun reçeteye (kağıda) yazdığı ilaçları almak için nereye gideriz?",
+        "question": "Bir çevrim içi oyun iletisi ‘Ailene söyleme’ diyerek özel bilgi istiyor. Bu durumda en güvenli davranış nedir?",
         "choices": [
-          "Eczaneye",
-          "Kütüphaneye",
-          "Hastaneye"
+          "Bilgiyi verip mesajı silmek",
+          "İletiye yanıt vermeden güvendiği bir yetişkine anlatmak",
+          "Bilginin yalnız bir kısmını vermek"
         ],
-        "correctAnswer": 0,
-        "explanation": "Reçetede yazan ilaçlar eczaneden alınır. Eczacı ilaçların kullanımı konusunda bilgi verir; kütüphane kitap hizmeti sunar.",
+        "correctAnswer": 1,
+        "explanation": "Bilgiyi gizli tutma isteği paylaşımı güvenli yapmaz. Çocuk yanıt vermeden, ailesinden veya güvendiği bir yetişkinden yardım alabilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu3_saglikli_hayat_5",
@@ -7303,29 +7306,30 @@
       },
       {
         "id": "T2-G2-HAYA-AILEMV-06",
-        "question": "Temizlik maddelerini (çamaşır suyu, deterjan vb.) kullanırken nelere dikkat etmeliyiz?",
+        "question": "Rana parkta birinin yardıma ihtiyacı olduğunu gördü. Canlandırmada 112 görevlisi önce olayın ne olduğunu soruyor. Kartlardan hangisi soruya doğrudan yanıt verir?",
         "choices": [
-          "Onların tadına veya kokusuna bakmalıyız.",
-          "Büyüklerimizden habersiz bunlarla oyun oynamamalı, onlara dokunmamalıyız.",
-          "Onları su şişelerine doldurup saklamalıyız."
+          "B",
+          "A",
+          "C"
         ],
         "correctAnswer": 1,
-        "explanation": "Temizlik maddeleri içilmez, tadılmaz ve oyuncak olarak kullanılmaz. Çocuklar bu maddelerden uzak durmalı ve bir yetişkine haber vermelidir.",
-        "image": null,
+        "explanation": "‘Bir kişi düştü, ayağa kalkamıyor’ gözlenen olayı anlatır. B yer, C zaman bilgisidir. Görevli başka bilgi sorarsa onu da kısa ve açık biçimde söylemek gerekir.",
+        "image": "images/tests/g2-safety-evidence-zor-test-2-6.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu3_saglikli_hayat_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A kartında bir kişinin düştüğü ve ayağa kalkamadığı; B’de parkın girişinde olunduğu; C’de olayın az önce olduğu yazıyor."
       },
       {
         "id": "T2-G2-HAYA-AILEMV-07",
-        "question": "Yemek yerken uymamız gereken görgü kurallarından hangisi doğrudur?",
+        "question": "Oyun saatini uzatmak için düzenli uyku saatini her gün geciktiren bir çocuk, daha düzenli uyumak istiyor. Hangi değişiklik amacına uyar?",
         "choices": [
-          "Ağzımızda lokma varken konuşmak.",
-          "Yemeği ağzımızı şapırdatarak sesli yemek.",
-          "Tabağımıza yiyebileceğimiz kadar yemek almak (israf etmemek)."
+          "Oyun süresini yatma saatinden önce bitirmek",
+          "Yatma saatini her gün daha da geciktirmek",
+          "Oyunu bitirmeden yatağa taşımak"
         ],
-        "correctAnswer": 2,
-        "explanation": "Yenebilecek kadar yemek almak artan yemeğin çöpe gitmesini önler. Ağız doluyken konuşmak ve sesli çiğnemek sofra görgüsüne uymaz.",
+        "correctAnswer": 0,
+        "explanation": "Oyun bitişine önceden bir saat koymak, yatma saatine yer açar. Aynı hedefi sağlayan davranış, uykuyu her gün oyun sonrasına ertelemek değildir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu3_saglikli_hayat_7",
@@ -7333,44 +7337,46 @@
       },
       {
         "id": "T2-G2-HAYA-AILEMV-08",
-        "question": "Düzenli spor yapmak ve oyun oynamak vücudumuzda nasıl bir etki yaratır?",
+        "question": "Bir afişte iki yol levhası yanlış eşleştirildi. Görsele göre hangi etiketler yer değiştirmeli?",
         "choices": [
-          "Boyumuzun kısalmasına sebep olur.",
-          "Çok çabuk hastalanmamıza neden olur.",
-          "Kemik ve kaslarımızın güçlenmesini, sağlıklı büyümemizi sağlar."
+          "Yaya geçidi ile Bisiklet yolu",
+          "Park ile Okul",
+          "Etiketler yer değiştirmemeli."
         ],
-        "correctAnswer": 2,
-        "explanation": "Düzenli hareket kasların çalışmasını ve kemik gelişimini destekler. Sporun amacı boyu kısaltmak veya hastalık oluşturmak değildir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Soldaki mavi dairede bisiklet var, bisiklet yolunu gösterir. Sağdaki mavi karede çizgilerin üstünde yürüyen insan var, yaya geçidini gösterir. Etiketleri değiştirince ikisi de resme uyar.",
+        "image": "images/tests/g2-safety-evidence-zor-test-2-8.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu3_saglikli_hayat_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Yaya geçidi etiketi beyaz bisikletli mavi dairenin altında. Bisiklet yolu etiketi çizgiler üzerinde yürüyen insanın bulunduğu mavi karenin altında."
       },
       {
         "id": "T2-G2-HAYA-AILEMV-09",
-        "question": "Hava durumuna uygun giyinmek hastalıklardan korunmamızı sağlar. Yağmurlu ve rüzgarlı bir günde dışarı çıkarken aşağıdakilerden hangisini giymek uygun olur?",
+        "question": "Görseldeki kulüp kaydı hangi sonuca ulaşmak için yeterli?",
         "choices": [
-          "Şort ve tişört",
-          "Güneş gözlüğü ve terlik",
-          "Yağmurluk ve su geçirmez bot"
+          "Cem salı günü hiç hareket etmedi.",
+          "Çizelgede pazartesi ve çarşamba yürüyüş kaydı var.",
+          "Cem her gece yeterince uyudu."
         ],
-        "correctAnswer": 2,
-        "explanation": "Yağmurluk yağmur suyuna, su geçirmez botlar ıslak zemine karşı korur. Şort ve terlik bu koşullara uygun koruma sağlamaz.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Pazartesi ve çarşamba yürüyüş yazıyor. Salı için kayıt yok; bu, o gün hiç hareket etmediğini göstermez. Uyku hakkında da bir bilgi bulunmuyor.",
+        "image": "images/tests/g2-safety-evidence-zor-test-2-9.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu3_saglikli_hayat_9",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Pazartesi ve Çarşamba günlerinde Yürüyüş yazıyor. Salı satırında Kayıt yok yazıyor."
       },
       {
         "id": "T2-G2-HAYA-AILEMV-10",
-        "question": "Bilinçli bir tüketici olarak marketten paketlenmiş bir gıda alırken ambalajın üzerinde neye bakmalıyız?",
+        "question": "Yakınındaki bir yetişkine haber verdikten sonra bir acil çağrı canlandırmasında yer tarif edeceksin. Tam adresi bilmiyorsan hangisi yardım eder?",
         "choices": [
-          "Son Tüketim Tarihine (STT)",
-          "Ambalajın sadece rengine",
-          "Marketin tabelasına"
+          "Yerine uydurma bir sokak adı söylemek",
+          "Yakındaki kapı numarasını veya bilinen bir yeri doğru söylemek",
+          "Yer sorusuna cevap vermeden konuyu değiştirmek"
         ],
-        "correctAnswer": 0,
-        "explanation": "Son tüketim tarihi gıdanın güvenle tüketilebileceği süreyle ilgilidir. Ambalaj rengi ürünün taze veya güvenli olduğunu göstermez.",
+        "correctAnswer": 1,
+        "explanation": "Bilinen bir işaret yardım ekibinin yeri bulmasını kolaylaştırabilir. Bilmiyorsan adres uydurmak yerine gördüğün belirgin bilgiyi söyle ve görevliyi dinle.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu3_saglikli_hayat_10",
