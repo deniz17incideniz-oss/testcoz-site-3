@@ -7560,29 +7560,30 @@
     "questions": [
       {
         "id": "T2-G2-HAYA-DOĞAVE-01",
-        "question": "Türkiye Cumhuriyeti'nin başkenti neresidir?",
+        "question": "Öğrenciler doğal güzelliği tanıtan afişe o yeri korumaya da yardım eden bir öneri yazacak. İki koşula uyan kart hangisi?",
         "choices": [
-          "İstanbul",
-          "İzmir",
-          "Ankara"
+          "A",
+          "B",
+          "C"
         ],
         "correctAnswer": 2,
-        "explanation": "Türkiye'nin başkenti Ankara'dır. İstanbul ve İzmir büyük şehirlerimizdir ancak başkent değildir.",
-        "image": null,
+        "explanation": "C hem doğal ormanı tanıtıyor hem ziyaretçiyi patikada kalmaya yönlendiriyor. A bir yapıyı, B sadece açılış saatini anlatıyor.",
+        "image": "images/tests/g2-place-protect-forest-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayat_konu5_ulkemizde_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A eski saat kulesinin taş kapısını, B müzenin saat dokuzda açıldığını, C ormandaki ağaçları seyredip patikadan ayrılmamayı yazıyor."
       },
       {
         "id": "T2-G2-HAYA-DOĞAVE-02",
-        "question": "Bağımsızlığımızın sembolü olan bayrağımızın üzerinde hangi şekiller ve renkler bulunur?",
+        "question": "Broşürdeki kalenin resmi yanında ‘Orta Çağ’ yazıyor. Bir çocuk bunun ‘kale bugün açık’ anlamına geldiğini düşünüyor. Nasıl düzeltirsin?",
         "choices": [
-          "Mavi zemin üzerine beyaz ay",
-          "Kırmızı zemin üzerine beyaz ay ve yıldız",
-          "Beyaz zemin üzerine kırmızı güneş"
+          "Eski yapılar hep açıktır.",
+          "Bu yazı kalenin geçmişiyle ilgili; bugünkü açılış ayrı bir bilgidir.",
+          "Kale bugün açık yazdığı için doğrudur."
         ],
         "correctAnswer": 1,
-        "explanation": "Türk bayrağı kırmızı zemin üzerindeki beyaz ay ve yıldızdan oluşur. Diğer renk ve şekil birleşimleri bayrağımızı tanımlamaz.",
+        "explanation": "‘Orta Çağ’ tarihî bir dönem adıdır. Bugünkü ziyaret saatini öğrenmek için güncel ziyaret duyurusuna bakılır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayat_konu5_ulkemizde_2",
@@ -7590,44 +7591,46 @@
       },
       {
         "id": "T2-G2-HAYA-DOĞAVE-03",
-        "question": "Mustafa Kemal Atatürk'ün doğduğu, çocukluğunun geçtiği şehir aşağıdakilerden hangisidir?",
+        "question": "İki çocuk aynı serginin yerini farklı yazmış. İkisi de aynı resmî duyuruyu kullanıyor. Duyuruya göre hangi kayıtta düzeltme gerekir?",
         "choices": [
-          "Ankara",
-          "Selanik",
-          "İstanbul"
+          "Ekin’in kaydında",
+          "Ada’nın kaydında",
+          "İkisinde de"
         ],
-        "correctAnswer": 1,
-        "explanation": "Atatürk 1881'de Selanik'te doğmuştur. Ankara onun doğduğu şehir değildir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Duyuruda sergi belediye salonunda. Ada salonu doğru aktarmış. Ekin, okul bahçesi yazdığı için yer bilgisini düzeltmeli.",
+        "image": "images/tests/g2-place-compare-venue-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayat_konu5_ulkemizde_3",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Resmî duyuruda yer Belediye salonu. Ekin Okul bahçesi, Ada Belediye salonu kaydetmiş."
       },
       {
         "id": "T2-G2-HAYA-DOĞAVE-04",
-        "question": "Okullarımızda her pazartesi sabahı ve cuma akşamı gururla okuduğumuz İstiklal Marşı'mızın şairi kimdir?",
+        "question": "Afiş Atatürk’ün öğrencilik hayatını anlatacak. Kartlarda hangisi bu amaç için dönem olarak yanlış yerde duruyor?",
         "choices": [
-          "Mehmet Akif Ersoy",
-          "Mustafa Kemal Atatürk",
-          "Zübeyde Hanım"
+          "A",
+          "C",
+          "B"
         ],
-        "correctAnswer": 0,
-        "explanation": "Okullarımızda her pazartesi sabahı ve cuma akşamı gururla okuduğumuz İstiklal Marşı'mızın şairi 'Mehmet Akif Ersoy' olarak bilinir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "C, Atatürk’ün öğrenciliğinden sonraki bir görevini anlatır. A ve B ise okuduğu iki okuldur; konu öğrencilikse C ayrı başlıkta yer alır.",
+        "image": "images/tests/g2-place-student-scope-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayat_konu5_ulkemizde_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A Selanik'te rüştiye öğrencisi, B Manastır’da idadi öğrencisi ve C Cumhurbaşkanlığı görevi."
       },
       {
         "id": "T2-G2-HAYA-DOĞAVE-05",
-        "question": "Mustafa Kemal Atatürk'ün çocuklara hediye ettiği 23 Nisan gününde hangi milli bayramımızı kutlarız?",
+        "question": "Bir 23 Nisan gösterisinde çocukların hazırladığı resimler sergileniyor. Tarihî anlamı da anlatmak için yanına hangi not eklenebilir?",
         "choices": [
-          "Ulusal Egemenlik ve Çocuk Bayramı",
-          "Cumhuriyet Bayramı",
-          "Gençlik ve Spor Bayramı"
+          "Gösterinin hangi renkte bir salonda yapıldığı",
+          "Türkiye Büyük Millet Meclisinin açılışının bu tarihte anıldığı",
+          "Resimlerde kullanılan kalem sayısı"
         ],
-        "correctAnswer": 0,
-        "explanation": "23 Nisan Ulusal Egemenlik ve Çocuk Bayramı'dır. Cumhuriyet Bayramı 29 Ekim, Gençlik ve Spor Bayramı 19 Mayıs'tır.",
+        "correctAnswer": 1,
+        "explanation": "23 Nisan 1920’de Türkiye Büyük Millet Meclisi açıldı. Bu bilgi, okul etkinliğini 23 Nisan’ın tarihî anlamına bağlar.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayat_konu5_ulkemizde_5",
@@ -7635,29 +7638,30 @@
       },
       {
         "id": "T2-G2-HAYA-DOĞAVE-06",
-        "question": "Başka ülkelerden bizim ülkemize göç etmiş (taşınmış) olan insanlara karşı nasıl davranmalıyız?",
+        "question": "Kartları hazırlayan ekip, aynı olaya iki ayrı kutlama demek istemiyor. Kartlara göre hangisinde aynı millî bayram iki farklı etkinlikle anlatılmış?",
         "choices": [
-          "Onlara saygı göstermeli ve misafirperver davranmalıyız.",
-          "Onlarla hiç konuşmamalıyız.",
-          "Onları oyunlarımıza almamalıyız."
+          "Yalnız B ve C",
+          "Yalnız A ve B",
+          "Yalnız A ve C"
         ],
-        "correctAnswer": 0,
-        "explanation": "Başka ülkeden gelmek kişinin saygı görme hakkını değiştirmez. Birlikte konuşmak ve oyunlara katılmasını sağlamak uyumu destekler.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "A ve C’nin tarihi 29 Ekim; ikisi Cumhuriyet Bayramı için farklı etkinlikler. B ise 23 Nisan’a ait.",
+        "image": "images/tests/g2-place-pair-events-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayat_konu5_ulkemizde_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A 29 Ekim Cumhuriyet şiirleri, B 23 Nisan çocuk gösterisi, C 29 Ekim Cumhuriyet resimleri."
       },
       {
         "id": "T2-G2-HAYA-DOĞAVE-07",
-        "question": "Aşağıdakilerden hangisi \"Dini Bayramlarımız\"dan biridir?",
+        "question": "Bir arkadaşın dinî bayramda uzağa gidemiyor. Yine de bayramın paylaşma ve hatırlama yönünü nasıl yaşayabilir?",
         "choices": [
-          "Zafer Bayramı",
-          "Ramazan Bayramı",
-          "Cumhuriyet Bayramı"
+          "Arayıp iyi bayramlar dileyebilir.",
+          "Ziyaret yoksa bayramlaşmış sayılamayacağını düşünebilir.",
+          "Herkesin mutlaka aynı yere gelmesini isteyebilir."
         ],
-        "correctAnswer": 1,
-        "explanation": "Ramazan Bayramı dinî bayramdır. Zafer ve Cumhuriyet bayramları ise tarihimizdeki millî olaylarla ilgilidir.",
+        "correctAnswer": 0,
+        "explanation": "Bayramlaşmanın tek biçimi yüz yüze ziyaret değildir. Telefonla iyi dilek paylaşmak da uzaktaki birini hatırladığını gösterir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayat_konu5_ulkemizde_7",
@@ -7665,29 +7669,30 @@
       },
       {
         "id": "T2-G2-HAYA-DOĞAVE-08",
-        "question": "Mahallemizi veya köyümüzü yöneten, sorunlarımızla ilgilenen kişiye ne ad verilir?",
+        "question": "Çocuklar ilanlardaki saat ve yapan kurumu deftere yazacak. Hangi kayıt ikisini de olduğu gibi aktarıyor?",
         "choices": [
-          "Öğretmen",
-          "Müdür",
-          "Muhtar"
+          "Belediye • 14.00",
+          "Okul • 10.00",
+          "Belediye • 10.00"
         ],
         "correctAnswer": 2,
-        "explanation": "Muhtar mahalle veya köyün seçilmiş yöneticisidir. Müdür okul gibi bir kurumun, öğretmen eğitim sürecinin sorumlusudur.",
-        "image": null,
+        "explanation": "İlanda geziyi düzenleyen belediye, başlangıç ise 10.00. Okul buluşma yeri; 14.00 gezinin bitiş saati.",
+        "image": "images/tests/g2-place-organizer-time-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayat_konu5_ulkemizde_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Düzenleyen Belediye, buluşma yeri Okul bahçesi, başlangıç 10.00, bitiş 14.00."
       },
       {
         "id": "T2-G2-HAYA-DOĞAVE-09",
-        "question": "Aşağıdaki mesleklerden hangisi ülkemizde \"yiyecek üretimine\" katkı sağlar?",
+        "question": "Bir arkadaşın ‘Göletin eski fotoğrafı var, demek ki insanlar tarafından yapılan tarihî bir bina’ diyor. Hangisi iyi bir düzeltme?",
         "choices": [
-          "Şoför",
-          "Polis",
-          "Çiftçi"
+          "Fotoğrafın yaşı tek başına yerin doğal mı insan yapımı mı olduğunu göstermez.",
+          "Her eski fotoğraf bir binayı gösterir.",
+          "Yeni fotoğraflarda doğal yer olmaz."
         ],
-        "correctAnswer": 2,
-        "explanation": "Çiftçi tarım ürünleri yetiştirerek besin üretimine katkı sağlar. Şoför ulaşım, polis güvenlik alanında çalışır.",
+        "correctAnswer": 0,
+        "explanation": "Bir göletin fotoğrafı eski olabilir, fakat bu onun bir bina olduğunu göstermez. Yerin nasıl oluştuğuna dair bilgi gerekir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayat_konu5_ulkemizde_9",
@@ -7695,18 +7700,19 @@
       },
       {
         "id": "T2-G2-HAYA-DOĞAVE-10",
-        "question": "Mustafa Kemal Atatürk'ün kabrinin (mezarının) bulunduğu Anıtkabir hangi şehrimizdedir?",
+        "question": "Müze notunu okuyan biri ‘İki nesnenin de yapım yeri biliniyor’ dedi. Kartlara göre hangisi doğru?",
         "choices": [
-          "İstanbul",
-          "Selanik",
-          "Ankara"
+          "Yapım yeri yalnız B’de belirtilmiş.",
+          "Yapım yeri yalnız A’da belirtilmiş.",
+          "İkisinin de yapım yeri bilinmiyor."
         ],
-        "correctAnswer": 2,
-        "explanation": "Atatürk'ün mezarının bulunduğu Anıtkabir Ankara'dadır. Doğum yeri Selanik ile karıştırılmamalıdır.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "A’da yapım yeri ‘Bu ilçe’. B’de ‘Bu ilçe’ bulunan yeri anlatıyor; yapım yeri belirtilmemiş. Bir eşyanın bulunduğu yerle yapıldığı yer farklı olabilir.",
+        "image": "images/tests/g2-place-found-versus-made-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayat_konu5_ulkemizde_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A taş kâse, yapım yeri Bu ilçe. B kil kandil, bulunduğu yer Bu ilçe, yapım yeri Belirtilmemiş."
       }
     ]
   },
