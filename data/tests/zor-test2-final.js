@@ -12053,14 +12053,14 @@
     "questions": [
       {
         "id": "T2-G3-HAYA-BILIM,-01",
-        "question": "Bitkiler ve hayvanlar yaşamlarını sürdürebilmek için doğal ortamlarına uyum sağlarlar. Buna göre kaktüs bitkisinin çok az su ile yaşayabilmesinin ve çölde yetişmesinin sebebi nedir?",
+        "question": "Bir bostanda toprak, su ve güneş ışığı birlikte bulunuyor. Toprağın burada bir görevi hangisi?",
         "choices": [
-          "Kaktüslerin aslında köklerinin olmaması",
-          "Çölde her gün çok fazla yağmur yağması",
-          "Gövdesinde suyu uzun süre depo edebilmesi ve dikenli yapraklarıyla su kaybını önlemesi"
+          "Bitkinin köklerine tutunacak yer sağlamak.",
+          "Güneşin yerine ışık saçmak.",
+          "Sulamayı her koşulda gereksiz kılmak."
         ],
-        "correctAnswer": 2,
-        "explanation": "Bitkiler ve hayvanlar yaşamlarını sürdürebilmek için doğal ortamlarına uyum sağlarlar. Buna göre kaktüs bitkisinin çok az su ile yaşayabilmesinin ve çölde yetişmesinin sebebi 'Gövdesinde suyu uzun süre depo edebilmesi ve dikenli yapraklarıyla su kaybını önlemesi' olarak bilinir.",
+        "correctAnswer": 0,
+        "explanation": "Kökler toprağın içinde tutunabilir ve oradan su alabilir. Toprak güneş ışığının yerini tutmaz ve bitkinin su ihtiyacını kaldırmaz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu6_dogada_hayat_1",
@@ -12068,44 +12068,46 @@
       },
       {
         "id": "T2-G3-HAYA-BILIM,-02",
-        "question": "Ağaçların gövdelerinin her yıl yosun tutan tarafına bakarak yönümüzü bulabiliriz. Ağaçların yosun tutan tarafı her zaman hangi yönü gösterir?",
+        "question": "İki ağaçtaki yosuna bakarak ‘yosun her zaman kuzeyi gösterir’ denmiş. Krokideki kuzey oklarına göre bu söz neden doğrulanmıyor?",
         "choices": [
-          "Güney",
-          "Doğu",
-          "Kuzey"
+          "İki ağacın yosunu da kuzey tarafında.",
+          "A’nın yosunu kuzeyde, B’ninki güneyde işaretli.",
+          "Kuzey oku her iki kutuda da aşağıya bakıyor."
         ],
-        "correctAnswer": 2,
-        "explanation": "Kuzey yarımkürede ağaçların güneş görmeyen, soğuk ve nemli kalan kuzey tarafları yosun tutar.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Kuzey iki kutuda da yukarı. Noktalı yay A’da üstte, B’de altta. İki örnekte yosun farklı yönde olduğundan tek başına yön bulmak için güvenilir bir işaret değildir.",
+        "image": "images/tests/g3-nature-moss-evidence-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu6_dogada_hayat_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İki kutuda da kuzey oku yukarıyı gösteriyor. Yosunu gösteren noktalı yay A ağacının üst tarafında, B ağacının alt tarafında."
       },
       {
         "id": "T2-G3-HAYA-BILIM,-03",
-        "question": "Eski zamanlarda denizde yol alan denizciler geceleri yönlerini bulmak için gökyüzündeki hangi yıldıza bakarlardı? (Daima Kuzey'i gösterir).",
+        "question": "Girişten kuzeye doğru ilerleyip Çınar hizasında doğuya dönen çocuk, çizilen yol boyunca dereyi nerede geçer?",
         "choices": [
-          "Çoban Yıldızı",
-          "Kutup Yıldızı",
-          "Samanyolu"
+          "Bankta",
+          "Çınarın yanında",
+          "Köprüde"
         ],
-        "correctAnswer": 1,
-        "explanation": "Kutup Yıldızı kuzey yönüne çok yakın görünür ve yön bulmada kullanılmıştır. Samanyolu tek bir yıldız değildir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Kuzey yukarı, doğu sağ taraftır. Çınar hizasında sağa dönülünce yol dereyle Köprü işaretinde kesişir. Bank derenin öbür tarafındadır.",
+        "image": "images/tests/g3-nature-crossing-map-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu6_dogada_hayat_3",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Kuzey oku yukarı. Giriş sol altta, Çınar sol üstte. Çınar hizasındaki yatay yol doğuya giderken dereyi Köprü işaretinde geçiyor. Bank derenin doğusunda."
       },
       {
         "id": "T2-G3-HAYA-BILIM,-04",
-        "question": "Aşağıdakilerden hangisi toprağı, suyu ve havayı korumak için bireysel olarak alabileceğimiz önlemlerden biridir?",
+        "question": "Bir sınıf yanıt olarak ‘Bahçedeki plastik sayısı ondan altıya düştü’ yazacak. Bu sonucu hangi kayıt doğrulayabilir?",
         "choices": [
-          "Geri dönüşüm yapabilen çöplerimizi (kağıt, plastik) ayrı kutulara atmak",
-          "Atık yağları lavabodan dökmek",
-          "Ormanlık alanlarda izinsiz ateş yakıp bırakmak"
+          "Aynı bölüm ve süreyle yapılan, biri ilk biri ikinci haftaya ait iki plastik sayımı.",
+          "İlk hafta kantindeki yiyeceklerin listesi ve ikinci hafta okulun açılış saati.",
+          "Bir öğrencinin iki hafta sonra bahçeyi daha temiz bulduğunu yazması."
         ],
         "correctAnswer": 0,
-        "explanation": "Kâğıt ve plastiği uygun kutuda toplamak yeniden kullanımına yardım eder. Yağı lavaboya dökmek ve ormanda ateş bırakmak kirlilik veya tehlike yaratır.",
+        "explanation": "Cümle iki sayıyı karşılaştırıyor. Aynı atık türü, bölüm ve süreyle tutulan iki kayıt bu karşılaştırmayı destekler. Bir izlenim değişen sayıların yerine geçmez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu6_dogada_hayat_4",
@@ -12113,44 +12115,46 @@
       },
       {
         "id": "T2-G3-HAYA-BILIM,-05",
-        "question": "Aşağıdaki doğal afetlerden hangisi genellikle aşırı yağışlar ve karların erimesi sonucu suların taşıp etrafa zarar vermesiyle oluşur?",
+        "question": "Öğretmen üç okul planı notunu ‘önce, sırasında, sonra’ diye ayıracak. Sarsıntı durduktan sonraya hangi kart konmalı?",
         "choices": [
-          "Sel",
-          "Deprem",
-          "Çığ"
+          "A kartı",
+          "C kartı",
+          "B kartı"
         ],
-        "correctAnswer": 0,
-        "explanation": "Çok yağış veya eriyen karın su miktarını artırması taşkına, yani sele yol açabilir. Deprem yer sarsıntısı, çığ kar kaymasıdır.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "C öğretmenle belirlenen toplanma yerine geçmeyi anlatıyor. A hazırlık, B ise sarsıntı sırasında başı ve boynu korumaya yönelik harekettir.",
+        "image": "images/tests/g3-nature-sort-drill-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu6_dogada_hayat_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A: Okul krokisini önceden incele. B: Çök–Kapan–Tutun. C: Öğretmenle belirlenen toplanma yerine geç."
       },
       {
         "id": "T2-G3-HAYA-BILIM,-06",
-        "question": "\"Erozyon\" toprak kayması veya toprağın rüzgar ve sularla taşınıp yok olmasıdır. Erozyonu önlemenin **en etkili** yolu aşağıdakilerden hangisidir?",
+        "question": "İki çizimi karşılaştır. Hangisi suyla taşınan küçük toprak tanelerini ve yamaçtan kayan toprak kütlesini doğru ayırır?",
         "choices": [
-          "Dağ yamaçlarına yüksek binalar yapmak",
-          "Toprağı tamamen betonla kaplamak",
-          "Boş arazileri ve yamaçları ağaçlandırmak (Fidan dikmek)"
+          "A ve B’nin ikisi de aynı tür kütle kaymasıdır.",
+          "A büyük kütle kaymasını, B yalnız rüzgârı gösterir.",
+          "A’da taneler akışla taşınıyor; B’de bir toprak kütlesi yamaçtan kayıyor."
         ],
         "correctAnswer": 2,
-        "explanation": "Bitkilerin kökleri toprağı tutar ve rüzgâr ile suyun taşımasını azaltır. Çıplak yamaçların ağaçlandırılması erozyon riskini düşürür.",
-        "image": null,
+        "explanation": "A’da su akışı ayrı küçük taneleri taşıyor; bu su erozyonuna örnek. B’de yamaçtaki toprak bir kütle olarak aşağı hareket ediyor; bu ise toprak kaymasına örnek.",
+        "image": "images/tests/g3-nature-soil-movement-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu6_dogada_hayat_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A’da su oku yamacın yüzünden aşağı ilerliyor ve ayrı küçük toprak taneleri gösterilmiş. B’de büyük bir toprak parçasının yamaçtan birlikte kaydığı çizilmiş."
       },
       {
         "id": "T2-G3-HAYA-BILIM,-07",
-        "question": "İnsanların doğaya verdikleri zararlar sonucunda bazı hayvanların ve bitkilerin nesli tükenme tehlikesiyle karşı karşıyadır. Ülkemizde kelaynak kuşları ve Caretta Caretta deniz kaplumbağaları bu durumdadır.\nBunu önlemek için devlet ne yapmalıdır?",
+        "question": "Okul gölgesinde daha az su harcamak istiyor. İki fidanı karşılaştırırken hangi bilgiyi kayda almak sonraki kararı en çok kolaylaştırır?",
         "choices": [
-          "Bu canlıları hayvanat bahçesi kafeslerine kapatıp sergilemelidir.",
-          "Ormanları yok edip yerlerine otoyollar inşa etmelidir.",
-          "Bu canlıların doğal yaşam alanlarını Milli Park ilan edip koruma altına almalıdır."
+          "Her fidan için verilen su miktarı ve toprağın daha sonra aynı saatteki durumu.",
+          "Yalnız sulama kabının rengi.",
+          "Yalnız hangi fidanın adının daha kısa olduğu."
         ],
-        "correctAnswer": 2,
-        "explanation": "Türlerin yaşadığı yerleri korumak beslenme ve üremelerine devam etmelerine yardım eder. Yaşam alanını yok etmek tehlikeyi artırır.",
+        "correctAnswer": 0,
+        "explanation": "Hem verilen su hem sonradan toprağın durumu yazılırsa planın işe yarayıp yaramadığı görülebilir. Kabın rengi ve etiket uzunluğu, kullanılan suyu ya da sonucu söylemez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu6_dogada_hayat_7",
@@ -12158,29 +12162,30 @@
       },
       {
         "id": "T2-G3-HAYA-BILIM,-08",
-        "question": "Güneş’ten gelen zararlı morötesi ışınların bir bölümünü tutan ve bazı insan kaynaklı kimyasalların etkisiyle incelen atmosfer tabakası hangisidir?",
+        "question": "Gönüllüler okulda su kaybı üzerine bilgi topluyor. Hangi iki kayıt birlikte aynı soruna ait bir neden ve o nedene yönelik bir işlem gösteriyor?",
         "choices": [
-          "Su Tabakası",
-          "Ozon Tabakası",
-          "Çekirdek"
+          "B ve C",
+          "A ve B",
+          "A ve C"
         ],
         "correctAnswer": 1,
-        "explanation": "Ozon tabakası Güneş'ten gelen zararlı morötesi ışınların bir bölümünü tutar. Bazı insan kaynaklı gazlar ozonu azaltabilir; küresel ısınma ayrı bir süreçtir.",
-        "image": null,
+        "explanation": "A’da musluk kapalı olmasına rağmen damlama var. B aynı musluğun contasının değiştirildiğini kaydediyor; bu, sızıntıya yönelik işlem. C yalnız saati veriyor. Onarımın sonucunu görmek için aynı musluk daha sonra tekrar gözlenebilir.",
+        "image": "images/tests/g3-nature-maintenance-notes-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu6_dogada_hayat_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A • Bakım notu: Bahçe musluğu kapalıyken damlıyor. B • Onarım fişi: Aynı musluğun contası değişti. C • Okul panosu: Teneffüs 10.30’da."
       },
       {
         "id": "T2-G3-HAYA-BILIM,-09",
-        "question": "Pusulanın renkli (kırmızı) ucu her zaman dünyadaki hangi yönü gösterir?",
+        "question": "Öğrenciler bir kâğıt tasarrufu denemesinden sonra sınıf için öneri yazdı. Hangi öneri yeni kâğıt kullanımını azaltırken hâlâ yazı yazmaya olanak verir?",
         "choices": [
-          "Kuzey (N)",
-          "Güney (S)",
-          "Doğu (E)"
+          "Her not için yeni sayfa açmak.",
+          "Kâğıt kutusunu kaldırıp bütün notları yazmaktan vazgeçmek.",
+          "Tek yüzü kullanılmış uygun sayfaların boş yüzüne taslak yazmak."
         ],
-        "correctAnswer": 0,
-        "explanation": "Pusulanın kuzeyi işaretleyen ucu N yönünü gösterir. Doğu E, güney S harfiyle belirtilir.",
+        "correctAnswer": 2,
+        "explanation": "Boş yüz kullanılabildiği için taslak yazma işi sürer. Kullanılabilir sayfa varken yeni bir sayfa alınmadığından kâğıt tüketimi azalabilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu6_dogada_hayat_9",
@@ -12188,18 +12193,19 @@
       },
       {
         "id": "T2-G3-HAYA-BILIM,-10",
-        "question": "Doğal çevre kirlendiğinde ilk zarar gören canlılar kimlerdir?",
+        "question": "Gölet kıyısına bakarken iki gözlem kaydını okuyorsun. Hangi sonuç kanıta uygun ve kirliliğin nedenini uydurmuyor?",
         "choices": [
-          "Sadece insanlar",
-          "Toprakta ve suda yaşayan bitkiler ve hayvanlar (tüm doğal denge)",
-          "Sadece ormandaki ağaçlar"
+          "B’de görülen plastik parça daha fazla; bunun nedenini sayımlar tek başına göstermiyor.",
+          "A’da hiç canlı yok; sayım bunu kanıtlıyor.",
+          "B'de plastikleri kimin bıraktığı kesin olarak anlaşılır."
         ],
-        "correctAnswer": 1,
-        "explanation": "Kirlilik toprağı, suyu ve orada yaşayan canlıları etkileyebilir. Zarar yalnız insanlara veya yalnız ağaçlara sınırlı değildir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "İki yerde aynı süre gözlem yapılmış ve B’de 6, A’da 2 parça görülmüş. Sayılar, gözlenen parçaları karşılaştırır; kim bıraktı veya orada hangi canlılar var sorularını yanıtlamaz.",
+        "image": "images/tests/g3-nature-litter-inference-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu6_dogada_hayat_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A • Gözlenen kıyı: 2 plastik parça. B • Gözlenen kıyı: 6 plastik parça."
       }
     ]
   },
