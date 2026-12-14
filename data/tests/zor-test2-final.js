@@ -6894,29 +6894,30 @@
     "questions": [
       {
         "id": "T2-G2-HAYA-BENVEO-01",
-        "question": "Okulumuza yeni gelen ve farklı bir ülkeden göç etmiş olan bir arkadaşımıza nasıl davranmalıyız?",
+        "question": "Sınıfa yeni başlayan arkadaş kartta iki şey söylemiş. Hangi yanıt onun hem isteğini hem seçimini gözetir?",
         "choices": [
-          "Onunla konuşmamalı ve oyunlarımıza almamalıyız.",
-          "Kendi aramızda gizli gizli fısıldaşıp ona bakmalıyız.",
-          "Ona okul kurallarını anlatıp uyum sağlamasına yardımcı olmalıyız."
+          "‘Oyunu sonra anlatırım, şimdi hemen oyna.’",
+          "‘İstersen bir tur beraber izleyelim, sonra sen karar ver.’",
+          "‘Başka bir oyun seçeriz ama sen izleyemezsin.’"
         ],
-        "correctAnswer": 2,
-        "explanation": "Yeni arkadaş okulun düzenini henüz bilmeyebilir. Kuralları açıklamak ve gruba katılmasını desteklemek uyumunu kolaylaştırır; dışlamak zorlaştırır.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Arkadaş önce oyunu görmek, sonra kendisi karar vermek istiyor. Birlikte izleme teklifi iki isteğe de uyuyor.",
+        "image": "images/tests/g2-school-new-player-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu1_okulda_hayat_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Yeni arkadaş bir tur izlemek, sonra katılıp katılmayacağına kendi karar vermek istediğini söylüyor."
       },
       {
         "id": "T2-G2-HAYA-BENVEO-02",
-        "question": "Aşağıdakilerden hangisi okuldaki kaynakları tasarruflu kullandığımızı gösterir?",
+        "question": "Bir plan, ders malzemesini hazırlama ve dinlenmeye yer veriyor. Beklenmedik bir iş gelirse planı nasıl güncellemek iyi olur?",
         "choices": [
-          "Hava güneşliyken bile sınıfın tüm ışıklarını açık bırakmak.",
-          "Tuvalette ellerimizi sabunlarken suyu sürekli akıtmak.",
-          "Teneffüse çıkarken açık olan akıllı tahtayı ve lambaları kapatmak."
+          "Zorunlu işi ve dinlenmeyi koruyup ertelenebilir işi sonraya almak",
+          "Dinlenmeyi ve zorunlu işi birlikte silmek",
+          "Sırayı düşünmeden işleri rastgele yapmak"
         ],
-        "correctAnswer": 2,
-        "explanation": "Kullanılmayan ışık ve akıllı tahtayı kapatmak gereksiz elektrik tüketimini önler. Suyu sürekli akıtmak ise suyu boşa harcar.",
+        "correctAnswer": 0,
+        "explanation": "Bir plan değişebilir. Zorunlu iş ve dinlenme plana alınır; ertelenebilecek işin sırası değiştirilerek denge korunur.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu1_okulda_hayat_2",
@@ -6924,29 +6925,30 @@
       },
       {
         "id": "T2-G2-HAYA-BENVEO-03",
-        "question": "Sınıf kurallarını belirlerken demokratik bir ortamda aşağıdakilerden hangisi yapılmalıdır?",
+        "question": "Sınıfın kararı, oylamadan önce bütün önerileri okumak ve sonra oy saymaktı. Hangi grup yalnızca ikinci adımı kaydetmiş?",
         "choices": [
-          "Kuralları sadece okul müdürü tek başına belirlemelidir.",
-          "En güçlü öğrencinin dediği kurallar kabul edilmelidir.",
-          "Kurallar belirlenirken tüm öğrencilerin fikri alınmalı ve ortak karar verilmelidir."
+          "Yalnız A",
+          "İki grup",
+          "Yalnız B"
         ],
         "correctAnswer": 2,
-        "explanation": "Demokratik kararda herkes görüşünü söyleyebilir. Ortak karar alınması, yalnız güçlü bir kişinin isteğinin geçerli olmasından farklıdır.",
-        "image": null,
+        "explanation": "A iki adımı da işaretlemiş. B’nin önerileri okuma kutusu boş, oyları sayma kutusu işaretli. Sorulan şey kayıttır; boş kutu adımın yapılmadığını kesin göstermez.",
+        "image": "images/tests/g2-school-two-vote-records-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu1_okulda_hayat_3",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A grubunun Öneriler ve Oy sayımı kutuları işaretli. B’nin Öneriler kutusu boş, Oy sayımı kutusu işaretli."
       },
       {
         "id": "T2-G2-HAYA-BENVEO-04",
-        "question": "Arkadaşımızdan ödünç aldığımız silgiyi geri verirken hangi nezaket ifadesini kullanmalıyız?",
+        "question": "Arkadaşın kalemini geri verirken kapağını bulamadığını fark ettin. Eksikliği de belirten en açık yanıt hangisi?",
         "choices": [
-          "Özür dilerim.",
-          "Teşekkür ederim.",
-          "Geçmiş olsun."
+          "‘Teşekkür ederim, kapağı bulamadım. Birlikte bakalım mı?’",
+          "‘Teşekkür ederim.’ deyip eksikten söz etmemek",
+          "‘Ödünç almasaydım.’ deyip kalemi masaya bırakmak"
         ],
-        "correctAnswer": 1,
-        "explanation": "Arkadaşımız silgisini paylaşarak bize yardım etmiştir. Bu yardım için teşekkür edilir; geçmiş olsun hastalık veya üzücü olay için kullanılır.",
+        "correctAnswer": 0,
+        "explanation": "Teşekkür etmek naziktir; kapağın eksik olduğunu söylemek durumu açıklar. Birlikte bakma teklifi çözüm için bir adım ekler.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu1_okulda_hayat_4",
@@ -6954,37 +6956,30 @@
       },
       {
         "id": "T2-G2-HAYA-BENVEO-05",
-        "question": "Okulumuzun krokisini (üstten görünüşünü) bilmek bize ne fayda sağlar?",
+        "question": "Arkadaşı sergiye giderken basamaksız yol arıyor. Şemadan hangi bilgiyi verip seçimi ona bırakabilirsin?",
         "choices": [
-          "Okuldaki yerleri (kütüphane, müdür odası vb.) daha kolay bulmamızı sağlar.",
-          "Sınavlardan daha yüksek not almamızı sağlar.",
-          "Hızlı koşmamızı sağlar."
+          "A yolunda hiç basamak yok.",
+          "B yolu düz geçiş olarak işaretlenmiş.",
+          "Her iki yol da sergi odasına gitmiyor."
         ],
-        "correctAnswer": 0,
-        "explanation": "Kroki, okulun bölümlerinin birbirine göre yerini gösterir. Böylece kütüphane gibi bir bölüme hangi yönden gidileceğini bulabiliriz.",
+        "correctAnswer": 1,
+        "explanation": "İki yol da girişten sergiye gidiyor. A merdivenli, B düz geçiş olarak gösterilmiş. Bu bilgiyi söylemek, arkadaşının kendi yolunu seçmesine yardım eder.",
         "image": "images/tests/2-sinif-hayat-bilgisi-ben-ve-okulum-zor-test-2-soru-5.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu1_okulda_hayat_5",
         "sourceType": "EXISTING_V4B",
-        "visual": {
-          "type": "finalDiagram",
-          "title": "Okul krokisi",
-          "data": {
-            "kind": "schoolPlan"
-          }
-        },
-        "imageAlt": "Okul krokisi"
+        "imageAlt": "Giriş solda, Sergi sağda. Üstte kesik çizgili A yolu merdiven işaretinden geçiyor, altta düz çizgili B yolu düz geçiş olarak işaretlenmiş."
       },
       {
         "id": "T2-G2-HAYA-BENVEO-06",
-        "question": "Öğretmenimiz bizi gruplara ayırdı ve bir proje ödevi verdi. Grup çalışmasında başarılı olmak için nasıl davranmalıyız?",
+        "question": "Bir grup karardan sonra uygulamanın işleyip işlemediğini değerlendirecek. Hangi soru bunu ölçmeye yardım eder?",
         "choices": [
-          "Görev dağılımı yapıp herkesin sorumluluğunu yerine getirmesini sağlamalıyız.",
-          "Sadece kendi istediğimizin olmasında ısrar etmeliyiz.",
-          "Tüm işi tek bir kişiye yıkmalıyız."
+          "‘Afişi hangi renkte yazalım?’",
+          "‘Bugün sınıfa ilk kim geldi?’",
+          "‘Herkes fikrini söylemek ya da yazmak için fırsat buldu mu?’"
         ],
-        "correctAnswer": 0,
-        "explanation": "İşlerin paylaştırılması her üyenin katkıda bulunmasını sağlar. Tek kişiye bırakmak yükü artırır ve birlikte çalışmayı engeller.",
+        "correctAnswer": 2,
+        "explanation": "Soru, gruba katılım fırsatını doğrudan kontrol eder. Afiş rengi veya sınıfa geliş sırası, kararın nasıl alındığını açıklamaz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu1_okulda_hayat_6",
@@ -6992,44 +6987,46 @@
       },
       {
         "id": "T2-G2-HAYA-BENVEO-07",
-        "question": "Biriyle konuşurken veya onu dinlerken göz teması kurmak (gözlerine bakmak) neyin göstergesidir?",
+        "question": "A, B’nin önerisini dinlediğini göstermek istiyor. B’nin söylediklerine göre en uygun yanıt hangisi?",
         "choices": [
-          "Karşımızdaki kişiye önem verdiğimizin ve onu dinlediğimizin",
-          "Karşımızdaki kişiden korktuğumuzun",
-          "Konuşmaktan çok sıkıldığımızın"
+          "‘Oyunu dışarıda oynayalım dedin, değil mi?’",
+          "‘Kitapları başlıklarına göre ayırmamızı önerdin, doğru mu?’",
+          "‘Herkes hazırladıysa hemen dağıtalım.’"
         ],
-        "correctAnswer": 0,
-        "explanation": "Konuşana yönelmek ve uygun göz teması kurmak dinlediğimizi gösterebilir. Ancak herkesin göz teması kurma biçimi farklı olabilir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "B kitapları başlıklarına göre ayırmayı önermiş. A bunu kendi sözleriyle tekrarlayıp doğru anlayıp anlamadığını kontrol edebilir.",
+        "image": "images/tests/g2-school-active-listening-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu1_okulda_hayat_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "B önce kitapları başlıklarına göre ayırmayı öneriyor."
       },
       {
         "id": "T2-G2-HAYA-BENVEO-08",
-        "question": "Okul kantininden alışveriş yaparken uymamız gereken en önemli kural nedir?",
+        "question": "Üç öğrenci afişte birer görev alacak. Görseldeki iki istek ve eksik göreve bakınca hangi değişiklik işe yarar?",
         "choices": [
-          "Arkadaşlarımızı iterek en öne geçmek.",
-          "Sadece zil çaldıktan sonra bağırarak sipariş vermek.",
-          "Sıraya girmek ve sıramızın gelmesini sabırla beklemek."
+          "Ada çizim, Ece sunum; Ali başlıkta kalır.",
+          "Ali hem başlığı hem sunumu üstlenir.",
+          "Ece de çizim yapar; sunum boş kalır."
         ],
-        "correctAnswer": 2,
-        "explanation": "Okul kantininden alışveriş yaparken uymamız gereken en önemli kural 'Sıraya girmek ve sıramızın gelmesini sabırla beklemek.' olarak bilinir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Ada çizim, Ece sunum istiyor. Ali başlığa yazılmış. İlk seçenek bu iki isteği gözetir ve boş görevi doldurur.",
+        "image": "images/tests/g2-school-task-preferences-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu1_okulda_hayat_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Ali başlığa yazılmış; çizim ve sunum boş. Ada çizim, Ece sunum istiyor."
       },
       {
         "id": "T2-G2-HAYA-BENVEO-09",
-        "question": "Aşağıdakilerden hangisi okulla ilgili istek veya şikayetlerimizi iletmek için okulumuzda bulunan bir araçtır?",
+        "question": "Sınıfta bir öğrencinin önerisi konuşma bitiminde geldi. Karar henüz verilmediyse en adil adım hangisi?",
         "choices": [
-          "İlk Yardım Dolabı",
-          "Dilek Kutusu",
-          "Çöp Kutusu"
+          "Yeni öneriyi dinlemeden hemen oy vermek",
+          "Yeni öneriyi de kısaca dinleyip aynı ölçütlerle değerlendirmek",
+          "Yeni öneriyi okumadan önce kabul etmek"
         ],
         "correctAnswer": 1,
-        "explanation": "Dilek kutusu öğrencilerin öneri ve şikâyetlerini iletmesi içindir. İlk yardım dolabı sağlık malzemelerini, çöp kutusu atıkları toplar.",
+        "explanation": "Yeni öneriyi diğerleriyle aynı ölçütlerle değerlendirmek, hem öneriyi duyurur hem de ona ayrıcalık tanımaz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu1_okulda_hayat_9",
@@ -7037,18 +7034,19 @@
       },
       {
         "id": "T2-G2-HAYA-BENVEO-10",
-        "question": "Sınıfımızda tekerlekli sandalye kullanan bir arkadaşımız varsa ona nasıl destek olabiliriz?",
+        "question": "İş planında ‘defteri koy’ her gün ‘çantayı kapat’tan önce yapılacak. Hangi günün notunda sıra ters?",
         "choices": [
-          "Oyun oynarken onu tek başına bırakmalıyız.",
-          "Sınıfa girip çıkarken kapıyı açarak ona kolaylık sağlayabiliriz.",
-          "Sürekli ona acıyarak bakmalıyız."
+          "Pazartesi",
+          "Çarşamba",
+          "Salı"
         ],
-        "correctAnswer": 1,
-        "explanation": "Arkadaşımız isterse kapıyı açmak geçişini kolaylaştırır. Yardım ihtiyacını sormak ve birlikte oyuna katılmak, dışlamaktan daha destekleyicidir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Pazartesi ve çarşamba önce defteri koyuyor. Salı önce çantayı kapatıyor. Salı’nın iki adımını yer değiştirmek kuralı karşılar.",
+        "image": "images/tests/g2-school-three-day-order-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu1_okulda_hayat_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Pazartesi ve çarşamba önce defter sonra çanta kapatma. Salı önce çantayı kapatma sonra defter."
       }
     ]
   },
