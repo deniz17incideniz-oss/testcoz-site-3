@@ -7063,29 +7063,30 @@
     "questions": [
       {
         "id": "T2-G2-HAYA-SAĞLIĞ-01",
-        "question": "Babamızın kız kardeşine ne ad veririz?",
+        "question": "İki çocuk farklı destek istiyor. Hangi plan her birinin isteğine uyuyor?",
         "choices": [
-          "Teyze",
-          "Yenge",
-          "Hala"
+          "Bora ile örnek tur oyna, Elif’i sunarken dinle.",
+          "Bora ile Elif’i yalnız dinle.",
+          "Bora’yı yalnız dinle, Elif’e oyun kuralı göster."
         ],
-        "correctAnswer": 2,
-        "explanation": "Babanın kız kardeşine hala denir. Annenin kız kardeşi teyzedir; yenge farklı bir akrabalık adıdır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Bora oyun kuralını deneyerek anlamak istiyor. Elif ise söyleyeceklerini birinin dinlemesini istiyor. Destek, kişinin söylediği ihtiyaca göre değişiyor.",
+        "image": "images/tests/g2-family-two-kinds-of-help-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu2_evimizde_hayat_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bora: Bir örnek oyun turu yapalım.. Elif: Sunumumu bir kez dinler misin?."
       },
       {
         "id": "T2-G2-HAYA-SAĞLIĞ-02",
-        "question": "Aşağıdakilerden hangisi ev adresimizde mutlaka bulunması gereken bilgilerden biri **değildir**?",
+        "question": "Ailede biri kendi işini ilk kez yapacak. Bir yetişkinin yardım etmesi ama işi onun yerine yapmaması için en uygun yol hangisi?",
         "choices": [
-          "Mahalle ve Sokak adı",
-          "Evdeki eşyaların rengi",
-          "Bina ve Kapı numarası"
+          "İşi fark ettirmeden tamamlamak",
+          "İlk adımı göstermek, sonra denemesi için zaman vermek",
+          "Nasıl yapacağını söylemeden sonucu beklemek"
         ],
         "correctAnswer": 1,
-        "explanation": "Adres, evin yerini bulmaya yarar. Sokak, bina ve kapı numarası konumu belirtir; evdeki eşyaların rengi belirtmez.",
+        "explanation": "İlk adımı görmek başlangıcı kolaylaştırır. Çocuk kalanını denerken hem yardım alır hem sorumluluğunu sürdürür.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu2_evimizde_hayat_2",
@@ -7093,29 +7094,30 @@
       },
       {
         "id": "T2-G2-HAYA-SAĞLIĞ-03",
-        "question": "Eskiden büyüklerimizin haberleşmek için kullandığı ancak günümüzde teknolojinin gelişmesiyle yerini cep telefonlarına bırakan araç hangisidir?",
+        "question": "Pano karıştığı için aile hangi işin henüz kontrol edilmesi gerektiğini arıyor. Hangi görev adı konmuş ama bittiği kayda geçmemiş?",
         "choices": [
-          "Mektup ve Telgraf",
-          "Uçak",
-          "Televizyon"
+          "Peçeteleri koyma",
+          "Oyunu toplama",
+          "Kitapları dizme"
         ],
-        "correctAnswer": 0,
-        "explanation": "Mektup ve telgraf uzaktaki kişilere yazılı haber iletmek için kullanılmıştır. Cep telefonu bu iletişimin çok daha hızlı yapılmasını sağlar.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Kitap satırında görev alındı kutusu işaretli ama bitti kutusu boş. Bu yüzden kayıttan bitip bitmediği anlaşılamıyor; yapan kişiye sormak gerekir.",
+        "image": "images/tests/g2-family-duty-check-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu2_evimizde_hayat_3",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Peçeteler ve Oyun satırlarında Görev alındı ve Bitti işaretli. Kitaplar satırında Görev alındı işaretli, Bitti boş."
       },
       {
         "id": "T2-G2-HAYA-SAĞLIĞ-04",
-        "question": "Aylık bütçe yapılırken (paralarımız harcanırken) öncelik her zaman hangisine verilmelidir?",
+        "question": "Selin avluda başka biri konuşurken önerisini söylemek istiyor. Grup kararını henüz vermedi. Hangi söz hem sırayı korur hem fikrini paylaşmasını sağlar?",
         "choices": [
-          "Lüks kıyafetlere ve oyuncaklara (İstekler)",
-          "Sadece eğlence masraflarına",
-          "Beslenme, barınma ve faturalara (İhtiyaçlar)"
+          "‘Sen bitirince ben de bir öneri söyleyebilir miyim?’",
+          "‘Önce benim önerimi dinlemelisiniz.’",
+          "‘Önerimi yalnız karar verildikten sonra söylerim.’"
         ],
-        "correctAnswer": 2,
-        "explanation": "Beslenme ve barınma yaşamı sürdürmek için temel ihtiyaçlardır. Sınırlı bütçede bunlar karşılandıktan sonra oyuncak gibi isteklere yer ayrılır.",
+        "correctAnswer": 0,
+        "explanation": "Selin konuşanın bitirmesini bekliyor ve karar verilmeden söz istiyor. Böylece iki kişi de duyulabiliyor.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu2_evimizde_hayat_4",
@@ -7123,29 +7125,30 @@
       },
       {
         "id": "T2-G2-HAYA-SAĞLIĞ-05",
-        "question": "Evimizde aile bütçesine katkı sağlamak (tasarruf etmek) için hangi davranışı yapmalıyız?",
+        "question": "Aile oyun örtüsünü hazırlayacak. Daha önce görev alan bir kişi yetişemeyeceğini söylüyor. Notlara göre hangi yeni plan iki işi de tamamlar?",
         "choices": [
-          "Dişlerimizi fırçalarken suyu sürekli açık bırakmalıyız.",
-          "Gereksiz yanan lambaları ve açık televizyonu kapatmalıyız.",
-          "Paramızın tamamıyla her gün yeni oyuncaklar almalıyız."
+          "Arda hem minderleri dizer hem örtüyü katlar.",
+          "Ece örtüyü katlar, Arda minderleri dizer.",
+          "Ece minderleri dizer, örtü görevi boş kalır."
         ],
         "correctAnswer": 1,
-        "explanation": "Gereksiz ışık ve televizyonu kapatmak elektrik tüketimini azaltır. Daha az tüketim, aile bütçesindeki bu gideri düşürmeye yardımcı olur.",
-        "image": null,
+        "explanation": "Arda yalnız minder görevine zaman ayırabiliyor. Ece örtüyü katlamayı kabul ediyor. Her ikisinin bildirdiği durum gözetilirse iki iş de boş kalmaz.",
+        "image": "images/tests/g2-family-plan-change-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu2_evimizde_hayat_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Arda: Yalnız minderleri dizebilirim.. Ece: Boş kalırsa örtüyü katlarım.."
       },
       {
         "id": "T2-G2-HAYA-SAĞLIĞ-06",
-        "question": "Aşağıdakilerden hangisi evde bize düşen sorumluluklardan biridir?",
+        "question": "Ortak oyun kutusunu iki aile kullanıyor. İçinde çizik bir parça gören Ceren ne yaparsa hem sonraki aileye bilgi verir hem parçanın sahibini suçlamaz?",
         "choices": [
-          "Evin kira faturasını ödemek",
-          "Odamızı ve oyuncaklarımızı düzenli tutmak",
-          "Yemekleri tek başına pişirmek"
+          "‘Son kullanan çizmiş.’ diye yazmak",
+          "Çiziği görmezden gelmek",
+          "‘Mavi parçada çizik gördüm.’ diye not bırakmak"
         ],
-        "correctAnswer": 1,
-        "explanation": "Oyuncakları toplamak çocuğun yaşına uygun bir görevdir. Kira ödeme ve ocakta tek başına yemek pişirme aynı tür çocuk sorumluluğu değildir.",
+        "correctAnswer": 2,
+        "explanation": "Ceren gördüğü hasarı doğru anlatabilir. Kimin çizdiğini görmediyse bunu bilemez. Gözlemi söylemek sonraki kişinin parçayı kontrol etmesine yardım eder.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu2_evimizde_hayat_6",
@@ -7153,29 +7156,30 @@
       },
       {
         "id": "T2-G2-HAYA-SAĞLIĞ-07",
-        "question": "Günlük plan (zaman çizelgesi) yaparak yaşamak bize ne fayda sağlar?",
+        "question": "Komşu, kitabını bugün geri almak istiyor. Kitabın arasına yanlışlıkla başka birinin ayracı konmuş. Notlara göre hangi plan uygun?",
         "choices": [
-          "Arkadaşlarımızla aramızın bozulmasına sebep olur.",
-          "Sürekli geç kalmamıza neden olur.",
-          "Zamanımızı verimli kullanmamızı, oyun ve derslerimize yeterli vakit ayırmamızı sağlar."
+          "Ayracı sahibine, kitabı ödünç verene bugün geri vermek",
+          "Kitabı ve ayracı aynı kişiye vermek",
+          "Ayracı kimin verdiğine bakmadan kitapla birlikte saklamak"
         ],
-        "correctAnswer": 2,
-        "explanation": "Günlük plan ders, dinlenme ve oyun için zaman ayırır. Yapılacak işleri sıraya koymak unutmayı ve gecikmeyi azaltır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Notta kitap ve ayracın sahipleri farklı. Kitap bugün geri isteniyor. Her eşyayı sahibine vermek hem iki kişiye hem söz verilen zamana saygı gösterir.",
+        "image": "images/tests/g2-family-return-two-items-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu2_evimizde_hayat_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Kitap: Leyla’nın. Bugün geri istiyor.. Ayraç: Duru’nun.."
       },
       {
         "id": "T2-G2-HAYA-SAĞLIĞ-08",
-        "question": "Bayramlarda veya hastalandıklarında akrabalarımızı ziyaret etmek neyi güçlendirir?",
+        "question": "Evde hafta sonu için iki küçük görev belirlendi. İkisini de aynı kişi istiyor, bir başkası henüz fikrini söylemedi. Paylaşmadan önce ne yapmak iyi olur?",
         "choices": [
-          "Okuldaki başarımızı",
-          "Spor yapma isteğimizi",
-          "Akrabalık ve sevgi bağlarımızı"
+          "İlk söyleyene iki işi de vermek",
+          "İkinci kişiye hangi işe gönüllü olduğunu sormak",
+          "İkinci kişiye sormadan iki işi de onun yapmasını istemek"
         ],
-        "correctAnswer": 2,
-        "explanation": "Ziyaret ve ilgi, akrabalarımıza onları düşündüğümüzü gösterir. Birlikte zaman geçirmek sevgi ve dayanışma bağlarını güçlendirir.",
+        "correctAnswer": 1,
+        "explanation": "İkinci kişinin isteği henüz bilinmiyor. Fikrini sormak, işlerin kimin için uygun olduğunu birlikte düşünmeye yardım eder.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu2_evimizde_hayat_8",
@@ -7183,33 +7187,35 @@
       },
       {
         "id": "T2-G2-HAYA-SAĞLIĞ-09",
-        "question": "Evle ilgili bir karar alınırken (Örneğin: Hafta sonu nereye gidileceği) en doğru yöntem nedir?",
+        "question": "Avlu için iki öneri var. Hangisi panodaki kurallardan birini karşılıyor ama diğerini karşılamıyor?",
         "choices": [
-          "Ailedeki herkesin fikrinin sorulup ortak bir karar alınması",
-          "Sadece en büyük kişinin karar vermesi",
-          "Kimsenin fikrini söylememesi"
+          "İkisi de iki kurala uyuyor.",
+          "Hiçbiri hiçbir kurala uymuyor.",
+          "A yalnız geçiş kuralına, B yalnız ses kuralına uyuyor."
         ],
-        "correctAnswer": 0,
-        "explanation": "Evle ilgili bir karar alınırken (Örneğin: Hafta sonu nereye gidileceği) en doğru yöntem 'Ailedeki herkesin fikrinin sorulup ortak bir karar alınması' olarak bilinir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "A geçişi açıyor ama yüksek sesle konuşuyor. B alçak sesle konuşuyor ama yolu kapatıyor. Kurallar birlikte uygulanınca ortak alan iki ihtiyaç için de kullanılabilir.",
+        "image": "images/tests/g2-family-courtyard-rules-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu2_evimizde_hayat_9",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Kurallar: Geçiş açık, ses alçak.. A önerisi: Geçiş açık, ses yüksek.. B önerisi: Geçiş kapalı, ses alçak.."
       },
       {
         "id": "T2-G2-HAYA-SAĞLIĞ-10",
-        "question": "Büyüklerimizin çocukluğunda oynadığı oyunlar ile bizim oynadığımız oyunları karşılaştırdığımızda nasıl bir farklılık görürüz?",
+        "question": "İki aile desteğinden hangisi çocuğa hem yardım alıp hem kendi kararını verme fırsatı sunar?",
         "choices": [
-          "Onlar daha çok sokak ve grup oyunları oynarken, bizler teknolojik aletlerle (tablet, bilgisayar) daha çok vakit geçiriyoruz.",
-          "Hiçbir şey değişmemiştir, oyunlar tamamen aynıdır.",
-          "Onların zamanında hiç oyun yoktu."
+          "A notundaki destek",
+          "B notundaki destek",
+          "İki nottaki destek de"
         ],
         "correctAnswer": 0,
-        "explanation": "Geçmişte dijital araçlar bu kadar yaygın değildi. Oyun araçları zamanla değişmiştir; sokak ve grup oyunları bugün de oynanabilir.",
-        "image": null,
+        "explanation": "A’da yetişkin seçenekleri anlatıp kararı çocuğa bırakıyor. B’de yetişkin karar veriyor. Bilgi sunmak çocuğun kararını elinden almak zorunda değildir.",
+        "image": "images/tests/g2-family-supported-choice-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu2_evimizde_hayat_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A notu: İki seçeneği anlattık. Seçimi Ege’ye bıraktık.. B notu: Ege’nin yerine biz seçtik.."
       }
     ]
   },
