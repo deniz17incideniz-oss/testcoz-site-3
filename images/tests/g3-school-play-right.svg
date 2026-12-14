@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220" role="img" aria-label="Afiş için iki çizim">
+<rect width="440" height="220" rx="12" fill="#f4f8fc"/>
+<text x="220" y="31" text-anchor="middle" font-family="system-ui,sans-serif" font-size="24" font-weight="700" fill="#173450">Afiş için iki çizim</text>
+<rect x="13" y="47" width="200" height="158" rx="10" fill="#fff2db" stroke="#876f47" stroke-width="2"/>
+<rect x="227" y="47" width="200" height="158" rx="10" fill="#e8f5ed" stroke="#4c7963" stroke-width="2"/>
+<path d="M89 116C39 206 176 189 138 116" fill="none" stroke="#a24a36" stroke-width="4" stroke-linecap="round"/>
+<g fill="none" stroke="#224d72" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M113 101v31l-13 16-10-4m23-12 15 12 12-4m-51-24 24-10 25 10"/></g>
+<circle cx="113" cy="86" r="11" fill="#d6a276" stroke="#5d4538" stroke-width="2"/>
+<path d="M261 127h132v14H261zM269 141v22m116-22v22m-114-45v-18h112v18" fill="#f1d4a7" stroke="#775436" stroke-width="4" stroke-linejoin="round"/>
+<g fill="none" stroke="#3a6853" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M329 100v29h19v25m-19-44 16 7m-16-1-9 10"/></g>
+<circle cx="328" cy="88" r="11" fill="#bc8968" stroke="#5b493e" stroke-width="2"/>
+<g font-family="system-ui,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#19344e"><text x="113" y="190">İp atlama</text><text x="327" y="190">Bankta dinlenme</text></g>
+</svg>
