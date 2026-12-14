@@ -7401,14 +7401,14 @@
     "questions": [
       {
         "id": "T2-G2-HAYA-YAŞADI-01",
-        "question": "Sınıf gazetesi hazırlayan iki öğrenciden Ece metni yazıyor, Deniz çizimleri yapıyor. Bu çalışmada hangi iki beceri birlikte kullanılır?",
+        "question": "Hangi kaynak çifti, hem araştırmacının alanını hem de yaptığı bir çalışmanın yerini doğrulamak için en uygun?",
         "choices": [
-          "Yazma ve çizim",
-          "Yalnız koşma",
-          "Yalnız sayı sayma"
+          "Bir alışveriş ilanı ve okulun tatil takvimi",
+          "Üniversitenin araştırmacı tanıtımı ve kazı çalışma özeti",
+          "Yalnız telefon rehberi ve şehir hava durumu"
         ],
-        "correctAnswer": 0,
-        "explanation": "Gazetenin metni yazma, görselleri çizim becerisi gerektirir. İki görev birlikte ürünü oluşturur.",
+        "correctAnswer": 1,
+        "explanation": "Tanıtım, kişinin hangi alanda çalıştığını; kazı özeti çalışmanın nerede yapıldığını açıklayabilir. İki farklı soruya iki ilgili kaynak seçilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu4_guvenli_hayat_1",
@@ -7416,29 +7416,30 @@
       },
       {
         "id": "T2-G2-HAYA-YAŞADI-02",
-        "question": "Bir öğrenci kâğıt köprünün kaç silgi taşıyacağını merak ediyor. Tahminini denedikten sonra hangisini kaydetmelidir?",
+        "question": "İki yeni etiket hem eski makinenin görevini koruyacak hem çalışma biçimindeki değişimi doğru anlatacak. Hangi cümleyi yazmalılar?",
         "choices": [
-          "Silgilerin satın alındığı dükkânı",
-          "Gerçekten taşıdığı silgi sayısını",
-          "Arkadaşının doğum gününü"
+          "B ile kumaş dikilemiyor; pedal elektrikle çalışıyor.",
+          "İki makine de yalnız ayak gücüyle çalışıyor.",
+          "İkisi de kumaş dikiyor; A ayak gücüyle, B elektrikle çalışıyor."
         ],
-        "correctAnswer": 1,
-        "explanation": "Deney sonucu köprünün taşıdığı gerçek silgi sayısıdır. Başka bilgiler soruyu cevaplamaz.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "İki modelin görev satırında kumaş dikmek yazıyor. Yalnız çalışma biçimi farklı: A ayak gücü, B elektrik kullanıyor. Değişen özellik görevin kendisi değil.",
+        "image": "images/tests/g2-culture-sewing-change-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu4_guvenli_hayat_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A • Ayak pedallı: Ayak gücüyle çalışır. Kumaş diker. B • Elektrikli: Elektrikle çalışır. Kumaş diker."
       },
       {
         "id": "T2-G2-HAYA-YAŞADI-03",
-        "question": "İki arkadaş aynı şarkıyı biri hızlı, diğeri yavaş tempoda söylüyor. Hangi özellik değişmiştir?",
+        "question": "Bir kukla gösterisinde aynı karakter iki kez sahneye çıkıyor. İlk sefer konuşuyor, ikinci sefer yalnız hareket ediyor. Bu gözleme uyan sonuç hangisi?",
         "choices": [
-          "Şarkının sözcükleri",
-          "Şarkıyı söyleyen kişi sayısı",
-          "Söyleme hızı"
+          "Aynı karakter sözle de hareketle de canlandırılabilir.",
+          "Karakterin adı ikinci sefer kesin değişmiştir.",
+          "İkinci sefer bir gösteri yapılmamıştır."
         ],
-        "correctAnswer": 2,
-        "explanation": "Aynı şarkının tempoları farklıdır. Sözcükler ve kişi sayısı değiştiği söylenmemiştir.",
+        "correctAnswer": 0,
+        "explanation": "Karakter aynı. Onu anlatmanın yolu ilkinde söz, ikincisinde hareket. İkinci çıkışta söz olmaması canlandırma olmadığı anlamına gelmez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu4_guvenli_hayat_3",
@@ -7446,44 +7447,46 @@
       },
       {
         "id": "T2-G2-HAYA-YAŞADI-04",
-        "question": "Bir tabletle fotoğraf çekmeden önce arkadaşımızın yüzünün görünmesini istiyoruz. Ne yapmalıyız?",
+        "question": "İki kaynak aynı kazı hakkında farklı bilgiler veriyor. ‘Side’de kazıyı kim yönetti?’ sorusuna uygun not hangisi?",
         "choices": [
-          "Arkadaşımızdan izin istemeliyiz.",
-          "Fotoğrafı izinsiz paylaşmalıyız.",
-          "Fotoğrafı onun yerine gizlice çekmeliyiz."
+          "Afişte açık olduğu yazıyor, demek ki müze görevlisi yönetmiştir.",
+          "Üniversite özeti: Side’de kazıyı Jale İnan yürüttü.",
+          "Afiş ve özette aynı gün yazıyor; yönetici bilinmiyor."
         ],
-        "correctAnswer": 0,
-        "explanation": "Birinin fotoğrafını çekmeden ve paylaşmadan önce izin istemek onun seçimine saygı gösterir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Üniversite özeti yer ve yönetici bilgisini birlikte veriyor. Ziyaret afişi açık olma durumunu anlatıyor; bu, kazıyı kimin yürüttüğünü göstermez.",
+        "image": "images/tests/g2-culture-side-evidence-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu4_guvenli_hayat_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A • Ziyaret afişi: Side’de sergi bugün açık. B • Üniversite özeti: Side’de kazıyı Jale İnan yürüttü."
       },
       {
         "id": "T2-G2-HAYA-YAŞADI-05",
-        "question": "Sınıfta iki öğrenci aynı nesneyi farklı açılardan çizdi. Resimleri farklı çıktı. Hangi açıklama uygundur?",
+        "question": "Eser etiketi hangi iki bilgiyi bir arada verirken çizimde görülmeyen bir duyguyu eklemiyor?",
         "choices": [
-          "İkisi de hiç bakmamıştır.",
-          "Nesneye farklı yerlerden bakmış olabilirler.",
-          "Nesne mutlaka ikiye bölünmüştür."
+          "Ortada bir yaprak var, ressam bunu çizdiğinde mutluydu.",
+          "İki küçük yaprak var, bu desen fabrikada yapıldı.",
+          "Ortadaki yaprak daha büyük, iki yanında küçük yapraklar var."
         ],
-        "correctAnswer": 1,
-        "explanation": "Bakış yeri değişince aynı nesnenin görünen bölümleri farklı olabilir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Çizimde üç yaprak işareti var. Ortadakinin büyük olduğu ve yanında iki küçük işaret bulunduğu görülebiliyor. Ressamın duygusu ve üretim yeri çizimden anlaşılamaz.",
+        "image": "images/tests/g2-culture-leaf-label-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu4_guvenli_hayat_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Solda küçük, ortada büyük, sağda küçük yaprak baskısı görülüyor."
       },
       {
         "id": "T2-G2-HAYA-YAŞADI-06",
-        "question": "Bir büyüteçle yaprağı inceleyen çocuk küçük çizgileri daha belirgin görüyor. Büyüteç hangi işe yarar?",
+        "question": "Bir çocuk komşusundan eski müzikçaların nasıl kullanıldığını öğreniyor. Komşusu kendi cihazında şarkıyı baştan almak için geri sarma tuşuna bastığını anlatıyor. Çocuğun notu nasıl olmalı?",
         "choices": [
-          "Yaprağı anında büyütmeye",
-          "Yaprağa yeni çizgiler eklemeye",
-          "Küçük ayrıntıları daha büyük göstermeye"
+          "‘Komşum kendi cihazında şarkıyı başa almak için geri sarma tuşuna basardı.’",
+          "‘Tüm müzikçalarlar hep aynı düğmelerle çalışır.’",
+          "‘Hiçbir eski araçta aynı şarkı tekrar dinlenemezdi.’"
         ],
-        "correctAnswer": 2,
-        "explanation": "Büyüteç görüntüyü büyük gösterir. Yaprağın gerçek boyunu veya çizgilerini değiştirmez.",
+        "correctAnswer": 0,
+        "explanation": "Komşu kendi cihazını ve yaptığını anlatıyor. Not, bu örneği doğru kaydeder. Tek örnek bütün cihazların nasıl çalıştığını göstermez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu4_guvenli_hayat_6",
@@ -7491,14 +7494,14 @@
       },
       {
         "id": "T2-G2-HAYA-YAŞADI-07",
-        "question": "Bir sınıf robot oyuncağın önce ileri, sonra sola gitmesini istiyor. İstenen sırayı hangi yönerge verir?",
+        "question": "Eski ve yeni iki okul saati de saati gösteriyor. Yeni örnekte rakamlar daha büyük. Hangi öneri kanıta dayanıyor ama sonucu garanti etmiyor?",
         "choices": [
-          "Önce ileri git, sonra sola dön.",
-          "Yalnız sola dön.",
-          "Önce geri git, sonra dur."
+          "Sonraki saat kesinlikle artık saati göstermeyecek.",
+          "Sonraki bir tasarım, rakamları uzaktan okumayı daha da kolaylaştırabilir.",
+          "Küçük rakamlı saat hiçbir yerde kullanılamaz."
         ],
-        "correctAnswer": 0,
-        "explanation": "Verilen iki adımda önce ileri hareket, ardından sola dönüş vardır. Sıra önemlidir.",
+        "correctAnswer": 1,
+        "explanation": "Rakamların örnekler arasında büyüdüğünü biliyoruz. Bunun okunabilirliğe yönelik başka bir tasarım fikrine dönüşebileceği söylenebilir, fakat gelecek modelin tam özelliğini bilmiyoruz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu4_guvenli_hayat_7",
@@ -7506,48 +7509,51 @@
       },
       {
         "id": "T2-G2-HAYA-YAŞADI-08",
-        "question": "Bir öğrenci deneyini anlatırken “İlk denemede olmadı, ikinci denemede kâğıt uçak daha uzağa gitti.” diyor. Ne karşılaştırmıştır?",
+        "question": "Bilim günlüğünde gözlemle tahmini ayıran etiket hangisi?",
         "choices": [
-          "Kâğıdın fiyatını",
-          "İki denemenin uçuş uzaklığını",
-          "İki arkadaşın adını"
+          "‘Yaprak büyük göründü’ gözlem değil; ‘bütün yapraklar büyüktür’ kesin sonuç.",
+          "‘Yaprak büyük göründü’ tahmin; ‘aynı araç bütün yaprakları eşit büyütür’ kayıt.",
+          "‘Bu yaprak mercek altında daha büyük göründü’ gözlem; ‘ötekiler de öyle görünebilir’ tahmin."
         ],
-        "correctAnswer": 1,
-        "explanation": "Uçağın ne kadar uzağa gittiğini iki denemede karşılaştırmıştır. İsim ve fiyat sonucu açıklamaz.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Denenen yaprakla ilgili görülen şey gözlemdir. Henüz incelenmemiş yapraklar için aynı sonucu beklemek tahmindir; onları da incelemek gerekir.",
+        "image": "images/tests/g2-culture-lens-observation-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu4_guvenli_hayat_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bugün görülen: Bu yaprak daha büyük göründü. Yarın denenecek: Başka yapraklar incelenecek."
       },
       {
         "id": "T2-G2-HAYA-YAŞADI-09",
-        "question": "Bir resimde mavi deniz, yeşil kıyı var. Resmi anlatırken hangisi gözlediği renklere dayanır?",
+        "question": "İki sergi notunda biri işitilen sesi, biri yalnız bir düşünceyi bildiriyor. Hangisi sesin gerçekten duyulduğunu belirten nottur?",
         "choices": [
-          "Yarın mutlaka yağmur yağacak.",
-          "Ressamın en sevdiği yemek çorbadır.",
-          "Deniz mavi, kıyı yeşil görünüyor."
+          "A notu",
+          "B notu",
+          "İki not da duyulduğunu belirtiyor."
         ],
-        "correctAnswer": 2,
-        "explanation": "İlk cümle resimde görülen renkleri söyler. Diğerleri resimden çıkarılamaz.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "A yazarı bir zil sesi duyduğunu belirtmiş. B yazarı yalnızca zil sesi olabileceğini düşünüyor. Bir ihtimalden söz etmek, sesi duymuş olmak değildir.",
+        "image": "images/tests/g2-culture-sound-evidence-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu4_guvenli_hayat_9",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A notu: Perde açılırken zil sesi duydum. B notu: Perde açılırken zil çalabilir."
       },
       {
         "id": "T2-G2-HAYA-YAŞADI-10",
-        "question": "Sınıfta geri dönüşümle ilgili afiş hazırlayan çocuk, mesajın anlaşılmasını istiyor. Hangisi yardımcı olur?",
+        "question": "Bir dijital sanat günlüğüne yalnızca nerede ve hangi sanatla karşılaşıldığını birlikte gösteren iki kaydı ekleyeceksin. Hangileri uygun?",
         "choices": [
-          "Kısa bir başlıkla uygun bir çizimi birlikte kullanmak",
-          "Yazıları okunamayacak kadar küçük yapmak",
-          "Afişte konu dışı sözcükler kullanmak"
+          "A ve C",
+          "A ve B",
+          "B ve C"
         ],
-        "correctAnswer": 0,
-        "explanation": "Kısa başlık ve konuyla ilgili çizim, afişin ne anlattığını daha açık gösterir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "A’da park ve duvar resmi; B’de okul salonu ve koro birlikte yazılmış. C’de yalnız durak yeri belirtilmiş, bir sanat örneği yok.",
+        "image": "images/tests/g2-culture-art-place-pairs-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu4_guvenli_hayat_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A • Park: Duvar resmi gördüm. B • Okul salonu: Koro dinledim. C • Durak: Otobüsü bekledim."
       }
     ]
   },
