@@ -11222,14 +11222,14 @@
     "questions": [
       {
         "id": "T2-G3-HAYA-BENVEO-01",
-        "question": "Okulda bir sorun yaşadığımızda, örneğin oyun alanında haksızlığa uğradığımızda bu durumu çözmek için en doğru davranış nedir?",
+        "question": "Ela’nın hedefi ‘sınıf önünde konuşurken çizimin her bölümünü anlaşılır sırada göstermek’. Bir hafta sonra bu hedefe yaklaştığını hangi kayıt daha doğrudan gösterir?",
         "choices": [
-          "Durumu nezaketle öğretmenimize veya nöbetçi öğretmene anlatmak",
-          "Kavga ederek hakkımızı aramak",
-          "Kimseye bir şey söylemeyip içine kapanmak"
+          "Aynı çizimin ilk sunumunda dinleyen kişi bir bölümü, sonraki sunumda üç bölümü doğru sırayla gösterebildi.",
+          "İkinci gün daha renkli kalemler kullandı.",
+          "İlk gün daha uzun bir konuşma hazırladı."
         ],
         "correctAnswer": 0,
-        "explanation": "Okulda bir sorun yaşadığımızda, örneğin oyun alanında haksızlığa uğradığımızda bu durumu çözmek için en doğru davranış 'Durumu nezaketle öğretmenimize veya nöbetçi öğretmene anlatmak' olarak bilinir.",
+        "explanation": "Hedef, dinleyenin bölümleri doğru sırada izlemesi. Aynı çizimde sırasıyla gösterilebilen bölüm sayısı birden üçe çıktı. Bu, hedefle doğrudan ilgili bir gözlemdir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu1_okulda_hayat_1",
@@ -11237,29 +11237,30 @@
       },
       {
         "id": "T2-G3-HAYA-BENVEO-02",
-        "question": "Aşağıdakilerden hangisi okuldaki sosyal yardımlaşma ve dayanışma etkinliklerine bir örnektir?",
+        "question": "Gruplar çocukların görüşlerini sergi planına katmak istiyor. Hem konuşmadan fikir verme seçeneği hem de karar öncesi okuma koşulu hangi grupta var?",
         "choices": [
-          "İhtiyacı olan okullar için kitap veya kıyafet bağış kampanyası düzenlemek",
-          "Kantinden sadece kendisi için yemek almak",
-          "Sınıf panosunu tek başına yırtmak"
+          "Yalnız A grubunda",
+          "Yalnız B grubunda",
+          "Her iki grupta"
         ],
-        "correctAnswer": 0,
-        "explanation": "Kitap veya kıyafet bağışı başkalarının ihtiyacını karşılamaya yöneliktir. Yalnız kendine alışveriş yapmak toplumsal yardımlaşma örneği değildir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "A yazılı fikirleri alıyor ama karardan sonra okuyor. B yazılı ve sözlü önerileri aynı kararın öncesinde değerlendiriyor. Bu nedenle iki koşula da uyuyor.",
+        "image": "images/tests/g3-school-written-voice-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu1_okulda_hayat_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A grubu: Karar ver, sonra notları oku. B grubu: Notları oku, sözlü fikirleri karardan önce dinle."
       },
       {
         "id": "T2-G3-HAYA-BENVEO-03",
-        "question": "Sınıfımızda farklı özelliklere (farklı boyda, farklı ilgi alanlarında veya özel gereksinimi olan) sahip arkadaşlarımız bulunabilir. Onlara karşı tutumumuz nasıl olmalıdır?",
+        "question": "Küçük sınıflar için eğitim hakkı afişi hazırlayan ekip, hem bir hakkı hem de o haktan yararlanmayı kolaylaştıran bir okul adımını anlatacak. Hangi eşleştirme uygundur?",
         "choices": [
-          "Sadece bize benzeyenlerle arkadaş olmalıyız.",
-          "Farklılıkları bir zenginlik olarak görüp herkese saygı ve sevgiyle yaklaşmalıyız.",
-          "Onları oyunlarımıza almamalıyız."
+          "Oyun hakkı — okul formalarının rengini değiştirmek.",
+          "Eğitim hakkı — koridordaki afişlerin yalnız sayısını yazmak.",
+          "Eğitim hakkı — sınıf kitaplarını öğrencilerin ulaşabileceği rafa koymak."
         ],
-        "correctAnswer": 1,
-        "explanation": "Boy, ilgi ve gereksinimler farklı olabilir. Her arkadaşın oyuna ve saygılı ilişkilere katılmasını sağlamak sınıfı güçlendirir.",
+        "correctAnswer": 2,
+        "explanation": "Okul kitaplarına erişmek öğrenmeye katılmayı kolaylaştırır. Kitapların ulaşılabilir rafta olması somut bir adımdır; afiş sayısı ya da forma rengi bu örnekte öğrenmeye katılımı açıklamaz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu1_okulda_hayat_3",
@@ -11267,29 +11268,30 @@
       },
       {
         "id": "T2-G3-HAYA-BENVEO-04",
-        "question": "Meslekler, toplumun ihtiyaçlarından doğmuştur. Aşağıdaki mesleklerden hangisi \"insan sağlığını korumak ve hastaları iyileştirmek\" amacıyla yapılır?",
+        "question": "Sınıfın yeni düzeni bir yandan ortak malzemelerin bulunmasını, bir yandan bütün öğrencilerin çalışma yapabilmesini sağlamalı. Panodaki hangi plan iki amaca da uygun?",
         "choices": [
-          "Mimar",
-          "Şoför",
-          "Doktor"
+          "B planı",
+          "A planı",
+          "C planı"
         ],
-        "correctAnswer": 2,
-        "explanation": "Doktor hastaları muayene edip tedavi eder. Mimar bina tasarlar, şoför taşıt kullanır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "B, malzemelerin yerini etiketle belli ediyor ve kullanmak isteyenlere sıra açıyor. A erişimi daraltıyor. C ise eşyanın geri konacağı yeri belirsiz bırakıyor.",
+        "image": "images/tests/g3-school-shared-use-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu1_okulda_hayat_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A: Etiket koy. Kutuyu kilitle. B: Etiket koy. Kullanım sırası aç. C: Sıra aç. Kutuların yeri belirsiz."
       },
       {
         "id": "T2-G3-HAYA-BENVEO-05",
-        "question": "Okul meclisi veya sınıf başkanlığı seçimlerinde arkadaşlarımızın oylarıyla lider seçilmesi, ülkemizdeki hangi yönetim biçiminin küçük bir örneğidir?",
+        "question": "Teneffüste oyunlara katılması zor olan biri öneri kutusuna çözüm yazmak istiyor. Hangi not, kimsenin kişisel bilgisini yazmadan hem sorunu hem öneriyi açıklar?",
         "choices": [
-          "Diktatörlük",
-          "Krallık",
-          "Cumhuriyet (Demokrasi)"
+          "‘Kuralları değiştirelim.’",
+          "‘Saha dolunca bazı çocuklar oynayamıyor. Yeni tur için sıra çizelgesi yapabilir miyiz?’",
+          "‘Oyun kurallarını panoya asalım.’"
         ],
-        "correctAnswer": 2,
-        "explanation": "Arkadaşların oy kullanarak temsilci seçmesi karar sürecine katılmadır. Bu, demokrasinin okul ölçeğindeki bir örneğidir.",
+        "correctAnswer": 1,
+        "explanation": "Not, yer ve güçlüğü söylüyor: saha doluyken bazı çocuklar oynayamıyor. Sonra buna uygun bir öneri veriyor. Kimin oyuna katılamadığını yazmaya gerek kalmıyor.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu1_okulda_hayat_5",
@@ -11297,14 +11299,14 @@
       },
       {
         "id": "T2-G3-HAYA-BENVEO-06",
-        "question": "Zeynep çok iyi resim çizmektedir. Ali ise matematikte çok hızlı problem çözer. Bu durum insanlar hakkında bize neyi gösterir?",
+        "question": "Öğrenciler okulda dinlenme ve oyun hakkını anlatan bir sunu yapacak. Ders sonunda mesajın anlaşılıp anlaşılmadığını en iyi hangi soru gösterir?",
         "choices": [
-          "Ali'nin Zeynep'ten daha zeki olduğunu",
-          "Resim çizmenin matematikten daha önemli olduğunu",
-          "Herkesin ilgi alanlarının ve yeteneklerinin farklı olabileceğini"
+          "‘Sunuda kaç resim vardı?’",
+          "‘Hangi renk daha çok kullanıldı?’",
+          "‘Teneffüste oyun oynamaya ve dinlenmeye birer örnek verir misin?’"
         ],
         "correctAnswer": 2,
-        "explanation": "Resim ve matematik farklı becerilerdir. Birinde başarılı olmak diğerinin zekâsını veya değerini azaltmaz; kişilerin güçlü yanları farklı olabilir.",
+        "explanation": "Kendi örneklerini vermek, çocuğun iki düşünceyi ayırt edip tanıdık bir duruma uygulamasını gösterir. Renk ve resim sayısı, mesajın anlaşıldığını tek başına göstermez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu1_okulda_hayat_6",
@@ -11312,52 +11314,46 @@
       },
       {
         "id": "T2-G3-HAYA-BENVEO-07",
-        "question": "Okulumuzun krokisini çizerken neye dikkat etmeliyiz?",
+        "question": "Ekin hem ödünç kitapları incelemek hem basamaksız yoldan etkinliğe ulaşmak istiyor. Krokide hangi seçim iki isteğine de uygun?",
         "choices": [
-          "Okulun sadece en sevdiğimiz odalarını çizmeye",
-          "Okulu kuş bakışı (yukarıdan) bakıyormuş gibi basit ve ölçüsüz olarak kağıda çizmeye",
-          "Duvarların gerçek uzunluğunu birebir metreyle ölçerek çizmeye"
+          "B masası, alttaki düz geçiş",
+          "A masası, üstteki üç basamak",
+          "A masası, alttaki düz geçiş"
         ],
-        "correctAnswer": 1,
-        "explanation": "Kroki bir yerin kuş bakışı, basitleştirilmiş gösterimidir. Bütün duvarları gerçek uzunluğunda çizmek gerekmez.",
+        "correctAnswer": 0,
+        "explanation": "Alttaki yol düz ve Kitap masası olarak etiketli B’ye gidiyor. Üstteki yol üç basamaktan geçip ses köşesine çıkıyor. A’ya düz geçiş çizilmemiş.",
         "image": "images/tests/3-sinif-hayat-bilgisi-ben-ve-okulum-zor-test-2-soru-7.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu1_okulda_hayat_7",
         "sourceType": "EXISTING_V4B",
-        "visual": {
-          "type": "finalDiagram",
-          "title": "Okulun üstten görünüşü",
-          "data": {
-            "kind": "schoolPlan"
-          }
-        },
-        "imageAlt": "Okulun üstten görünüşü"
+        "imageAlt": "Soldaki girişten üst yol üç basamakla A masasına (Ses köşesi) gider. Alt yol düz geçişle B masasına (Kitap masası) gider. İki etkinlik aynı saatte."
       },
       {
         "id": "T2-G3-HAYA-BENVEO-08",
-        "question": "Grup çalışmalarında başarılı olmak için gruptaki öğrencilerin uyması gereken en önemli kural nedir?",
+        "question": "Bir grup yaptığı değişikliği değerlendiriyor. İki kayda dayanarak hangi sonucu yazmalı?",
         "choices": [
-          "İş bölümü yaparak herkesin görevini zamanında yerine getirmesi",
-          "Görevlerin hepsini sadece grup başkanının yapması",
-          "Grup içinde sürekli itiraz edip tartışma çıkarmak"
+          "Yeni yerin her okulda işe yarayacağı kesin.",
+          "Bu iki arada daha çok öğrenci kitabı kendi başına alabildi; başka günler de gözlenebilir.",
+          "İkinci arada daha az öğrenci kitabı kendi başına alabildi."
         ],
-        "correctAnswer": 0,
-        "explanation": "Grup çalışmalarında başarılı olmak için gruptaki öğrencilerin uyması gereken en önemli kural 'İş bölümü yaparak herkesin görevini zamanında yerine getirmesi' olarak bilinir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "İki ara eşit süreli; sayı 3’ten 6’ya çıkmış. Bu iki gözlemdeki artışı söyleyebiliriz. Tek bir okulun iki kaydı, başka okullarda ne olacağını kanıtlamaz.",
+        "image": "images/tests/g3-school-shelf-evidence-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu1_okulda_hayat_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Üst raf kullanılırken: 3 öğrenci kitabını kendi aldı. Alt raf kullanılırken: 6 öğrenci kitabını kendi aldı."
       },
       {
         "id": "T2-G3-HAYA-BENVEO-09",
-        "question": "Aşağıdakilerden hangisi okuldaki kaynakların israf edilmesini önleyen bir davranıştır?",
+        "question": "Mert bir arkadaşının düzenli resim yaptığını fark etti. Arkadaşının resim becerisini geliştirmek için hangi öneri en işe yarar?",
         "choices": [
-          "Tuvalette ellerimizi yıkarken sıvı sabunu gereğinden çok fazla kullanmak",
-          "Teneffüse çıkarken açık olan akıllı tahtayı kapatmak",
-          "Gündüzleri boş sınıfların lambalarını açık bırakmak"
+          "‘Bundan sonra her resmini aynı biçimde yap.’",
+          "‘Sınıftaki herkesin senden daha az çalışması gerek.’",
+          "‘Dün gölgeyi çizdin, bugün ışık yerini değiştirip gölgeyi yeniden deneyebilirsin.’"
         ],
-        "correctAnswer": 1,
-        "explanation": "Kullanılmayan akıllı tahtayı kapatmak elektrik israfını azaltır. Boş sınıfta lambayı açık bırakmak ise israfa yol açar.",
+        "correctAnswer": 2,
+        "explanation": "Öneri belirli bir beceriyi görüyor ve yeni bir deneme sunuyor. Farklı ışık yeriyle gölgeyi tekrar çizmek, zaten yapılan çalışmanın üzerine eklenebilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu1_okulda_hayat_9",
@@ -11365,14 +11361,14 @@
       },
       {
         "id": "T2-G3-HAYA-BENVEO-10",
-        "question": "Dilek ve şikayetlerimizi okul yönetimine iletmek için okulumuzda bulunan kutuya ne ad verilir?",
+        "question": "Bir sınıf çocukların haklarını tanıtan sergiye hazırlanıyor. Afişleri basmadan önce hangi karar alınmalı?",
         "choices": [
-          "Geri Dönüşüm Kutusu",
-          "İlk Yardım Kutusu",
-          "Dilek Kutusu"
+          "Kime anlatılacağı ve her hak için hangi günlük örneğin verileceği",
+          "Sonradan afiş sayısının kaç olacağının duyurulması",
+          "Sergiden sonra boş kâğıtların nereye konacağı"
         ],
-        "correctAnswer": 2,
-        "explanation": "Dilek kutusu öğrencilerin istek ve şikâyetlerini okul yönetimine ulaştırır. Diğer kutular atık veya ilk yardım malzemeleri içindir.",
+        "correctAnswer": 0,
+        "explanation": "Kimin okuyacağı ve hangi örneğin verileceği, yazının uzunluğunu ve çizimi etkiler. Bu kararlar afişler basılmadan önce alınır; değerlendirme ve toplama daha sonra yapılır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu1_okulda_hayat_10",
