@@ -11884,29 +11884,30 @@
     "questions": [
       {
         "id": "T2-G3-HAYA-DOĞAVE-01",
-        "question": "Türkiye'nin başkenti neresidir ve hangi bölgede yer alır?",
+        "question": "Tarihî bir hanı görmek isteyen sınıfın içinde tekerlekli sandalye kullanan bir öğrenci var. Ekip hem kapalı bölgeye girmemeli hem basamaksız yoldan gitmeli. Hangi yol seçilmeli?",
         "choices": [
-          "İstanbul - Marmara Bölgesi",
-          "İzmir - Ege Bölgesi",
-          "Ankara - İç Anadolu Bölgesi"
+          "A yolu",
+          "B yolu",
+          "C yolu"
         ],
         "correctAnswer": 2,
-        "explanation": "Başkent Ankara, İç Anadolu Bölgesi'ndedir. İstanbul Marmara'da, İzmir Ege'dedir fakat başkent değildir.",
-        "image": null,
+        "explanation": "A açık ama basamaklı. B düz ama koruma nedeniyle kapalı. C hem açık hem basamaksız olduğu için iki koşulu da sağlar.",
+        "image": "images/tests/g3-place-inn-access-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu5_ulkemizde_hayat_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A • Ön avlu: Açık; girişte basamak var. B • Taş bahçe: Düz; koruma için kapalı. C • Yan giriş: Açık; girişte rampa var."
       },
       {
         "id": "T2-G3-HAYA-DOĞAVE-02",
-        "question": "Devletimizi yöneten temel kurumlar ve yöneticilerle ilgili verilen eşleştirmelerden hangisi **yanlıştır**?",
+        "question": "Bir sergiye ‘Türkiye bir cumhuriyettir’ notu konacak. Arkadaşın, bu bilgiyi bir ziyaretçinin yorumunda okumuş. Bilginin doğruluğunu nasıl kontrol edebilirsin?",
         "choices": [
-          "İlleri (Şehirleri) -> Vali yönetir.",
-          "İlçeleri -> Kaymakam yönetir.",
-          "Mahalle ve köyleri -> Cumhurbaşkanı yönetir."
+          "Aynı yorumu kaç kişinin beğendiğine bakarak",
+          "Anayasa’nın birinci maddesini okuyup notla karşılaştırarak",
+          "Yorum sahibinin adını daha büyük yazarak"
         ],
-        "correctAnswer": 2,
-        "explanation": "Mahalle ve köyleri Muhtar yönetir.",
+        "correctAnswer": 1,
+        "explanation": "Beğeni sayısı bir bilginin doğru olduğunu göstermez. Anayasa’nın birinci maddesi Türkiye Devleti’nin şeklini doğrudan belirtir; notu bu maddeyle karşılaştırabiliriz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu5_ulkemizde_hayat_2",
@@ -11914,29 +11915,30 @@
       },
       {
         "id": "T2-G3-HAYA-DOĞAVE-03",
-        "question": "Mustafa Kemal Atatürk'ün önderliğinde kazanılan Kurtuluş Savaşı sonucunda, milletimizin kendi kendini yönettiği \"Cumhuriyet\" yönetim biçimi hangi tarihte ilan edilmiştir?",
+        "question": "Bir sergi ekibi ‘Cumhuriyet 29 Ekim 1923’te ilan edildi’ cümlesini belgelemek istiyor. Hangi kart, kararı alındığı güne ait bir kayıttan kontrol etmeyi sağlar?",
         "choices": [
-          "23 Nisan 1920",
-          "19 Mayıs 1919",
-          "29 Ekim 1923"
+          "A kartı",
+          "B kartı",
+          "C kartı"
         ],
-        "correctAnswer": 2,
-        "explanation": "Cumhuriyet 29 Ekim 1923'te ilan edildi. 23 Nisan 1920 Meclisin açılması, 19 Mayıs 1919 Millî Mücadele'nin başlangıcıyla ilgilidir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "A, Cumhuriyet’in ilan edildiği güne ait olan Meclis tutanağıdır. B bugünkü kutlamayı, C ise Meclis’in açılışını anlatır.",
+        "image": "images/tests/g3-place-source-date-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu5_ulkemizde_hayat_3",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A • Meclis tutanağı: 29 Ekim 1923 oturumu B • Okul afişi: Bu yılın kutlaması C • Arşiv notu: 23 Nisan 1920: Meclis açıldı."
       },
       {
         "id": "T2-G3-HAYA-DOĞAVE-04",
-        "question": "Aşağıdakilerden hangisi ülkemizin \"Tarihi ve Turistik Mekanları\"na (insanların geçmişte inşa ettiği yapılar) örnektir?",
+        "question": "Doğal bir kaynak çevresinde bazı bitkiler ezilmiş. Geziyi tamamen iptal etmeden yeni ezilmeleri önlemek için hangi düzenlemeyi denemek daha uygundur?",
         "choices": [
-          "Manavgat Şelalesi",
-          "Efes Antik Kenti",
-          "Uzungöl"
+          "Çamurlu alanları kuruyunca açıp herkesi aynı yere toplamak",
+          "Gözlemi sağlam zemindeki işaretli yoldan yapıp bitkili alanı ayırmak",
+          "Bitkileri yolun kenarına taşıyıp gezi rotasını olduğu gibi bırakmak"
         ],
         "correctAnswer": 1,
-        "explanation": "Şelale ve göl doğal güzelliktir, antik kent tarihi yapıdır.",
+        "explanation": "İşaretli yol gözlem yapmaya izin verir. Bitkili alanı ayırmak, oraya basılmasını önler. Bitkileri taşımak onları korumadan önce yerini değiştirir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu5_ulkemizde_hayat_4",
@@ -11944,37 +11946,30 @@
       },
       {
         "id": "T2-G3-HAYA-DOĞAVE-05",
-        "question": "Ülkemizin çevresindeki denizler haritada incelendiğinde, Türkiye'nin **kuzeyinde** (üst kısmında) hangi deniz bulunur?",
+        "question": "Bir grup taş köprünün ne zaman onarıldığını, bir grup da bugün köprüden geçilip geçilemediğini araştırıyor. İki soruya birlikte yanıt vermek için hangi kartlar gerekir?",
         "choices": [
-          "Karadeniz",
-          "Ege Denizi",
-          "Akdeniz"
+          "A ve C",
+          "B ve C",
+          "A ve B"
         ],
-        "correctAnswer": 0,
-        "explanation": "Haritada kuzey üst taraftaysa Türkiye'nin kuzey kıyıları Karadeniz'e açılır. Ege batıda, Akdeniz güneyde yer alır.",
+        "correctAnswer": 2,
+        "explanation": "A geçmişteki onarım yılını verir. B, bugünkü geçiş durumunu söyler. Köprünün bugünkü fotoğrafı tek başına onarım tarihini veya geçiş iznini göstermez.",
         "image": "images/tests/3-sinif-hayat-bilgisi-yasadigim-yer-ve-ulkem-zor-test-2-soru-5.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu5_ulkemizde_hayat_5",
         "sourceType": "EXISTING_V4B",
-        "visual": {
-          "type": "finalDiagram",
-          "title": "Türkiye ve çevresindeki denizler",
-          "data": {
-            "kind": "seas"
-          }
-        },
-        "imageAlt": "Türkiye ve çevresindeki denizler"
+        "imageAlt": "A • Arşiv: Onarım yılı: 1931 B • Bugünkü duyuru: Yaya geçişi açık. C • Gezi fotoğrafı: Köprünün taş kemeri görünüyor."
       },
       {
         "id": "T2-G3-HAYA-DOĞAVE-06",
-        "question": "Bağımsız bir devlet olduğumuzun en önemli iki sembolü (işareti) aşağıdakilerden hangileridir?",
+        "question": "Atatürk’ün yeni harfleri tanıttığı ve Millet Mekteplerinde derslerin açıldığı biliniyor. Bir arkadaşın ‘Bu çalışmadan sonra herkes hemen okuma yazma öğrendi’ diyor. Bilgiler en çok hangi yorumu destekler?",
         "choices": [
-          "Türk Bayrağı ve İstiklal Marşı",
-          "Okullar ve Hastaneler",
-          "Yollar ve Köprüler"
+          "Yeni harflerin öğretilmesi için çalışma yapıldı; herkesin hemen öğrendiği bilinmiyor.",
+          "Herkesin hemen öğrendiği kesindir, çünkü ders açıldı.",
+          "Yalnız tanıtım yapıldı; öğretmek için ders düzenlenmedi."
         ],
         "correctAnswer": 0,
-        "explanation": "Türk bayrağı ve İstiklal Marşı bağımsız devletin ortak simgeleridir. Hastane ve yol hizmet yapılarıdır.",
+        "explanation": "Tanıtım ve açılan dersler öğretim için çaba gösterildiğini kanıtlar. Herkesin ne zaman öğrendiğini söylemek için ders sonuçlarıyla ilgili ayrıca bilgi gerekir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu5_ulkemizde_hayat_6",
@@ -11982,59 +11977,62 @@
       },
       {
         "id": "T2-G3-HAYA-DOĞAVE-07",
-        "question": "Farklı ülkelerden savaş veya çeşitli zorunlu nedenlerle ülkemize göç etmiş (sığınmış) kişilere nasıl davranmalıyız?",
+        "question": "Okul sergisinde iki kasabanın gönüllüleri ortak görev üstlenecek. Panoya göre nakliye de paketleme de bitirilsin istiyorlar. Hangi görev dağılımı çalışır?",
         "choices": [
-          "Onlara karşı ön yargılı olmalı ve onları dışlamalıyız.",
-          "Sadece bize benziyorlarsa yardım etmeliyiz.",
-          "Misafirperverlik, saygı ve empatiyle yaklaşıp onların uyum sağlamasına yardımcı olmalıyız."
+          "Dere ekibi taşır; Çam ekibi paketler.",
+          "Her iki ekip taşır; paketleme yapılmaz.",
+          "Dere ekibi paketler; Çam ekibi taşır."
         ],
         "correctAnswer": 2,
-        "explanation": "Ülkemize sığınan kişiler de saygı görmelidir. Empati kurup arkadaşlık etmek onların yeni çevreye uyumunu destekler.",
-        "image": null,
+        "explanation": "Dere ekibinin kutuları var ama aracı yok. Çam ekibinde araç var. Kutular hazırlanır ve araçla gönderilirse iki görev de tamamlanır.",
+        "image": "images/tests/g3-place-two-towns-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu5_ulkemizde_hayat_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Dere ekibi: Kutular var, araç yok. Çam ekibi: Araç var, kutu yok."
       },
       {
         "id": "T2-G3-HAYA-DOĞAVE-08",
-        "question": "Ülkemizdeki resmi kurumları (Belediyeler, Nüfus Müdürlükleri, Sağlık Ocakları vb.) devlete ait işlerin düzenli yürümesi için kim finanse eder (parasını kim öder)?",
+        "question": "Taş zemini korumak için yeni bir gezi yolu çizildi. Gözlem kartına bak. Yeni yolla ilgili hangi sonuç savunulabilir?",
         "choices": [
-          "Sadece en zengin vatandaşlar",
-          "Tüm vatandaşların devlete ödediği vergiler",
-          "Başka ülkelerden alınan borçlar"
+          "Artık kimse taş alana girmiyor.",
+          "Gözlenen gruplarda taş alana giren kişi sayısı azaldı.",
+          "Yeni yoldan sonra grupta daha çok ziyaretçi vardı."
         ],
         "correctAnswer": 1,
-        "explanation": "Kamu hizmetleri vergi gelirleri gibi kamu kaynaklarıyla finanse edilir. Yalnız zenginler değil, kurallara göre farklı kişiler vergi öder.",
-        "image": null,
+        "explanation": "İki grupta da toplam 12 kişi vardı. Taş alana girenler 7’den 2’ye düştü. Hiç kimsenin taş alana girmediğini veya bu sonucun her grupta çıkacağını söyleyemeyiz.",
+        "image": "images/tests/g3-place-stone-observations-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu5_ulkemizde_hayat_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Çizgiden önce • 12 kişi: Taş alana 7 kişi girdi. Çizgiden sonra • 12 kişi: Taş alana 2 kişi girdi."
       },
       {
         "id": "T2-G3-HAYA-DOĞAVE-09",
-        "question": "Aşağıdaki önemli şahsiyetlerden hangisi Türk tarihine \"Havacılık ve Uçuş\" alanında yaptığı çalışmalarla geçmiştir? (İlk uçağımızı yapan mühendisimiz).",
+        "question": "Sergi metnindeki ‘Atatürk, yeni harflerin öğrenilmesini de önemsedi’ cümlesine bir örnek eklenecek. Kartlardan hangisi bu cümleyle en doğrudan ilgili?",
         "choices": [
-          "Vecihi Hürkuş",
-          "Mehmet Akif Ersoy",
-          "Mimar Sinan"
+          "B kartı",
+          "A kartı",
+          "C kartı"
         ],
         "correctAnswer": 0,
-        "explanation": "Vecihi Hürkuş Türk havacılık tarihinde uçak tasarlama ve uçurma çalışmalarıyla tanınır. Diğer kişiler şiir ve mimarlık alanındadır.",
-        "image": null,
+        "explanation": "B’de Atatürk’ün kara tahta başında yeni harfleri göstermesi var. Bu, harfleri öğretmeye yönelik bir davranış örneği. Diğer kartlar başka olayları anlatır.",
+        "image": "images/tests/g3-place-blackboard-evidence-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu5_ulkemizde_hayat_9",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A: Bir okul gezisinde öğrenciler. B: Atatürk kara tahta önünde yeni Türk harflerini tanıtıyor. C: Bir müzede eski bir taş eser."
       },
       {
         "id": "T2-G3-HAYA-DOĞAVE-10",
-        "question": "Milli Mücadele'de halkımızın gösterdiği fedakarlık ve kahramanlıkla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+        "question": "İki okul farklı şehirlerden aynı kitaplık çalışmasına destek veriyor. İlk hafta biri kitap topladı, diğeri rafları hazırladı. İkinci hafta yalnız bir iş yapılabilecek. Kitaplığın öğrenciler tarafından kullanılmasına en doğrudan hangi iş yardım eder?",
         "choices": [
-          "Sadece askerler savaşmış, halk evlerinde beklemiştir.",
-          "Kadınlar, çocuklar ve yaşlılar dahil tüm millet birlik olup vatanı savunmuştur.",
-          "Savaşlar çok kısa sürmüş ve kimse zorluk çekmemiştir."
+          "Rafları yeniden boyayıp kitapları kutuda bırakmak",
+          "Hangi ekibin daha çok çalıştığına dair bir yarışma yapmak",
+          "Toplanan kitapları yaş grubuna göre raflara yerleştirmek"
         ],
-        "correctAnswer": 1,
-        "explanation": "Millî Mücadele'de askerlerin yanı sıra halk da farklı biçimlerde destek verdi. Kadın, çocuk ve yaşlıların katkısı birlikteliği gösterir.",
+        "correctAnswer": 2,
+        "explanation": "Hazır raflar ve toplanmış kitaplar iki ayrı katkı. Kitapları uygun raflara koymak bu iki işi birleştirir ve öğrencilerin kitap bulmasını sağlar.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu5_ulkemizde_hayat_10",
