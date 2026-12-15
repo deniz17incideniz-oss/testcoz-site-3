@@ -11389,29 +11389,30 @@
     "questions": [
       {
         "id": "T2-G3-HAYA-SAĞLIĞ-01",
-        "question": "Büyüklerimizin çocukluk yıllarındaki oyunları ve teknolojiyi günümüzle karşılaştırdığımızda aşağıdakilerden hangisi **doğrudur**?",
+        "question": "İki evde yapılan çalışmalar mahalleye yardım edecek. Notlara göre hangi katkılar birlikte kullanılırsa fide torbalarının hem türü görülür hem eve götürmek kolaylaşır?",
         "choices": [
-          "Günümüzde teknoloji geliştiği için iletişim araçları ve oyun alışkanlıkları değişmiştir.",
-          "Geçmişte çocuklar tablet ve internet oyunları oynardı.",
-          "Geçmişte televizyon, günümüzden daha gelişmişti."
+          "A ve B",
+          "B ve C",
+          "Yalnız C"
         ],
         "correctAnswer": 0,
-        "explanation": "İletişim ve oyun araçları teknolojinin gelişmesiyle değişmiştir. Geçmişte bugünkü tablet ve internet oyunları yoktu.",
-        "image": null,
+        "explanation": "A torbaların türünü gösterir. B torbayı taşıyacak kulp sağlar. C’deki masa örtüsü bu iki koşulu karşılamaz.",
+        "image": "images/tests/g3-community-seedling-help-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu2_evimizde_hayat_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A: Torbalara fide türünü yazdı. B: Torbalara taşıma kulpu taktı. C: Masaya örtü hazırladı."
       },
       {
         "id": "T2-G3-HAYA-SAĞLIĞ-02",
-        "question": "Aşağıdakilerden hangisi aile içi ilişkileri güçlendiren, sevgi ve saygıyı artıran bir davranış **değildir**?",
+        "question": "Mahallede bir çocuk etkinliğin kurallarını bilmiyor ama hemen oynamak istemiyor. Gönüllü kendi başına karar vermeden nasıl destek olabilir?",
         "choices": [
-          "Ailece akşam yemeklerinde bir araya gelip sohbet etmek",
-          "Karar alınırken çocukların da fikrini dinlemek",
-          "Aile içindeki işlerin (temizlik, bulaşık) tamamını sadece anneye yaptırmak"
+          "Onu oynamak için hemen listenin başına yazar.",
+          "Önce seçenekleri açıklar; isterse bir tur izleyebileceğini söyler.",
+          "Oyunu onun adına seçer ve kuralları sonra söyler."
         ],
-        "correctAnswer": 2,
-        "explanation": "Ev işlerinin tümünü bir kişiye yüklemek adil değildir. Görev paylaşımı ve aile üyelerini dinlemek ilişkilere katkı sağlar.",
+        "correctAnswer": 1,
+        "explanation": "Yardım, onun bir tur izleme veya sonra katılma seçeneğini korur. Oyunu onun adına seçmek ne istediğini göz ardı eder.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu2_evimizde_hayat_2",
@@ -11419,29 +11420,30 @@
       },
       {
         "id": "T2-G3-HAYA-SAĞLIĞ-03",
-        "question": "Evinizin adresini birine tarif ederken kullanabileceğiniz en iyi yöntem aşağıdakilerden hangisidir?",
+        "question": "Bir gönüllü levhaya iki ayrı yön yazacak. Krokide girişten gelen biri önce dikim örneğini görmeye gidecek. Levhada hangi yön gösterilmeli?",
         "choices": [
-          "Sadece evdeki odaların yerini anlatmak",
-          "Evin kapı rengini söylemek",
-          "Evin yakınındaki bilinen yerleri (market, cami, park) referans alarak basit bir kroki çizmek"
+          "Sol: A masası, fide teslimi",
+          "Düz: Yol ayrımından sonra yön yok",
+          "Sağ: B masası, dikim örneği"
         ],
         "correctAnswer": 2,
-        "explanation": "Kroki yakın çevredeki belirgin yerleri ve yönleri göstererek adres bulmayı kolaylaştırır. Evin iç odaları dışarıdan gelen kişiye yol tarif etmez.",
-        "image": null,
+        "explanation": "Levhadan sonra sol kol A masasına gider ve orada fide teslimi var. Dikim örneği, sağ koldaki B masasında. Bu nedenle sağ yönü gösteririz.",
+        "image": "images/tests/g3-community-garden-sign-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu2_evimizde_hayat_3",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Giriş altta. Ortak yolda önce Levha noktası var. Yol sonra sol ve sağ olarak ayrılıyor. A masası solda, fide teslimi; B masası sağda, dikim örneği."
       },
       {
         "id": "T2-G3-HAYA-SAĞLIĞ-04",
-        "question": "Aylık bütçe hazırlanırken öncelik her zaman hangisine verilmelidir?",
+        "question": "Mahalle pazarında yerel üreticinin sebzesi tezgâha gelecek. Hangi sıra üç çalışanın katkısını doğru gösterir?",
         "choices": [
-          "İsteklerimize (Oyuncak, lüks kıyafetler)",
-          "Tatil ve eğlence masraflarına",
-          "İhtiyaçlarımıza (Kira, gıda, faturalar)"
+          "Üretici toplar → dağıtıcı taşır → pazarcı tezgâhta satar.",
+          "Dağıtıcı satar → üretici taşır → pazarcı tarlada toplar.",
+          "Pazarcı satar → dağıtıcı taşır → üretici daha sonra toplar."
         ],
-        "correctAnswer": 2,
-        "explanation": "Kira, gıda ve faturalar temel ihtiyaç giderleridir. Bütçede bunlara yer ayırdıktan sonra istekler değerlendirilebilir.",
+        "correctAnswer": 0,
+        "explanation": "Sebzenin önce toplanması, sonra pazara taşınması gerekir. Tezgâhtaki satış ürün pazara ulaştıktan sonra yapılır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu2_evimizde_hayat_4",
@@ -11449,29 +11451,30 @@
       },
       {
         "id": "T2-G3-HAYA-SAĞLIĞ-05",
-        "question": "Aşağıdaki eşyalardan hangisi dedemizin çocukluk döneminde evlerde **bulunmayan**, sonradan icat edilen bir alettir?",
+        "question": "Panoya göre hem ikinci sınıf grubunun anlayacağı kısa bir duyuru hem de girişin gösterildiği bir çizim gerekiyor. Hangi gönüllü çiftinin kartları iki işi tamamlar?",
         "choices": [
-          "Akıllı cep telefonu (Smartphone)",
-          "Bakır tencere",
-          "Gaz lambası"
+          "A ve B",
+          "B ve C",
+          "A ve C"
         ],
-        "correctAnswer": 0,
-        "explanation": "Akıllı telefonlar bakır tencere ve gaz lambasına göre çok daha yeni teknolojidir. Dedenin çocukluğunda hangisinin kullanıldığını onun yaşına göre değerlendirmek gerekir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "B basit sözcüklerle kısa duyuru yazıyor. C girişin çizimini hazırlıyor. A yalnızca süs hazırlıyor, eksik bilgiyi vermez.",
+        "image": "images/tests/g3-community-sign-team-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu2_evimizde_hayat_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A: Masanın süsünü hazırlamış. B: Kısa ve anlaşılır metin yazmış. C: Girişi gösteren çizim hazırlamış."
       },
       {
         "id": "T2-G3-HAYA-SAĞLIĞ-06",
-        "question": "Komşuluk ilişkilerimizde aşağıdakilerden hangisi yapmamamız gereken, nezaketsiz bir davranıştır?",
+        "question": "Mahalle etkinliğinde iki yardım planı var. Biri herkese aynı desteği veriyor, diğeri önce ihtiyaçları soruyor ve aynı olanları bir araya getiriyor. Neden önce sormak daha yararlı olabilir?",
         "choices": [
-          "Komşularımız hastalandığında onlara \"Geçmiş olsun\" demek.",
-          "Gece geç saatlerde evde yüksek sesle müzik dinlemek.",
-          "Karşılaştığımızda komşularımıza selam verip gülümsemek."
+          "Herkesi yardım almaya mecbur bıraktığı için.",
+          "Hangi yardımı kimin yapacağını sorumluluktan çıkardığı için.",
+          "İstenen yardımı öğrenip gereksiz bir iş yapmayı önlediği için."
         ],
-        "correctAnswer": 1,
-        "explanation": "Gece yüksek sesli müzik komşuların dinlenmesini engelleyebilir. Selam vermek ve hastaya iyi dilekte bulunmak nezaket örnekleridir.",
+        "correctAnswer": 2,
+        "explanation": "Aynı etkinlikte bile kişilerin ihtiyaçları farklı olabilir. Önce sormak, yardımın gerçekten hangi güçlüğü azaltacağını anlamaya yarar.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu2_evimizde_hayat_6",
@@ -11479,44 +11482,46 @@
       },
       {
         "id": "T2-G3-HAYA-SAĞLIĞ-07",
-        "question": "Planlı yaşayan bir çocuk gününü 24 saate böldüğünde, zamanının en büyük kısmını neye ayırmalıdır?",
+        "question": "Bir duyuru hem uzaktan okunmalı hem de etkinlik yeri ile saatini vermeli. Kartlardan hangisi tek başına üç şeyi de sağlıyor?",
         "choices": [
-          "Televizyon izlemeye",
-          "Uykuya (Dinlenmeye)",
-          "Oyun oynamaya"
+          "C kartı",
+          "B kartı",
+          "A kartı"
         ],
-        "correctAnswer": 1,
-        "explanation": "Sağlıklı gelişim için günde en az 8-10 saat uyunmalıdır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "C’de büyük yazı, yer ve saat birlikte var. A’da saat eksik; B’de bilgiler var ama yazı küçük.",
+        "image": "images/tests/g3-community-notice-three-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu2_evimizde_hayat_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A • Büyük yazı: Bahçe girişi. Saat yazmıyor. B • Küçük yazı: Bahçe girişi. Saat 11.00. C • Büyük yazı: Bahçe girişi. Saat 11.00."
       },
       {
         "id": "T2-G3-HAYA-SAĞLIĞ-08",
-        "question": "Evde enerji tasarrufu sağlamak isteyen bir aile aşağıdakilerden hangisini yaparsa **yanlış** olur?",
+        "question": "İki etkinliğin başında ve sonunda aynı yöntemle bekleyen kişi sayılmış. ‘B’de bekleyen azaldı ama A’da artmış’ diyen gönüllüyü hangi okuma destekler?",
         "choices": [
-          "Diş fırçalarken suyu kapatmak",
-          "Kullanılmayan odaların ışıklarını kapatmak",
-          "Çamaşır makinesini tam dolmadan çalıştırmak"
+          "A azalmış, B aynı kalmış.",
+          "A 3’ten 5’e çıkmış; B 6’dan 2’ye inmiş.",
+          "A ve B’nin ikisi de azalmış."
         ],
-        "correctAnswer": 2,
-        "explanation": "Tam dolmadan çalıştırmak israfa yol açar.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "A için son sayı beş, ilk sayı üç; artmış. B için ilk sayı altı, son sayı iki; azalmış. Sayıları her etkinliğin kendi içinde karşılaştırırız.",
+        "image": "images/tests/g3-community-wait-count-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu2_evimizde_hayat_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A etkinliği: Başta 3, sonda 5 kişi bekliyor. B etkinliği: Başta 6, sonda 2 kişi bekliyor."
       },
       {
         "id": "T2-G3-HAYA-SAĞLIĞ-09",
-        "question": "Akrabalık ilişkileriyle ilgili hangi ifade doğrudur?",
+        "question": "Sınıfın ortak oyun sandığında bazı parçalar eksik. Çocuklar kayıp parçaları bulmak için kimin evine bakmaları gerektiğini tahmin ediyor. Hangi plan kimseyi suçlamadan daha doğru bilgi verir?",
         "choices": [
-          "Annemizin kız kardeşine teyze denir.",
-          "Babamızın erkek kardeşine dayı denir.",
-          "Annemizin annesine babaanne denir."
+          "Sınıftaki bir çocuğu sorumlu ilan etmek.",
+          "İncelemeden bütün oyuncakları yenilemek.",
+          "Öğretmenle kutudaki parçaları kontrol listesinden karşılaştırmak."
         ],
-        "correctAnswer": 0,
-        "explanation": "A'da amca, C'de anneanne olmalıdır.",
+        "correctAnswer": 2,
+        "explanation": "Liste sandıkta bulunması gereken parçaları gösterir. Kutuyu listeyle karşılaştırmak neyin eksik olduğunu belirler. Bu gözlem, kimin aldığı gibi kanıtsız bir suçlama yapmaz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu2_evimizde_hayat_9",
@@ -11524,18 +11529,19 @@
       },
       {
         "id": "T2-G3-HAYA-SAĞLIĞ-10",
-        "question": "Teknolojik aletleri (tablet, telefon vb.) evde uzun süre ve yanlış şekilde kullanmanın sonuçları arasında hangisi **yoktur**?",
+        "question": "Paylaşım gününde hangi işin hâlâ tamamlanması gerekiyor? Kartta sadece yapılan işler işaretlenmiş.",
         "choices": [
-          "Göz sağlığımızın bozulması ve duruş (omurga) bozuklukları",
-          "Aile içi iletişimin artması ve bağların güçlenmesi",
-          "Dikkat eksikliği ve uykusuzluk"
+          "Giriş için yön okunu yerleştirmek",
+          "Masaları açmak",
+          "Gelen kutuları ayırmak"
         ],
-        "correctAnswer": 1,
-        "explanation": "Uzun süre ekran kullanımı aile içi iletişimi azaltır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Masaların açıldığı ve kutuların ayrıldığı işaretlenmiş. Yön oku satırında işin henüz yapılmadığı yazıyor. Ok, ziyaretçilerin girişi bulmasına yardım eder.",
+        "image": "images/tests/g3-community-pending-arrow-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu2_evimizde_hayat_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Masaları aç: Yapıldı. Gelen kutuları ayır: Yapıldı. Girişe yön oku koy: Henüz yapılmadı."
       }
     ]
   },
