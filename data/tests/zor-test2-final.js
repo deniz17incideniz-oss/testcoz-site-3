@@ -12228,14 +12228,14 @@
     "questions": [
       {
         "id": "T2-G3-FEN -BILIMS-01",
-        "question": "Gözleri bağlı olan Ayşe'ye annesi bir bardak sıvı içirmiştir. Ayşe sıvıyı içer içmez \"Bu çok ekşi ve soğuk bir limonata!\" demiştir. Ayşe bu çıkarımı yaparken sırasıyla hangi duyu organlarını kullanmıştır?",
+        "question": "Okul bahçesinde iki boyda bayrak var. ‘Uzun bayrak daha çok dalgalanır’ düşüncesi henüz gözlem yapılmadan söylenmiş. Bunu kontrol etmek için ne yapılabilir?",
         "choices": [
-          "Tat alma ve Dokunma",
-          "Koklama ve İşitme",
-          "Görme ve Tat alma"
+          "Tahmini sonuç başlığına yazmak",
+          "İki bayrağı aynı rüzgârda ve aynı süre izleyip hareketlerini kaydetmek",
+          "Sadece uzun bayrağın rengini değiştirmek"
         ],
-        "correctAnswer": 0,
-        "explanation": "Ekşi olduğunu tat alma (dil), soğuk olduğunu dokunma (deri) ile anlamıştır.",
+        "correctAnswer": 1,
+        "explanation": "Söylenen söz bir tahmindir. Bayrakları aynı zamanda izlemek rüzgâr farkının, eşit süre gözlemek de süre farkının karşılaştırmaya karışmasını önler.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu1_bes_duyu_1",
@@ -12243,29 +12243,30 @@
       },
       {
         "id": "T2-G3-FEN -BILIMS-02",
-        "question": "Aşağıdaki durumlardan hangisinde \"işitme\" ve \"görme\" duyuları **birlikte** aktif olarak kullanılmaktadır?",
+        "question": "Bir öğrenci bahçedeki çiçeğin kaç kez ziyaret edildiğini izliyor. Kartlardaki hangi iki kayıt, eşit sürede ziyaret sayısının değişimini gösterir?",
         "choices": [
-          "Gözleri kapalı şekilde radyodan müzik dinlerken",
-          "Sessiz bir odada hikaye kitabı okurken",
-          "Sinemada heyecanlı bir çizgi film izlerken"
+          "A ve C",
+          "B ve C",
+          "A ve B"
         ],
         "correctAnswer": 2,
-        "explanation": "Sinemada görüntüyü gözlerimizle görür, sesi kulaklarımızla duyarız. Radyo örneğinde görüntü, sessiz okuma örneğinde ses yoktur.",
-        "image": null,
+        "explanation": "A ve B aynı yerde yapılan beşer dakikalık gözlemleri gösterir. C on dakika sürdüğü için diğerleriyle sayıları doğrudan karşılaştırmak adil olmaz.",
+        "image": "images/tests/g3-discovery-equal-time-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu1_bes_duyu_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A • Sabah: 5 dakikada 2 ziyaret B • Öğlen: 5 dakikada 4 ziyaret C • Akşam: 10 dakikada 5 ziyaret"
       },
       {
         "id": "T2-G3-FEN -BILIMS-03",
-        "question": "Bahar alerjisi olan Kerem'in burnu tamamen tıkanmıştır. Annesi ona en sevdiği çilekli pastayı yedirdiğinde Kerem \"Pastanın tadını eskisi gibi alamıyorum, çok tatsız geldi.\" demiştir. Bu durumun bilimsel açıklaması nedir?",
+        "question": "Sınıf bir kâğıt modelin düz zeminde ayakta kalacağını tahmin etti. Model devrildi. Ekibin ilk raporu nasıl olmalı?",
         "choices": [
-          "Çilekli pastanın içine şeker konulmaması.",
-          "Hastayken dilimizin tat alma tomurcuklarının tamamen yok olması.",
-          "Koku alma duyusu ile tat alma duyusunun birlikte çalışması."
+          "Tahmini ve modelin devrildiğini ayrı ayrı yazmalı.",
+          "Modeli ayakta kalmış gibi raporlamalı.",
+          "Gözlemi silip yalnız yeni tahmini yazmalı."
         ],
-        "correctAnswer": 2,
-        "explanation": "Bahar alerjisi olan Kerem'in burnu tamamen tıkanmıştır. Annesi ona en sevdiği çilekli pastayı yedirdiğinde Kerem \"Pastanın tadını eskisi gibi alamıyorum, çok tatsız geldi.\" demiştir. Bu durumun bilimsel açıklaması 'Koku alma duyusu ile tat alma duyusunun birlikte çalışması.' olarak bilinir.",
+        "correctAnswer": 0,
+        "explanation": "Tahmin bekleneni, gözlem gerçekte ne olduğunu gösterir. İkisini ayrı kaydetmek, tahminle sonuç arasındaki farkı açıklamaya yardım eder.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu1_bes_duyu_3",
@@ -12273,14 +12274,14 @@
       },
       {
         "id": "T2-G3-FEN -BILIMS-04",
-        "question": "Aşağıdaki mesleklerden hangisini yapan bir kişinin \"görme\" duyusunu kaybetmesi, işini yapmasını diğerlerine göre daha çok zorlaştırır?",
+        "question": "Öğrenci bir masadaki iki silginin uzunluğunu karşılaştıracak. A kartı 4 cm gösteriyor. B ile ilgili hangi kayıt aynı karşılaştırmada kullanılabilir?",
         "choices": [
-          "Otobüs Şoförlüğü",
-          "Parfüm Uzmanlığı",
-          "Radyo Sunuculuğu"
+          "B silgisi 6 gram geldi.",
+          "B silgisi 5 cm uzunluğunda.",
+          "B silgisi üç saniyede kaydı."
         ],
-        "correctAnswer": 0,
-        "explanation": "Otobüs kullanırken yolu ve trafik işaretlerini görmek zorunludur. Parfüm uzmanlığı daha çok koku, radyo sunuculuğu ses ve konuşmayla ilgilidir.",
+        "correctAnswer": 1,
+        "explanation": "A’nın uzunluğu santimetreyle verilmiş. B’nin 5 cm kaydı da uzunluk ölçüsüdür. Gram kütle, saniye süre için kullanılır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu1_bes_duyu_4",
@@ -12288,44 +12289,46 @@
       },
       {
         "id": "T2-G3-FEN -BILIMS-05",
-        "question": "Deri, vücudumuzun en büyük duyu organıdır. Dokunma duyumuz olan deri ile ilgili aşağıdakilerden hangisini **anlayamayız**?",
+        "question": "Üç grup aynı küçük rampanın yüksekliğini ölçtü. Kayıtlara göre hangi sonuç, verilen bütün sayıları saklayarak yazılmıştır?",
         "choices": [
-          "Çayın çok sıcak olduğunu",
-          "Elmanın tatlı mı ekşi mi olduğunu",
-          "Kazağımızın yumuşak mı sert mi olduğunu"
+          "Ölçümler 12, 12 ve 15 cm; son ölçümün neden farklı olduğu kontrol edilmeli.",
+          "Yalnız 15 cm doğru sayılmalı.",
+          "Her grup 12 cm ölçmüş."
         ],
-        "correctAnswer": 1,
-        "explanation": "Deri sıcaklık ve dokuyu algılar; tadın tatlı veya ekşi olduğunu dilimizdeki tat alma duyusuyla anlarız.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "A ve B’nin kaydı 12 cm, C’ninki 15 cm. İlk seçenek üç sonucu da korur ve farkın nedenini kontrol etmeyi önerir.",
+        "image": "images/tests/g3-discovery-three-readings-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu1_bes_duyu_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A grubu: 12 cm B grubu: 12 cm C grubu: 15 cm"
       },
       {
         "id": "T2-G3-FEN -BILIMS-06",
-        "question": "Kokulandırılmış doğal gazın belirgin kokusunu hangi duyu organımızla algılayabiliriz?",
+        "question": "Bir kâğıt rüzgâr gülüyle gerçek bir rüzgâr türbininin dönmesi canlandırılıyor. Notlara göre kâğıt model hangi soruyu kendi başına cevaplamaz?",
         "choices": [
-          "Görme (Göz)",
-          "İşitme (Kulak)",
-          "Koklama (Burun)"
+          "Üflendiğinde kâğıt model dönüyor mu?",
+          "Kanatları değişince model yine döner mi?",
+          "Gerçek türbin bir günde ne kadar elektrik üretir?"
         ],
         "correctAnswer": 2,
-        "explanation": "Kokulandırılmış doğal gaz sızıntısı burunla fark edilebilir; koku her zaman güvenilir değildir. Şüphede yetişkine haber verip ortamdan uzaklaşmak gerekir.",
-        "image": null,
+        "explanation": "Modelde kanatların dönmesi izlenebilir. Model elektrik üretmediği için gerçek türbinin bir gündeki üretimini ölçemez.",
+        "image": "images/tests/g3-discovery-model-limits-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu1_bes_duyu_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Gözlenen: Üflenince kâğıt kanatlar döndü. Modelde olmayan: Elektrik üretimi"
       },
       {
         "id": "T2-G3-FEN -BILIMS-07",
-        "question": "Ali, bir nesnenin pürüzlü, yuvarlak ve soğuk olduğunu söylemektedir. Ali bu özelliklerin tamamını anlamak için **sadece** hangi duyu organını kullanmış olabilir?",
+        "question": "Ağaç kabuğundaki çizgileri büyüteçle inceleyen bir çocuk, fotoğrafta büyümenin ne zaman başladığını da gördüğünü söylüyor. Bu görüş nasıl değerlendirilir?",
         "choices": [
-          "Göz",
-          "Deri",
-          "Dil"
+          "Daha çok büyütmek her zaman tarihi görünür kılar.",
+          "Büyüteç ayrıntıyı gösterir; değişimin ne zaman başladığı için farklı tarihlerdeki kayıtlara bakılabilir.",
+          "Daha büyük bir fotoğraf çizgilerin başlangıç gününü kesin verir."
         ],
         "correctAnswer": 1,
-        "explanation": "Deri dokunma yoluyla yüzeyin pürüzünü ve sıcaklığını algılar. Yuvarlaklığı da elle yoklayarak anlayabiliriz.",
+        "explanation": "Büyütme, o andaki görünümü daha kolay incelemeye yarar. Değişimin ne zaman ortaya çıktığını anlamak için önceki kayıtlarla karşılaştırma gerekir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu1_bes_duyu_7",
@@ -12333,48 +12336,51 @@
       },
       {
         "id": "T2-G3-FEN -BILIMS-08",
-        "question": "Kulak sağlığımızı korumak için aşağıdakilerden hangisini yapmak **yanlıştır**?",
+        "question": "İki örnek araştırmacı farklı alanlarda çalışıyor. Kartlardan hangi ortak çalışma biçimi çıkarılabilir?",
         "choices": [
-          "Soğuk havalarda bere takarak kulaklarımızı korumak.",
-          "Yüksek sesli ortamlarda uzun süre bulunmamak.",
-          "Kulağımıza kaçan suyu sivri bir cisimle (kalem ucu vb.) temizlemeye çalışmak."
+          "İkisi de kanıtlarını ekip arkadaşlarına nasıl topladıklarını anlatmış.",
+          "İkisi de aynı yerde çalışmış.",
+          "İkisi de aynı ölçüm aracını kullanmış."
         ],
-        "correctAnswer": 2,
-        "explanation": "Sivri cisim kulağın hassas dokusuna zarar verebilir. Kulağa cisim sokmak yerine bir yetişkinden veya sağlık çalışanından yardım alınmalıdır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Biri kuşları saymış, diğeri gölgeyi ölçmüş. İkisi de yöntemini ekip arkadaşlarıyla paylaşmış. Bu paylaşım, diğer kişilerin çalışmayı anlayıp kontrol etmesine yardım eder.",
+        "image": "images/tests/g3-discovery-shared-method-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu1_bes_duyu_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Kuşları gözleyen araştırmacı: Sayım yeri ve süresini anlattı. Gölgeyi ölçen araştırmacı: Nereden ve nasıl ölçtüğünü anlattı."
       },
       {
         "id": "T2-G3-FEN -BILIMS-09",
-        "question": "Görme engelli bireylerin kitap okuyabilmesi için geliştirilen, kabartmalı noktalardan oluşan alfabenin adı nedir ve bu alfabe hangi duyu organıyla okunur?",
+        "question": "Üç öğrenci modelden çıkan sonucu bilim panosuna yazacak. Hangi kart gözlenen sonucu yorumdan ayırmış?",
         "choices": [
-          "Braille (Breyıl) Alfabesi / Dokunma duyusuyla",
-          "Mors Alfabesi / İşitme duyusuyla",
-          "İşaret Dili / Görme duyusuyla"
+          "B kartı",
+          "C kartı",
+          "A kartı"
         ],
-        "correctAnswer": 0,
-        "explanation": "Görme engelli bireylerin kitap okuyabilmesi için geliştirilen, kabartmalı noktalardan oluşan alfabenin adı nedir ve bu alfabe hangi duyu organıyla okunur? 'Braille (Breyıl) Alfabesi / Dokunma duyusuyla' olarak bilinir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "A’da görülen olay önce yazılmış. ‘Olabilir’ diye başlayan açıklama ayrı verilmiş. B kesin ve genelleyici, C ise deneyden önceki bir tahmin.",
+        "image": "images/tests/g3-discovery-observation-vs-explanation-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu1_bes_duyu_9",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A: Kule iki kez sola devrildi. Zemin eğimli olabilir. B: Bütün kuleler her zaman sola düşer. C: Denemeden önce: Kule devrilmez."
       },
       {
         "id": "T2-G3-FEN -BILIMS-10",
-        "question": "Duyu organlarımız beynimizle iletişim halindedir. Aşağıdaki durumlardan hangisinde beynimize aynı anda **üç farklı** duyu organından bilgi gitmektedir?",
+        "question": "Bir sınıf, kartondan yapılan iki tünelden geçen oyuncak arabaları karşılaştırdı. Arkadaşlarının sonucu tekrar incelemesini istiyor. Hangi paylaşım yeterli bilgi verir?",
         "choices": [
-          "Karanlık bir odada uyurken",
-          "Gözlerimiz açıkken yolda yürüyüp, müzik dinleyip, dondurma yerken",
-          "Sadece aynaya bakarken"
+          "C kartı",
+          "B kartı",
+          "A kartı"
         ],
         "correctAnswer": 1,
-        "explanation": "Görme, İşitme, Tat alma",
-        "image": null,
+        "explanation": "B, aynı arabanın nereden bırakıldığını ve iki tüneldeki sonucu verir. Bu bilgiler denemeyi yeniden kurmaya yardım eder. A’da yöntem yok, C’de sonuç yok.",
+        "image": "images/tests/g3-discovery-repeatable-report-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu1_bes_duyu_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A: A tünelinden geçti, B’de takıldı. B: Aynı araba, aynı çizgiden bırakıldı. A’dan geçti, B’de takıldı. C: İki tünel ve bir araba kullanıldı."
       }
     ]
   },
