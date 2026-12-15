@@ -11721,14 +11721,14 @@
     "questions": [
       {
         "id": "T2-G3-HAYA-YAŞADI-01",
-        "question": "Üç öğrenci aynı bitkinin fotoğrafını pazartesi, çarşamba ve cuma çekiyor. Gelişimi karşılaştırmak için fotoğrafları nasıl kullanmalıdır?",
+        "question": "Bir okul güneş ışığının sınıfta nerede daha fazla parladığını ölçüyor. Penceresi farklı olan ikinci okul da cam önüne perde alacak. İkinci okul ölçümü nasıl kullanabilir?",
         "choices": [
-          "Tarih sırasına koyup görülen değişimi not ederek",
-          "Tarihleri silip rastgele sıralayarak",
-          "Yalnız ilk fotoğrafa bakarak"
+          "İlk okulun sonucunu kendi sınıfı için kesin kabul eder.",
+          "Bütçesi varsa ölçmeden her pencereye aynı perdeyi takar.",
+          "İlk ölçümden bir yöntem öğrenip kendi sınıfında da dener."
         ],
-        "correctAnswer": 0,
-        "explanation": "Aynı bitkinin farklı günlerdeki görüntüleri tarih sırasıyla karşılaştırılırsa değişim görülebilir.",
+        "correctAnswer": 2,
+        "explanation": "İlk okulun yöntemi örnek olabilir ama pencereler aynı değil. İkinci okul kendi sınıfında ölçüm yaparak kararını kendi koşullarına dayandırabilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu4_guvenli_hayat_1",
@@ -11736,29 +11736,30 @@
       },
       {
         "id": "T2-G3-HAYA-YAŞADI-02",
-        "question": "Bir öğrenci kâğıttan iki farklı uçak yapıyor. İkisinin uçuşunu adil karşılaştırmak için hangi koşulu aynı tutmalıdır?",
+        "question": "Okul kulübü, kendinden önceki duyurunun ne zaman değiştiğini anlamaya çalışıyor. Panodaki araçlardan hangisi hem güncel duyuruyu hem eski duyurunun saatini görmeyi sağlar?",
         "choices": [
-          "Birini hiç fırlatmamak",
-          "İkisini de aynı yerden ve aynı yöntemle fırlatmak",
-          "Birini içeride, diğerini rüzgârda uçurmak"
+          "B aracı",
+          "A aracı",
+          "C aracı"
         ],
-        "correctAnswer": 1,
-        "explanation": "Fırlatma yeri ve yöntemi aynı olursa gözlenen uzaklık farkı tasarımlarla daha anlamlı karşılaştırılır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "B’de yeni duyuru ve saatleriyle eski duyurular var. A eski hâli saklamıyor. C ise güncel duyuruyu göstermiyor.",
+        "image": "images/tests/g3-workshop-notice-versions-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu4_guvenli_hayat_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A • Tek duyuru ekranı: Yalnız yeni duyuruyu gösterir. B • Duyuru geçmişi: Yeni ve eski duyurular, saatli C • Geçen ayın basılı bülteni: Bugünkü değişiklik yok."
       },
       {
         "id": "T2-G3-HAYA-YAŞADI-03",
-        "question": "Bir afişte çizilen ampulün altında “Gereksiz yere açık bırakma” yazıyor. Görsel ile metin birlikte neyi anlatır?",
+        "question": "Bir müzenin uygulamasında resimler yakınlaştırılabiliyor. Bir ziyaretçi ‘O zaman artık gerçek tablonun büyüklüğünü de ekrandan bilirim’ diyor. En uygun yanıt hangisi?",
         "choices": [
-          "Ampulün yiyecek olduğunu",
-          "Bütün odaların karanlık kalması gerektiğini",
-          "Elektriği dikkatli kullanmayı"
+          "Ekrandaki görünüm gerçek boyutla her zaman aynıdır.",
+          "Yakınlaştırma ayrıntıyı gösterir; gerçek boy için müzenin ölçü bilgisine bakılır.",
+          "Ekrandaki resim büyüdüyse tablonun kendisi de büyümüştür."
         ],
-        "correctAnswer": 2,
-        "explanation": "Ampul elektrikle ilgilidir. Yazı gereksiz kullanımın azaltılmasını ister.",
+        "correctAnswer": 1,
+        "explanation": "Yakınlaştırma ekranda şekilleri ve çizgileri daha görünür yapar. Tablonun gerçek ölçüsü değişmez; bu bilgi koleksiyon kaydında bulunabilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu4_guvenli_hayat_3",
@@ -11766,44 +11767,46 @@
       },
       {
         "id": "T2-G3-HAYA-YAŞADI-04",
-        "question": "Bir öğrenci bir deneyde yalnız su miktarını değiştirip aynı tohumları eş saksılara ekiyor. Hangi soruyu araştırıyor olabilir?",
+        "question": "Bir sınıf, aynı salonda iki yerleşim düzenini denemiş. Sayım oturanların kaçının yazıyı rahatça okuyabildiğini gösteriyor. ‘B düzeninde daha fazla kişi yazıyı okuyabildi’ diyen öğrencinin dayanağı hangisi?",
         "choices": [
-          "Su miktarı filizlenmeyi etkiler mi?",
-          "Saksı rengi hangisine daha çok yakışır?",
-          "Tohumların adları değişir mi?"
+          "A düzeninde 8 kişi okuyabilmiş.",
+          "İki düzen arasında hiç fark yokmuş.",
+          "A’da 8, B’de 11 kişi yazıyı okuyabilmiş."
         ],
-        "correctAnswer": 0,
-        "explanation": "Değiştirilen koşul su miktarıdır. Bu koşulun filizlenmeye etkisi karşılaştırılabilir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Her denemede 12 öğrenci vardı. B’de 11, A’da 8 öğrenci yazıyı okuyabildi. B’de bu sayı 3 fazla; yine de B’de herkes okumamış.",
+        "image": "images/tests/g3-workshop-reading-room-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu4_guvenli_hayat_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A • 12 öğrenci: 8 öğrenci yazıyı okuyabildi. B • 12 öğrenci: 11 öğrenci yazıyı okuyabildi."
       },
       {
         "id": "T2-G3-HAYA-YAŞADI-05",
-        "question": "Müzik çalışmasında bir ritim “vur, bekle, vur, vur” biçiminde tekrar ediyor. Sonraki dört adım nasıl olmalıdır?",
+        "question": "İstanbul Modern’deki Sargas Denizi tablosunun yapım tekniğini bulmak için birinci kayda, sergiye nasıl gidileceğini öğrenmek için ikinci kayda bakılacak. Hangi kart sırası bu iki işi tamamlar?",
         "choices": [
-          "Vur, vur, bekle, bekle",
-          "Vur, bekle, vur, vur",
-          "Bekle, vur, bekle, vur"
+          "C, sonra A",
+          "B, sonra A",
+          "A, sonra C"
         ],
         "correctAnswer": 1,
-        "explanation": "Ritim dört adımlık aynı düzeni tekrarlar. Yeni bölüm ilk dört adımla aynı olmalıdır.",
-        "image": null,
+        "explanation": "B eserin tekniğini açıklayan koleksiyon notu; A ulaşım bilgisini veren gezi notudur. Davetiye tarihi C’de var ama iki sorudan birini cevaplamıyor.",
+        "image": "images/tests/g3-workshop-art-and-visit-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu4_guvenli_hayat_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A • Gezi notu: Müzeye giden duraklar B • Koleksiyon notu: Sargas Denizi: Tuval ve yağlıboya C • Sınıf davetiyesi: Okul sergisinin tarihi"
       },
       {
         "id": "T2-G3-HAYA-YAŞADI-06",
-        "question": "Bir arkadaşımız tasarladığı oyunun kurallarını açıklıyor. Oyuna başlamadan önce hangi soru eksik bir kuralı netleştirir?",
+        "question": "Bir sınıf, tablette hazırladığı bir resmi sonra kâğıda bastı. Ekranda daha büyük görünen ince çizgiler baskıda silik. Bu fark teknolojilerin nasıl kullanılabileceğini gösterir?",
         "choices": [
-          "“Dün ne yedin?”",
-          "“Çantanın rengi ne?”",
-          "“Sıra değişince kim başlayacak?”"
+          "Çizgilerin baskıda nasıl çıkacağını görmek için örnek baskı kontrol edilir.",
+          "Ekranda büyük görünen ayrıntı her baskıda aynı görünür.",
+          "Baskı silikse çizim dosyası kesinlikle kaybolmuştur."
         ],
-        "correctAnswer": 2,
-        "explanation": "Sıra değişiminin nasıl yapılacağı oyun kuralının parçasıdır. Diğer sorular oyunu açıklamaz.",
+        "correctAnswer": 0,
+        "explanation": "Ekranda yakınlaştırma yapılabilir; kâğıda çıkan boyut ve görünüş farklı olabilir. Örnek baskıya bakmak, çizgilerin basılı kopyada okunup okunmadığını gösterir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu4_guvenli_hayat_6",
@@ -11811,29 +11814,30 @@
       },
       {
         "id": "T2-G3-HAYA-YAŞADI-07",
-        "question": "Bir çizimi tablete kaydeden Ada daha sonra açıp düzeltti. Bu örnekte teknolojinin hangi yararı görülür?",
+        "question": "Fen kulübü, okulun iki saksısında aynı sabah toprağın nemine bakıyor. Gezi grubu öğleden sonra bitkileri sulayacak. Yalnız kartlardaki gözleme dayanarak en doğru not hangisi?",
         "choices": [
-          "Çalışmayı saklayıp yeniden düzenlemeyi sağlaması",
-          "Çizimi kendiliğinden bitirmesi",
-          "Bütün fikirleri aynı yapması"
+          "Öğleden sonra iki saksı da mutlaka kuru olacak.",
+          "Sabah B toprağı A’dan daha kuru gözlendi; sulamadan önce tekrar bakılabilir.",
+          "Bütün bahçedeki bitkilerin aynı anda sulanması gerekir."
         ],
-        "correctAnswer": 0,
-        "explanation": "Dijital kayıt önceki çalışmanın tekrar açılmasını ve düzenlenmesini sağlar. Fikri otomatik üretmez.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Kartlar sabahın durumunu anlatıyor: A nemli, B kuru. Toprağın durumu gün içinde değişebilir; öğleden önceki kayıt daha sonraki ölçümün yerine geçmez.",
+        "image": "images/tests/g3-workshop-soil-time-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu4_guvenli_hayat_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A saksısı: Toprak nemli. B saksısı: Toprak kuru."
       },
       {
         "id": "T2-G3-HAYA-YAŞADI-08",
-        "question": "Öğrenciler köprü modeli yaparken önce çizim hazırlıyor, sonra malzemeyi seçiyor, en son deniyor. Hangi adım denemeden hemen önce gelir?",
+        "question": "Okul gazetesi bir sanatçıyla ilgili yazı hazırlıyor. Bir öğrenci, ‘Bu eser ortaya çıktığında sanatçı çok üzgündü’ diyor ama nerede okuduğunu hatırlamıyor. Yazı grubu ne yapmalı?",
         "choices": [
-          "Sonucu yazma",
-          "Malzeme seçimi",
-          "Çizimi hazırlama"
+          "Tahmin doğru olabilir diye onu başlığa yazmalı.",
+          "Eserin adını kaynakta aramadan değiştirmeli.",
+          "Duyguyu kesin bilgi diye yazmamalı; bulursa güvenilir bir açıklamayla desteklemeli."
         ],
-        "correctAnswer": 1,
-        "explanation": "Sıra çizim, malzeme seçimi, denemedir. Bu yüzden denemeden önceki adım malzeme seçimidir.",
+        "correctAnswer": 2,
+        "explanation": "Eserin adı veya rengi, sanatçının ne hissettiğini tek başına kanıtlamaz. Böyle bir bilgi ancak uygun bir kaynakla desteklenirse yazıya doğrulanmış bilgi olarak girer.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu4_guvenli_hayat_8",
@@ -11841,33 +11845,35 @@
       },
       {
         "id": "T2-G3-HAYA-YAŞADI-09",
-        "question": "Bir öğrenci “Kâğıt uçağımın kanatlarını değiştirdim; daha uzağa uçtu.” diyor. Hangisi gözlem, hangisi yorumdur?",
+        "question": "Okul kulübü, ‘Telefonla çekilen video uzaktaki ailelerin sergiyi izlemesine yardım etti’ diyecek. Hangi iki kayıt birlikte hem yapılan işi hem ailelerin izlediğini gösterir?",
         "choices": [
-          "İkisi de kesin kanıttır.",
-          "Kâğıdın rengi gözlem; uzaklık önemsizdir.",
-          "Daha uzağa uçması gözlem; bunun kanat değişiminden kaynaklandığı yorumu"
+          "A ve C",
+          "A ve B",
+          "B ve C"
         ],
-        "correctAnswer": 2,
-        "explanation": "Uçuş uzaklığı gözlenebilir. Nedenin yalnız kanat olduğunu kesinleştirmek için başka koşullar da kontrol edilmelidir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "A gösterinin kaydedilip paylaşıldığını, C bazı ailelerin kaydı izlediğini söylediğini gösterir. B masa sayısını verir; izlemeyle ilgili değildir.",
+        "image": "images/tests/g3-workshop-remote-exhibit-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu4_guvenli_hayat_9",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A • Paylaşım notu: Sergi videosu ailelere iletildi. B • Salon planı: Sergide dört masa vardı. C • Ailelerden yanıt: Üç aile videoyu izlediğini yazdı."
       },
       {
         "id": "T2-G3-HAYA-YAŞADI-10",
-        "question": "Bir sınıf gösterisinde öğrenciler kendi çizimlerini panoya asıyor. Arkadaşının çalışmasını kullanmak isteyen çocuk ne yapmalıdır?",
+        "question": "Bir atölye, bir çalışma kâğıdını hem az gören hem de işitmekte zorlanan öğrencilere sunacak. Karttaki araçların hangi ikisini birlikte kullanmak daha uygun?",
         "choices": [
-          "Önce arkadaşından izin istemelidir.",
-          "İsmini silip kendi adını yazmalıdır.",
-          "Resmi habersiz götürmelidir."
+          "A ve C",
+          "B ve C",
+          "A ve B"
         ],
-        "correctAnswer": 0,
-        "explanation": "Çalışma arkadaşına aittir. İzin istemek emeğine ve kararına saygı gösterir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "A, ses olmadan okunabilen büyük bir yazı verir. B, yazıyı görmekte zorlananlar için dinleme yolu açar. C yalnızca kenarlığı değiştirir.",
+        "image": "images/tests/g3-workshop-worksheet-access-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_hayatbilgisi_konu4_guvenli_hayat_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A • Büyük yazı: Metin iri harflerle görülür. B • Sesli okuma: Metin dinlenebilir. C • Süsleme: Yalnız kenarlık değişir."
       }
     ]
   },
