@@ -11,7 +11,7 @@
     <div class="toolbar-inner">
       <a class="brand" href="index.html">TestÇöz</a>
       <h1>Çalışma kâğıdı hazırla</h1>
-      <p>Bir test seç; istersen cevap anahtarını ve açıklamaları ayrı sayfalara ekle.</p>
+      <p>Bir test seç; aynı dersten başka konuları da ekleyebilirsin. Cevap anahtarı ve açıklamalar ayrı sayfalara eklenebilir.</p>
       <form id="selector" class="selector">
         <label>Sınıf<select name="sinif" id="grade" required=""></select></label>
         <label>Ders<select name="ders" id="subject" required=""></select></label>
@@ -20,6 +20,8 @@
         <label>Test<select name="test" id="testNumber" required=""></select></label>
         <button type="submit">Testi göster</button>
       </form>
+      <fieldset class="extra-topics"><legend>Aynı dersten ek konular</legend><p>Eklenen konularda aynı seviye ve test numarası kullanılır.</p><div id="extraTopics"></div></fieldset>
+      <label class="question-limit" for="questionLimit">Her konudan soru sayısı <input type="number" id="questionLimit" min="1" max="10" step="1" value="10"></label>
       <div class="print-controls">
         <label><input type="checkbox" id="includeAnswers"> Cevap anahtarını ekle</label>
         <label><input type="checkbox" id="includeExplanations"> Açıklamaları ekle</label>
