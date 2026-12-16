@@ -12397,14 +12397,14 @@
     "questions": [
       {
         "id": "T2-G3-FEN -CANLIL-01",
-        "question": "Duran bir cismi hareket ettiren, hareket eden cismi durduran, cismin hızını, yönünü veya şeklini değiştirebilen etkiye ne denir?",
+        "question": "Bir oyuncak araç, düz bir zeminde 0. saniyede 2. ve 1. saniyede yine 2. işarette görülüyor. Hangi sonuç yalnız bu iki kayıttan çıkarılabilir?",
         "choices": [
-          "Enerji",
-          "Madde",
-          "Kuvvet"
+          "Araç hiç hareket etmedi.",
+          "İki kayıt anında araç aynı işaretteydi.",
+          "Araç bu süre içinde kesin geri gidip geldi."
         ],
-        "correctAnswer": 2,
-        "explanation": "Cismi iten veya çeken, hızını, yönünü ya da şeklini değiştiren etkiye kuvvet denir. Madde cismin yapıldığı şeydir.",
+        "correctAnswer": 1,
+        "explanation": "İki görüntü aynı konumu gösterir. Arada başka gözlem yapılmadığı için aracın hiç hareket etmediği ya da geri döndüğü kesinleşmez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu2_kuvvet_1",
@@ -12412,52 +12412,46 @@
       },
       {
         "id": "T2-G3-FEN -CANLIL-02",
-        "question": "Aşağıdaki görsellerin hangisinde cisme uygulanan kuvvetin türü \"ÇEKME\" kuvvetidir?",
+        "question": "Hangi iki özellik görseldeki A düzeneği için birlikte doğrudur?",
         "choices": [
-          "Yerdeki sandığı kendine doğru sürüklemek",
-          "Bebek arabasını öne doğru sürmek",
-          "Parmağımızla elektrik düğmesine basmak"
+          "Vagon sola gider ve Ece eliyle iter.",
+          "Vagon sağa gider ve Ece eliyle iter.",
+          "Vagon sağa gider ve Ece kendine doğru çeker."
         ],
-        "correctAnswer": 0,
-        "explanation": "Sandığı kendimize doğru sürüklediğimizde çekme kuvveti uygularız. Arabayı ileri sürmek ve düğmeye basmak itmedir.",
+        "correctAnswer": 2,
+        "explanation": "A’da gergin ip vagonu Ece’nin bulunduğu sağ tarafa doğru çeker. B’de ise Ece solda ve vagonu sağa itiyor. Yön aynı olsa da uygulama farklı.",
         "image": "images/tests/3-sinif-fen-bilimleri-hareketi-kesfediyorum-zor-test-2-soru-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu2_kuvvet_2",
         "sourceType": "EXISTING_V4B",
-        "visual": {
-          "type": "finalDiagram",
-          "title": "Günlük yaşamda hareket",
-          "data": {
-            "kind": "forces"
-          }
-        },
-        "imageAlt": "Günlük yaşamda hareket"
+        "imageAlt": "İki oyuncak vagon düzeneği. A: Ece sağda, vagona bağlı gergin ipi sağa, kendine doğru çekiyor. B: Ece solda, eliyle vagonu sağa, kendinden uzağa itiyor."
       },
       {
         "id": "T2-G3-FEN -CANLIL-03",
-        "question": "Hareket halindeki bir cisme, hareket ettiği yön ile **aynı yönde** bir kuvvet uygularsak ne olur?",
+        "question": "Aynı araba aynı çizgiden bırakıldı. Son konumlar tabloda. Hangi cümle bu iki denemenin de ölçümünü doğru kullanıyor?",
         "choices": [
-          "Cisim yön değiştirerek geriye döner.",
-          "Cisim aniden durur.",
-          "Cisim hızlanarak hareketine devam eder."
+          "A’da araç ikinci denemede de B’den daha uzakta durmuş.",
+          "B’de araç 10 cm daha uzakta durmuş.",
+          "Deneme sonuçları her zeminde kesinlikle aynıdır."
         ],
-        "correctAnswer": 2,
-        "explanation": "Cismin hareket yönündeki kuvvet, diğer etkiler aynıysa hızını artırır. Ters yöndeki kuvvet yavaşlatabilir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "İlk ölçümde A 28, B 17 cm; ikinci ölçümde A 26, B 20 cm. Her iki karşılaştırmada A daha büyük, ancak farklar aynı değildir.",
+        "image": "images/tests/g3-motion-repeat-stopping-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu2_kuvvet_3",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İki zeminde durma uzaklığı. Zemin, İlk ölçüm, İkinci ölçüm. A, 28 cm, 26 cm. B, 17 cm, 20 cm."
       },
       {
         "id": "T2-G3-FEN -CANLIL-04",
-        "question": "Kaleye doğru hızla gelen bir futbol topuna, kaleci elleriyle ters yönde sertçe müdahale etmiştir. Top kalecinin ellerine çarpıp sahaya geri dönmüştür. Bu olayda kuvvetin hangi etkisi görülmektedir?",
+        "question": "İki ahşap bloktan biri duruyor, diğeri yavaşça kayıyor. Bir öğrencinin ikisine de aynı yönde hafifçe dokunması sonucu ne olur diye soruluyor. Yalnız bu bilgiyle hangisini söylemek uygundur?",
         "choices": [
-          "Sadece hızlandırma",
-          "Kalıcı şekil değiştirme",
-          "Yön değiştirme"
+          "İkisi de kesin aynı hızda gider.",
+          "İkisi de kesin durur.",
+          "Sonucu görmek için her bloğun hareketi ayrı kaydedilmeli."
         ],
         "correctAnswer": 2,
-        "explanation": "Kalecinin kuvveti topun geliş yönüne karşı uygulanır ve top geri döner. Bu, kuvvetin yön değiştirme etkisidir.",
+        "explanation": "Başlangıçta blokların hareket durumları farklı. Dokunma yönünü bilmek tek başına sonuçları kesinleştirmez; sonra nasıl hareket ettiklerini gözlemek gerekir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu2_kuvvet_4",
@@ -12465,29 +12459,30 @@
       },
       {
         "id": "T2-G3-FEN -CANLIL-05",
-        "question": "Kuvvetin şekil değiştirici etkisi uygulandığı cisme göre geçici veya kalıcı olabilir. Aşağıdaki maddelerden hangisine kuvvet uygulayıp bıraktığımızda eski şekline **geri dönmez**?",
+        "question": "Öğrenci üç oyun hamuru örneğini aynı süre bastırıp bırakmış. Biçimi baskı sırasında değişmiş ve eldeki son kayıtta ilk biçimine dönmüş örnek hangisi?",
         "choices": [
-          "Bulaşık süngeri",
-          "Boş içecek tenekesi",
-          "Esnek yay"
+          "A",
+          "B",
+          "C"
         ],
         "correctAnswer": 1,
-        "explanation": "Ezilen teneke çoğu zaman ilk biçimine dönmez; sünger ve esnek yay bırakıldığında şekillerine geri dönebilir.",
-        "image": null,
+        "explanation": "B’nin ilk ve son görünüşü yuvarlak; baskı sırasında yassı. A yassı kalmış, C ise üç kayıtta da aynı görünmüş.",
+        "image": "images/tests/g3-motion-shape-persistence-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu2_kuvvet_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bastırma ve bırakma kayıtları. Örnek, İlk → baskı, Bırakınca. A, Yuvarlak → yassı, Yassı. B, Yuvarlak → yassı, Yuvarlak. C, Yuvarlak → yuvarlak, Yuvarlak."
       },
       {
         "id": "T2-G3-FEN -CANLIL-06",
-        "question": "Sürtünme kuvveti hareket eden cisimleri yavaşlatan bir kuvvettir. Pürüzlü yüzeylerde sürtünme daha fazladır.\nBuna göre oyuncak bir araba aşağıdaki zeminlerden hangisinde itildiğinde en **kısa** mesafede durur?",
+        "question": "Yerdeki yolu izleyen bir oyuncak sağa doğru hareket ederken küçük bir yönlendiriciye temas ediyor. Sonraki kayıtta 3 birim yukarı ilerliyor. Hangi değişiklik kesin olarak gözlenmiş?",
         "choices": [
-          "Pürüzsüz mermer zemin",
-          "Kalın ve tüylü halı zemin",
-          "Buzlu cam zemin"
+          "Hareket yönü değişmiş.",
+          "Oyuncak kesin hızlanmış.",
+          "Oyuncak kesin yavaşlamış."
         ],
-        "correctAnswer": 1,
-        "explanation": "Kalın halının pürüzlü yüzeyi sürtünmeyi artırır. Aynı biçimde itilen araba burada daha hızlı yavaşlayıp daha kısa gider.",
+        "correctAnswer": 0,
+        "explanation": "Hareket doğrultusu sağdan yukarıya dönmüş. Önceki ve sonraki yol süreleri verilmediği için hızın değiştiğini kesin söyleyemeyiz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu2_kuvvet_6",
@@ -12495,29 +12490,30 @@
       },
       {
         "id": "T2-G3-FEN -CANLIL-07",
-        "question": "- Havaya atılan topun bir süre sonra yere düşmesi.\n- Mıknatısın demir çivileri çekmesi.\nYukarıdaki iki olayda da ortak olan özellik nedir?",
+        "question": "Öğrenci tüm kayıtların birer saniye arayla alındığını söylüyor. Hangi iki konum arasındaki fark, vagonun bu kayıtlardaki en kısa ilerlemesidir?",
         "choices": [
-          "Her ikisi de sadece rüzgarın itme kuvvetiyle gerçekleşir.",
-          "Her ikisinde de \"temas gerektirmeyen\" (uzaktan etkili) kuvvetler vardır.",
-          "İkisi de şekil değiştirici kuvvete örnektir."
+          "0. ve 1. saniye",
+          "2. ve 3. saniye",
+          "1. ve 2. saniye"
         ],
         "correctAnswer": 1,
-        "explanation": "Yer çekimi ve manyetik kuvvet temas gerektirmez.",
-        "image": null,
+        "explanation": "Sırasıyla 4, 3 ve 1 birim ilerlemiş. En küçük fark 8 − 7 = 1; bu da 2. ve 3. saniye arasında.",
+        "image": "images/tests/g3-motion-shortest-interval-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu2_kuvvet_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bir vagonun dört konumu. Birer saniye aralıklı konumlar: 0. saniyede 0. işaret, 1. saniyede 4. işaret, 2. saniyede 7. işaret, 3. saniyede 8. işaret."
       },
       {
         "id": "T2-G3-FEN -CANLIL-08",
-        "question": "Frenine basılan araba, istasyona yaklaşan tren ve piste inen uçağın ortak hareket özelliği aşağıdakilerden hangisidir?",
+        "question": "Bir çocuk bir topun yönünü değiştirmenin yolunu yumuşak toplarla ve masa üstünde denemek istiyor. Hangi plan, temasın etkisini incelemeye daha uygundur?",
         "choices": [
-          "Yavaşlama hareketi yapmaları",
-          "Hızlanma hareketi yapmaları",
-          "Yön değiştirme hareketi yapmaları"
+          "Bir kez topun rengini yazar, bir kez masasını değiştirir.",
+          "İki denemede farklı topları farklı yerlerden bırakır.",
+          "Aynı topu aynı yerden bırakır; bir denemede yolu açık, diğerinde yumuşak engelli tutar."
         ],
-        "correctAnswer": 0,
-        "explanation": "Frenine basılan araba, istasyona yaklaşan tren ve piste inen uçağın ortak hareket özelliği aşağıdakilerden 'Yavaşlama hareketi yapmaları' olarak bilinir.",
+        "correctAnswer": 2,
+        "explanation": "Top ve başlangıç aynı kalır. Yolun engelli ve açık olduğu durumlarda yönün nasıl değiştiği karşılaştırılır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu2_kuvvet_8",
@@ -12525,33 +12521,35 @@
       },
       {
         "id": "T2-G3-FEN -CANLIL-09",
-        "question": "Ali, odasındaki dolabın kapağını açmak ve ardından dolaptaki çekmeceyi kapatmak istiyor. Ali'nin uyguladığı kuvvetler sırasıyla nelerdir?",
+        "question": "İki yolun adımları eşit uzunlukta. Görseldeki kayıtları hangi cümle doğru karşılaştırır?",
         "choices": [
-          "Çekme - Çekme",
-          "İtme - İtme",
-          "Çekme - İtme"
+          "İkisi de 3 saniyede bitirdi; A 6, B 4 birim gitti.",
+          "B 4 birim gitti; bu yüzden kesin önce vardı.",
+          "A 6 birim gitti, demek ki iki kat süre harcadı."
         ],
-        "correctAnswer": 2,
-        "explanation": "Kapak açmak çekme, çekmece kapatmak itmedir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Tablo iki bitiş süresinin de 3 saniye olduğunu gösteriyor. Uzaklıklar farklı olsa da bu kayıtta B daha önce bitirmemiş.",
+        "image": "images/tests/g3-motion-same-finish-time-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu2_kuvvet_9",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İki yolun bitiş kayıtları. Oyuncak, Süre, Alınan yol. A, 3 saniye, 6 birim. B, 3 saniye, 4 birim."
       },
       {
         "id": "T2-G3-FEN -CANLIL-10",
-        "question": "Mıknatısların zıt kutupları birbirini çekerken, aynı kutupları birbirini iter. İki çubuk mıknatıs birbirine yaklaştırıldığında aralarında bir \"İTME\" kuvveti oluşmuştur.\nBuna göre mıknatısların birbirine bakan uçları aşağıdakilerden hangisi olabilir?",
+        "question": "Oyuncak topa etki uygulanan üç denemenin kaydı var. Hangisinde top aynı anda hem duruyor hem biçimi değişiyor?",
         "choices": [
-          "S kutbu ile S kutbu",
-          "N kutbu ile S kutbu",
-          "S kutbu ile N kutbu"
+          "A",
+          "B",
+          "C"
         ],
-        "correctAnswer": 0,
-        "explanation": "Aynı adlı kutuplar birbirini iter; S-S veya N-N buna örnektir. N-S kutupları birbirini çeker.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "C’de top duruyor ve minderle temas ettiği sırada yassılaşıyor. A’da yalnız yön, B’de ise yalnız hareket durumu değişmiş.",
+        "image": "images/tests/g3-motion-two-force-effects-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu2_kuvvet_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Yumuşak topla üç deneme. A: Top dönüp ilerliyor; şekli aynı. B: Top duruyor; şekli aynı. C: Top dururken top yassılaşıyor."
       }
     ]
   },
@@ -12568,14 +12566,14 @@
     "questions": [
       {
         "id": "T2-G3-FEN -YERBIL-01",
-        "question": "Maddeleri nitelerken beş duyumuzu kullanırız. Ancak bazı maddelerin tadına bakmak veya onları koklamak tehlikeli olabilir. Aşağıdakilerden hangisinin kokusuna veya tadına bakmak **güvenlidir**?",
+        "question": "Öğretmen yalnız maddelerin görünüşüne bakarak üç örneği sınıflandırmak istiyor. Hangisi güvenli bir başlangıçtır?",
         "choices": [
-          "Temizlik malzemeleri (Çamaşır suyu vb.)",
-          "Ev yapımı taze sıkılmış meyve suyu",
-          "Laboratuvardaki ne olduğu bilinmeyen sıvılar"
+          "Kapalı örneklere dışarıdan bakıp renk ve biçimi not etmek",
+          "Etiketsiz kaptan bir damla tatmak",
+          "Bilinmeyen tozu burnuna yaklaştırmak"
         ],
-        "correctAnswer": 1,
-        "explanation": "Bilinen taze meyve suyu uygun şekilde hazırlanmışsa tüketilebilir. Çamaşır suyu ve bilinmeyen laboratuvar sıvıları tadılmaz veya doğrudan koklanmaz.",
+        "correctAnswer": 0,
+        "explanation": "Görünüşü not etmek için maddeyle temas etmek gerekmez. Etiketsiz maddeyi tatmak veya koklamak güvenli değildir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu3_madde_1",
@@ -12583,29 +12581,30 @@
       },
       {
         "id": "T2-G3-FEN -YERBIL-02",
-        "question": "Aşağıdaki maddelerden hangisi \"Kırılgan, saydam (ışığı geçiren) ve sert\" özelliklerine sahiptir?",
+        "question": "Öğrenciler eşit miktarda kumlu suyu A, B ve C ile ayırdı. Alt kapta en az kum tanesi olsun ve su miktarı en az 80 mL olsun. Uygun araç hangisi?",
         "choices": [
-          "Pamuklu yastık",
-          "Tahta masa",
-          "Cam bardak"
+          "B",
+          "C",
+          "A"
         ],
-        "correctAnswer": 2,
-        "explanation": "Cam bardak serttir ve ışığı geçirir, ancak darbe aldığında kırılabilir. Pamuk ve tahta bu üç özelliği birlikte taşımaz.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "A ve C en az 80 mL su geçirdi. C’de 1, A’da 6 kum tanesi var. B’de hiç kum yok ama 70 mL su hedefin altında.",
+        "image": "images/tests/g3-matter-water-and-grains-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu3_madde_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Alt kaptaki ölçümler. Araç, Su, Kum sayısı. A, 90 mL, 6. B, 70 mL, 0. C, 85 mL, 1."
       },
       {
         "id": "T2-G3-FEN -YERBIL-03",
-        "question": "Maddelerin halleri Katı, Sıvı ve Gaz olarak üçe ayrılır. Buna göre aşağıdakilerden hangisi belirli bir şekli olmayan, konulduğu kabın şeklini alan ve akışkan olan maddelere (Sıvılara) örnektir?",
+        "question": "Öğretmen renkli suyu ve aynı boydaki tahta bloğu ayrı ayrı geniş kaptan dar kaba alıyor. Hangi gözlem suyu bloktan ayırmaya yardımcı olur?",
         "choices": [
-          "Zeytinyağı",
-          "Taş",
-          "Uçan balonun içindeki hava"
+          "Su yeni kaba yayılır, blok kendi biçimini korur.",
+          "Blok, kabın biçimine uyar ve su hep yuvarlak kalır.",
+          "Yer değiştirince ikisi de gaz olur."
         ],
         "correctAnswer": 0,
-        "explanation": "Zeytinyağı sıvıdır; aktığı kabın biçimini alır. Taş katıdır, balondaki hava gazdır.",
+        "explanation": "Sıvı su, kabın içinde yayılarak kabın biçimine uyar. Katı tahta blok taşındığında kendi biçimini korur.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu3_madde_3",
@@ -12613,44 +12612,46 @@
       },
       {
         "id": "T2-G3-FEN -YERBIL-04",
-        "question": "Gaz halindeki maddelerle ilgili verilen bilgilerden hangisi **yanlıştır**?",
+        "question": "Aynı karışım için amaç önce çakılı ayrı tutmak, ardından kumdan demiri almaktır. Hangi araç sırası bunu sağlar?",
         "choices": [
-          "Belirli bir şekilleri yoktur, bulundukları ortama tamamen yayılırlar.",
-          "Akışkan değillerdir, sadece kapalı kutularda durabilirler.",
-          "Elle tutulup gözle görülemeyen çeşitleri vardır (örneğin soluduğumuz hava)."
+          "B → A",
+          "A → B",
+          "Sadece A"
         ],
         "correctAnswer": 1,
-        "explanation": "Gazlar da akışkan ve yayılıcıdır.",
-        "image": null,
+        "explanation": "A çakılı tutarken kumu ve demiri alta geçirir. Sonra B alt kaptaki demiri çeker; kum kalır.",
+        "image": "images/tests/g3-matter-gravel-then-iron-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu3_madde_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Çakıl, kum ve demir denemesi. A: Elek: Çakılı tutar; kum ve demir geçer. B: Mıknatıs: Kumdaki demiri çeker."
       },
       {
         "id": "T2-G3-FEN -YERBIL-05",
-        "question": "Aşağıdaki maddelerden hangisi suyu çekme (emme) özelliğine sahip **değildir**?",
+        "question": "Üç sürede suyun içinde kalan kum taneleri sayıldı. Hangi sonuç yalnız bu sayımlarla desteklenir?",
         "choices": [
-          "Plastik yağmurluk",
-          "Bulaşık süngeri",
-          "Pamuklu banyo havlusu"
+          "6. dakikada bütün kum yok oldu.",
+          "Bu yöntem her karışımı ayırır.",
+          "Bu denemede süre uzadıkça su içinde görülen tane sayısı azaldı."
         ],
-        "correctAnswer": 0,
-        "explanation": "Plastik yağmurluk suyu emmek yerine üzerinden akıtır. Sünger ve pamuklu havlu suyu emebilir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Sayım sırasıyla 16, 7 ve 2: her kontrolde sayı azalmış. Bu, kumun yok olduğunu veya aynı sonucun bütün karışımlarda görüleceğini göstermez.",
+        "image": "images/tests/g3-matter-settling-counts-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu3_madde_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bekleme ve görülen kum taneleri. 1. dakika: Su içinde 16 tane 3. dakika: Su içinde 7 tane 6. dakika: Su içinde 2 tane"
       },
       {
         "id": "T2-G3-FEN -YERBIL-06",
-        "question": "Doğada bulunan su; katı, sıvı ve gaz olmak üzere her üç halde de bulunabilir.\nSuyun **katı** haline ve **gaz** haline sırasıyla ne ad verilir?",
+        "question": "Bir buz parçası kapta eriyor. Daha sonra aynı kapta yeniden donduruluyor. Sırasıyla hangi değişimler görülür?",
         "choices": [
-          "Su Buharı - Dolu",
-          "Yağmur - Buz",
-          "Kar/Buz - Su Buharı"
+          "Katı → sıvı → katı",
+          "Katı → gaz → sıvı",
+          "Sıvı → katı → sıvı"
         ],
-        "correctAnswer": 2,
-        "explanation": "Donmuş su buz veya kar biçiminde katıdır. Su buharı ise suyun gaz hâlidir.",
+        "correctAnswer": 0,
+        "explanation": "Erimede katı buz sıvı su olur. Donmada sıvı su yeniden katı buza dönüşür.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu3_madde_6",
@@ -12658,29 +12659,30 @@
       },
       {
         "id": "T2-G3-FEN -YERBIL-07",
-        "question": "- Demir çivi (1)\n- Plastik ördek (2)\n- Kağıt gemi (3)\n- Taş (4)\nYukarıdaki maddeler su dolu bir kovaya atıldığında hangileri **kesinlikle dibe batar**?",
+        "question": "Aynı elekten iri taş geçmemeli, iki tür küçük tane geçmeli. Karttaki tane boylarına göre hangi delik uygundur?",
         "choices": [
-          "1 ve 4",
-          "2 ve 3",
-          "1, 3 ve 4"
+          "2 mm",
+          "5 mm",
+          "9 mm"
         ],
-        "correctAnswer": 0,
-        "explanation": "Demir çivi ve taş genellikle sudan yoğundur, kovada batar. Kâğıt geminin davranışı yapısına ve ıslanmasına bağlıdır; kesin denemez.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "2 mm delikten 3 mm’lik tane geçmez. 5 mm delikten 1 ve 3 mm’lik taneler geçer, 8 mm’lik taş kalır. 9 mm üç türü de geçirir.",
+        "image": "images/tests/g3-matter-three-grain-sizes-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu3_madde_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Karışımdaki tane boyları. Kum, İri kum, Taş. 1 mm, 3 mm, 8 mm."
       },
       {
         "id": "T2-G3-FEN -YERBIL-08",
-        "question": "Mıknatıs, bazı maddeleri çekerken bazılarını çekmez. Aşağıdaki maddelerden hangisi mıknatıs tarafından **çekilir**?",
+        "question": "Bir öğrenci mıknatısın bir vidayı çektiğini, aynı görünümlü başka bir vidayı ise çekmediğini yazıyor. Bu not neyi destekler?",
         "choices": [
-          "Cam bilye",
-          "Tahta kurşun kalem",
-          "Demir toplu iğne"
+          "Mıknatıs aynı görünümlü her vidayı çeker.",
+          "İkinci vida kesinlikle tahtadır.",
+          "Tek başına dış görünüş, bir vidanın çekilip çekilmeyeceğini göstermez."
         ],
         "correctAnswer": 2,
-        "explanation": "Demir mıknatısça çekilebilir. Cam bilye ve tahta kalem bu örnekte mıknatıs tarafından çekilmez.",
+        "explanation": "İki vida benzer göründüğü hâlde farklı sonuç verdi. Notta ikinci vidanın hangi malzemeden yapıldığını belirleyen bir bilgi yok.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu3_madde_8",
@@ -12688,33 +12690,35 @@
       },
       {
         "id": "T2-G3-FEN -YERBIL-09",
-        "question": "Pürüzlü yüzeylerde girinti ve çıkıntı çokken, pürüzsüz yüzeyler kaygandır.\nBuna göre aşağıdakilerden hangisi **pürüzsüz** bir maddedir?",
+        "question": "Öğrenci ‘B aracı yaprakları A’dan daha çok ayırdı’ diyecek. Hangi iki kayıt aynı başlangıç sayısını kullanıp bu iddiayı destekler?",
         "choices": [
-          "Ağaç kabuğu",
-          "Ayna yüzeyi",
-          "Zımpara kağıdı"
+          "1 ve 2",
+          "1 ve 3",
+          "2 ve 3"
         ],
         "correctAnswer": 1,
-        "explanation": "Ayna yüzeyi düzgün ve pürüzsüzdür. Ağaç kabuğu ile zımpara kâğıdında girinti çıkıntılar vardır.",
-        "image": null,
+        "explanation": "1 ve 3 aynı sayıda yaprakla başlıyor. B 8, A 5 yaprak tutmuş. 2’de daha az yaprakla başlanmış.",
+        "image": "images/tests/g3-matter-compare-leaf-results-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu3_madde_9",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Yaprakları ayırma denemeleri. Kayıt / araç, Başlangıç, Tutulan. 1 / A, 10 yaprak, 5 yaprak. 2 / A, 6 yaprak, 4 yaprak. 3 / B, 10 yaprak, 8 yaprak."
       },
       {
         "id": "T2-G3-FEN -YERBIL-10",
-        "question": "Maddeler ısı aldıklarında veya ısı verdiklerinde hal değiştirebilirler. Dondurmanın güneş altında bir süre beklediğinde sıvı hale geçmesi olayına ne denir?",
+        "question": "Bir ayırma planında üç ölçüm kaydı var. İki denemede aynı süzgeç kullanılmış mı ve sonuç tekrar etmiş mi diye bakmak için hangi kayıtlar birlikte okunmalı?",
         "choices": [
-          "Donma",
-          "Buharlaşma",
-          "Erime"
+          "1 ve 2",
+          "2 ve 3",
+          "1 ve 3"
         ],
-        "correctAnswer": 2,
-        "explanation": "Güneşte ısı alan dondurma katı hâlden sıvı hâle geçer. Bu değişime erime denir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "1 ve 2’de aynı A süzgeci aynı karışımla 9 parçayı tutmuş. 3’te süzgeç değiştiği için A’nın tekrarı sayılmaz.",
+        "image": "images/tests/g3-matter-repeat-filter-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu3_madde_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Aynı karışımla üç kayıt. Kayıt, Süzgeç, Tutulan. 1, A, 9 parça. 2, A, 9 parça. 3, B, 6 parça."
       }
     ]
   },
