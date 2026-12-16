@@ -12228,14 +12228,14 @@
     "questions": [
       {
         "id": "T2-G3-FEN -BILIMS-01",
-        "question": "Gözleri bağlı olan Ayşe'ye annesi bir bardak sıvı içirmiştir. Ayşe sıvıyı içer içmez \"Bu çok ekşi ve soğuk bir limonata!\" demiştir. Ayşe bu çıkarımı yaparken sırasıyla hangi duyu organlarını kullanmıştır?",
+        "question": "Okul bahçesinde iki boyda bayrak var. ‘Uzun bayrak daha çok dalgalanır’ düşüncesi henüz gözlem yapılmadan söylenmiş. Bunu kontrol etmek için ne yapılabilir?",
         "choices": [
-          "Tat alma ve Dokunma",
-          "Koklama ve İşitme",
-          "Görme ve Tat alma"
+          "Tahmini sonuç başlığına yazmak",
+          "İki bayrağı aynı rüzgârda ve aynı süre izleyip hareketlerini kaydetmek",
+          "Sadece uzun bayrağın rengini değiştirmek"
         ],
-        "correctAnswer": 0,
-        "explanation": "Ekşi olduğunu tat alma (dil), soğuk olduğunu dokunma (deri) ile anlamıştır.",
+        "correctAnswer": 1,
+        "explanation": "Söylenen söz bir tahmindir. Bayrakları aynı zamanda izlemek rüzgâr farkının, eşit süre gözlemek de süre farkının karşılaştırmaya karışmasını önler.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu1_bes_duyu_1",
@@ -12243,29 +12243,30 @@
       },
       {
         "id": "T2-G3-FEN -BILIMS-02",
-        "question": "Aşağıdaki durumlardan hangisinde \"işitme\" ve \"görme\" duyuları **birlikte** aktif olarak kullanılmaktadır?",
+        "question": "Bir öğrenci bahçedeki çiçeğin kaç kez ziyaret edildiğini izliyor. Kartlardaki hangi iki kayıt, eşit sürede ziyaret sayısının değişimini gösterir?",
         "choices": [
-          "Gözleri kapalı şekilde radyodan müzik dinlerken",
-          "Sessiz bir odada hikaye kitabı okurken",
-          "Sinemada heyecanlı bir çizgi film izlerken"
+          "A ve C",
+          "B ve C",
+          "A ve B"
         ],
         "correctAnswer": 2,
-        "explanation": "Sinemada görüntüyü gözlerimizle görür, sesi kulaklarımızla duyarız. Radyo örneğinde görüntü, sessiz okuma örneğinde ses yoktur.",
-        "image": null,
+        "explanation": "A ve B aynı yerde yapılan beşer dakikalık gözlemleri gösterir. C on dakika sürdüğü için diğerleriyle sayıları doğrudan karşılaştırmak adil olmaz.",
+        "image": "images/tests/g3-discovery-equal-time-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu1_bes_duyu_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A • Sabah: 5 dakikada 2 ziyaret B • Öğlen: 5 dakikada 4 ziyaret C • Akşam: 10 dakikada 5 ziyaret"
       },
       {
         "id": "T2-G3-FEN -BILIMS-03",
-        "question": "Bahar alerjisi olan Kerem'in burnu tamamen tıkanmıştır. Annesi ona en sevdiği çilekli pastayı yedirdiğinde Kerem \"Pastanın tadını eskisi gibi alamıyorum, çok tatsız geldi.\" demiştir. Bu durumun bilimsel açıklaması nedir?",
+        "question": "Sınıf bir kâğıt modelin düz zeminde ayakta kalacağını tahmin etti. Model devrildi. Ekibin ilk raporu nasıl olmalı?",
         "choices": [
-          "Çilekli pastanın içine şeker konulmaması.",
-          "Hastayken dilimizin tat alma tomurcuklarının tamamen yok olması.",
-          "Koku alma duyusu ile tat alma duyusunun birlikte çalışması."
+          "Tahmini ve modelin devrildiğini ayrı ayrı yazmalı.",
+          "Modeli ayakta kalmış gibi raporlamalı.",
+          "Gözlemi silip yalnız yeni tahmini yazmalı."
         ],
-        "correctAnswer": 2,
-        "explanation": "Bahar alerjisi olan Kerem'in burnu tamamen tıkanmıştır. Annesi ona en sevdiği çilekli pastayı yedirdiğinde Kerem \"Pastanın tadını eskisi gibi alamıyorum, çok tatsız geldi.\" demiştir. Bu durumun bilimsel açıklaması 'Koku alma duyusu ile tat alma duyusunun birlikte çalışması.' olarak bilinir.",
+        "correctAnswer": 0,
+        "explanation": "Tahmin bekleneni, gözlem gerçekte ne olduğunu gösterir. İkisini ayrı kaydetmek, tahminle sonuç arasındaki farkı açıklamaya yardım eder.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu1_bes_duyu_3",
@@ -12273,14 +12274,14 @@
       },
       {
         "id": "T2-G3-FEN -BILIMS-04",
-        "question": "Aşağıdaki mesleklerden hangisini yapan bir kişinin \"görme\" duyusunu kaybetmesi, işini yapmasını diğerlerine göre daha çok zorlaştırır?",
+        "question": "Öğrenci bir masadaki iki silginin uzunluğunu karşılaştıracak. A kartı 4 cm gösteriyor. B ile ilgili hangi kayıt aynı karşılaştırmada kullanılabilir?",
         "choices": [
-          "Otobüs Şoförlüğü",
-          "Parfüm Uzmanlığı",
-          "Radyo Sunuculuğu"
+          "B silgisi 6 gram geldi.",
+          "B silgisi 5 cm uzunluğunda.",
+          "B silgisi üç saniyede kaydı."
         ],
-        "correctAnswer": 0,
-        "explanation": "Otobüs kullanırken yolu ve trafik işaretlerini görmek zorunludur. Parfüm uzmanlığı daha çok koku, radyo sunuculuğu ses ve konuşmayla ilgilidir.",
+        "correctAnswer": 1,
+        "explanation": "A’nın uzunluğu santimetreyle verilmiş. B’nin 5 cm kaydı da uzunluk ölçüsüdür. Gram kütle, saniye süre için kullanılır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu1_bes_duyu_4",
@@ -12288,44 +12289,46 @@
       },
       {
         "id": "T2-G3-FEN -BILIMS-05",
-        "question": "Deri, vücudumuzun en büyük duyu organıdır. Dokunma duyumuz olan deri ile ilgili aşağıdakilerden hangisini **anlayamayız**?",
+        "question": "Üç grup aynı küçük rampanın yüksekliğini ölçtü. Kayıtlara göre hangi sonuç, verilen bütün sayıları saklayarak yazılmıştır?",
         "choices": [
-          "Çayın çok sıcak olduğunu",
-          "Elmanın tatlı mı ekşi mi olduğunu",
-          "Kazağımızın yumuşak mı sert mi olduğunu"
+          "Ölçümler 12, 12 ve 15 cm; son ölçümün neden farklı olduğu kontrol edilmeli.",
+          "Yalnız 15 cm doğru sayılmalı.",
+          "Her grup 12 cm ölçmüş."
         ],
-        "correctAnswer": 1,
-        "explanation": "Deri sıcaklık ve dokuyu algılar; tadın tatlı veya ekşi olduğunu dilimizdeki tat alma duyusuyla anlarız.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "A ve B’nin kaydı 12 cm, C’ninki 15 cm. İlk seçenek üç sonucu da korur ve farkın nedenini kontrol etmeyi önerir.",
+        "image": "images/tests/g3-discovery-three-readings-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu1_bes_duyu_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A grubu: 12 cm B grubu: 12 cm C grubu: 15 cm"
       },
       {
         "id": "T2-G3-FEN -BILIMS-06",
-        "question": "Kokulandırılmış doğal gazın belirgin kokusunu hangi duyu organımızla algılayabiliriz?",
+        "question": "Bir kâğıt rüzgâr gülüyle gerçek bir rüzgâr türbininin dönmesi canlandırılıyor. Notlara göre kâğıt model hangi soruyu kendi başına cevaplamaz?",
         "choices": [
-          "Görme (Göz)",
-          "İşitme (Kulak)",
-          "Koklama (Burun)"
+          "Üflendiğinde kâğıt model dönüyor mu?",
+          "Kanatları değişince model yine döner mi?",
+          "Gerçek türbin bir günde ne kadar elektrik üretir?"
         ],
         "correctAnswer": 2,
-        "explanation": "Kokulandırılmış doğal gaz sızıntısı burunla fark edilebilir; koku her zaman güvenilir değildir. Şüphede yetişkine haber verip ortamdan uzaklaşmak gerekir.",
-        "image": null,
+        "explanation": "Modelde kanatların dönmesi izlenebilir. Model elektrik üretmediği için gerçek türbinin bir gündeki üretimini ölçemez.",
+        "image": "images/tests/g3-discovery-model-limits-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu1_bes_duyu_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Gözlenen: Üflenince kâğıt kanatlar döndü. Modelde olmayan: Elektrik üretimi"
       },
       {
         "id": "T2-G3-FEN -BILIMS-07",
-        "question": "Ali, bir nesnenin pürüzlü, yuvarlak ve soğuk olduğunu söylemektedir. Ali bu özelliklerin tamamını anlamak için **sadece** hangi duyu organını kullanmış olabilir?",
+        "question": "Ağaç kabuğundaki çizgileri büyüteçle inceleyen bir çocuk, fotoğrafta büyümenin ne zaman başladığını da gördüğünü söylüyor. Bu görüş nasıl değerlendirilir?",
         "choices": [
-          "Göz",
-          "Deri",
-          "Dil"
+          "Daha çok büyütmek her zaman tarihi görünür kılar.",
+          "Büyüteç ayrıntıyı gösterir; değişimin ne zaman başladığı için farklı tarihlerdeki kayıtlara bakılabilir.",
+          "Daha büyük bir fotoğraf çizgilerin başlangıç gününü kesin verir."
         ],
         "correctAnswer": 1,
-        "explanation": "Deri dokunma yoluyla yüzeyin pürüzünü ve sıcaklığını algılar. Yuvarlaklığı da elle yoklayarak anlayabiliriz.",
+        "explanation": "Büyütme, o andaki görünümü daha kolay incelemeye yarar. Değişimin ne zaman ortaya çıktığını anlamak için önceki kayıtlarla karşılaştırma gerekir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu1_bes_duyu_7",
@@ -12333,48 +12336,51 @@
       },
       {
         "id": "T2-G3-FEN -BILIMS-08",
-        "question": "Kulak sağlığımızı korumak için aşağıdakilerden hangisini yapmak **yanlıştır**?",
+        "question": "İki örnek araştırmacı farklı alanlarda çalışıyor. Kartlardan hangi ortak çalışma biçimi çıkarılabilir?",
         "choices": [
-          "Soğuk havalarda bere takarak kulaklarımızı korumak.",
-          "Yüksek sesli ortamlarda uzun süre bulunmamak.",
-          "Kulağımıza kaçan suyu sivri bir cisimle (kalem ucu vb.) temizlemeye çalışmak."
+          "İkisi de kanıtlarını ekip arkadaşlarına nasıl topladıklarını anlatmış.",
+          "İkisi de aynı yerde çalışmış.",
+          "İkisi de aynı ölçüm aracını kullanmış."
         ],
-        "correctAnswer": 2,
-        "explanation": "Sivri cisim kulağın hassas dokusuna zarar verebilir. Kulağa cisim sokmak yerine bir yetişkinden veya sağlık çalışanından yardım alınmalıdır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Biri kuşları saymış, diğeri gölgeyi ölçmüş. İkisi de yöntemini ekip arkadaşlarıyla paylaşmış. Bu paylaşım, diğer kişilerin çalışmayı anlayıp kontrol etmesine yardım eder.",
+        "image": "images/tests/g3-discovery-shared-method-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu1_bes_duyu_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Kuşları gözleyen araştırmacı: Sayım yeri ve süresini anlattı. Gölgeyi ölçen araştırmacı: Nereden ve nasıl ölçtüğünü anlattı."
       },
       {
         "id": "T2-G3-FEN -BILIMS-09",
-        "question": "Görme engelli bireylerin kitap okuyabilmesi için geliştirilen, kabartmalı noktalardan oluşan alfabenin adı nedir ve bu alfabe hangi duyu organıyla okunur?",
+        "question": "Üç öğrenci modelden çıkan sonucu bilim panosuna yazacak. Hangi kart gözlenen sonucu yorumdan ayırmış?",
         "choices": [
-          "Braille (Breyıl) Alfabesi / Dokunma duyusuyla",
-          "Mors Alfabesi / İşitme duyusuyla",
-          "İşaret Dili / Görme duyusuyla"
+          "B kartı",
+          "C kartı",
+          "A kartı"
         ],
-        "correctAnswer": 0,
-        "explanation": "Görme engelli bireylerin kitap okuyabilmesi için geliştirilen, kabartmalı noktalardan oluşan alfabenin adı nedir ve bu alfabe hangi duyu organıyla okunur? 'Braille (Breyıl) Alfabesi / Dokunma duyusuyla' olarak bilinir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "A’da görülen olay önce yazılmış. ‘Olabilir’ diye başlayan açıklama ayrı verilmiş. B kesin ve genelleyici, C ise deneyden önceki bir tahmin.",
+        "image": "images/tests/g3-discovery-observation-vs-explanation-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu1_bes_duyu_9",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A: Kule iki kez sola devrildi. Zemin eğimli olabilir. B: Bütün kuleler her zaman sola düşer. C: Denemeden önce: Kule devrilmez."
       },
       {
         "id": "T2-G3-FEN -BILIMS-10",
-        "question": "Duyu organlarımız beynimizle iletişim halindedir. Aşağıdaki durumlardan hangisinde beynimize aynı anda **üç farklı** duyu organından bilgi gitmektedir?",
+        "question": "Bir sınıf, kartondan yapılan iki tünelden geçen oyuncak arabaları karşılaştırdı. Arkadaşlarının sonucu tekrar incelemesini istiyor. Hangi paylaşım yeterli bilgi verir?",
         "choices": [
-          "Karanlık bir odada uyurken",
-          "Gözlerimiz açıkken yolda yürüyüp, müzik dinleyip, dondurma yerken",
-          "Sadece aynaya bakarken"
+          "C kartı",
+          "B kartı",
+          "A kartı"
         ],
         "correctAnswer": 1,
-        "explanation": "Görme, İşitme, Tat alma",
-        "image": null,
+        "explanation": "B, aynı arabanın nereden bırakıldığını ve iki tüneldeki sonucu verir. Bu bilgiler denemeyi yeniden kurmaya yardım eder. A’da yöntem yok, C’de sonuç yok.",
+        "image": "images/tests/g3-discovery-repeatable-report-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu1_bes_duyu_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "A: A tünelinden geçti, B’de takıldı. B: Aynı araba, aynı çizgiden bırakıldı. A’dan geçti, B’de takıldı. C: İki tünel ve bir araba kullanıldı."
       }
     ]
   },
@@ -12725,14 +12731,14 @@
     "questions": [
       {
         "id": "T2-G3-FEN -MADDEY-01",
-        "question": "Yağmurdan sonra eğimli bir yoldaki toprağın dereye taşındığı görülüyor. Bu olayda toprağı taşıyan nedir?",
+        "question": "Bir müze etiketi ‘Bu kayaçta kuvars ve feldispat var’ diyor. Hangi düşünce bu örnek için doğrudur?",
         "choices": [
-          "Akan su",
-          "Güneş ışığı",
-          "Yolun rengi"
+          "Kayaç örneğinde birden çok mineral kaydedilmiş.",
+          "Örnek yalnız kuvarstan oluşmuş.",
+          "Kuvars ve feldispat aynı mineralin iki adıdır."
         ],
         "correctAnswer": 0,
-        "explanation": "Yağmur suyu eğim boyunca akarken gevşek toprağı da sürükler.",
+        "explanation": "Etikette iki ayrı mineral adı yer alıyor. Bu nedenle örnekte birden çok mineral kaydedilmiş.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu4_isik_ve_ses_1",
@@ -12740,29 +12746,30 @@
       },
       {
         "id": "T2-G3-FEN -MADDEY-02",
-        "question": "Bir öğrenci aynı büyüklükteki iki taşı inceliyor: biri pürüzlü, diğeri düzdür. Hangi gözlem taşların bir özelliğini karşılaştırır?",
+        "question": "Hangi iki yüzeyde birer kabuk izi var ama ayak izi sayıları farklı?",
         "choices": [
-          "İkisinin aynı yerde bulunması",
-          "Yüzeylerinin farklı olması",
-          "İkisinin de yarın yağmur yağdırması"
+          "A ve C",
+          "A ve B",
+          "B ve C"
         ],
         "correctAnswer": 1,
-        "explanation": "Pürüzlü ve düz oluşları dokunma veya görmeyle gözlenebilen yüzey özellikleridir.",
-        "image": null,
+        "explanation": "A ve B’de birer kabuk izi var. A’daki tek ayak izine karşı B’de iki ayak izi görülüyor. C’de kabuk izi yok.",
+        "image": "images/tests/g3-earth-compare-surfaces-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu4_isik_ve_ses_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Fosil izleri: üç örnek. Yüzey A: kabuk izi, ayak izi. Yüzey B: kabuk izi, ayak izi, ayak izi. Yüzey C: ayak izi, ayak izi."
       },
       {
         "id": "T2-G3-FEN -MADDEY-03",
-        "question": "Bir akarsu kenarında büyük taşların yanında küçük, yuvarlak çakıllar görülüyor. Hangisi çakılların yuvarlaklaşmasını açıklayabilir?",
+        "question": "Bir kayaç örneğinde görülen iri tanelerin benzerlerini başka bir örnekte arayacaklar. Sonuçların karşılaştırılabilir olması için ne yapmalılar?",
         "choices": [
-          "Her gün boyanmaları",
-          "Güneşin onları bir anda eritmesi",
-          "Suyla taşınırken başka taşlara sürtünmeleri"
+          "Birini büyüteçle, diğerini uzaktan incelemeliler.",
+          "Her örneği aynı büyütmede inceleyip tane görünüşünü yazmalılar.",
+          "Yalnız en açık renkli kayacın adını yazmalılar."
         ],
-        "correctAnswer": 2,
-        "explanation": "Suyla sürüklenen parçalar çarpışıp sürtünerek köşelerini kaybedebilir.",
+        "correctAnswer": 1,
+        "explanation": "Aynı büyütme iki örnekteki ayrıntıları benzer biçimde gösterir. Görülen taneleri kaydetmek karşılaştırmanın kanıtını sağlar.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu4_isik_ve_ses_3",
@@ -12770,29 +12777,30 @@
       },
       {
         "id": "T2-G3-FEN -MADDEY-04",
-        "question": "Bir öğrenci toprak örneğinde küçük taşlar ve kurumuş yaprak parçaları görüyor. Bu gözlemden hangisi çıkarılabilir?",
+        "question": "İki müze kaydını birleştirip ‘hangi fosilin nerede bulunduğunu’ yazmak istiyorlar. Hangi iki kayıt bu işi birlikte yapar?",
         "choices": [
-          "Toprak farklı parçalar içerebilir.",
-          "Toprak yalnız sudan oluşur.",
-          "Bütün topraklar aynı renktedir."
+          "A ve B",
+          "A ve C",
+          "B ve C"
         ],
         "correctAnswer": 0,
-        "explanation": "Örnekte taş ve yaprak parçaları birlikte görülmüştür; bu, toprağın birden çok tür parça içerebildiğini gösterir.",
-        "image": null,
+        "explanation": "A aynı K7 kodunun buluntu yerini, B ise fosilin türünü belirtir. Kodlar eşleşir. C başka bir örneğe aittir.",
+        "image": "images/tests/g3-earth-matching-codes-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu4_isik_ve_ses_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Fosil örneğinin üç kaydı. A: K7: B katmanında bulundu. B: K7: Korunmuş kabuk parçası. C: K9: Müzenin girişinde sergileniyor."
       },
       {
         "id": "T2-G3-FEN -MADDEY-05",
-        "question": "Yağmurdan sonra bir çukurda biriken su birkaç güneşli günün ardından azalıyor. Suyun azalmasına hangi olay katkıda bulunur?",
+        "question": "Bir kabuğun üzerini tortu kaplamış. Bir öğrenci bunun kabuğun renginin milyonlarca yıl boyunca aynı kaldığını kanıtladığını düşünüyor. Eldeki bilgi neyi destekler?",
         "choices": [
-          "Gölgenin uzaması",
-          "Buharlaşma",
-          "Taşların çoğalması"
+          "Kabuk örtülmüş; renginin değişip değişmediği bu bilgiden anlaşılamaz.",
+          "Kabuğun rengi kesinlikle değişmemiştir.",
+          "Her örtülen kabuğun rengi aynı olur."
         ],
-        "correctAnswer": 1,
-        "explanation": "Güneşin ısıttığı suyun bir kısmı buharlaşarak havaya karışır.",
+        "correctAnswer": 0,
+        "explanation": "Kabuğun örtülmesi bir aşamadır. Bu bilgi tek başına rengin daha sonraki durumunu göstermiyor.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu4_isik_ve_ses_5",
@@ -12800,44 +12808,46 @@
       },
       {
         "id": "T2-G3-FEN -MADDEY-06",
-        "question": "İki bardaktan birinde kum, diğerinde kil vardır. İkisine aynı miktarda su dökülürse suyun geçişini karşılaştırmak için ne ölçülmelidir?",
+        "question": "Bir fosil oluşumu modeli için kartlar karışmış. Hangi sıra kabuğun gömülmesinden sonraki süreci de tamamlar?",
         "choices": [
-          "Bardakların rengi",
-          "Öğrencilerin boyu",
-          "Alttan çıkan su miktarı"
+          "B → A → C",
+          "C → A → B",
+          "A → C → B"
         ],
         "correctAnswer": 2,
-        "explanation": "Aynı su verildiğinde alttan geçen su miktarı, iki malzemenin suyu geçirme farkını gösterir.",
-        "image": null,
+        "explanation": "A’da kabuk tabana ulaşır. C’de üstü tortuyla örtülür. B’de bu modelin sonucunda kayaç içinde iz korunmuş olarak gösterilir.",
+        "image": "images/tests/g3-earth-three-stage-order-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu4_isik_ve_ses_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Fosil modelinin karışık kartları. A: Kabuk tabana ulaşır. B: Kayaç içindeki iz görülür. C: Kabuk tortuyla örtülür."
       },
       {
         "id": "T2-G3-FEN -MADDEY-07",
-        "question": "Bir tepede bitki örtüsü kaldırıldıktan sonra yağmurla daha çok toprak sürükleniyor. Bitkilerin hangi bölümü toprağı tutmaya yardım eder?",
+        "question": "Öğrenci, iki kayaç örneğinde ortak mineral olup olmadığını etiketlerden kontrol ediyor. Hangisi yalnız A ve C’de, B’de ise kaydedilmemiş?",
         "choices": [
-          "Kökleri",
-          "Çiçeklerinin rengi",
-          "Yapraklarının gölgesi"
+          "Kuvars",
+          "Kalsit",
+          "Feldispat"
         ],
         "correctAnswer": 0,
-        "explanation": "Kökler toprağın içinde yayılır ve toprağın yerinde kalmasına yardım eder.",
-        "image": null,
+        "explanation": "Kuvars A ve C’de yazıyor. B’de yalnız feldispat kaydedilmiş; buradan B’nin tüm içeriğini kesin bilemeyiz.",
+        "image": "images/tests/g3-earth-mineral-catalogue-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu4_isik_ve_ses_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Kayaçlarda kaydedilen mineraller. A: Kuvars ve feldispat B: Feldispat C: Kuvars ve kalsit"
       },
       {
         "id": "T2-G3-FEN -MADDEY-08",
-        "question": "Bir yer bilimci aynı kayacı büyüteçle ve çıplak gözle inceliyor. Büyüteçle neyi daha kolay fark edebilir?",
+        "question": "Yer bilimci aynı kayacın iki fotoğrafını çekiyor. Büyüteçli fotoğrafta taneler daha büyük görünüyor. Bu değişim neyi gösterir?",
         "choices": [
-          "Kayanın sesini",
-          "Küçük tanecikleri",
-          "Kayanın gelecekteki tam ağırlığını"
+          "Kayaç içindeki taneler o anda büyümüş.",
+          "Araç, küçük taneleri daha ayrıntılı gösterir.",
+          "Fotoğraf çekilince yeni mineraller oluşur."
         ],
         "correctAnswer": 1,
-        "explanation": "Büyüteç küçük ayrıntıları daha büyük gösterir; kayacın tanecikleri daha belirgin görülebilir.",
+        "explanation": "Büyüteç görüntüyü büyütür; örneği değiştirmez. Böylece tanelerin ayrıntıları daha kolay görülür.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu4_isik_ve_ses_8",
@@ -12845,33 +12855,35 @@
       },
       {
         "id": "T2-G3-FEN -MADDEY-09",
-        "question": "Bir derede taşınan kum, suyun yavaşladığı geniş bir bölümde dibe çöküyor. Bu kum için hangi ifade uygundur?",
+        "question": "Kartlardaki notlara göre hangi gözlem ‘bir canlının geçmişteki hareketi’ hakkında doğrudan ipucu verir?",
         "choices": [
-          "Kum bir anda suya dönüşmüştür.",
-          "Kum gökyüzüne çıkmıştır.",
-          "Su yavaşlayınca birikmiştir."
+          "A",
+          "B",
+          "C"
         ],
         "correctAnswer": 2,
-        "explanation": "Akıntı zayıfladığında taşıdığı kumun bir kısmı dibe çöküp birikir.",
-        "image": null,
+        "explanation": "Bir sıra ayak izi canlının yüzeyde ilerlemiş olabileceğini gösterir. Kenardaki tane boyu veya yalnız kabuk parçası hareket yolunu vermez.",
+        "image": "images/tests/g3-earth-movement-evidence-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu4_isik_ve_ses_9",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Fosil ve kayaç gözlem notları. A: Kayaçta ince taneler B: Korunmuş bir kabuk parçası C: Arka arkaya sıralanan ayak izleri"
       },
       {
         "id": "T2-G3-FEN -MADDEY-10",
-        "question": "Bir öğrenci dağ, dere ve yolun bulunduğu bir çizim yapıyor. Hangisi insan eliyle yapılmış bir unsur olarak gösterilir?",
+        "question": "Bir çocuk ‘Bir kayaçta mutlaka birden fazla mineral vardır’ diyor. Öğretmenin verdiği örnek tablosu neden bu iddiayı desteklemiyor?",
         "choices": [
-          "Yol",
-          "Dağ",
-          "Dere"
+          "Tabloda hem tek mineralli hem birden çok mineralli örnek var.",
+          "Tablodaki iki örnekte de tek mineral var.",
+          "Örneklerin ikisi de bir fosil izi."
         ],
         "correctAnswer": 0,
-        "explanation": "Dağ ve dere doğal oluşumlardır; yol insanlar tarafından yapılır.",
-        "image": null,
+        "explanation": "K1 için tek mineral, K2 için iki farklı mineral verilmiş. Bir örnekte birden çok mineral olması bütün kayaçlarda böyle olacağını göstermez.",
+        "image": "images/tests/g3-earth-one-and-several-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu4_isik_ve_ses_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Öğretmenin iki örnek kaydı. K1: Tek mineralden oluşan örnek K2: İki mineralden oluşan örnek"
       }
     ]
   },
@@ -12888,14 +12900,14 @@
     "questions": [
       {
         "id": "T2-G3-FEN -HAREKE-01",
-        "question": "Bir varlığın canlı olup olmadığını anlamak için belirli özelliklere bakılır. Aşağıdakilerden hangisi tüm canlıların (bitkiler, hayvanlar, insanlar) ortak özelliklerinden biri **değildir**?",
+        "question": "Aynı bitkiye iki hafta boyunca çizim yapılarak bakılmış. Hangisi bitkinin büyüdüğünü gösterebilecek doğrudan bir kayıttır?",
         "choices": [
-          "Büyüme ve gelişme",
-          "Beslenme ve solunum yapma",
-          "Yer değiştirerek (koşarak) hareket etme"
+          "Çizim kâğıdı büyüdü.",
+          "Bitkiye yeni bir yaprak eklendiği görüldü.",
+          "Saksı başka yere kondu."
         ],
-        "correctAnswer": 2,
-        "explanation": "Bitkiler koşamaz veya yürüyemezler, yönelme hareketi yaparlar.",
+        "correctAnswer": 1,
+        "explanation": "Yeni yaprak bitkinin kendisinde meydana gelen değişimdir. Kâğıt ve saksı bitkinin büyüdüğünü göstermez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu5_canlilar_dunyasi_1",
@@ -12903,29 +12915,30 @@
       },
       {
         "id": "T2-G3-FEN -HAREKE-02",
-        "question": "Bitkilerin yaşamlarını sürdürebilmeleri ve büyüyebilmeleri için aşağıdakilerden hangisine ihtiyaçları **yoktur**?",
+        "question": "Üç kartta dört canlı örneği var. Hangisi aynı gruba konmuş iki farklı hayvanın kaydıdır?",
         "choices": [
-          "Güneş ışığı ve su",
-          "Karanlık ve havasız bir ortam",
-          "Toprak (Mineraller)"
+          "Kart A",
+          "Kart B",
+          "Kart C"
         ],
-        "correctAnswer": 1,
-        "explanation": "Bitkiler büyümek için uygun su, ışık ve havaya ihtiyaç duyar. Karanlık ve havasız bırakmak gelişmeyi desteklemez.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "C’deki salyangoz ile serçe hayvandır. A ayrı bir bitkiyi, B ayrı bir mantarı gösterir.",
+        "image": "images/tests/g3-living-two-animals-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu5_canlilar_dunyasi_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Üç kayıt kartı. A: Yeni yaprak veren fasulye B: Şapkalı mantar C: Salyangoz ve serçe"
       },
       {
         "id": "T2-G3-FEN -HAREKE-03",
-        "question": "Doğal çevre, insan eli değmeden oluşmuş dağ, orman ve deniz gibi yerlerdir. Yapay çevre ise insanların yaptığı parklar, yollar ve binalardır.\nAşağıdakilerden hangisi **doğal çevreye** örnektir?",
+        "question": "Bir araştırmacı bir kuşun hareketini çizmiş ama duyduğu sesin ne olduğunu yazmamış. Kuşun sese tepki verdiği sonucunu güçlendirmek için en yararlı yeni kayıt hangisidir?",
         "choices": [
-          "Okyanuslar ve denizler",
-          "Hayvanat Bahçesi",
-          "Evimizdeki büyük akvaryum"
+          "Sesin geldiği yön ve kuşun o anda döndüğü yön",
+          "Kuşun durduğu dalın kalınlığı",
+          "Fotoğraf kâğıdının boyu"
         ],
         "correctAnswer": 0,
-        "explanation": "Deniz ve okyanuslar doğada oluşmuştur. Hayvanat bahçesi ve evdeki akvaryum insanlarca oluşturulmuş çevredir.",
+        "explanation": "Ses yönü ile kuşun o andaki hareket yönünü beraber yazmak çıkarımı sınar. Dal ve kâğıt boyu bu ilişkiyi açıklamaz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu5_canlilar_dunyasi_3",
@@ -12933,29 +12946,30 @@
       },
       {
         "id": "T2-G3-FEN -HAREKE-04",
-        "question": "Ağaç dikmek, ormanları korumak ve doğaya çöp atmamak hangi amaca hizmet eder?",
+        "question": "Üç kutuda beşer fasulye tohumu var. Aynı süre sonunda çimlenenler işaretlenmiş. Hangisi yalnız sıcaklığın etkisini karşılaştırır?",
         "choices": [
-          "Sadece yapay çevre oluşturmaya",
-          "Çevreyi güzelleştirmeye ve doğal yaşamı (canlıları) korumaya",
-          "Hayvanların evsiz kalmasına"
+          "Ilık nemli ile serin nemli",
+          "Ilık nemli ile ılık kuru",
+          "Serin nemli ile ılık kuru"
         ],
-        "correctAnswer": 1,
-        "explanation": "Ağaç dikmek yaşam alanları oluşturur; çöp atmamak su ve toprağın kirlenmesini azaltır. Bu davranışlar canlıları korur.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Ilık ve serin nemli kutularda nem aynı, sıcaklık farklı. İkinci eşleştirme nemi sınar, üçüncüde iki koşul birden değişir.",
+        "image": "images/tests/g3-living-temperature-pairs-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu5_canlilar_dunyasi_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Üç kutunun çimlenme kaydı. Ilık nemli: 4. Serin nemli: 1. Ilık kuru: 0. Her işaret bir çimlenen tohumu gösterir."
       },
       {
         "id": "T2-G3-FEN -HAREKE-05",
-        "question": "Aşağıdaki hayvanlardan hangisinin doğal yaşam alanı (doğal çevresi) **kutup bölgeleridir** (soğuk ve buzlu alanlar)?",
+        "question": "Mikroskop görüntüsünde bir canlı sağa geçmiş. Çocuk ‘Görüntüyü sağa kaydırdım’ diye not düşmüş. Canlının gerçekten yer değiştirdiğini kontrol etmek için neye bakmalı?",
         "choices": [
-          "Aslan",
-          "Deve",
-          "Kutup Ayısı"
+          "Görüntü sabitken canlının çevresindeki sabit işaretlere göre yer değiştirip değiştirmediğine",
+          "Mikroskop lambasının rengine",
+          "Fotoğraf üzerindeki yazı boyuna"
         ],
-        "correctAnswer": 2,
-        "explanation": "Kutup ayısının doğal yaşam alanı soğuk kuzey kutup bölgesidir. Aslan ve deve daha sıcak bölgelerde yaşar.",
+        "correctAnswer": 0,
+        "explanation": "Görüntüyü kaydırınca her şey birlikte yer değiştirir. Sabit bir işarete göre canlının konumu değişirse canlı hareket etmiş olabilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu5_canlilar_dunyasi_5",
@@ -12963,44 +12977,46 @@
       },
       {
         "id": "T2-G3-FEN -HAREKE-06",
-        "question": "Çevre kirliliğini önlemek için yapmamız gereken en önemli bireysel davranış aşağıdakilerden hangisidir?",
+        "question": "Bir öğrencinin sıra şeridinde bir evre eksik. Diğer kartlara göre boşlukta ne olmalı?",
         "choices": [
-          "Atıklarımızı plastik, kağıt, cam diye ayırıp geri dönüşüm kutularına atmak.",
-          "Çöplerimizi poşetle bağlayıp denize veya boş arsalara atmak.",
-          "Fabrika bacalarına filtre takmamak."
+          "Yeni yumurta",
+          "Yetişkin tavuk",
+          "Civciv"
         ],
-        "correctAnswer": 0,
-        "explanation": "Çevre kirliliğini önlemek için yapmamız gereken en önemli bireysel davranış aşağıdakilerden 'Atıklarımızı plastik, kağıt, cam diye ayırıp geri dönüşüm kutularına atmak.' olarak bilinir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "İlk kart yumurta, son kart yetişkin tavuk. Bu ikisinin arasına yumurtadan çıkan civciv gelir.",
+        "image": "images/tests/g3-living-missing-chick-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu5_canlilar_dunyasi_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Tavuğun evre şeridi. Başlangıç: Yumurta Ara evre: ? Daha sonra: Yetişkin tavuk"
       },
       {
         "id": "T2-G3-FEN -HAREKE-07",
-        "question": "Bitkilerin üremesini (çoğalmasını) sağlayan yapı taşı aşağıdakilerden hangisidir?",
+        "question": "Bir çocuk A ve B’de aynı değişimi gördüğünü söylüyor. Kartlara göre hangi ortak değişim gözlenmiş?",
         "choices": [
-          "Tohum",
-          "Kök",
-          "Yaprak"
+          "Kök uzadı.",
+          "Yeni yaprak çıktı.",
+          "Çiçek meyveye dönüştü."
         ],
-        "correctAnswer": 0,
-        "explanation": "Bitkilerin üremesini (çoğalmasını) sağlayan yapı taşı aşağıdakilerden 'Tohum' olarak bilinir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "A’da yaprak sayısı 1’den 2’ye, B’de 2’den 3’e çıkmış. Her iki kayıtta da bir yeni yaprak var.",
+        "image": "images/tests/g3-living-common-leaf-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu5_canlilar_dunyasi_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İki ayrı fasulye fidesi. A • İlk → son: 1 yaprak → 2 yaprak B • İlk → son: 2 yaprak → 3 yaprak"
       },
       {
         "id": "T2-G3-FEN -HAREKE-08",
-        "question": "Bir tohumun çimlenebilmesi (filiz verebilmesi) için hangi şartların sağlanması gerekir?",
+        "question": "İki aynı çeşit fidenin toprağı ve aldığı su aynı, fakat biri pencereye yakın diğeri uzakta. Sınıf yalnız yer farkının etkisini görmek istiyor. Hangisi karşılaştırmayı zorlaştırır?",
         "choices": [
-          "Sadece karanlık bir ortam",
-          "Sadece bol miktarda rüzgar",
-          "Uygun sıcaklık, nem (su) ve hava"
+          "İkisini de aynı gün ölçmek",
+          "İkisine de aynı büyüklükte saksı vermek",
+          "Uzağa konan fideye daha çok su vermek"
         ],
         "correctAnswer": 2,
-        "explanation": "Çimlenme için tohumun suya, havaya ve uygun sıcaklığa ihtiyacı vardır. Yalnız karanlık veya rüzgâr yeterli değildir.",
+        "explanation": "Yerle birlikte su miktarı da değişirse farkın hangisinden kaynaklandığı ayırt edilemez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu5_canlilar_dunyasi_8",
@@ -13008,33 +13024,35 @@
       },
       {
         "id": "T2-G3-FEN -HAREKE-09",
-        "question": "Nesli tükenme tehlikesi altında olan canlıları korumak için ne yapılmalıdır?",
+        "question": "Deneme kartları canlıya zarar vermeden yapılan gözlemleri anlatıyor. Hangisi iki farklı duyu aracılığıyla aynı nesne hakkında bilgi verir?",
         "choices": [
-          "Doğal yaşam alanları tahrip edilip yerlerine binalar yapılmalıdır.",
-          "Doğal parklar kurularak koruma altına alınmalı ve avlanmaları yasaklanmalıdır.",
-          "Onları avlamak serbest bırakılmalıdır."
+          "A ve B",
+          "B ve C",
+          "A ve C"
         ],
-        "correctAnswer": 1,
-        "explanation": "Korunan alanlar habitatları sürdürür; avlanmanın sınırlanması tehdit altındaki türlerin yaşamasına yardım eder.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "A ve C aynı oyuncağı anlatır: rengi görülmüş, hareket sesi işitilmiş. B başka bir nesnedir.",
+        "image": "images/tests/g3-living-same-object-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu5_canlilar_dunyasi_9",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Gözlem masasından notlar. A: Oyuncağın kırmızı rengi görüldü. B: Kutunun köşeleri görüldü. C: Oyuncak dönerken sesi duyuldu."
       },
       {
         "id": "T2-G3-FEN -HAREKE-10",
-        "question": "Bir canlının dışarıdan gelen bir etkiye cevap vermesine \"tepki\" denir. Aşağıdakilerden hangisi bir bitkinin uyarılara verdiği tepkiye örnektir?",
+        "question": "Bir öğrenci yalnız A kaydını kullanıp ‘Bu türde yaprak hep 6. gün çıkar’ diyor. Diğer kayıtlar hangi daha sağlam sonucu destekler?",
         "choices": [
-          "Rüzgarın yaprakları dökmesi",
-          "Ağacın dallarının kesilmesi",
-          "Ayçiçeği bitkisinin (Günebakan) gün içinde yüzünü Güneş'e doğru dönmesi"
+          "Her fidede yaprak 6. gün çıkar.",
+          "İzlenen fidelerin yaprağı farklı günlerde görüldü.",
+          "Yaprak görünmesi kayıtlarda hiç yok."
         ],
-        "correctAnswer": 2,
-        "explanation": "Ayçiçeği ışık yönüne tepki olarak yön değiştirebilir. Rüzgârın yaprak dökmesi veya dalın kesilmesi dıştan zorlamadır.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "A’daki ilk yaprak 6. gün, B’deki 8. gün kaydedilmiş. Bu yüzden her fidenin 6. günde yaprak verdiği söylenemez.",
+        "image": "images/tests/g3-living-different-days-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu5_canlilar_dunyasi_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Aynı türden iki fide. Fide A: İlk yaprak 6. gün görüldü. Fide B: İlk yaprak 8. gün görüldü."
       }
     ]
   },
