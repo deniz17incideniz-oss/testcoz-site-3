@@ -158,6 +158,67 @@
     }
   }
 
+  // Work only with the questions and answers from this result. Never submit a second score.
+  function attachRetry(resultArea, reviewIndexes) {
+    if (!reviewIndexes.length) return;
+    const review = resultArea.querySelector('#wrongReview');
+    const entries = [...review.querySelectorAll('.wrong-item')];
+    const panel = document.createElement('div');
+    panel.className = 'retry-panel';
+    const status = document.createElement('p');
+    status.setAttribute('role','status');
+    status.textContent = 'Yalnız bu sonuç ekranında tekrar yapabilirsin. İlk puanın değişmez.';
+    const toggle = document.createElement('button');
+    toggle.type = 'button';
+    toggle.className = 'btn btn-outline';
+    toggle.textContent = 'Yanlış ve boş soruları tekrar çöz';
+    panel.append(toggle, status);
+    review.querySelector('h2').after(panel);
+    let active = false;
+    const completed = new Set();
+    const update = () => {
+      status.textContent = 'Tekrarda doğru çözülen soru sayısı ' + completed.size + ' / ' + entries.length + '. İlk puanın değişmez.';
+    };
+    const groups = entries.map((entry,i) => {
+      const question = test.questions[reviewIndexes[i]];
+      const group = document.createElement('div');
+      group.className = 'retry-choices';
+      group.hidden = true;
+      const message = document.createElement('p');
+      message.setAttribute('role','status');
+      question.choices.forEach((choice,index) => {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'btn btn-outline';
+        button.textContent = String.fromCharCode(65 + index) + ') ' + choice.replaceAll('**','');
+        button.addEventListener('click', () => {
+          if (completed.has(i)) return;
+          if (index !== question.correctAnswer) {
+            message.textContent = 'Bu seçenek doğru değil. Bir kez daha dene.';
+            return;
+          }
+          completed.add(i);
+          message.textContent = 'Doğru! ' + question.explanation.replaceAll('**','');
+          group.querySelectorAll('button').forEach(b => b.disabled = true);
+          update();
+        });
+        group.append(button);
+      });
+      group.append(message);
+      entry.append(group);
+      return group;
+    });
+    toggle.addEventListener('click', () => {
+      active = !active;
+      groups.forEach((group,i) => {
+        entries[i].querySelectorAll(':scope > dl, :scope > p').forEach(node => node.hidden = active);
+        group.hidden = !active;
+      });
+      toggle.textContent = active ? 'İlk cevaplarımı ve çözümleri göster' : 'Yanlış ve boş soruları tekrar çöz';
+      update();
+    });
+  }
+
   async function saveResultIfPossible(summary) {
     const statusBox = document.getElementById("resultSaveStatus");
     if (!statusBox || !test || !test.slug) return;
@@ -252,6 +313,7 @@
       '<p>' + correct + ' doğru yaptın. Toplam ' + test.questions.length + ' sorudan ' + reviewIndexes.length + ' soruyu yeniden inceleyebilirsin.</p>' +
       '<div class="result-actions">' + (reviewIndexes.length ? '<a class="btn btn-primary" href="#wrongReview" id="reviewAnswers">Yanlışlarını Öğren</a>' : '') + '<button type="button" class="btn btn-primary" id="restartTest">Testi Tekrar Çöz</button>' +
       continuationLinks() + '<a href="index.html" class="btn btn-outline">Ana Sayfaya Dön</a><a href="' + topicUrl() + '" class="btn btn-outline">Ders Sayfasına Dön</a></div></div>' + reviews;
+    attachRetry(resultArea,reviewIndexes);
     resultArea.insertAdjacentHTML("afterbegin", '<div id="resultSaveStatus" class="result-save-note">Sonuç kaydı kontrol ediliyor…</div>');
     saveResultIfPossible({ correct, wrong: wrongIndexes.length, empty, wrongQuestionIds, blankQuestionIds, wrongSkills, blankSkills, wrongQuestionTypes, blankQuestionTypes });
     document.getElementById("restartTest").addEventListener("click", function () {
