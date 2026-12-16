@@ -84,7 +84,7 @@
     }).join("");
 
     document.getElementById("questionArea").innerHTML = '<div class="question-card">' + image +
-      '<p class="question-text" tabindex="-1">' + formatQuestionText(question.question) + '</p><div class="question-audio" aria-label="Sesli okuma"></div><div class="options-grid">' + choices + '</div>' +
+      '<p class="question-text" tabindex="-1">' + formatQuestionText(question.question) + '</p><div class="question-audio" role="group" aria-label="Sesli okuma"></div><div class="options-grid">' + choices + '</div>' +
       (learningMode ? '<div id="learningFeedback" role="status" aria-live="polite"></div>' : '') +
       '<a class="report-question" href="mailto:iletisim@testcoz.pro?subject=' + encodeURIComponent('Soruda hata bildirimi') + '&amp;body=' + encodeURIComponent('Sınıf: '+classLevel+'\nDers: '+subject.name+'\nKonu: '+topic.name+'\nZorluk: '+difficulty+'\nTest: '+testNumber+'\nSoru: '+(currentIndex+1)+'\nSoru kimliği: '+question.id+'\nHata açıklaması: ') + '">Soruda hata mı var?</a>' +
       '<div class="test-nav"><button type="button" class="btn btn-outline btn-sm" id="previousQuestion"' + (currentIndex === 0 ? " disabled" : "") + '>← Önceki</button>' +
