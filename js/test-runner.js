@@ -244,7 +244,7 @@
     document.querySelector("[role=progressbar]").setAttribute("aria-valuenow", "100");
     resultArea.setAttribute("tabindex", "-1");
     const motivation = percentage >= 80 ? "Harika ilerliyorsun!" : percentage >= 60 ? "Güzel gidiyor, biraz daha çalışmayla çok daha iyi olacak!" : "Her deneme öğrenmenin bir parçası; yeniden deneyebilirsin!";
-    resultArea.innerHTML = '<div class="result-card"><div class="result-emoji">' + (percentage >= 80 ? "🏆" : percentage >= 60 ? "👍" : "💪") + '</div>' +
+    resultArea.innerHTML = '<div class="result-card"><div class="result-emoji"><img src="/images/studio/chart.svg" alt="" width="96" height="68"></div>' +
       '<div class="result-score">%' + percentage + '</div><div class="result-label">' + motivation + '</div>' +
       '<div class="result-stats"><div class="result-stat"><div class="result-stat-val val-correct">' + correct + '</div><div class="result-stat-lbl">Doğru</div></div>' +
       '<div class="result-stat"><div class="result-stat-val val-wrong">' + wrongIndexes.length + '</div><div class="result-stat-lbl">Yanlış</div></div>' +

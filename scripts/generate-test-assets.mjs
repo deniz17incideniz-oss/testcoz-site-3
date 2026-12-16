@@ -4,6 +4,8 @@ import vm from "node:vm";
 import { renderLearningVisual } from "./render-learning-visual.mjs";
 import { getTopicMeta } from "../data/topic-meta.mjs";
 
+const links = {window:{}};
+vm.runInNewContext(fs.readFileSync("js/learning-links.js", "utf8"), {...links, URLSearchParams});
 const context = { window: {} };
 vm.createContext(context);
 vm.runInContext(fs.readFileSync("data/test-normalizer.js", "utf8"), context);
@@ -118,6 +120,8 @@ function pageHtml(test) {
   const label = test.difficulty.charAt(0).toLocaleUpperCase("tr-TR") + test.difficulty.slice(1);
   const lower = label.toLocaleLowerCase("tr-TR");
   const runnerUrl = `../test.html?${query.replaceAll("&", "&amp;")}`;
+  const workshop = links.window.TestCozLearningLinks.workshop(test.classLevel,test.subject,test.topic);
+  const workshopLink = workshop ? ' <a href="' + workshop.replaceAll('&','&amp;') + '">Atölyede keşfet</a>' : '';
   const worksheetUrl = `../calisma-kagidi.html?${query.replaceAll("&", "&amp;")}`;
   const subjectUrl = `../ders/${test.classLevel}-sinif-${test.subject}.html`;
   return `<!doctype html>
@@ -140,7 +144,7 @@ function pageHtml(test) {
       <span class="eyebrow">${test.classLevel}. Sınıf ${esc(test.subjectName)} • ${label} Seviye • ${test.questions.length} Soru</span>
       <h1>${test.classLevel}. Sınıf ${esc(test.subjectName)} ${esc(test.topicName)} ${label} Test ${test.testNumber}</h1>
       <div class="test-landing-actions"><a class="btn btn-primary btn-lg" href="${runnerUrl}">Teste Başla</a><a class="btn btn-secondary btn-lg" href="${subjectUrl}">Konuya Geri Dön</a></div>
-      <p class="study-access-links"><a href="${runnerUrl}&amp;mod=ogrenme">Öğrenme modunda çöz</a> <a href="${worksheetUrl}">Çalışma kâğıdını hazırla</a></p>
+      <p class="study-access-links"><a href="${runnerUrl}&amp;mod=ogrenme">Öğrenme modunda çöz</a> <a href="${worksheetUrl}">Çalışma kâğıdını hazırla</a>${workshopLink}</p>
       <p>${esc(meta.description)}</p>
       <h2>Bu testte neler var?</h2>
       <ul><li>Soru sayısı: ${test.questions.length}</li><li>Seviye: ${label}</li><li>Ders: ${esc(test.subjectName)}</li><li>Konu: ${esc(test.topicName)}</li><li>Yaklaşık süre: ${minutes} dakika; bu bir süre sınırı değildir.</li></ul>

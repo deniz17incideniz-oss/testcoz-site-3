@@ -32,7 +32,26 @@
     if (start <= 3) setOptions(difficultySelect, ['kolay', 'orta', 'zor'].filter(d => topicTests.some(t => t.difficulty === d)).map(d => [d, labels[d]]), preferred[3]);
     if (start <= 4) setOptions(numberSelect, unique(topicTests.filter(t => t.difficulty === difficultySelect.value).map(t => t.testNumber)).sort((a, b) => a - b).map(n => [n, 'Test ' + n]), preferred[4]);
   }
+  const levels = document.getElementById('levels');
+  const overrides = new Map();
+  const counts = params.has('adetler') ? params.get('adetler').split(',') : null;
+  (params.get('ekKonular') || '').split(',').forEach((id,i) => {
+    if (counts?.[i]) overrides.set(id, counts[i]);
+  });
   function renderExtra(preferred) {
+    levels.replaceChildren();
+    for (const option of gradeSelect.options) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = option.text;
+      button.setAttribute('aria-pressed',String(option.selected));
+      button.onclick = () => {
+        gradeSelect.value = option.value;
+        gradeSelect.dispatchEvent(new Event('change',{bubbles:true}));
+        levels.children[gradeSelect.selectedIndex].focus();
+      };
+      levels.append(button);
+    }
     extraTopics.replaceChildren();
     const grade = Number(gradeSelect.value);
     const subject = catalog.grades[grade]?.subjects.find(item => item.id === subjectSelect.value);
@@ -43,13 +62,25 @@
       const label = document.createElement('label');
       const input = document.createElement('input');
       input.type = 'checkbox'; input.value = topic.id; input.checked = preferred.includes(topic.id);
-      label.append(input, document.createTextNode(topic.name)); extraTopics.append(label);
+      label.append(input, document.createTextNode(topic.name));
+      const count = document.createElement('input');
+      count.type = 'number'; count.min = 1; count.max = 10;
+      count.setAttribute('aria-label',topic.name + ' soru sayısı');
+      count.placeholder = questionLimit.value;
+      count.value = overrides.get(topic.id) || '';
+      count.hidden = count.disabled = !input.checked;
+      input.onchange = () => {count.hidden = count.disabled = !input.checked;};
+      count.oninput = () => overrides.set(topic.id, count.value);
+      const row = document.createElement('div');
+      row.append(label,count);
+      extraTopics.append(row);
     });
     if (!available.length) extraTopics.textContent = 'Bu seçim için başka uygun konu bulunmuyor.';
   }
   updateSelectors(0, initial);
   renderExtra((params.get('ekKonular') || '').split(',').filter(Boolean));
   controls.forEach((control, index) => control.addEventListener('change', () => {
+    if (index <= 1) overrides.clear();
     const selected = index <= 1 ? [] : [...extraTopics.querySelectorAll('input:checked')].map(input => input.value);
     if (index < 4) updateSelectors(index + 1, []);
     renderExtra(selected);
@@ -62,11 +93,25 @@
     const selected = [...extraTopics.querySelectorAll('input:checked')].map(input => input.value);
     if (selected.length) next.set('ekKonular', selected.join(','));
     if (limit !== 10) next.set('soruSayisi', String(limit));
-    location.href = 'calisma-kagidi.html?' + next.toString();
+    if (selected.some(id => overrides.get(id))) next.set('adetler',selected.map(id => overrides.get(id) || '').join(','));
+    for (const id of ['includeAnswers','includeExplanations']) {
+      if (document.getElementById(id).checked) next.set(id,'1');
+    }
+    location.href = 'calisma-kagidi.html?' + next.toString() + '#preview';
   });
 
-  if (!params.has('sinif')) {
-    status.textContent = 'Yukarıdan bir test seçerek çalışma kâğıdını hazırlayabilirsin.';
+  questionLimit.oninput = () => extraTopics.querySelectorAll('input[type=number]').forEach(el => {el.placeholder = questionLimit.value;});
+  const print = document.getElementById('printButton');
+  document.getElementById('selector').addEventListener('input', event => {
+    if (event.target.closest('.print-controls')) return;
+    document.getElementById('sheet').hidden = true;
+    document.getElementById('blank').hidden = false;
+    print.disabled = true;
+    status.textContent = 'Yeni seçimi görmek için “Testi göster” düğmesine bas.';
+  });
+  gradeSelect.addEventListener('change', () => gradeSelect.dispatchEvent(new Event('input',{bubbles:true})));
+  if (!params.has('sinif') || !document.getElementById('questions')) {
+    status.textContent = 'Bir test seçerek çalışma kâğıdını hazırlayabilirsin.';
     return;
   }
   const tests = window.TestCozTestNormalizer.normalizeAllTests(window.TESTCOZ_TESTS || []);
@@ -80,17 +125,23 @@
   const gradeInfo = catalog.grades[grade];
   const subject = gradeInfo && gradeInfo.subjects.find(s => s.id === params.get('ders'));
   const topic = subject && subject.topics.find(t => t.id === params.get('konu'));
-  if (!gradeInfo || !subject || !topic || new Set(requestedTopics).size !== requestedTopics.length || extras.length > subject.topics.length || (rawLimit !== null && !/^(?:[1-9]|10)$/.test(rawLimit)) || selectedTests.some(test => !test || !test.questions.length)) {
+  if ((counts && (counts.length !== extras.length || counts.some(n => n && !/^(?:[1-9]|10)$/.test(n)))) || !gradeInfo || !subject || !topic || new Set(requestedTopics).size !== requestedTopics.length || extras.length > subject.topics.length || (rawLimit !== null && !/^(?:[1-9]|10)$/.test(rawLimit)) || selectedTests.some(test => !test || !test.questions.length)) {
     status.textContent = 'Bu test bulunamadı. Yukarıdan mevcut bir test seçebilirsin.';
     return;
   }
   const limit = rawLimit ? Number(rawLimit) : 10;
+  const limits = [limit, ...extras.map((_,i) => Number(counts?.[i] || limit))];
   const seen = new Set();
-  const selectedQuestions = selectedTests.flatMap(test => test.questions.slice(0, limit)).filter(question => {
+  const selectedQuestions = selectedTests.flatMap((test,i) => test.questions.slice(0, limits[i])).filter(question => {
     if (seen.has(question.id)) return false;
     seen.add(question.id); return true;
   });
 
+  if (selectedQuestions.length !== limits.reduce((sum,n) => sum+n,0)) {
+    status.textContent = 'Yeterli sayıda farklı soru bulunamadı. Soru sayısını azalt.';
+    return;
+  }
+  document.getElementById('blank').hidden = true;
   function element(tag, className, text) {
     const node = document.createElement(tag);
     if (className) node.className = className;
@@ -141,6 +192,8 @@
   ['Answers', 'Explanations'].forEach(name => {
     const checkbox = document.getElementById('include' + name);
     const section = document.getElementById(name.toLowerCase());
+    checkbox.checked = params.get(checkbox.id) === '1';
+    section.hidden = !checkbox.checked;
     checkbox.addEventListener('change', () => { section.hidden = !checkbox.checked; });
   });
   const printButton = document.getElementById('printButton');
@@ -151,6 +204,7 @@
     image.addEventListener('load', () => resolve(true), { once: true });
     image.addEventListener('error', () => resolve(false), { once: true });
   }))).then(results => {
+    if (document.getElementById('sheet').hidden) return;
     if (results.every(Boolean)) { status.textContent = 'Çalışma kâğıdı hazır.'; printButton.disabled = false; }
     else status.textContent = 'Bir veya daha fazla soru görseli yüklenemedi. Eksik görselle yazdırmamak için bağlantını kontrol edip sayfayı yenile.';
   });

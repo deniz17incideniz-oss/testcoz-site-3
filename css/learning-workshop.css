@@ -11,3 +11,41 @@
 .practice-counter{margin:0 0 .45rem;color:#45446c;font-size:.875rem;font-weight:700}
 .feedback.guided{background:#edf4ff;color:#243c63}
 #practice-form .actions button{min-height:44px}
+
+[hidden]{display:none!important}
+body{background:#f6f8fc;color:#17233d}
+.top nav a{display:inline-flex;align-items:center;min-height:44px}
+.intro{margin:24px 0 16px;padding:24px 4%;display:flex;align-items:center;justify-content:space-between;background:linear-gradient(110deg,#e7e5ff,#def6fa);border-radius:26px}
+.intro h1{font-size:clamp(1.65rem,4.5vw,2.6rem);color:#25255a;line-height:1.15}
+.intro .eyebrow{text-transform:uppercase}
+.tool-filter{display:grid;grid-template-columns:1fr 1fr 1.4fr auto;align-items:end;gap:12px;padding:16px;background:white;border:1px solid #dce2f2;border-radius:18px}
+.tool-filter label{display:grid;gap:6px;font-size:.9rem;font-weight:700;min-width:0}
+.tool-filter :is(input,select,button){font:inherit;background:#f9faff;border:1px solid #a4b0ce;border-radius:10px;min-height:44px;padding:8px;color:#192648;min-width:0;width:100%}
+.tool-filter button{cursor:pointer;font-weight:700;color:#4436a9;background:#efedff;border-color:transparent}
+#matches{color:#495577;font-size:.9rem;margin:12px 0}
+.tool-categories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.tool-categories section{margin:0;--ink:#154da4;--tint:#e7f1ff;display:flex;flex-direction:column}
+.tool-categories section:first-child{grid-column:1/-1}
+.tool-categories section:nth-child(2){--ink:#08685d;--tint:#ddf7ed}
+.tool-categories section:nth-child(3){--ink:#ad214c;--tint:#ffebf0}
+.tool-categories section:nth-child(4){--ink:#702aa4;--tint:#f3e8ff}
+.tool-categories h2{color:var(--ink);font-size:1.25rem}
+.tool-nav{gap:14px;flex:1}
+.tool-categories section:not(:first-child) .tool-nav{grid-template-columns:1fr}
+.tool-nav button,.tool-nav button[aria-pressed=true]{background:white;padding:13px;border-radius:20px;border:1px solid #dfe4f2;box-shadow:0 5px 14px #21376c08;gap:8px;min-width:0;transition:transform .16s}
+.tool-nav button:is(:hover,[aria-pressed=true]){border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.tool-nav button:hover{transform:translateY(-2px)}
+.tool-nav button .tool-icon{background:var(--tint);width:100%;display:grid;place-items:center;height:112px;border-radius:13px}
+.tool-icon img{height:98px;width:100%;max-width:160px}
+.tool-nav button span{font-size:1.1rem}
+.tool-nav button small{font-size:.89rem}
+.tool-nav button b{color:white;background:var(--ink);padding:10px 18px;border-radius:12px;font-size:.93rem}
+#pickAgain{display:inline-block;padding:18px 0 0;color:#483caa;font-weight:700}
+.workspace{border-top:5px solid #5145cd;scroll-margin-top:10px}
+.workspace .visual{background:linear-gradient(140deg,#eff5ff,#f3f1ff);border:1px solid #dedff7;border-radius:20px}
+.workspace .controls{padding:14px;border:1px solid #dde3f1;border-radius:18px}
+.workspace .mode button,.workspace .reset,.controls input,.controls select{min-height:44px}
+.workspace .mode button[aria-pressed=true]{background:#5145cd;color:white}
+@media(max-width:800px){.tool-categories{grid-template-columns:1fr}.tool-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.tool-filter{grid-template-columns:repeat(2,minmax(0,1fr))}.top{height:auto;flex-wrap:wrap;padding:10px 0}.top nav{display:flex;flex-wrap:wrap;gap:12px;font-size:.85rem}.intro img{width:24%;height:auto}.intro{margin:10px 0;padding:15px}.tool-nav button,.tool-nav button[aria-pressed=true]{padding:10px}.tool-nav{gap:10px}.workspace .controls{padding:10px}.tool-nav button span{font-size:1rem}.tool-nav button .tool-icon{height:88px}.tool-icon img{height:80px}.tool-filter{gap:8px;padding:12px}.workspace{padding:12px}}
+@media(prefers-reduced-motion:reduce){.tool-nav button{transition:none}.tool-nav button:hover{transform:none}}
+@media(max-width:380px){.layout,.controls,.control,.visual,.workspace-head>*{min-width:0}.workspace .controls{padding:6px}.control{flex-wrap:wrap}.control input,.control select{max-width:100%}.workspace .visual svg{max-width:100%}.workspace .visual{padding:6px}}

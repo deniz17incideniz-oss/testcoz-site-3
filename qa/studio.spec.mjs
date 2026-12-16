@@ -1,0 +1,33 @@
+import {test,expect} from '@playwright/test';
+test('worksheet landing to mixed counts, answer key and safe edit',async({page})=>{
+  await page.goto('/calisma-kagitlari.html');
+  await page.locator('#levels button').last().click();
+  await page.selectOption('#subject','matematik');
+  await page.selectOption('#topic','kesirler');
+  await page.fill('#questionLimit','5');
+  for(const id of ['bolme','carpma']) await page.check('#extraTopics input[value="'+id+'"]');
+  await page.getByLabel('Çarpma soru sayısı').fill('10');
+  await page.check('#includeAnswers');
+  await page.click('#selector button');
+  await expect(page.locator('#questions>li')).toHaveCount(20);
+  await expect(page.locator('#answerList>li')).toHaveCount(20);
+  await expect(page.locator('#answers')).toBeVisible();
+  await expect(page.locator('#printButton')).toBeEnabled();
+  await page.fill('#questionLimit','3');
+  await expect(page.locator('#printButton')).toBeDisabled();
+  await expect(page.locator('#sheet')).toBeHidden();
+});
+test('workshop filters intersect and clear at 320px',async({page})=>{
+  await page.setViewportSize({width:320,height:568});
+  await page.goto('/ogren/index.html');
+  await page.selectOption('#level','1');
+  await page.selectOption('#course','Matematik');
+  await page.fill('#findTool','saat');
+  await expect(page.locator('[data-tool]:visible')).toHaveCount(1);
+  await page.click('[data-tool=clock]');
+  await expect(page).toHaveURL(/arac=clock/);
+  await page.fill('#findTool','kesir');
+  await expect(page.locator('[data-tool]:visible')).toHaveCount(0);
+  await page.click('#clearTools');
+  await expect(page.locator('[data-tool]:visible')).toHaveCount(11);
+});

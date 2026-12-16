@@ -12,6 +12,9 @@ const rel = (file) => path.relative(root, file).replaceAll("\\", "/");
 const htmlFiles = walk(root);
 const indexed = [];
 const thin = [];
+const samples = new Map();
+const actionPages = [];
+const shortUtilities = [];
 const errors = [];
 const links = new Map();
 
@@ -36,13 +39,35 @@ for (const file of htmlFiles) {
   });
   links.set(key, targets);
   const loaders = $("script[src*='pagead2.googlesyndication.com/pagead/js/adsbygoogle.js']");
+  if (loaders.length) errors.push(key + ": onay öncesi reklam betiği");
+  if (key === "index.html" && $('meta[name="google-adsense-account"]').attr("content") !== "ca-pub-1287455375559097") errors.push("Yayıncı doğrulama etiketi eksik");
   if (noindex && loaders.length) errors.push(`${key}: noindex sayfada AdSense loader var`);
   if (loaders.length > 1) errors.push(`${key}: birden fazla AdSense loader var`);
   if (loaders.length && !(loaders.attr("src") || "").includes("ca-pub-1287455375559097")) errors.push(`${key}: publisher uyuşmuyor`);
   if (noindex) continue;
   indexed.push(key);
   const words = $("main").text().replace(/\s+/g, " ").trim().match(/[\p{L}\p{N}]+/gu)?.length || 0;
-  if (words < 120) thin.push({ page: key, words });
+  if (key.startsWith('tests/')) {
+    const actions = $('.test-landing-actions a, .study-access-links a').toArray().map(el => new URL($(el).attr('href'), 'https://testcoz.pro/' + key));
+    const matches = url => {
+      const p = url.searchParams;
+      return key === 'tests/' + p.get('sinif') + '-sinif-' + p.get('ders') + '-' + p.get('konu') + '-' + p.get('zorluk') + '-test-' + p.get('test') + '.html';
+    };
+    const sample = $('.sample-question p').first().text().trim();
+    if (!sample || !actions.some(url => matches(url) && url.pathname === '/test.html' && !url.searchParams.has('mod')) ||
+        !actions.some(url => matches(url) && url.pathname === '/test.html' && url.searchParams.get('mod') === 'ogrenme') ||
+        !actions.some(url => matches(url) && url.pathname === '/calisma-kagidi.html')) {
+      errors.push(key + ': örnek veya ilgili çalışma bağlantısı eksik');
+    } else {
+      actionPages.push(key);
+      if (!samples.has(sample)) samples.set(sample, []);
+      samples.get(sample).push(key);
+    }
+  }
+  if (words < 120) {
+    const utility = $('#levels').length && $('#selector').length || $('[data-tool]').length && $('#tool-area').length;
+    (utility ? shortUtilities : thin).push({page:key,words});
+  }
 }
 
 const reachable = new Set(["index.html"]);
@@ -73,6 +98,9 @@ const report = {
   indexablePages: indexed.length,
   uniqueIndexablePages: new Set(indexed).size,
   thinPages: thin,
+  shortUtilities,
+  testPagesWithSampleAndActions: actionPages.length,
+  repeatedSampleGroups: [...samples.values()].filter(group => group.length > 1),
   orphanPages,
   trustPages,
   adsTxt: adsTxt === "google.com, pub-1287455375559097, DIRECT, f08c47fec0942fa0" ? "PASS" : "FAIL",

@@ -6,8 +6,8 @@
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://testcoz.pro/calisma-kagitlari.html">
   <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
+<link rel="stylesheet" href="css/worksheet.css"></head>
+<body class="paper-app">
   <a class="skip-link" href="#main-content">İçeriğe geç</a>
   <header class="site-header"><div class="header-inner">
     <a href="index.html" class="logo"><span class="logo-icon" aria-hidden="true">T</span><span class="logo-text">Test<span>Çöz</span></span></a>
@@ -16,10 +16,33 @@
   </div></header>
   <nav class="mobile-nav" id="mobileMenu" aria-label="Mobil menü"><a href="/index.html#siniflar">Test Çöz</a><a href="/ogren/index.html">Öğrenme Atölyesi</a><a href="/calisma-kagitlari.html">Çalışma Kâğıtları</a><a href="/panel.html">Gelişimim</a><a href="/rehber/index.html">Rehberler</a><a href="/giris.html" class="nav-account">Giriş Yap</a></nav>
   <main id="main-content" class="section">
-    <article class="container study-content">
-      <span class="eyebrow">Yazdır · Çöz · Tekrar et</span>
-      <h1>İlkokul çalışma kâğıtları</h1>
-      <p>1, 2, 3 ve 4. sınıf testlerinden birini seçerek kendi çalışma kâğıdını hazırla. Testteki sorular, seçenekler ve varsa görseller kâğıda eklenir. Kayıt olmadan seçim yapabilir, soruları kendi hızında çözebilirsin.</p>
+    <div class="paper-intro"><div><h1>Kendi çalışma kâğıdını hazırla!</h1><p>Konunu seç, önizle ve istediğin yerde çöz.</p></div><img alt="" width="160" height="112" src="/images/studio/paper.svg"></div><div class="paper-grid"><header class="toolbar">
+    <div class="toolbar-inner">
+
+
+
+      <h2>1. Sınıf ve ders</h2><div id="levels"></div><form id="selector" class="selector">
+        <label class="native-grade">Sınıf<select name="sinif" id="grade" required=""></select></label>
+        <label>Ders<select name="ders" id="subject" required=""></select></label>
+        <h2>2. Konu ve seviye</h2><label>Konu<select name="konu" id="topic" required=""></select></label>
+        <label>Seviye<select name="zorluk" id="difficulty" required=""></select></label>
+        <label>Test<select name="test" id="testNumber" required=""></select></label>
+
+      <label class="question-limit" for="questionLimit">Varsayılan soru sayısı<input type="number" id="questionLimit" min="1" max="10" step="1" value="10" required=""></label><fieldset class="extra-topics"><legend>Aynı dersten ek konular</legend><p>Her ek konu için farklı bir sayı seçebilirsin. Boş bırakırsan varsayılan sayı kullanılır.</p><div id="extraTopics"></div></fieldset><h2>3. Çıktı seçenekleri</h2><div class="print-controls">
+        <label><input type="checkbox" id="includeAnswers"> Cevap anahtarını ekle</label>
+        <label><input type="checkbox" id="includeExplanations"> Açıklamaları ekle</label>
+
+      </div><button type="submit" form="selector">Testi göster</button></form>
+
+
+
+
+
+    </div>
+  </header><div class="paper-preview" id="preview"><div class="preview-tools"><strong>A4 önizleme</strong><button type="button" id="printButton" disabled="">Yazdır / PDF olarak kaydet</button></div><p id="status" role="status" aria-live="polite"></p><div id="blank"><img alt="" width="160" height="112" src="/images/studio/paper.svg"><h2>Önce bir test seç</h2><p>“Testi göster” düğmesiyle soruları ve görselleri burada inceleyebilirsin.</p></div><div id="sheet" hidden=""></div><p class="help">PDF için açılan yazdırma penceresinde hedef olarak “PDF olarak kaydet” seçeneğini belirle.</p></div></div><details class="paper-guide"><summary><article class="container study-content">
+
+
+
       <p><a class="btn btn-primary btn-lg" href="calisma-kagidi.html">Çalışma kâğıdı hazırla</a></p>
       <h2>Nasıl hazırlanır?</h2>
       <ol><li>Sınıfını, dersini ve çalışmak istediğin konuyu seç.</li><li>Seviye ve test seçimini yapıp “Testi göster” düğmesine bas.</li><li>İstersen cevap anahtarını veya açıklamaları ayrı olarak ekle.</li><li>“Yazdır / PDF olarak kaydet” düğmesine bas. PDF için açılan pencerede hedef olarak “PDF olarak kaydet” seç.</li></ol>
@@ -28,9 +51,10 @@
       <h2>Veliler ve öğretmenler için</h2>
       <p>Çalışma kâğıtları kısa bir tekrar etkinliği veya birlikte değerlendirme için kullanılabilir. Soruları seçerken öğrencinin ders kitabını, öğretmeninin yönlendirmesini ve hazır olduğu seviyeyi dikkate alın. İsim ve tarih alanları kâğıda elle doldurulur; bu alanlar siteye gönderilmez.</p>
       <p><a href="index.html#siniflar">Sınıfına göre testlere dön</a> · <a href="rehber/yanlis-sorulardan-ogrenme-yontemi.html">Yanlışlardan öğrenme rehberi</a></p>
-    </article>
+    </article></summary></details>
   </main>
   <footer class="site-footer"><div class="container"><p>1–4. sınıf öğrencileri için konu testleri ve çalışma araçları.</p><p><a href="gizlilik-politikasi.html">Gizlilik</a> · <a href="kullanim-sartlari.html">Kullanım şartları</a> · <a href="iletisim.html">İletişim</a></p><p class="footer-note">1–4. sınıf öğrencileri için seviyeli ve açıklamalı ilkokul testleri. testcoz.pro, Millî Eğitim Bakanlığı’nın resmî sitesi değildir.</p></div></footer>
   <script src="js/main.js" defer=""></script>
 
-</body></html>
+
+<script src="js/utils.js"></script><script src="data/catalog.js"></script><script src="data/quick-test-manifest.js"></script><script src="js/worksheet.js"></script></body></html>

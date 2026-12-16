@@ -95,6 +95,8 @@
     const actions = document.createElement('div'); actions.className = 'result-actions';
     const slug = `${item.classLevel}-sinif-${item.subject}-${item.topic}-${item.difficulty}-test-${item.testNumber}`;
     const params = new URLSearchParams({ sinif:String(item.classLevel), ders:item.subject, konu:item.topic, zorluk:item.difficulty, test:String(item.testNumber) });
+    const workshop = window.TestCozLearningLinks?.workshop(item.classLevel,item.subject,item.topic);
+    if (workshop) actions.append(link('Atölyede keşfet',workshop));
     actions.append(link('Teste git', `tests/${slug}.html`), link('Çalışma kâğıdı', `calisma-kagidi.html?${params}`));
     li.append(heading, meta, actions); list.append(li);
   }
