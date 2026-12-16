@@ -279,7 +279,7 @@
     const back = document.getElementById("testBackLink");
     if (back) back.href = topicUrl();
     renderPurpose();
-    if (window.TestCozFavorites) {
+    if (!learningMode && window.TestCozFavorites) {
       const favoriteBox = document.createElement('section');
       favoriteBox.setAttribute('aria-label', 'Test favorileri');
       document.getElementById('testPurposeBox').after(favoriteBox);
