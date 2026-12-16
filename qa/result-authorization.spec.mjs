@@ -68,3 +68,10 @@ test('normal and personal tests still accept blank answers and score using serve
   const personal=await submit({personalTestId:personalId,questionIds:ids,answers});
   expect(personal.status).toBe(200);expect(personal.body.result.blankCount).toBe(1);expect(personal.body.result.correctCount).toBe(9);
 });
+
+test('changed session cannot save a resumed result', async()=>{
+  const answers=baseTest.questions.map(q=>q.correctAnswer);
+  const rejected=await submit({testSlug:baseTest.slug,answers,resumeScope:'X'.repeat(43)});
+  expect(rejected.status).toBe(409);
+  expect(writes).toBe(0);
+});

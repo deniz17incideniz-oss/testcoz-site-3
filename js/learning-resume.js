@@ -1,6 +1,6 @@
 (function () {
   'use strict';
-  const KEY = 'testcoz-learning-resume-v1';
+
   const EPOCH = 'testcoz-resume-auth-epoch-v1';
   const MAX_AGE = 24 * 60 * 60 * 1000;
 
@@ -25,8 +25,8 @@
     return digest(new TextEncoder().encode(JSON.stringify([1, test.slug, questions, imageHashes])));
   }
 
-  function validRecord(record, test) {
-    return record && record.version === 1 && record.slug === test.slug && record.mode === 'learning' &&
+  function validRecord(record, test, mode) {
+    return record && record.version === 1 && record.slug === test.slug && record.mode === mode &&
       typeof record.scope === 'string' && typeof record.fingerprint === 'string' &&
       Number.isFinite(record.updatedAt) && Date.now() >= record.updatedAt && Date.now() - record.updatedAt <= MAX_AGE &&
       Number.isInteger(record.index) && record.index >= 0 && record.index < test.questions.length &&
@@ -36,9 +36,12 @@
   }
 
   function start(options) {
+    const normal = options.normal === true;
+    const mode = normal ? 'normal' : 'learning';
+    const KEY = normal ? 'testcoz-normal-resume-v1' : 'testcoz-learning-resume-v1';
     const { test, container, getState, restore, clearAnswers, questionArea } = options;
     const box = document.createElement('section');
-    box.className = 'learning-resume';
+    box.className = normal ? 'normal-resume' : 'learning-resume';
     box.setAttribute('aria-label', 'Kaldığın yerden devam');
     container.after(box);
     const message = document.createElement('p');
@@ -80,11 +83,18 @@
       try {
         if (readEpoch() !== observedEpoch) return unavailable('Oturum değiştiği için bu sekmedeki kayıt temizlendi.');
         const state = getState();
-        sessionStorage.setItem(KEY, JSON.stringify({ version:1, slug:test.slug, mode:'learning', scope,
+        sessionStorage.setItem(KEY, JSON.stringify({ version:1, slug:test.slug, mode, scope,
           fingerprint:version, index:state.index, answers:state.answers, updatedAt:Date.now() }));
       } catch (_) { unavailable('Bu sekmede kayıt yapılamıyor. Önceki cevaplar temizlendi.'); }
     }
-    function finish() { lifecycle++; enabled = false; forget(); controls.replaceChildren(); message.textContent = 'Çalışma tamamlandı; bu sekmedeki devam kaydı temizlendi.'; }
+    function finish() {
+      lifecycle++;
+      const saved = enabled;
+      enabled = false;
+      if (!normal || saved) forget();
+      controls.replaceChildren();
+      message.textContent = normal && !saved ? '' : 'Çalışma tamamlandı; bu sekmedeki devam kaydı temizlendi.';
+    }
     function reset() { lifecycle++; enabled = false; version = null; forget(); controls.replaceChildren();
       message.textContent = 'Yeni çalışma başladı; kaldığın yeri hatırlatmak için tekrar seçim yapabilirsin.';
       offer();
@@ -125,7 +135,13 @@
         observedEpoch = readEpoch();
         const raw = sessionStorage.getItem(KEY);
         record = raw ? JSON.parse(raw) : null;
-        if (record && !validRecord(record, test)) { forget(); record = null; }
+        if (normal && record?.slug !== test.slug && record?.mode === mode && Date.now() - record.updatedAt <= MAX_AGE) record = null;
+        if (record && !validRecord(record, test, mode)) { forget(); record = null; }
+        if (normal && !record) {
+          message.textContent = 'Giriş yaptıysan bu testi 24 saat boyunca aynı sekmede sürdürebilirsin. Yeni bir normal test kaydı öncekini değiştirir.';
+          offer();
+          return;
+        }
         if (record) { hideAnswers(); message.textContent = 'Önceki çalışmayı açmadan önce oturum doğrulanıyor…'; }
         scope = await verify(null, observedEpoch);
         if (operation !== lifecycle) return;
@@ -140,7 +156,7 @@
           forget(); showAnswers(); message.textContent = 'Oturum veya test içeriği değiştiği için eski kayıt temizlendi.'; offer(); return;
         }
         version = currentVersion;
-        message.textContent = 'Bu sekmede yarım kalan bir öğrenme çalışması bulundu. Devam edebilir veya yeniden başlayabilirsin.';
+        message.textContent = normal ? 'Bu sekmede yarım kalan bir test bulundu.' : 'Bu sekmede yarım kalan bir öğrenme çalışması bulundu. Devam edebilir veya yeniden başlayabilirsin.';
         button('Kaldığım yerden devam et', async function () {
           const operation = ++lifecycle;
           controls.replaceChildren(); message.textContent = 'Oturum yeniden doğrulanıyor…';
@@ -186,7 +202,7 @@
       } catch (_) { if (operation === lifecycle) unavailable('Oturum veya test içeriği doğrulanamadı. Önceki cevaplar temizlendi.'); }
     });
     initialize();
-    return { save, finish, reset };
+    return { save, finish, reset, activeScope: () => enabled ? scope : undefined };
   }
   window.TestCozLearningResume = { start };
 })();
