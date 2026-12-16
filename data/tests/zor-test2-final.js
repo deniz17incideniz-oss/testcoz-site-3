@@ -12731,14 +12731,14 @@
     "questions": [
       {
         "id": "T2-G3-FEN -MADDEY-01",
-        "question": "Yağmurdan sonra eğimli bir yoldaki toprağın dereye taşındığı görülüyor. Bu olayda toprağı taşıyan nedir?",
+        "question": "Bir müze etiketi ‘Bu kayaçta kuvars ve feldispat var’ diyor. Hangi düşünce bu örnek için doğrudur?",
         "choices": [
-          "Akan su",
-          "Güneş ışığı",
-          "Yolun rengi"
+          "Kayaç örneğinde birden çok mineral kaydedilmiş.",
+          "Örnek yalnız kuvarstan oluşmuş.",
+          "Kuvars ve feldispat aynı mineralin iki adıdır."
         ],
         "correctAnswer": 0,
-        "explanation": "Yağmur suyu eğim boyunca akarken gevşek toprağı da sürükler.",
+        "explanation": "Etikette iki ayrı mineral adı yer alıyor. Bu nedenle örnekte birden çok mineral kaydedilmiş.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu4_isik_ve_ses_1",
@@ -12746,29 +12746,30 @@
       },
       {
         "id": "T2-G3-FEN -MADDEY-02",
-        "question": "Bir öğrenci aynı büyüklükteki iki taşı inceliyor: biri pürüzlü, diğeri düzdür. Hangi gözlem taşların bir özelliğini karşılaştırır?",
+        "question": "Hangi iki yüzeyde birer kabuk izi var ama ayak izi sayıları farklı?",
         "choices": [
-          "İkisinin aynı yerde bulunması",
-          "Yüzeylerinin farklı olması",
-          "İkisinin de yarın yağmur yağdırması"
+          "A ve C",
+          "A ve B",
+          "B ve C"
         ],
         "correctAnswer": 1,
-        "explanation": "Pürüzlü ve düz oluşları dokunma veya görmeyle gözlenebilen yüzey özellikleridir.",
-        "image": null,
+        "explanation": "A ve B’de birer kabuk izi var. A’daki tek ayak izine karşı B’de iki ayak izi görülüyor. C’de kabuk izi yok.",
+        "image": "images/tests/g3-earth-compare-surfaces-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu4_isik_ve_ses_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Fosil izleri: üç örnek. Yüzey A: kabuk izi, ayak izi. Yüzey B: kabuk izi, ayak izi, ayak izi. Yüzey C: ayak izi, ayak izi."
       },
       {
         "id": "T2-G3-FEN -MADDEY-03",
-        "question": "Bir akarsu kenarında büyük taşların yanında küçük, yuvarlak çakıllar görülüyor. Hangisi çakılların yuvarlaklaşmasını açıklayabilir?",
+        "question": "Bir kayaç örneğinde görülen iri tanelerin benzerlerini başka bir örnekte arayacaklar. Sonuçların karşılaştırılabilir olması için ne yapmalılar?",
         "choices": [
-          "Her gün boyanmaları",
-          "Güneşin onları bir anda eritmesi",
-          "Suyla taşınırken başka taşlara sürtünmeleri"
+          "Birini büyüteçle, diğerini uzaktan incelemeliler.",
+          "Her örneği aynı büyütmede inceleyip tane görünüşünü yazmalılar.",
+          "Yalnız en açık renkli kayacın adını yazmalılar."
         ],
-        "correctAnswer": 2,
-        "explanation": "Suyla sürüklenen parçalar çarpışıp sürtünerek köşelerini kaybedebilir.",
+        "correctAnswer": 1,
+        "explanation": "Aynı büyütme iki örnekteki ayrıntıları benzer biçimde gösterir. Görülen taneleri kaydetmek karşılaştırmanın kanıtını sağlar.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu4_isik_ve_ses_3",
@@ -12776,29 +12777,30 @@
       },
       {
         "id": "T2-G3-FEN -MADDEY-04",
-        "question": "Bir öğrenci toprak örneğinde küçük taşlar ve kurumuş yaprak parçaları görüyor. Bu gözlemden hangisi çıkarılabilir?",
+        "question": "İki müze kaydını birleştirip ‘hangi fosilin nerede bulunduğunu’ yazmak istiyorlar. Hangi iki kayıt bu işi birlikte yapar?",
         "choices": [
-          "Toprak farklı parçalar içerebilir.",
-          "Toprak yalnız sudan oluşur.",
-          "Bütün topraklar aynı renktedir."
+          "A ve B",
+          "A ve C",
+          "B ve C"
         ],
         "correctAnswer": 0,
-        "explanation": "Örnekte taş ve yaprak parçaları birlikte görülmüştür; bu, toprağın birden çok tür parça içerebildiğini gösterir.",
-        "image": null,
+        "explanation": "A aynı K7 kodunun buluntu yerini, B ise fosilin türünü belirtir. Kodlar eşleşir. C başka bir örneğe aittir.",
+        "image": "images/tests/g3-earth-matching-codes-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu4_isik_ve_ses_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Fosil örneğinin üç kaydı. A: K7: B katmanında bulundu. B: K7: Korunmuş kabuk parçası. C: K9: Müzenin girişinde sergileniyor."
       },
       {
         "id": "T2-G3-FEN -MADDEY-05",
-        "question": "Yağmurdan sonra bir çukurda biriken su birkaç güneşli günün ardından azalıyor. Suyun azalmasına hangi olay katkıda bulunur?",
+        "question": "Bir kabuğun üzerini tortu kaplamış. Bir öğrenci bunun kabuğun renginin milyonlarca yıl boyunca aynı kaldığını kanıtladığını düşünüyor. Eldeki bilgi neyi destekler?",
         "choices": [
-          "Gölgenin uzaması",
-          "Buharlaşma",
-          "Taşların çoğalması"
+          "Kabuk örtülmüş; renginin değişip değişmediği bu bilgiden anlaşılamaz.",
+          "Kabuğun rengi kesinlikle değişmemiştir.",
+          "Her örtülen kabuğun rengi aynı olur."
         ],
-        "correctAnswer": 1,
-        "explanation": "Güneşin ısıttığı suyun bir kısmı buharlaşarak havaya karışır.",
+        "correctAnswer": 0,
+        "explanation": "Kabuğun örtülmesi bir aşamadır. Bu bilgi tek başına rengin daha sonraki durumunu göstermiyor.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu4_isik_ve_ses_5",
@@ -12806,44 +12808,46 @@
       },
       {
         "id": "T2-G3-FEN -MADDEY-06",
-        "question": "İki bardaktan birinde kum, diğerinde kil vardır. İkisine aynı miktarda su dökülürse suyun geçişini karşılaştırmak için ne ölçülmelidir?",
+        "question": "Bir fosil oluşumu modeli için kartlar karışmış. Hangi sıra kabuğun gömülmesinden sonraki süreci de tamamlar?",
         "choices": [
-          "Bardakların rengi",
-          "Öğrencilerin boyu",
-          "Alttan çıkan su miktarı"
+          "B → A → C",
+          "C → A → B",
+          "A → C → B"
         ],
         "correctAnswer": 2,
-        "explanation": "Aynı su verildiğinde alttan geçen su miktarı, iki malzemenin suyu geçirme farkını gösterir.",
-        "image": null,
+        "explanation": "A’da kabuk tabana ulaşır. C’de üstü tortuyla örtülür. B’de bu modelin sonucunda kayaç içinde iz korunmuş olarak gösterilir.",
+        "image": "images/tests/g3-earth-three-stage-order-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu4_isik_ve_ses_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Fosil modelinin karışık kartları. A: Kabuk tabana ulaşır. B: Kayaç içindeki iz görülür. C: Kabuk tortuyla örtülür."
       },
       {
         "id": "T2-G3-FEN -MADDEY-07",
-        "question": "Bir tepede bitki örtüsü kaldırıldıktan sonra yağmurla daha çok toprak sürükleniyor. Bitkilerin hangi bölümü toprağı tutmaya yardım eder?",
+        "question": "Öğrenci, iki kayaç örneğinde ortak mineral olup olmadığını etiketlerden kontrol ediyor. Hangisi yalnız A ve C’de, B’de ise kaydedilmemiş?",
         "choices": [
-          "Kökleri",
-          "Çiçeklerinin rengi",
-          "Yapraklarının gölgesi"
+          "Kuvars",
+          "Kalsit",
+          "Feldispat"
         ],
         "correctAnswer": 0,
-        "explanation": "Kökler toprağın içinde yayılır ve toprağın yerinde kalmasına yardım eder.",
-        "image": null,
+        "explanation": "Kuvars A ve C’de yazıyor. B’de yalnız feldispat kaydedilmiş; buradan B’nin tüm içeriğini kesin bilemeyiz.",
+        "image": "images/tests/g3-earth-mineral-catalogue-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu4_isik_ve_ses_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Kayaçlarda kaydedilen mineraller. A: Kuvars ve feldispat B: Feldispat C: Kuvars ve kalsit"
       },
       {
         "id": "T2-G3-FEN -MADDEY-08",
-        "question": "Bir yer bilimci aynı kayacı büyüteçle ve çıplak gözle inceliyor. Büyüteçle neyi daha kolay fark edebilir?",
+        "question": "Yer bilimci aynı kayacın iki fotoğrafını çekiyor. Büyüteçli fotoğrafta taneler daha büyük görünüyor. Bu değişim neyi gösterir?",
         "choices": [
-          "Kayanın sesini",
-          "Küçük tanecikleri",
-          "Kayanın gelecekteki tam ağırlığını"
+          "Kayaç içindeki taneler o anda büyümüş.",
+          "Araç, küçük taneleri daha ayrıntılı gösterir.",
+          "Fotoğraf çekilince yeni mineraller oluşur."
         ],
         "correctAnswer": 1,
-        "explanation": "Büyüteç küçük ayrıntıları daha büyük gösterir; kayacın tanecikleri daha belirgin görülebilir.",
+        "explanation": "Büyüteç görüntüyü büyütür; örneği değiştirmez. Böylece tanelerin ayrıntıları daha kolay görülür.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu4_isik_ve_ses_8",
@@ -12851,33 +12855,35 @@
       },
       {
         "id": "T2-G3-FEN -MADDEY-09",
-        "question": "Bir derede taşınan kum, suyun yavaşladığı geniş bir bölümde dibe çöküyor. Bu kum için hangi ifade uygundur?",
+        "question": "Kartlardaki notlara göre hangi gözlem ‘bir canlının geçmişteki hareketi’ hakkında doğrudan ipucu verir?",
         "choices": [
-          "Kum bir anda suya dönüşmüştür.",
-          "Kum gökyüzüne çıkmıştır.",
-          "Su yavaşlayınca birikmiştir."
+          "A",
+          "B",
+          "C"
         ],
         "correctAnswer": 2,
-        "explanation": "Akıntı zayıfladığında taşıdığı kumun bir kısmı dibe çöküp birikir.",
-        "image": null,
+        "explanation": "Bir sıra ayak izi canlının yüzeyde ilerlemiş olabileceğini gösterir. Kenardaki tane boyu veya yalnız kabuk parçası hareket yolunu vermez.",
+        "image": "images/tests/g3-earth-movement-evidence-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu4_isik_ve_ses_9",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Fosil ve kayaç gözlem notları. A: Kayaçta ince taneler B: Korunmuş bir kabuk parçası C: Arka arkaya sıralanan ayak izleri"
       },
       {
         "id": "T2-G3-FEN -MADDEY-10",
-        "question": "Bir öğrenci dağ, dere ve yolun bulunduğu bir çizim yapıyor. Hangisi insan eliyle yapılmış bir unsur olarak gösterilir?",
+        "question": "Bir çocuk ‘Bir kayaçta mutlaka birden fazla mineral vardır’ diyor. Öğretmenin verdiği örnek tablosu neden bu iddiayı desteklemiyor?",
         "choices": [
-          "Yol",
-          "Dağ",
-          "Dere"
+          "Tabloda hem tek mineralli hem birden çok mineralli örnek var.",
+          "Tablodaki iki örnekte de tek mineral var.",
+          "Örneklerin ikisi de bir fosil izi."
         ],
         "correctAnswer": 0,
-        "explanation": "Dağ ve dere doğal oluşumlardır; yol insanlar tarafından yapılır.",
-        "image": null,
+        "explanation": "K1 için tek mineral, K2 için iki farklı mineral verilmiş. Bir örnekte birden çok mineral olması bütün kayaçlarda böyle olacağını göstermez.",
+        "image": "images/tests/g3-earth-one-and-several-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu4_isik_ve_ses_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Öğretmenin iki örnek kaydı. K1: Tek mineralden oluşan örnek K2: İki mineralden oluşan örnek"
       }
     ]
   },
