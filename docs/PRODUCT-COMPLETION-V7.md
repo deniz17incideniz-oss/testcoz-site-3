@@ -25,6 +25,7 @@ Yerel ve bağlı otomasyon aramasında soru düzenleyen bir zamanlanmış görev
 
 ## V9 — bağlantılı öğrenme
 
+Sesli okuma geliştirmesi: soru ve seçenekler, yalnız tarayıcının yerel olarak bildirdiği Türkçe veya İngilizce ses varsa isteğe bağlı okunur. Soru değişince okuma durur; doğru cevap ve çözüm okunmaz. Yerel testleri geçti; ilgili PR ve canlı yayın ayrıca doğrulanmalıdır.
 Birleşik çalışma kâğıdı geliştirme paketi: aynı sınıf ve derste, aynı seviye ve test numarasına sahip birden fazla konu seçilip her konudan eşit sayıda (1–10) soru alınabilir. Cevap anahtarı ve açıklamalar gerçek soru sırasını izler. Konu başına farklı soru sayısı seçimi ve sınıflar/dersler arası birleştirme bu sürümde yoktur. Yayın durumu ilgili PR üzerinden doğrulanmalıdır.
 
 Test sonuçlarından aynı testin çalışma kâğıdına, eşleşen konularda atölyeye ve paneldeki konu kartlarından ilgili araca bağlantı ekleniyor. Atölye bağlantısı doğru aracı açıp ilgili ders sayfasına dönüş sunuyor. Eşleşmeler merkezî ve sınırlı; bulunmayan eşleşmeler gösterilmiyor. Yayın durumu ilgili PR ve deployment üzerinden doğrulanmalı. Yanlış defteri, favoriler, diğer araçlar ve V9'un kalan kapsamı bu değişiklikle tamamlanmış değildir.
