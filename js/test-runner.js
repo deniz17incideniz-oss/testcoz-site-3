@@ -279,6 +279,12 @@
     const back = document.getElementById("testBackLink");
     if (back) back.href = topicUrl();
     renderPurpose();
+    if (window.TestCozFavorites) {
+      const favoriteBox = document.createElement('section');
+      favoriteBox.setAttribute('aria-label', 'Test favorileri');
+      document.getElementById('testPurposeBox').after(favoriteBox);
+      window.TestCozFavorites.start({container:favoriteBox, current:test});
+    }
     if (learningMode) {
       const infoText = document.querySelector(".test-wrapper > .info-box:not(.test-purpose-box) p");
       if (infoText && infoText.firstChild && infoText.firstChild.nodeType === Node.TEXT_NODE) {
