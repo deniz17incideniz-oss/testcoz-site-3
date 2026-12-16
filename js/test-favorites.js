@@ -4,6 +4,8 @@
   const EPOCH = 'testcoz-resume-auth-epoch-v1';
   const allowed = window.TESTCOZ_QUICK_TESTS || [];
   const catalog = window.TESTCOZ_CATALOG;
+  const safeMessages = new Set(['Oturum doğrulanamadı.', 'Bu özellik için yeniden giriş yapmalısın.', 'Favoriler okunamadı.', 'Oturum değişti. Favorileri yeniden aç.', 'En fazla 200 test kaydedebilirsin.']);
+  const messageFor = (error, fallback) => safeMessages.has(error?.message) ? error.message : fallback;
   const identity = item => [Number(item.classLevel), item.subject, item.topic, item.difficulty, Number(item.testNumber)].join('|');
   const known = new Map(allowed.map(item => [identity(item), item]));
 
@@ -77,7 +79,7 @@
             const next = fresh.includes(id) ? fresh.filter(key => key !== id) : [...fresh, id];
             if (next.length > 200) throw new Error('En fazla 200 test kaydedebilirsin.');
             writeList(scope, next); render(next);
-          } catch (error) { hide(error.message || 'Favoriler kaydedilemedi.'); }
+          } catch (error) { hide(messageFor(error, 'Favoriler kaydedilemedi. Tarayıcı depolamasını kontrol et.')); }
         }));
         const link = document.createElement('a'); link.className = 'btn btn-outline btn-sm'; link.href='/favoriler.html'; link.textContent='Favorilerim'; controls.append(' ',link);
       } else {
@@ -89,7 +91,7 @@
           const remove=button('Kaldır',async function () {
             this.disabled=true;
             try { if (await checked(++serial)) throw new Error('Oturum değişti. Favorileri yeniden aç.'); const next=getList(scope).filter(key=>key!==id); writeList(scope,next); render(next); }
-            catch (error) { hide(error.message || 'Favori kaldırılamadı.'); }
+            catch (error) { hide(messageFor(error, 'Favori kaldırılamadı. Tarayıcı depolamasını kontrol et.')); }
           });
           remove.setAttribute('aria-label',text + ' favorisini kaldır'); li.append(a,remove); ul.append(li);
         }); controls.append(ul);
@@ -98,7 +100,7 @@
     async function load() {
       const attempt=++serial; hide('Favoriler kontrol ediliyor…');
       try { await checked(attempt); const list=getList(scope); if (attempt===serial) render(list); }
-      catch (error) { if (attempt===serial) hide(error.message || 'Favoriler şu anda kullanılamıyor.'); }
+      catch (error) { if (attempt===serial) hide(messageFor(error, 'Favoriler şu anda kullanılamıyor.')); }
     }
     window.addEventListener('storage', event => { if (event.key===EPOCH) { ++serial; hide('Oturum değişti. Favoriler yenileniyor…'); load(); } });
     document.addEventListener('visibilitychange', () => { if (!document.hidden) load(); });

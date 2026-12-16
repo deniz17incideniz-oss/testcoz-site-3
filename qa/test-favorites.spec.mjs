@@ -39,7 +39,7 @@ test('storage failures never claim a successful save', async ({page}) => {
   await page.goto(testUrl);
   await page.getByRole('button',{name:'Bu testi favorilere ekle'}).click();
   await expect(page.getByRole('button',{name:'Favoriden çıkar'})).toHaveCount(0);
-  await expect(page.locator('[aria-label="Test favorileri"] [role=status]')).toBeVisible();
+  await expect(page.locator('[aria-label="Test favorileri"] [role=status]')).toContainText('Favoriler kaydedilemedi');
 });
 
 test('session service failure and older sessions do not expose stored favorites', async ({page}) => {
