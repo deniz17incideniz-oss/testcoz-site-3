@@ -71,6 +71,7 @@
   }
 
   function renderQuestion(focusQuestion = true) {
+    window.TestCozQuestionAudio?.dispose();
     const question = test.questions[currentIndex];
     const selected = answers[currentIndex];
     const image = question.image
@@ -83,13 +84,14 @@
     }).join("");
 
     document.getElementById("questionArea").innerHTML = '<div class="question-card">' + image +
-      '<p class="question-text" tabindex="-1">' + formatQuestionText(question.question) + '</p><div class="options-grid">' + choices + '</div>' +
+      '<p class="question-text" tabindex="-1">' + formatQuestionText(question.question) + '</p><div class="question-audio" aria-label="Sesli okuma"></div><div class="options-grid">' + choices + '</div>' +
       (learningMode ? '<div id="learningFeedback" role="status" aria-live="polite"></div>' : '') +
       '<a class="report-question" href="mailto:iletisim@testcoz.pro?subject=' + encodeURIComponent('Soruda hata bildirimi') + '&amp;body=' + encodeURIComponent('Sınıf: '+classLevel+'\nDers: '+subject.name+'\nKonu: '+topic.name+'\nZorluk: '+difficulty+'\nTest: '+testNumber+'\nSoru: '+(currentIndex+1)+'\nSoru kimliği: '+question.id+'\nHata açıklaması: ') + '">Soruda hata mı var?</a>' +
       '<div class="test-nav"><button type="button" class="btn btn-outline btn-sm" id="previousQuestion"' + (currentIndex === 0 ? " disabled" : "") + '>← Önceki</button>' +
       '<button type="button" class="btn btn-ghost btn-sm" id="skipQuestion">Geç</button>' +
       '<button type="button" class="btn btn-primary btn-sm" id="nextQuestion">' + (currentIndex === test.questions.length - 1 ? "Testi Bitir" : "Sonraki Soru →") + '</button></div></div>';
     updateProgress();
+    window.TestCozQuestionAudio?.mount(document.querySelector('.question-audio'), question);
     if (learningMode && selected !== null) showLearningFeedback(question, selected);
     if (focusQuestion) document.querySelector(".question-text").focus({preventScroll:true});
 
@@ -153,6 +155,7 @@
       renderQuestion();
       if (resumeControl) resumeControl.save();
     } else {
+      window.TestCozQuestionAudio?.dispose();
       if (learningMode) showLearningResult();
       else showResult();
     }
