@@ -41,7 +41,7 @@
     return grade.name + ' · ' + subject.name + ' · ' + topic.name + ' · ' + item.difficulty + ' · Test ' + item.testNumber;
   }
   function start({container, current}) {
-    let scope = null, serial = 0;
+    let scope = null, serial = 0, busy = false;
     const status = document.createElement('p');
     status.setAttribute('role','status');
     const controls = document.createElement('div');
@@ -63,6 +63,24 @@
       scope = next;
       return changed;
     }
+    async function mutate(update, fallback) {
+      if (busy) return;
+      busy = true;
+      controls.querySelectorAll('button').forEach(item => { item.disabled = true; });
+      const attempt = ++serial;
+      try {
+        if (await checked(attempt)) throw new Error('Oturum değişti. Favorileri yeniden aç.');
+        const next = update(getList(scope));
+        if (next.length > 200) throw new Error('En fazla 200 test kaydedebilirsin.');
+        writeList(scope, next);
+        if (attempt === serial) render(next);
+      } catch (error) {
+        if (attempt === serial) hide(messageFor(error, fallback));
+      } finally {
+        busy = false;
+        if (attempt === serial) controls.querySelectorAll('button').forEach(item => { item.disabled = false; });
+      }
+    }
     function render(list) {
       controls.replaceChildren();
       const mode = scope === 'guest' ? 'Misafir' : 'Oturum';
@@ -71,15 +89,8 @@
         const id = identity(current);
         if (!known.has(id)) return hide('Bu test favorilere eklenemiyor.');
         const saved = list.includes(id);
-        controls.append(button(saved ? 'Favoriden çıkar' : 'Bu testi favorilere ekle', async function () {
-          this.disabled = true;
-          try {
-            if (await checked(++serial)) throw new Error('Oturum değişti. Favorileri yeniden aç.');
-            const fresh = getList(scope);
-            const next = fresh.includes(id) ? fresh.filter(key => key !== id) : [...fresh, id];
-            if (next.length > 200) throw new Error('En fazla 200 test kaydedebilirsin.');
-            writeList(scope, next); render(next);
-          } catch (error) { hide(messageFor(error, 'Favoriler kaydedilemedi. Tarayıcı depolamasını kontrol et.')); }
+        controls.append(button(saved ? 'Favoriden çıkar' : 'Bu testi favorilere ekle', function () {
+          mutate(fresh => fresh.includes(id) ? fresh.filter(key => key !== id) : [...fresh, id], 'Favoriler kaydedilemedi. Tarayıcı depolamasını kontrol et.');
         }));
         const link = document.createElement('a'); link.className = 'btn btn-outline btn-sm'; link.href='/favoriler.html'; link.textContent='Favorilerim'; controls.append(' ',link);
       } else {
@@ -88,10 +99,8 @@
         list.forEach(id => {
           const item=known.get(id), text=label(item); if (!text) return;
           const li=document.createElement('li'), a=document.createElement('a'); a.href=url(item); a.textContent=text;
-          const remove=button('Kaldır',async function () {
-            this.disabled=true;
-            try { if (await checked(++serial)) throw new Error('Oturum değişti. Favorileri yeniden aç.'); const next=getList(scope).filter(key=>key!==id); writeList(scope,next); render(next); }
-            catch (error) { hide(messageFor(error, 'Favori kaldırılamadı. Tarayıcı depolamasını kontrol et.')); }
+          const remove=button('Kaldır',function () {
+            mutate(fresh => fresh.filter(key=>key!==id), 'Favori kaldırılamadı. Tarayıcı depolamasını kontrol et.');
           });
           remove.setAttribute('aria-label',text + ' favorisini kaldır'); li.append(a,remove); ul.append(li);
         }); controls.append(ul);
