@@ -1,3 +1,7 @@
+.normal-resume { display:flex; align-items:center; flex-wrap:wrap; gap:8px; margin:8px 0; font-size:.88rem; color:#344365; }
+.normal-resume p { flex:1 1 220px; margin:0; }
+.normal-resume button { min-height:44px; white-space:normal; }
+.normal-resume:has(p:empty):not(:has(button)) { display:none; }
 /* Test and results: calm surfaces, clear actions and readable feedback. */
 body[data-page="test"] { background: #f3f7ff; }
 body[data-page="test"] .test-info-bar {
