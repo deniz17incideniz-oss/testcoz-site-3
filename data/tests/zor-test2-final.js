@@ -12894,14 +12894,14 @@
     "questions": [
       {
         "id": "T2-G3-FEN -HAREKE-01",
-        "question": "Bir varlığın canlı olup olmadığını anlamak için belirli özelliklere bakılır. Aşağıdakilerden hangisi tüm canlıların (bitkiler, hayvanlar, insanlar) ortak özelliklerinden biri **değildir**?",
+        "question": "Aynı bitkiye iki hafta boyunca çizim yapılarak bakılmış. Hangisi bitkinin büyüdüğünü gösterebilecek doğrudan bir kayıttır?",
         "choices": [
-          "Büyüme ve gelişme",
-          "Beslenme ve solunum yapma",
-          "Yer değiştirerek (koşarak) hareket etme"
+          "Çizim kâğıdı büyüdü.",
+          "Bitkiye yeni bir yaprak eklendiği görüldü.",
+          "Saksı başka yere kondu."
         ],
-        "correctAnswer": 2,
-        "explanation": "Bitkiler koşamaz veya yürüyemezler, yönelme hareketi yaparlar.",
+        "correctAnswer": 1,
+        "explanation": "Yeni yaprak bitkinin kendisinde meydana gelen değişimdir. Kâğıt ve saksı bitkinin büyüdüğünü göstermez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu5_canlilar_dunyasi_1",
@@ -12909,29 +12909,30 @@
       },
       {
         "id": "T2-G3-FEN -HAREKE-02",
-        "question": "Bitkilerin yaşamlarını sürdürebilmeleri ve büyüyebilmeleri için aşağıdakilerden hangisine ihtiyaçları **yoktur**?",
+        "question": "Üç kartta dört canlı örneği var. Hangisi aynı gruba konmuş iki farklı hayvanın kaydıdır?",
         "choices": [
-          "Güneş ışığı ve su",
-          "Karanlık ve havasız bir ortam",
-          "Toprak (Mineraller)"
+          "Kart A",
+          "Kart B",
+          "Kart C"
         ],
-        "correctAnswer": 1,
-        "explanation": "Bitkiler büyümek için uygun su, ışık ve havaya ihtiyaç duyar. Karanlık ve havasız bırakmak gelişmeyi desteklemez.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "C’deki salyangoz ile serçe hayvandır. A ayrı bir bitkiyi, B ayrı bir mantarı gösterir.",
+        "image": "images/tests/g3-living-two-animals-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu5_canlilar_dunyasi_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Üç kayıt kartı. A: Yeni yaprak veren fasulye B: Şapkalı mantar C: Salyangoz ve serçe"
       },
       {
         "id": "T2-G3-FEN -HAREKE-03",
-        "question": "Doğal çevre, insan eli değmeden oluşmuş dağ, orman ve deniz gibi yerlerdir. Yapay çevre ise insanların yaptığı parklar, yollar ve binalardır.\nAşağıdakilerden hangisi **doğal çevreye** örnektir?",
+        "question": "Bir araştırmacı bir kuşun hareketini çizmiş ama duyduğu sesin ne olduğunu yazmamış. Kuşun sese tepki verdiği sonucunu güçlendirmek için en yararlı yeni kayıt hangisidir?",
         "choices": [
-          "Okyanuslar ve denizler",
-          "Hayvanat Bahçesi",
-          "Evimizdeki büyük akvaryum"
+          "Sesin geldiği yön ve kuşun o anda döndüğü yön",
+          "Kuşun durduğu dalın kalınlığı",
+          "Fotoğraf kâğıdının boyu"
         ],
         "correctAnswer": 0,
-        "explanation": "Deniz ve okyanuslar doğada oluşmuştur. Hayvanat bahçesi ve evdeki akvaryum insanlarca oluşturulmuş çevredir.",
+        "explanation": "Ses yönü ile kuşun o andaki hareket yönünü beraber yazmak çıkarımı sınar. Dal ve kâğıt boyu bu ilişkiyi açıklamaz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu5_canlilar_dunyasi_3",
@@ -12939,29 +12940,30 @@
       },
       {
         "id": "T2-G3-FEN -HAREKE-04",
-        "question": "Ağaç dikmek, ormanları korumak ve doğaya çöp atmamak hangi amaca hizmet eder?",
+        "question": "Üç kutuda beşer fasulye tohumu var. Aynı süre sonunda çimlenenler işaretlenmiş. Hangisi yalnız sıcaklığın etkisini karşılaştırır?",
         "choices": [
-          "Sadece yapay çevre oluşturmaya",
-          "Çevreyi güzelleştirmeye ve doğal yaşamı (canlıları) korumaya",
-          "Hayvanların evsiz kalmasına"
+          "Ilık nemli ile serin nemli",
+          "Ilık nemli ile ılık kuru",
+          "Serin nemli ile ılık kuru"
         ],
-        "correctAnswer": 1,
-        "explanation": "Ağaç dikmek yaşam alanları oluşturur; çöp atmamak su ve toprağın kirlenmesini azaltır. Bu davranışlar canlıları korur.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Ilık ve serin nemli kutularda nem aynı, sıcaklık farklı. İkinci eşleştirme nemi sınar, üçüncüde iki koşul birden değişir.",
+        "image": "images/tests/g3-living-temperature-pairs-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu5_canlilar_dunyasi_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Üç kutunun çimlenme kaydı. Ilık nemli: 4. Serin nemli: 1. Ilık kuru: 0. Her işaret bir çimlenen tohumu gösterir."
       },
       {
         "id": "T2-G3-FEN -HAREKE-05",
-        "question": "Aşağıdaki hayvanlardan hangisinin doğal yaşam alanı (doğal çevresi) **kutup bölgeleridir** (soğuk ve buzlu alanlar)?",
+        "question": "Mikroskop görüntüsünde bir canlı sağa geçmiş. Çocuk ‘Görüntüyü sağa kaydırdım’ diye not düşmüş. Canlının gerçekten yer değiştirdiğini kontrol etmek için neye bakmalı?",
         "choices": [
-          "Aslan",
-          "Deve",
-          "Kutup Ayısı"
+          "Görüntü sabitken canlının çevresindeki sabit işaretlere göre yer değiştirip değiştirmediğine",
+          "Mikroskop lambasının rengine",
+          "Fotoğraf üzerindeki yazı boyuna"
         ],
-        "correctAnswer": 2,
-        "explanation": "Kutup ayısının doğal yaşam alanı soğuk kuzey kutup bölgesidir. Aslan ve deve daha sıcak bölgelerde yaşar.",
+        "correctAnswer": 0,
+        "explanation": "Görüntüyü kaydırınca her şey birlikte yer değiştirir. Sabit bir işarete göre canlının konumu değişirse canlı hareket etmiş olabilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu5_canlilar_dunyasi_5",
@@ -12969,44 +12971,46 @@
       },
       {
         "id": "T2-G3-FEN -HAREKE-06",
-        "question": "Çevre kirliliğini önlemek için yapmamız gereken en önemli bireysel davranış aşağıdakilerden hangisidir?",
+        "question": "Bir öğrencinin sıra şeridinde bir evre eksik. Diğer kartlara göre boşlukta ne olmalı?",
         "choices": [
-          "Atıklarımızı plastik, kağıt, cam diye ayırıp geri dönüşüm kutularına atmak.",
-          "Çöplerimizi poşetle bağlayıp denize veya boş arsalara atmak.",
-          "Fabrika bacalarına filtre takmamak."
+          "Yeni yumurta",
+          "Yetişkin tavuk",
+          "Civciv"
         ],
-        "correctAnswer": 0,
-        "explanation": "Çevre kirliliğini önlemek için yapmamız gereken en önemli bireysel davranış aşağıdakilerden 'Atıklarımızı plastik, kağıt, cam diye ayırıp geri dönüşüm kutularına atmak.' olarak bilinir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "İlk kart yumurta, son kart yetişkin tavuk. Bu ikisinin arasına yumurtadan çıkan civciv gelir.",
+        "image": "images/tests/g3-living-missing-chick-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu5_canlilar_dunyasi_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Tavuğun evre şeridi. Başlangıç: Yumurta Ara evre: ? Daha sonra: Yetişkin tavuk"
       },
       {
         "id": "T2-G3-FEN -HAREKE-07",
-        "question": "Bitkilerin üremesini (çoğalmasını) sağlayan yapı taşı aşağıdakilerden hangisidir?",
+        "question": "Bir çocuk A ve B’de aynı değişimi gördüğünü söylüyor. Kartlara göre hangi ortak değişim gözlenmiş?",
         "choices": [
-          "Tohum",
-          "Kök",
-          "Yaprak"
+          "Kök uzadı.",
+          "Yeni yaprak çıktı.",
+          "Çiçek meyveye dönüştü."
         ],
-        "correctAnswer": 0,
-        "explanation": "Bitkilerin üremesini (çoğalmasını) sağlayan yapı taşı aşağıdakilerden 'Tohum' olarak bilinir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "A’da yaprak sayısı 1’den 2’ye, B’de 2’den 3’e çıkmış. Her iki kayıtta da bir yeni yaprak var.",
+        "image": "images/tests/g3-living-common-leaf-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu5_canlilar_dunyasi_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İki ayrı fasulye fidesi. A • İlk → son: 1 yaprak → 2 yaprak B • İlk → son: 2 yaprak → 3 yaprak"
       },
       {
         "id": "T2-G3-FEN -HAREKE-08",
-        "question": "Bir tohumun çimlenebilmesi (filiz verebilmesi) için hangi şartların sağlanması gerekir?",
+        "question": "İki aynı çeşit fidenin toprağı ve aldığı su aynı, fakat biri pencereye yakın diğeri uzakta. Sınıf yalnız yer farkının etkisini görmek istiyor. Hangisi karşılaştırmayı zorlaştırır?",
         "choices": [
-          "Sadece karanlık bir ortam",
-          "Sadece bol miktarda rüzgar",
-          "Uygun sıcaklık, nem (su) ve hava"
+          "İkisini de aynı gün ölçmek",
+          "İkisine de aynı büyüklükte saksı vermek",
+          "Uzağa konan fideye daha çok su vermek"
         ],
         "correctAnswer": 2,
-        "explanation": "Çimlenme için tohumun suya, havaya ve uygun sıcaklığa ihtiyacı vardır. Yalnız karanlık veya rüzgâr yeterli değildir.",
+        "explanation": "Yerle birlikte su miktarı da değişirse farkın hangisinden kaynaklandığı ayırt edilemez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu5_canlilar_dunyasi_8",
@@ -13014,33 +13018,35 @@
       },
       {
         "id": "T2-G3-FEN -HAREKE-09",
-        "question": "Nesli tükenme tehlikesi altında olan canlıları korumak için ne yapılmalıdır?",
+        "question": "Deneme kartları canlıya zarar vermeden yapılan gözlemleri anlatıyor. Hangisi iki farklı duyu aracılığıyla aynı nesne hakkında bilgi verir?",
         "choices": [
-          "Doğal yaşam alanları tahrip edilip yerlerine binalar yapılmalıdır.",
-          "Doğal parklar kurularak koruma altına alınmalı ve avlanmaları yasaklanmalıdır.",
-          "Onları avlamak serbest bırakılmalıdır."
+          "A ve B",
+          "B ve C",
+          "A ve C"
         ],
-        "correctAnswer": 1,
-        "explanation": "Korunan alanlar habitatları sürdürür; avlanmanın sınırlanması tehdit altındaki türlerin yaşamasına yardım eder.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "A ve C aynı oyuncağı anlatır: rengi görülmüş, hareket sesi işitilmiş. B başka bir nesnedir.",
+        "image": "images/tests/g3-living-same-object-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu5_canlilar_dunyasi_9",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Gözlem masasından notlar. A: Oyuncağın kırmızı rengi görüldü. B: Kutunun köşeleri görüldü. C: Oyuncak dönerken sesi duyuldu."
       },
       {
         "id": "T2-G3-FEN -HAREKE-10",
-        "question": "Bir canlının dışarıdan gelen bir etkiye cevap vermesine \"tepki\" denir. Aşağıdakilerden hangisi bir bitkinin uyarılara verdiği tepkiye örnektir?",
+        "question": "Bir öğrenci yalnız A kaydını kullanıp ‘Bu türde yaprak hep 6. gün çıkar’ diyor. Diğer kayıtlar hangi daha sağlam sonucu destekler?",
         "choices": [
-          "Rüzgarın yaprakları dökmesi",
-          "Ağacın dallarının kesilmesi",
-          "Ayçiçeği bitkisinin (Günebakan) gün içinde yüzünü Güneş'e doğru dönmesi"
+          "Her fidede yaprak 6. gün çıkar.",
+          "İzlenen fidelerin yaprağı farklı günlerde görüldü.",
+          "Yaprak görünmesi kayıtlarda hiç yok."
         ],
-        "correctAnswer": 2,
-        "explanation": "Ayçiçeği ışık yönüne tepki olarak yön değiştirebilir. Rüzgârın yaprak dökmesi veya dalın kesilmesi dıştan zorlamadır.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "A’daki ilk yaprak 6. gün, B’deki 8. gün kaydedilmiş. Bu yüzden her fidenin 6. günde yaprak verdiği söylenemez.",
+        "image": "images/tests/g3-living-different-days-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu5_canlilar_dunyasi_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Aynı türden iki fide. Fide A: İlk yaprak 6. gün görüldü. Fide B: İlk yaprak 8. gün görüldü."
       }
     ]
   },
