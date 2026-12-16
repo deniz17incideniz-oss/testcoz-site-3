@@ -98,3 +98,9 @@ input[type=checkbox] { width: 1.15rem; height: 1.15rem; }
 @media(max-width:850px){.paper-grid{grid-template-columns:1fr}.paper-preview{position:static;max-height:none}.paper-intro img{width:21%;height:auto}.paper-grid .toolbar{padding:16px}.paper-intro{padding:20px 14px}.paper-top{font-size:.85rem}.paper-top .brand{font-size:1.12rem}.paper-preview{scroll-margin-top:14px}}
 @page{@bottom-left{content:"TestÇöz   ·   testcoz.pro";font-size:9pt}}
 @media print{.paper-top,.paper-intro,.preview-tools,.help,#status,#blank,.skip-link,.paper-guide,.paper-app>.site-header,.paper-app>nav,.paper-app>footer{display:none!important}.paper-grid,.paper-preview,.paper-app{display:block;width:auto;background:white;margin:0;padding:0;overflow:visible}.questions>li::marker{color:black}.sheet{font-size:11pt}.sheet-header{break-after:avoid}.sheet-brand{color:black}}
+#levels{min-height:44px}
+.paper-app .site-footer{background:#182544}
+.paper-app .site-footer p,.paper-app .site-footer a{color:#f6f8ff}
+.paper-app .site-footer a{text-decoration:underline}
+.paper-app #main-content.section{padding-top:18px}
+.paper-app .paper-guide summary{padding:12px 0}

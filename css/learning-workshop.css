@@ -49,3 +49,5 @@ body{background:#f6f8fc;color:#17233d}
 @media(max-width:800px){.tool-categories{grid-template-columns:1fr}.tool-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.tool-filter{grid-template-columns:repeat(2,minmax(0,1fr))}.top{height:auto;flex-wrap:wrap;padding:10px 0}.top nav{display:flex;flex-wrap:wrap;gap:12px;font-size:.85rem}.intro img{width:24%;height:auto}.intro{margin:10px 0;padding:15px}.tool-nav button,.tool-nav button[aria-pressed=true]{padding:10px}.tool-nav{gap:10px}.workspace .controls{padding:10px}.tool-nav button span{font-size:1rem}.tool-nav button .tool-icon{height:88px}.tool-icon img{height:80px}.tool-filter{gap:8px;padding:12px}.workspace{padding:12px}}
 @media(prefers-reduced-motion:reduce){.tool-nav button{transition:none}.tool-nav button:hover{transform:none}}
 @media(max-width:380px){.layout,.controls,.control,.visual,.workspace-head>*{min-width:0}.workspace .controls{padding:6px}.control{flex-wrap:wrap}.control input,.control select{max-width:100%}.workspace .visual svg{max-width:100%}.workspace .visual{padding:6px}}
+#matches{min-height:24px}
+.workspace .layout{min-height:320px}

@@ -77,7 +77,7 @@ test('all workshop models provide a worked solution without requiring an account
     await page.locator(`[data-tool=${tool}]`).click();
     await page.locator('#practice-mode').click();
     await page.locator('#show-solution').click();
-    await expect(page.getByRole('status')).toContainText(clue);
+    await expect(page.locator('#practice-form').getByRole('status')).toContainText(clue);
   }
   expect(await page.evaluate(() => ({local:localStorage.length, session:sessionStorage.length}))).toEqual({local:0,session:0});
 });
