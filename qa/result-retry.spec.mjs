@@ -1,0 +1,24 @@
+import {test,expect} from '@playwright/test';
+test('result retry hides solutions and preserves the original score without submitting again',async({page})=>{
+  await page.setViewportSize({width:320,height:640});
+  let writes = 0;
+  await page.route('**/api/save-test-result',route=>{writes++;return route.fulfill({status:401,json:{success:false}})});
+  await page.goto('/test.html?sinif=4&ders=matematik&konu=kesirler&zorluk=kolay&test=1');
+  for(let n=0;n<10;n++) await page.click('#skipQuestion');
+  const entry = page.locator('.wrong-item').first();
+  const answer = await entry.locator('.val-correct').innerText();
+  await page.click('.retry-panel button');
+  await expect(entry.locator('dl')).toBeHidden();
+  const options = entry.locator('.retry-choices button');
+  const correct = (await options.allTextContents()).findIndex(text=>text.slice(3)===answer);
+  expect(correct).toBeGreaterThanOrEqual(0);
+  await options.nth((correct+1)%3).click();
+  await expect(entry.locator('.retry-choices p')).toContainText('Bir kez daha');
+  await options.nth(correct).click();
+  await expect(page.locator('.retry-panel p')).toContainText('1 / 10');
+  await expect(page.locator('.result-score')).toHaveText('%0');
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+  await page.click('.retry-panel button');
+  await expect(entry.locator('dl')).toBeVisible();
+  expect(writes).toBe(1);
+});

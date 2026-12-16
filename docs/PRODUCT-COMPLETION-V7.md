@@ -31,3 +31,7 @@ Birleşik çalışma kâğıdı geliştirme paketi: aynı sınıf ve derste, ayn
 Test sonuçlarından aynı testin çalışma kâğıdına, eşleşen konularda atölyeye ve paneldeki konu kartlarından ilgili araca bağlantı ekleniyor. Atölye bağlantısı doğru aracı açıp ilgili ders sayfasına dönüş sunuyor. Eşleşmeler merkezî ve sınırlı; bulunmayan eşleşmeler gösterilmiyor. Yayın durumu ilgili PR ve deployment üzerinden doğrulanmalı. Yanlış defteri, favoriler, diğer araçlar ve V9'un kalan kapsamı bu değişiklikle tamamlanmış değildir.
 
 İngilizce görselli kelime kartlarına green, yellow, three, cat ve fish eklenerek kapsam 10 kelimeye genişletiliyor. Yerel mobil/masaüstü, klavye ve erişilebilirlik testleri ile soru bankası doğrulaması yapıldı. Aile, daha geniş sayı kapsamı, ses ve ayrı eşleştirme oyunu henüz eklenmedi; Preview ve production durumu ilgili PR ve deployment üzerinden doğrulanmalıdır.
+
+## Test favorileri — sınırlı sürüm
+
+Testleri aynı sekmede favoriye ekleme, listeleme ve kaldırma; misafir ya da doğrulanmış mevcut oturum kapsamında hazırlanmıştır. Bu sürüm soru favorileri, tekrar setleri veya hesaplar arası eşitleme sağlamaz. Oturum değişimi ve saklama hataları hedefli testlerle kontrol edilmiştir; Preview ve production durumu PR üzerinden doğrulanmalıdır.
