@@ -13073,14 +13073,14 @@
     "questions": [
       {
         "id": "T2-G3-FEN -YAŞAMI-01",
-        "question": "Günlük hayatımızda kullandığımız elektrikli aletler farklı kaynaklardan enerji alır. Aşağıdaki aletlerden hangisi enerjisini şehir şebekesinden (prize takılarak) alır?",
+        "question": "Bir fener, elektrik kesilince de ışık veriyor. Bu gözlem, cihazın hiç elektrik kullanmadığını kanıtlıyor mu?",
         "choices": [
-          "Televizyon kumandası",
-          "Buzdolabı",
-          "Pilli oyuncak araba"
+          "Evet; kesintide çalışan araçlar elektrikli olamaz.",
+          "Hayır; kendi pilinden elektrik alıyor olabilir.",
+          "Evet; ışık yandığında enerjiye ihtiyaç olmaz."
         ],
         "correctAnswer": 1,
-        "explanation": "Buzdolabı priz üzerinden şebeke elektriği alır. Kumanda ve oyuncak araba örneklerinde pil kullanılır.",
+        "explanation": "Şebeke elektriği kesilse bile pilli bir araç pilinden elektrik enerjisi alabilir. Kesintide çalışması, enerjisiz çalıştığı anlamına gelmez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu6_elektrik_1",
@@ -13088,44 +13088,46 @@
       },
       {
         "id": "T2-G3-FEN -YAŞAMI-02",
-        "question": "Cep telefonu, dizüstü bilgisayar (laptop) ve tablet gibi taşınabilir cihazlar, enerjisini tekrar şarj edilebilen hangi kaynaktan sağlar?",
+        "question": "Aynı okuma lambası aynı ayarda kullanılmış. Hangi gün, gerekli 7 dakika ışık sağlanırken gereksiz süre en aza inmiş?",
         "choices": [
-          "Jeneratör",
-          "Dinamo",
-          "Batarya"
+          "Pazartesi",
+          "Salı",
+          "Çarşamba"
         ],
         "correctAnswer": 2,
-        "explanation": "Taşınabilir cihazlardaki şarj edilebilir pil grubuna batarya denir. Jeneratör ve dinamo ayrı elektrik üretim araçlarıdır.",
-        "image": null,
+        "explanation": "Pazartesi ve çarşamba gerekli 7 dakikayı karşılıyor. Çarşamba 1, pazartesi 4 dakika fazladan yanmış. Salı gerekli sürenin altında kalıyor.",
+        "image": "images/tests/g3-electric-reading-minimum-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu6_elektrik_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Üç günlük okuma kaydı. Gün, Okuma ışığı, Boş yere açık. Pazartesi, 7 dakika, 4 dakika. Salı, 5 dakika, 0 dakika. Çarşamba, 7 dakika, 1 dakika."
       },
       {
         "id": "T2-G3-FEN -YAŞAMI-03",
-        "question": "Aşağıdaki elektrikli araçlardan hangisinin temel kullanım amacı \"ısıtma/soğutma\" **değildir**?",
+        "question": "Öğrenci iki ayrı gözlemi birlikte kullanarak ‘Hem A hem C elektrik enerjisiyle çalışır’ demek istiyor. Hangi kayıt çifti bu sonucu doğrudan destekler?",
         "choices": [
-          "Klima",
-          "Çamaşır Makinesi",
-          "Elektrikli Soba (Isıtıcı)"
+          "1 ve 3",
+          "1 ve 2",
+          "2 ve 3"
         ],
-        "correctAnswer": 1,
-        "explanation": "Klima ortamı ısıtıp soğutabilir, soba ısıtır. Çamaşır makinesinin temel işi giysi yıkamaktır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "1, A’nın pilden; 3, C’nin şarjlı güç kaynağından elektrik aldığını belirtir. 2, araçların görünüşüyle ilgili olup çalışma kaynağını göstermez.",
+        "image": "images/tests/g3-electric-two-electrical-records-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu6_elektrik_3",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Araçların etiket kayıtları. 1: A: Pil ile ışık verir. 2: C: Mavi bir gövdesi var. 3: C: Şarjlı pili ile motoru döner."
       },
       {
         "id": "T2-G3-FEN -YAŞAMI-04",
-        "question": "Elektrik çarpmasından korunmak için aşağıdakilerden hangisini yapmak **çok tehlikelidir**?",
+        "question": "Sınıfta elektrikli bir cihaz devrilmiş. Öğrenci cihaza dokunmadan yetişkine haber verecek. Verdiği hangi bilgi yetişkinin durumu bulup değerlendirmesine en çok yardım eder?",
         "choices": [
-          "Yıpranmış veya kablosu kopmuş aletleri kullanmamak",
-          "Prizlere sivri metal cisimler sokmamak",
-          "Islak ellerle elektrik düğmelerine veya prizlere dokunmak"
+          "Cihazın rengi ve sınıfın kapı rengi",
+          "Cihazın nerede olduğu ve ne gördüğü",
+          "Sadece cihazın tahmin ettiği fiyatı"
         ],
-        "correctAnswer": 2,
-        "explanation": "Islak el ve su elektrik iletimini kolaylaştırabilir. Bu yüzden prize veya elektrikli düğmeye ıslak elle dokunmak tehlikelidir.",
+        "correctAnswer": 1,
+        "explanation": "Yer ve gözlenen durum yetişkinin cihaza ulaşmasına yardımcı olur. Öğrencinin cihazı yakından denemesine gerek yoktur.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu6_elektrik_4",
@@ -13133,44 +13135,46 @@
       },
       {
         "id": "T2-G3-FEN -YAŞAMI-05",
-        "question": "Elektrik kesintisi yaşandığında hastane, okul, fabrika gibi büyük yerlerin elektriksiz kalmaması için devreye giren büyük elektrik üreticilerine ne ad verilir?",
+        "question": "Ölçüm kartı iki farklı cihazın sonuçlarını gösteriyor. ‘Kısa süre çalışan her cihaz daha az elektrik kullanır’ sözündeki hatayı hangi cümle açıklar?",
         "choices": [
-          "Jeneratör",
-          "Pil",
-          "Akü"
+          "Kısa çalışan B, bu ölçümde gerçekten daha az kullanmış.",
+          "A, B’den kısa çalıştığı hâlde daha çok kullanmış.",
+          "B, A’dan kısa çalıştığı hâlde daha çok kullanmış."
         ],
-        "correctAnswer": 0,
-        "explanation": "Jeneratör kesintide yakıt veya başka enerji kaynağından elektrik üretebilir. Pil ve akü sınırlı elektrik depolar.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "B 3, A 6 dakika çalışmış; kullanım ölçümleri sırasıyla 7 ve 4 birim. Demek ki farklı cihazlarda düşük süre, az kullanımı tek başına kanıtlamaz.",
+        "image": "images/tests/g3-electric-shorter-more-energy-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu6_elektrik_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İki cihazın ölçüm kartı. Cihaz, Çalıştı, Ölçülen enerji. A, 6 dakika, 4 birim. B, 3 dakika, 7 birim."
       },
       {
         "id": "T2-G3-FEN -YAŞAMI-06",
-        "question": "Otomobil, otobüs, gemi ve uçak gibi motorlu taşıtların elektrik enerjisini sağlayan, arabanın motorunu çalıştıran güçlü enerji kaynağına ne denir?",
+        "question": "Sınıf önce ve sonra aynı lambayı aynı ayarda kaydetmiş. Günlük kayıtlar toplanırsa boş yere açık kaldığı süre iki günde kaç dakika azalmış?",
         "choices": [
-          "Düğme pil",
-          "Şehir Şebekesi",
-          "Akü"
+          "5 dakika",
+          "7 dakika",
+          "9 dakika"
         ],
-        "correctAnswer": 2,
-        "explanation": "Akü otomobilin marş sistemine elektrik sağlar. Her taşıtın elektrik sistemi farklı olabilir; küçük düğme pil bu örneğe uymaz.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Önce toplam 5 + 7 = 12 dakika. Sonra toplam 2 + 3 = 5 dakika. İki günün toplamındaki azalma 12 − 5 = 7 dakikadır.",
+        "image": "images/tests/g3-electric-total-two-days-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu6_elektrik_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Lamba boş yere kaç dk. yandı?. Gün, Önce, Sonra. Pazartesi, 5 dakika, 2 dakika. Salı, 7 dakika, 3 dakika."
       },
       {
         "id": "T2-G3-FEN -YAŞAMI-07",
-        "question": "Kol saati, işitme cihazı veya hesap makinesi gibi çok küçük aletlerde genellikle hangi elektrik kaynağı kullanılır?",
+        "question": "El gücüyle çalışan bir açacak ve pilli bir açacak aynı işi bitiriyor. Hangi sonuç, bu iki aracı doğru karşılaştırır?",
         "choices": [
-          "Batarya",
-          "Akü",
-          "Düğme Pil"
+          "Aynı işi yapan iki araç mutlaka aynı enerji kaynağını kullanır.",
+          "İki açacak da prize takılı değilse ikisi de elektrik kullanmaz.",
+          "Biri kol gücünü, diğeri pilin sağladığı elektrik enerjisini kullanır."
         ],
         "correctAnswer": 2,
-        "explanation": "Düğme pil küçük saat ve hesap makineleri gibi cihazlara sığar. Akü otomobil gibi daha büyük araçlarda kullanılır.",
+        "explanation": "Araçların yaptığı iş aynı olabilir. Elle çalışan araç doğrudan kol gücü kullanır; pilli olan pilin sağladığı elektrikle çalışır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu6_elektrik_7",
@@ -13178,29 +13182,30 @@
       },
       {
         "id": "T2-G3-FEN -YAŞAMI-08",
-        "question": "Enerji tasarrufu yapmak, elektrik faturalarının düşmesini ve doğal kaynakların korunmasını sağlar. Aşağıdakilerden hangisi enerji tasarrufuna örnektir?",
+        "question": "Öğrenciler bu notlardan güvenlikle ilgili bir örnek seçiyor. Hangisinde çocuk aracı denemeden uzaktan yetişkine haber vermeli?",
         "choices": [
-          "Televizyon izlenmediği halde açık bırakmak",
-          "Aydınlatmada enerji tasarruflu LED ampuller kullanmak",
-          "Buzdolabının kapağını uzun süre açık tutmak"
+          "A ve C",
+          "Yalnız B",
+          "B ve C"
         ],
         "correctAnswer": 1,
-        "explanation": "LED ampuller aynı aydınlatma için daha az elektrik kullanabilir. Açık bırakılmış televizyon ve buzdolabı kapağı enerji israfını artırır.",
-        "image": null,
+        "explanation": "B’de cihazın yanına su dökülmüş. Bu durumda öğrencinin cihazı denememesi ve yetişkine haber vermesi gerekir. A ve C’de böyle bir risk yazmıyor.",
+        "image": "images/tests/g3-electric-which-needs-adult-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu6_elektrik_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Üç ayrı sınıf notu. A: El gücüyle çalışan zımba rafta. B: Çalışan cihazın yanında su var. C: Pilli saat kuru rafta çalışıyor."
       },
       {
         "id": "T2-G3-FEN -YAŞAMI-09",
-        "question": "Kullanım ömrü biten pilleri (atık pilleri) çöpe atarsak ne olur?",
+        "question": "Bir sınıf, kullanılmayan lambaları kapatmaya başladıktan bir gün sonra açık kalma süresinin azaldığını görüyor. Bunun izleyen günlerde de olup olmadığını anlamak için ne yapmalı?",
         "choices": [
-          "İçindeki zararlı kimyasallar toprağı ve suyu zehirler, canlılara zarar verir.",
-          "Toprağa karışarak gübre olurlar.",
-          "Kendiliğinden tekrar şarj olurlar."
+          "Aynı lambanın boş yere açık kaldığı süreyi sonraki günlerde de kaydetmeli.",
+          "Bir güne bakıp her günün kesin aynı olacağını yazmalı.",
+          "Lambanın rengini her gün değiştirip süreyi hiç ölçmemeli."
         ],
         "correctAnswer": 0,
-        "explanation": "Atık pillerin içeriği doğaya karışabilir ve su ile toprağı kirletebilir. Bu yüzden piller özel toplama kutularına bırakılmalıdır.",
+        "explanation": "Tek gün, sonraki günleri göstermez. Aynı yöntemle birkaç gün daha süreyi kaydetmek, azalmanın yeniden görülüp görülmediğini gösterir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu6_elektrik_9",
@@ -13208,18 +13213,19 @@
       },
       {
         "id": "T2-G3-FEN -YAŞAMI-10",
-        "question": "Ütü, elektrik sobası ve saç kurutma makinesi gibi aletler fişte takılı veya çalışır haldeyken yanlarında bulunmak neden tehlikelidir?",
+        "question": "Okuma için 6 dakika ışık gerekiyor. Hangi iki plan lambayı toplam eşit süre açık tutuyor, ama yalnız biri gerekli 6 dakikayı karşılıyor?",
         "choices": [
-          "Aşırı ısınıp yangına veya cilt yanıklarına sebep olabilecekleri için",
-          "Radyasyon yaydıkları için",
-          "Ortamı çok fazla aydınlattıkları için"
+          "A ve C",
+          "A ve B",
+          "B ve C"
         ],
         "correctAnswer": 0,
-        "explanation": "Bu doğa olayının veya durumun ortaya çıkmasındaki temel sebep 'Aşırı ısınıp yangına veya cilt yanıklarına sebep olabilecekleri için' olgusuyla açıklanır.",
-        "image": null,
+        "explanation": "A toplam 4 + 2 = 6, C ise 6 + 0 = 6 dakika açık. Yalnız C okuma sırasında 6 dakika ışık veriyor. B’nin toplamı 9 dakika.",
+        "image": "images/tests/g3-electric-simple-savings-plan-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu6_elektrik_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Okuma lambası için üç plan. Plan, Okuma ışığı, Boş yere açık. A, 4 dakika, 2 dakika. B, 6 dakika, 3 dakika. C, 6 dakika, 0 dakika."
       }
     ]
   },
