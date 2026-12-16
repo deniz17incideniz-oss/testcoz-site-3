@@ -34,3 +34,15 @@ test('additional topics and question limit can be selected through the form', as
   await expect(page.locator('#questions > li')).toHaveCount(4);
   await expect(page.locator('#extraTopics label').filter({hasText:'Çarpma'}).locator('input')).toBeChecked();
 });
+
+test('combined worksheet prints on A4 with the selected answer key and no toolbar', async ({page}, testInfo) => {
+  await page.goto('/calisma-kagidi.html?sinif=4&ders=matematik&konu=kesirler&zorluk=kolay&test=1&ekKonular=carpma&soruSayisi=3');
+  await expect(page.locator('#printButton')).toBeEnabled();
+  await page.locator('#includeAnswers').check();
+  await page.emulateMedia({media:'print'});
+  await expect(page.locator('.toolbar')).toBeHidden();
+  await expect(page.locator('#answers')).toBeVisible();
+  await expect(page.locator('#explanations')).toBeHidden();
+  const pdf = await page.pdf({path:testInfo.outputPath('combined.pdf'), format:'A4', preferCSSPageSize:true});
+  expect(pdf.subarray(0, 5).toString()).toBe('%PDF-');
+});
