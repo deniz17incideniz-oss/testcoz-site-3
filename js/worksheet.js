@@ -46,6 +46,7 @@
       button.textContent = option.text;
       button.setAttribute('aria-pressed',String(option.selected));
       button.onclick = () => {
+        if (gradeSelect.value === option.value) return;
         gradeSelect.value = option.value;
         gradeSelect.dispatchEvent(new Event('change',{bubbles:true}));
         levels.children[gradeSelect.selectedIndex].focus();
@@ -97,7 +98,13 @@
     for (const id of ['includeAnswers','includeExplanations']) {
       if (document.getElementById(id).checked) next.set(id,'1');
     }
-    location.href = 'calisma-kagidi.html?' + next.toString() + '#preview';
+    const target = new URL('calisma-kagidi.html?' + next.toString() + '#preview', location.href);
+    if (target.pathname === location.pathname && target.search === location.search) {
+      history.replaceState(null, '', target);
+      location.reload();
+    } else {
+      location.assign(target);
+    }
   });
 
   questionLimit.oninput = () => extraTopics.querySelectorAll('input[type=number]').forEach(el => {el.placeholder = questionLimit.value;});

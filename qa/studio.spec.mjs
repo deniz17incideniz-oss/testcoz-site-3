@@ -31,3 +31,16 @@ test('workshop filters intersect and clear at 320px',async({page})=>{
   await page.click('#clearTools');
   await expect(page.locator('[data-tool]:visible')).toHaveCount(11);
 });
+test('the same worksheet can be regenerated after undoing a count change',async({page})=>{
+  await page.goto('/calisma-kagidi.html?sinif=4&ders=matematik&konu=kesirler&zorluk=kolay&test=1#preview');
+  await expect(page.locator('#printButton')).toBeEnabled();
+  await page.locator('#levels button').last().click();
+  await expect(page.locator('#printButton')).toBeEnabled();
+  await page.fill('#questionLimit','6');
+  await page.fill('#questionLimit','10');
+  await expect(page.locator('#sheet')).toBeHidden();
+  await page.click('#selector button');
+  await expect(page.locator('#sheet')).toBeVisible();
+  await expect(page.locator('#printButton')).toBeEnabled();
+  await expect(page.locator('#questions > li')).toHaveCount(10);
+});

@@ -95,7 +95,10 @@
       controls.replaceChildren();
       message.textContent = normal && !saved ? '' : 'Çalışma tamamlandı; bu sekmedeki devam kaydı temizlendi.';
     }
-    function reset() { lifecycle++; enabled = false; version = null; forget(); controls.replaceChildren();
+    function reset() {
+      lifecycle++;
+      if (!normal || enabled) forget();
+      enabled = false; version = null; controls.replaceChildren();
       message.textContent = 'Yeni çalışma başladı; kaldığın yeri hatırlatmak için tekrar seçim yapabilirsin.';
       offer();
     }

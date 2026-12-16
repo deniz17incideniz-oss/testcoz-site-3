@@ -36,3 +36,15 @@ test('changed session never sees saved choices',async({page})=>{
   await expect(page.locator('.normal-resume')).toContainText('temizlendi');
   expect(await page.evaluate(k=>sessionStorage.getItem(k),key)).toBeNull();
 });
+test('restarting an unsaved second test keeps the first normal record',async({page})=>{
+  await page.route('**/api/session',r=>r.fulfill({json:{success:true,resumeScope:'Z'.repeat(43)}}));
+  await page.route('**/api/save-test-result',r=>r.fulfill({status:401,json:{success:false}}));
+  await begin(page);
+  await expect(page.getByRole('button',{name:'Kaldığım yerden devam et'})).toBeVisible();
+  const saved=await page.evaluate(k=>sessionStorage.getItem(k),key);
+  expect(saved).toBeTruthy();
+  await page.goto(path.replace('kesirler','carpma'));
+  for(let i=0;i<10;i++) await page.click('#skipQuestion');
+  await page.click('#restartTest');
+  expect(await page.evaluate(k=>sessionStorage.getItem(k),key)).toBe(saved);
+});
