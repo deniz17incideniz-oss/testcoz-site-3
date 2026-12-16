@@ -12568,14 +12568,14 @@
     "questions": [
       {
         "id": "T2-G3-FEN -YERBIL-01",
-        "question": "Maddeleri nitelerken beş duyumuzu kullanırız. Ancak bazı maddelerin tadına bakmak veya onları koklamak tehlikeli olabilir. Aşağıdakilerden hangisinin kokusuna veya tadına bakmak **güvenlidir**?",
+        "question": "Öğretmen yalnız maddelerin görünüşüne bakarak üç örneği sınıflandırmak istiyor. Hangisi güvenli bir başlangıçtır?",
         "choices": [
-          "Temizlik malzemeleri (Çamaşır suyu vb.)",
-          "Ev yapımı taze sıkılmış meyve suyu",
-          "Laboratuvardaki ne olduğu bilinmeyen sıvılar"
+          "Kapalı örneklere dışarıdan bakıp renk ve biçimi not etmek",
+          "Etiketsiz kaptan bir damla tatmak",
+          "Bilinmeyen tozu burnuna yaklaştırmak"
         ],
-        "correctAnswer": 1,
-        "explanation": "Bilinen taze meyve suyu uygun şekilde hazırlanmışsa tüketilebilir. Çamaşır suyu ve bilinmeyen laboratuvar sıvıları tadılmaz veya doğrudan koklanmaz.",
+        "correctAnswer": 0,
+        "explanation": "Görünüşü not etmek için maddeyle temas etmek gerekmez. Etiketsiz maddeyi tatmak veya koklamak güvenli değildir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu3_madde_1",
@@ -12583,29 +12583,30 @@
       },
       {
         "id": "T2-G3-FEN -YERBIL-02",
-        "question": "Aşağıdaki maddelerden hangisi \"Kırılgan, saydam (ışığı geçiren) ve sert\" özelliklerine sahiptir?",
+        "question": "Öğrenciler eşit miktarda kumlu suyu A, B ve C ile ayırdı. Alt kapta en az kum tanesi olsun ve su miktarı en az 80 mL olsun. Uygun araç hangisi?",
         "choices": [
-          "Pamuklu yastık",
-          "Tahta masa",
-          "Cam bardak"
+          "B",
+          "C",
+          "A"
         ],
-        "correctAnswer": 2,
-        "explanation": "Cam bardak serttir ve ışığı geçirir, ancak darbe aldığında kırılabilir. Pamuk ve tahta bu üç özelliği birlikte taşımaz.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "A ve C en az 80 mL su geçirdi. C’de 1, A’da 6 kum tanesi var. B’de hiç kum yok ama 70 mL su hedefin altında.",
+        "image": "images/tests/g3-matter-water-and-grains-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu3_madde_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Alt kaptaki ölçümler. Araç, Su, Kum sayısı. A, 90 mL, 6. B, 70 mL, 0. C, 85 mL, 1."
       },
       {
         "id": "T2-G3-FEN -YERBIL-03",
-        "question": "Maddelerin halleri Katı, Sıvı ve Gaz olarak üçe ayrılır. Buna göre aşağıdakilerden hangisi belirli bir şekli olmayan, konulduğu kabın şeklini alan ve akışkan olan maddelere (Sıvılara) örnektir?",
+        "question": "Öğretmen renkli suyu ve aynı boydaki tahta bloğu ayrı ayrı geniş kaptan dar kaba alıyor. Hangi gözlem suyu bloktan ayırmaya yardımcı olur?",
         "choices": [
-          "Zeytinyağı",
-          "Taş",
-          "Uçan balonun içindeki hava"
+          "Su yeni kaba yayılır, blok kendi biçimini korur.",
+          "Blok, kabın biçimine uyar ve su hep yuvarlak kalır.",
+          "Yer değiştirince ikisi de gaz olur."
         ],
         "correctAnswer": 0,
-        "explanation": "Zeytinyağı sıvıdır; aktığı kabın biçimini alır. Taş katıdır, balondaki hava gazdır.",
+        "explanation": "Sıvı su, kabın içinde yayılarak kabın biçimine uyar. Katı tahta blok taşındığında kendi biçimini korur.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu3_madde_3",
@@ -12613,44 +12614,46 @@
       },
       {
         "id": "T2-G3-FEN -YERBIL-04",
-        "question": "Gaz halindeki maddelerle ilgili verilen bilgilerden hangisi **yanlıştır**?",
+        "question": "Aynı karışım için amaç önce çakılı ayrı tutmak, ardından kumdan demiri almaktır. Hangi araç sırası bunu sağlar?",
         "choices": [
-          "Belirli bir şekilleri yoktur, bulundukları ortama tamamen yayılırlar.",
-          "Akışkan değillerdir, sadece kapalı kutularda durabilirler.",
-          "Elle tutulup gözle görülemeyen çeşitleri vardır (örneğin soluduğumuz hava)."
+          "B → A",
+          "A → B",
+          "Sadece A"
         ],
         "correctAnswer": 1,
-        "explanation": "Gazlar da akışkan ve yayılıcıdır.",
-        "image": null,
+        "explanation": "A çakılı tutarken kumu ve demiri alta geçirir. Sonra B alt kaptaki demiri çeker; kum kalır.",
+        "image": "images/tests/g3-matter-gravel-then-iron-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu3_madde_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Çakıl, kum ve demir denemesi. A: Elek: Çakılı tutar; kum ve demir geçer. B: Mıknatıs: Kumdaki demiri çeker."
       },
       {
         "id": "T2-G3-FEN -YERBIL-05",
-        "question": "Aşağıdaki maddelerden hangisi suyu çekme (emme) özelliğine sahip **değildir**?",
+        "question": "Üç sürede suyun içinde kalan kum taneleri sayıldı. Hangi sonuç yalnız bu sayımlarla desteklenir?",
         "choices": [
-          "Plastik yağmurluk",
-          "Bulaşık süngeri",
-          "Pamuklu banyo havlusu"
+          "6. dakikada bütün kum yok oldu.",
+          "Bu yöntem her karışımı ayırır.",
+          "Bu denemede süre uzadıkça su içinde görülen tane sayısı azaldı."
         ],
-        "correctAnswer": 0,
-        "explanation": "Plastik yağmurluk suyu emmek yerine üzerinden akıtır. Sünger ve pamuklu havlu suyu emebilir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Sayım sırasıyla 16, 7 ve 2: her kontrolde sayı azalmış. Bu, kumun yok olduğunu veya aynı sonucun bütün karışımlarda görüleceğini göstermez.",
+        "image": "images/tests/g3-matter-settling-counts-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu3_madde_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bekleme ve görülen kum taneleri. 1. dakika: Su içinde 16 tane 3. dakika: Su içinde 7 tane 6. dakika: Su içinde 2 tane"
       },
       {
         "id": "T2-G3-FEN -YERBIL-06",
-        "question": "Doğada bulunan su; katı, sıvı ve gaz olmak üzere her üç halde de bulunabilir.\nSuyun **katı** haline ve **gaz** haline sırasıyla ne ad verilir?",
+        "question": "Bir buz parçası kapta eriyor. Daha sonra aynı kapta yeniden donduruluyor. Sırasıyla hangi değişimler görülür?",
         "choices": [
-          "Su Buharı - Dolu",
-          "Yağmur - Buz",
-          "Kar/Buz - Su Buharı"
+          "Katı → sıvı → katı",
+          "Katı → gaz → sıvı",
+          "Sıvı → katı → sıvı"
         ],
-        "correctAnswer": 2,
-        "explanation": "Donmuş su buz veya kar biçiminde katıdır. Su buharı ise suyun gaz hâlidir.",
+        "correctAnswer": 0,
+        "explanation": "Erimede katı buz sıvı su olur. Donmada sıvı su yeniden katı buza dönüşür.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu3_madde_6",
@@ -12658,29 +12661,30 @@
       },
       {
         "id": "T2-G3-FEN -YERBIL-07",
-        "question": "- Demir çivi (1)\n- Plastik ördek (2)\n- Kağıt gemi (3)\n- Taş (4)\nYukarıdaki maddeler su dolu bir kovaya atıldığında hangileri **kesinlikle dibe batar**?",
+        "question": "Aynı elekten iri taş geçmemeli, iki tür küçük tane geçmeli. Karttaki tane boylarına göre hangi delik uygundur?",
         "choices": [
-          "1 ve 4",
-          "2 ve 3",
-          "1, 3 ve 4"
+          "2 mm",
+          "5 mm",
+          "9 mm"
         ],
-        "correctAnswer": 0,
-        "explanation": "Demir çivi ve taş genellikle sudan yoğundur, kovada batar. Kâğıt geminin davranışı yapısına ve ıslanmasına bağlıdır; kesin denemez.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "2 mm delikten 3 mm’lik tane geçmez. 5 mm delikten 1 ve 3 mm’lik taneler geçer, 8 mm’lik taş kalır. 9 mm üç türü de geçirir.",
+        "image": "images/tests/g3-matter-three-grain-sizes-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu3_madde_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Karışımdaki tane boyları. Kum, İri kum, Taş. 1 mm, 3 mm, 8 mm."
       },
       {
         "id": "T2-G3-FEN -YERBIL-08",
-        "question": "Mıknatıs, bazı maddeleri çekerken bazılarını çekmez. Aşağıdaki maddelerden hangisi mıknatıs tarafından **çekilir**?",
+        "question": "Bir öğrenci mıknatısın bir vidayı çektiğini, aynı görünümlü başka bir vidayı ise çekmediğini yazıyor. Bu not neyi destekler?",
         "choices": [
-          "Cam bilye",
-          "Tahta kurşun kalem",
-          "Demir toplu iğne"
+          "Mıknatıs aynı görünümlü her vidayı çeker.",
+          "İkinci vida kesinlikle tahtadır.",
+          "Tek başına dış görünüş, bir vidanın çekilip çekilmeyeceğini göstermez."
         ],
         "correctAnswer": 2,
-        "explanation": "Demir mıknatısça çekilebilir. Cam bilye ve tahta kalem bu örnekte mıknatıs tarafından çekilmez.",
+        "explanation": "İki vida benzer göründüğü hâlde farklı sonuç verdi. Notta ikinci vidanın hangi malzemeden yapıldığını belirleyen bir bilgi yok.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu3_madde_8",
@@ -12688,33 +12692,35 @@
       },
       {
         "id": "T2-G3-FEN -YERBIL-09",
-        "question": "Pürüzlü yüzeylerde girinti ve çıkıntı çokken, pürüzsüz yüzeyler kaygandır.\nBuna göre aşağıdakilerden hangisi **pürüzsüz** bir maddedir?",
+        "question": "Öğrenci ‘B aracı yaprakları A’dan daha çok ayırdı’ diyecek. Hangi iki kayıt aynı başlangıç sayısını kullanıp bu iddiayı destekler?",
         "choices": [
-          "Ağaç kabuğu",
-          "Ayna yüzeyi",
-          "Zımpara kağıdı"
+          "1 ve 2",
+          "1 ve 3",
+          "2 ve 3"
         ],
         "correctAnswer": 1,
-        "explanation": "Ayna yüzeyi düzgün ve pürüzsüzdür. Ağaç kabuğu ile zımpara kâğıdında girinti çıkıntılar vardır.",
-        "image": null,
+        "explanation": "1 ve 3 aynı sayıda yaprakla başlıyor. B 8, A 5 yaprak tutmuş. 2’de daha az yaprakla başlanmış.",
+        "image": "images/tests/g3-matter-compare-leaf-results-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu3_madde_9",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Yaprakları ayırma denemeleri. Kayıt / araç, Başlangıç, Tutulan. 1 / A, 10 yaprak, 5 yaprak. 2 / A, 6 yaprak, 4 yaprak. 3 / B, 10 yaprak, 8 yaprak."
       },
       {
         "id": "T2-G3-FEN -YERBIL-10",
-        "question": "Maddeler ısı aldıklarında veya ısı verdiklerinde hal değiştirebilirler. Dondurmanın güneş altında bir süre beklediğinde sıvı hale geçmesi olayına ne denir?",
+        "question": "Bir ayırma planında üç ölçüm kaydı var. İki denemede aynı süzgeç kullanılmış mı ve sonuç tekrar etmiş mi diye bakmak için hangi kayıtlar birlikte okunmalı?",
         "choices": [
-          "Donma",
-          "Buharlaşma",
-          "Erime"
+          "1 ve 2",
+          "2 ve 3",
+          "1 ve 3"
         ],
-        "correctAnswer": 2,
-        "explanation": "Güneşte ısı alan dondurma katı hâlden sıvı hâle geçer. Bu değişime erime denir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "1 ve 2’de aynı A süzgeci aynı karışımla 9 parçayı tutmuş. 3’te süzgeç değiştiği için A’nın tekrarı sayılmaz.",
+        "image": "images/tests/g3-matter-repeat-filter-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_fen_konu3_madde_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Aynı karışımla üç kayıt. Kayıt, Süzgeç, Tutulan. 1, A, 9 parça. 2, A, 9 parça. 3, B, 6 parça."
       }
     ]
   },
