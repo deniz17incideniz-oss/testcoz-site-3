@@ -13761,29 +13761,30 @@
     "questions": [
       {
         "id": "T2-G3-INGI-CLASSR-01",
-        "question": "\"It has got a long tail. You can fly it in the sky on a windy day.\"\nWhat toy is this?",
+        "question": "It is Monday at ten o’clock. Which lesson begins now?",
         "choices": [
-          "A ball",
-          "A car",
-          "A kite"
+          "Music.",
+          "English.",
+          "Maths."
         ],
         "correctAnswer": 2,
-        "explanation": "Kuyruğu olan ve rüzgârda uçurulan oyuncak kite, yani uçurtmadır. Ball top, car arabadır.",
-        "image": null,
+        "explanation": "Pazartesi sütununda 10:00 satırında Maths (matematik) yazıyor. Salı sütununda aynı saatte English var ama bugün Monday.",
+        "image": "images/tests/g3-classroom-two-conditions-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu2_toys_house_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "School timetable. Time, Monday, Tuesday. 9:00, Music, Maths. 10:00, Maths, English. 11:00, English, PE."
       },
       {
         "id": "T2-G3-INGI-CLASSR-02",
-        "question": "A: \"Have you got a teddy bear?\"\nB: \"No, ________. But I have got a doll.\"\nWhich of the following completes the dialogue?",
+        "question": "Teacher: Work in pairs, please. What should pupils do?",
         "choices": [
-          "I haven't",
-          "I have",
-          "I don't"
+          "Work with a partner.",
+          "Work alone.",
+          "Close their books."
         ],
         "correctAnswer": 0,
-        "explanation": "Have you got sorusunun olumsuz kısa yanıtı ‘No, I haven't’ biçimindedir. Sonraki cümlede oyuncak bebeği olduğu söylenir.",
+        "explanation": "“Work in pairs” ikili çalışmak demektir. Her öğrenci bir arkadaşıyla çalışır; tek başına çalışmak değildir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu2_toys_house_2",
@@ -13791,67 +13792,62 @@
       },
       {
         "id": "T2-G3-INGI-CLASSR-03",
-        "question": "Look at the box. Where is the blue ball?",
+        "question": "Which two devices can you use to type and to move the cursor, in this order?",
         "choices": [
-          "It is ON the box.",
-          "It is UNDER the box.",
-          "It is IN the box."
+          "B and C.",
+          "A and B.",
+          "C and A."
         ],
-        "correctAnswer": 2,
-        "explanation": "Görselde top kutunun içindeyse in kullanılır. On üstünde, under altında anlamındadır.",
+        "correctAnswer": 1,
+        "explanation": "Type yazı yazmak, move the cursor imleci hareket ettirmek demektir. Önce A (keyboard), sonra B (mouse) gerekir.",
         "image": "images/tests/3-sinif-ingilizce-classroom-life-zor-test-2-soru-3.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu2_toys_house_3",
         "sourceType": "EXISTING_V4B",
-        "visual": {
-          "type": "finalDiagram",
-          "title": "Kutu ve top",
-          "data": {
-            "kind": "ballBox"
-          }
-        },
-        "imageAlt": "Kutu ve top"
+        "imageAlt": "Classroom devices. A: a keyboard. B: a computer mouse. C: a microphone."
       },
       {
         "id": "T2-G3-INGI-CLASSR-04",
-        "question": "I want to wash my hands and my face. Which room should I go to?",
+        "question": "Whose picture shows a windy winter day?",
         "choices": [
-          "Kitchen",
-          "Bathroom",
-          "Living room"
+          "Ada’s.",
+          "Ece’s.",
+          "Can’s."
         ],
-        "correctAnswer": 1,
-        "explanation": "Ellerimizi ve yüzümüzü yıkadığımız oda bathroom, yani banyodur. Living room oturma odasıdır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Can’ın satırında hem winter (kış) hem windy (rüzgârlı) yazıyor. Ada da kış projesi yapıyor fakat sunny (güneşli) günü gösteriyor.",
+        "image": "images/tests/g3-classroom-seasons-in-project-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu2_toys_house_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Season picture dictionary. Pupil, Season, Weather. Ada, Winter, Sunny. Ece, Spring, Rainy. Can, Winter, Windy."
       },
       {
         "id": "T2-G3-INGI-CLASSR-05",
-        "question": "My mother is cooking dinner. Where is she?",
+        "question": "Who has got the same number of pens and rulers?",
         "choices": [
-          "She is in the kitchen.",
-          "She is in the bedroom.",
-          "She is in the garden."
+          "Lina.",
+          "Bora.",
+          "Elif."
         ],
         "correctAnswer": 0,
-        "explanation": "Cooking dinner akşam yemeği pişirmek demektir. Yemek pişirilen oda kitchen, yani mutfaktır.",
-        "image": null,
+        "explanation": "Lina’nın pens (kalem) ve rulers (cetvel) sayıları 3 ve 3, yani aynı. Bora 2 ve 3, Elif 3 ve 2.",
+        "image": "images/tests/g3-classroom-same-number-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu2_toys_house_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "School materials. Name, Pens, Rulers. Elif, 3, 2. Bora, 2, 3. Lina, 3, 3."
       },
       {
         "id": "T2-G3-INGI-CLASSR-06",
-        "question": "\"Let's play ________! I like white and black pieces on the board.\"",
+        "question": "“It is twenty-five.” Which number should you write?",
         "choices": [
-          "football",
-          "chess",
-          "hide and seek"
+          "52",
+          "25",
+          "35"
         ],
         "correctAnswer": 1,
-        "explanation": "Siyah beyaz taşlarla bir tahta üzerinde oynanan oyun chess, yani satrançtır.",
+        "explanation": "Twenty-five 25 demektir: twenty 20 ve five 5. 52 için fifty-two, 35 için thirty-five denir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu2_toys_house_6",
@@ -13859,52 +13855,46 @@
       },
       {
         "id": "T2-G3-INGI-CLASSR-07",
-        "question": "Look at the picture. The cat is sleeping ________ the table.",
+        "question": "Which reply is correct for the classroom clock?",
         "choices": [
-          "under",
-          "in",
-          "on"
+          "It’s nine o’clock.",
+          "It’s twelve o’clock.",
+          "It’s eleven o’clock."
         ],
-        "correctAnswer": 0,
-        "explanation": "Görselde kedi masanın altındadır. Under altında, on üstünde, in içinde anlamına gelir.",
+        "correctAnswer": 2,
+        "explanation": "Kısa akrep 11’de, uzun yelkovan 12’de. Bu yüzden saat on bir, “It’s eleven o’clock.” denir.",
         "image": "images/tests/3-sinif-ingilizce-classroom-life-zor-test-2-soru-7.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu2_toys_house_7",
         "sourceType": "EXISTING_V4B",
-        "visual": {
-          "type": "finalDiagram",
-          "title": "Masa ve kedi",
-          "data": {
-            "kind": "catTable"
-          }
-        },
-        "imageAlt": "Masa ve kedi"
+        "imageAlt": "Lesson clock. Hour hand at 11; minute hand at 12."
       },
       {
         "id": "T2-G3-INGI-CLASSR-08",
-        "question": "A: \"Where is my book?\"\nB: \"It is ________ the desk.\"",
+        "question": "What did the teacher ask the pupil to do?",
         "choices": [
-          "in",
-          "under",
-          "on"
+          "Say the letters of the word.",
+          "Draw a pen.",
+          "Close the book."
         ],
-        "correctAnswer": 2,
-        "explanation": "Masa yüzeyinin üstündeki kitap için on the desk denir. Under altını, in içini anlatır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "“Spell the word” kelimeyi harf harf söylemektir. Öğrenci pen kelimesinin harflerini P - E - N olarak söylüyor.",
+        "image": "images/tests/g3-classroom-teacher-clarification-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu2_toys_house_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "In the lesson. Teacher: Spell the word, please.. Pupil: P - E - N.. Teacher: Great job!."
       },
       {
         "id": "T2-G3-INGI-CLASSR-09",
-        "question": "We sit on the sofa and watch TV in this room. What is the name of the room?",
+        "question": "A: How many notebooks have you got? B: _____.",
         "choices": [
-          "Bedroom",
-          "Living room",
-          "Bathroom"
+          "There is a notebook.",
+          "I’ve got four notebooks.",
+          "It is a notebook."
         ],
         "correctAnswer": 1,
-        "explanation": "Kanepeye oturup televizyon izlediğimiz oda living room, yani oturma odasıdır.",
+        "explanation": "How many kaç tane, have you got sende var mı anlamı verir. “I’ve got four notebooks.” kendi dört defterinin olduğunu bildirir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu2_toys_house_9",
@@ -13912,18 +13902,19 @@
       },
       {
         "id": "T2-G3-INGI-CLASSR-10",
-        "question": "Which shape is round? (Hangi şekil yuvarlaktır?)",
+        "question": "Which sentence matches BOTH the desks and chairs?",
         "choices": [
-          "Square",
-          "Triangle",
-          "Circle"
+          "There are twenty-nine desks and twenty-eight chairs.",
+          "There are twenty desks and twenty-nine chairs.",
+          "There are twenty-eight desks and twenty-nine chairs."
         ],
         "correctAnswer": 2,
-        "explanation": "Circle çember/daire biçiminde yuvarlaktır. Square kare, triangle üçgendir.",
-        "image": null,
+        "explanation": "Desks (sıralar) 28, chairs (sandalyeler) 29. Twenty-eight 28, twenty-nine 29. İki sayının sırası önemlidir.",
+        "image": "images/tests/g3-classroom-classroom-counts-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu2_toys_house_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Classroom record. Item, Number. Desks, 28. Chairs, 29. Lockers, 20."
       }
     ]
   },
