@@ -10631,7 +10631,7 @@
           "12"
         ],
         "correctAnswer": 0,
-        "explanation": "18 × 3 = 54. Sonra 54 − 6 = 48. Son adımda 48 ÷ 8 = 6.",
+        "explanation": "Yönergedeki her adımı bir önceki sonuca uygula. Önce 18 × 3 = 54. Sonra 54 − 6 = 48. Son adımda 48 ÷ 8 = 6.",
         "image": "images/tests/g3-operations-follow-steps-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu3_kesirler_4",

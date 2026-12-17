@@ -226,6 +226,9 @@
     const statusBox = document.getElementById("resultSaveStatus");
     if (!statusBox || !test || !test.slug) return;
     try {
+      const submittedAnswers = answers.slice();
+      const { resultVersion } = await import("./result-version.js");
+      const version = await resultVersion(test.questions);
       const response = await fetch("/api/save-test-result", {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
@@ -236,7 +239,8 @@
           subject: test.subject,
           topic: test.topic,
           difficulty: test.difficulty,
-          answers,
+          answers: submittedAnswers,
+          resultVersion: version,
           correctCount: summary.correct,
           wrongCount: summary.wrong,
           blankCount: summary.empty,
@@ -249,6 +253,10 @@
         })
       });
       const result = await response.json().catch(function () { return {}; });
+      if (response.status === 409 && result?.code === "CONTENT_CHANGED") {
+        statusBox.textContent = "Sorular güncellendi. Bu sonuç yalnızca ekranda gösteriliyor. Yeni sorular için sayfayı yenileyebilirsin.";
+        return;
+      }
       if (response.status === 401) {
         statusBox.className = "result-save-note";
         statusBox.innerHTML = 'Sonuçlarınızı kaydetmek ve eksiklerinize göre kişiye özel testler almak için isteğe bağlı olarak <a href="giris.html">giriş yapabilirsiniz</a>.';

@@ -1,3 +1,4 @@
+import { resultVersion } from "../js/result-version.js";
 import { appendRows, getRowsFromSheet, getSheetsConfigurationIssues } from "./_lib/sheets.js";
 import { cookieValue, sessionResumeScope, bodyTooLarge, originAllowed, rateLimited } from "./_lib/security.js";
 import { requireSessionUser } from "./_lib/session-user.js";
@@ -68,6 +69,9 @@ export default async function handler(req, res) {
     const answers = req.body?.answers;
     if (!Array.isArray(answers) || answers.length !== test.questions.length || answers.some((answer, index) => answer !== null && (!Number.isInteger(answer) || answer < 0 || answer >= test.questions[index].choices.length))) return reply(res, 400, { message: "Cevaplar doğrulanamadı." });
 
+    if (req.body?.resultVersion !== await resultVersion(test.questions)) {
+      return reply(res, 409, {code: "CONTENT_CHANGED", message: "Sorular güncellendi. Eski cevaplar yeni anahtarla kaydedilmedi."});
+    }
     const result = computeResult(test, answers);
     const now = new Date().toISOString();
     const resultRow = [
