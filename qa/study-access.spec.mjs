@@ -1,5 +1,8 @@
 import { test, expect } from '@playwright/test';
 import fs from 'node:fs';
+import vm from 'node:vm';
+const linksContext = {window:{}, URLSearchParams};
+vm.runInNewContext(fs.readFileSync('js/learning-links.js','utf8'), linksContext);
 import { load } from 'cheerio';
 import { tests } from '../scripts/load-bank.mjs';
 
@@ -8,7 +11,17 @@ test('every test landing links to the corresponding learning mode and worksheet'
   for (const item of tests) {
     const $ = load(fs.readFileSync(item.pageUrl, 'utf8'));
     const links = $('.study-access-links a').toArray();
-    expect(links, item.pageUrl).toHaveLength(2);
+    const tool = linksContext.window.TestCozLearningLinks.workshop(item.classLevel, item.subject, item.topic);
+    expect(links, item.pageUrl).toHaveLength(tool ? 3 : 2);
+    if (tool) {
+      const destination = new URL($(links[2]).attr('href'), 'https://testcoz.pro/' + item.pageUrl);
+      expect(destination.href).toBe('https://testcoz.pro' + tool);
+      expect(destination.pathname).toBe('/ogren/index.html');
+      expect(destination.searchParams.get('konu')).toBe(item.topic);
+      expect(destination.searchParams.get('ders')).toBe(item.subject);
+      expect(destination.searchParams.get('sinif')).toBe(String(item.classLevel));
+      expect(destination.searchParams.get('arac')).toBeTruthy();
+    }
     const learning = new URL($(links[0]).attr('href'), 'https://testcoz.pro/' + item.pageUrl);
     const worksheet = new URL($(links[1]).attr('href'), 'https://testcoz.pro/' + item.pageUrl);
     expect(learning.pathname).toBe('/test.html');

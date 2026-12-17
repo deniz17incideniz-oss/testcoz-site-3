@@ -4,6 +4,7 @@ import lighthouse from 'lighthouse';
 process.env.PREVIEW_PORT='4174';
 await import('./preview-server.mjs');
 const routes=['/','/ders/1-sinif-matematik.html','/tests/1-sinif-matematik-sayilar-ve-nicelikler-kolay-test-1.html','/test.html?sinif=1&ders=matematik&konu=sayilar-ve-nicelikler&zorluk=kolay&test=1'];
+routes.push('/ogren/index.html','/ogren/index.html?arac=clock','/calisma-kagitlari.html','/arama.html','/panel.html');
 const summaries=[];
 try{
  const browser=await chromium.launch({headless:true,args:['--remote-debugging-port=9225']});

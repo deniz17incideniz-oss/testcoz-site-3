@@ -6,34 +6,33 @@
   <meta name="description" content="TestÇöz testlerinden yazdırılabilir çalışma kâğıdı hazırla.">
   <link rel="stylesheet" href="css/worksheet.css">
 </head>
-<body><a class="skip-link" href="#sheet">İçeriğe geç</a>
-  <header class="toolbar">
+<body class="paper-app"><a class="skip-link" href="#sheet">İçeriğe geç</a>
+  <div class="paper-top"><a href="/index.html" class="brand">TestÇöz</a><a href="/ogren/index.html">Öğrenme Atölyesi</a><a href="/arama.html">Test ara</a></div><div class="paper-intro"><div><h1>Kendi çalışma kâğıdını hazırla!</h1><p>Konunu seç, önizle ve istediğin yerde çöz.</p></div><img alt="" width="160" height="112" src="/images/studio/paper.svg"></div><div class="paper-grid"><header class="toolbar">
     <div class="toolbar-inner">
-      <a class="brand" href="index.html">TestÇöz</a>
-      <h1>Çalışma kâğıdı hazırla</h1>
-      <p>Bir test seç; aynı dersten başka konuları da ekleyebilirsin. Cevap anahtarı ve açıklamalar ayrı sayfalara eklenebilir.</p>
-      <form id="selector" class="selector">
-        <label>Sınıf<select name="sinif" id="grade" required=""></select></label>
+
+
+
+      <h2>1. Sınıf ve ders</h2><div id="levels"></div><form id="selector" class="selector">
+        <label class="native-grade">Sınıf<select name="sinif" id="grade" required=""></select></label>
         <label>Ders<select name="ders" id="subject" required=""></select></label>
-        <label>Konu<select name="konu" id="topic" required=""></select></label>
+        <h2>2. Konu ve seviye</h2><label>Konu<select name="konu" id="topic" required=""></select></label>
         <label>Seviye<select name="zorluk" id="difficulty" required=""></select></label>
         <label>Test<select name="test" id="testNumber" required=""></select></label>
-        <button type="submit">Testi göster</button>
-      </form>
-      <fieldset class="extra-topics"><legend>Aynı dersten ek konular</legend><p>Eklenen konularda aynı seviye ve test numarası kullanılır.</p><div id="extraTopics"></div></fieldset>
-      <label class="question-limit" for="questionLimit">Her konudan soru sayısı <input type="number" id="questionLimit" min="1" max="10" step="1" value="10"></label>
-      <div class="print-controls">
+
+      <label class="question-limit" for="questionLimit">Varsayılan soru sayısı<input type="number" id="questionLimit" min="1" max="10" step="1" value="10" required=""></label><fieldset class="extra-topics"><legend>Aynı dersten ek konular</legend><p>Her ek konu için farklı bir sayı seçebilirsin. Boş bırakırsan varsayılan sayı kullanılır.</p><div id="extraTopics"></div></fieldset><h2>3. Çıktı seçenekleri</h2><div class="print-controls">
         <label><input type="checkbox" id="includeAnswers"> Cevap anahtarını ekle</label>
         <label><input type="checkbox" id="includeExplanations"> Açıklamaları ekle</label>
-        <button type="button" id="printButton" disabled="">Yazdır / PDF olarak kaydet</button>
-      </div>
-      <p class="help">PDF için açılan yazdırma penceresinde hedef olarak “PDF olarak kaydet” seçeneğini belirle.</p>
-      <p id="status" role="status" aria-live="polite"></p>
+
+      </div><button type="submit" form="selector">Testi göster</button></form>
+
+
+
+
+
     </div>
-  </header>
-  <main id="sheet" class="sheet" hidden="">
+  </header><div class="paper-preview" id="preview"><div class="preview-tools"><strong>A4 önizleme</strong><button type="button" id="printButton" disabled="">Yazdır / PDF olarak kaydet</button></div><p id="status" role="status" aria-live="polite"></p><div id="blank"><img alt="" width="160" height="112" src="/images/studio/paper.svg"><h2>Önce bir test seç</h2><p>“Testi göster” düğmesiyle soruları ve görselleri burada inceleyebilirsin.</p></div><main id="sheet" class="sheet" hidden="">
     <header class="sheet-header">
-      <p class="sheet-brand">TestÇöz · Çalışma kâğıdı</p>
+      <p class="sheet-brand"><img src="/images/studio/paper.svg" width="40" height="28" alt="">TestÇöz · Çalışma kâğıdı</p>
       <h2 id="testTitle">Test yükleniyor</h2>
       <p id="testSubtitle"></p>
       <div class="student-fields"><span>Adı Soyadı: ............................................................</span><span>Tarih: ............................</span></div>
@@ -41,11 +40,13 @@
     <ol id="questions" class="questions"></ol>
     <section id="answers" class="appendix" hidden=""><h2>Cevap anahtarı</h2><ol id="answerList"></ol></section>
     <section id="explanations" class="appendix" hidden=""><h2>Çözümler ve açıklamalar</h2><ol id="explanationList"></ol></section>
-  </main>
+  </main><p class="help">PDF için açılan yazdırma penceresinde hedef olarak “PDF olarak kaydet” seçeneğini belirle.</p></div></div>
+
   <script src="js/utils.js"></script>
   <script src="data/catalog.js"></script>
   <script src="data/quick-test-manifest.js"></script>
   <script src="data/test-normalizer.js"></script>
   <script src="js/test-loader.js" data-worksheet="true"></script>
+
 
 </body></html>

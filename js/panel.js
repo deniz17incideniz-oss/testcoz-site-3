@@ -32,9 +32,11 @@
       const studied = new Set(entries.map(item => item.topic).filter(id => subject.topics.some(topic => topic.id === id)));
       const topics = subject.topics.map(function (topic) {
         const workshop = window.TestCozLearningLinks && window.TestCozLearningLinks.workshop(user.classLevel, subject.id, topic.id);
+        const paperQuery = new URLSearchParams({sinif:user.classLevel,ders:subject.id,konu:topic.id,zorluk:'kolay',test:'1'});
+        const paperLink = ' <a href="calisma-kagidi.html?' + esc(paperQuery.toString()) + '">Kolay çalışma kâğıdı</a>';
         const workshopLink = workshop ? ' <a href="' + esc(workshop) + '">Atölyede keşfet →</a>' : '';
         const results = entries.filter(item => item.topic === topic.id);
-        if (!results.length) return '<li><strong>' + esc(topic.name) + '</strong><span>Henüz çalışılmadı</span>' + workshopLink + '</li>';
+        if (!results.length) return '<li><strong>' + esc(topic.name) + '</strong><span>Henüz çalışılmadı</span>' + workshopLink + paperLink + '</li>';
         const answered = results.reduce((total, item) => total + item.correctCount + item.wrongCount, 0);
         const last = results[0];
         const total = last.correctCount + last.wrongCount + last.blankCount;
@@ -42,7 +44,7 @@
         const date = new Intl.DateTimeFormat('tr-TR', { timeZone: 'Europe/Istanbul', dateStyle: 'medium' }).format(new Date(last.date));
         const note = results.length < 2 ? 'Çalışmaya başlandı; değerlendirme için daha fazla sonuç gerekli' : latest < 60 ? 'Tekrar yapmayı deneyebilirsin' : 'Son test sonucu';
         const link = last.testSlug ? '<a href="tests/' + encodeURIComponent(last.testSlug) + '.html">Son teste git →</a>' : '';
-        return '<li><strong>' + esc(topic.name) + '</strong><span>' + esc(note) + ' · ' + answered + ' soru · ' + results.length + ' test · Son test %' + latest + ' · ' + esc(date) + '</span>' + link + workshopLink + '</li>';
+        return '<li><strong>' + esc(topic.name) + '</strong><span>' + esc(note) + ' · ' + answered + ' soru · ' + results.length + ' test · Son test %' + latest + ' · ' + esc(date) + '</span>' + link + workshopLink + paperLink + '</li>';
       }).join('');
       return '<details class="subject-progress"><summary><strong>' + esc(subject.name) + '</strong><span>' + studied.size + ' / ' + subject.topics.length + ' konuda çalışma</span></summary><ul>' + topics + '</ul><a href="ders/' + encodeURIComponent(user.classLevel) + '-sinif-' + encodeURIComponent(subject.id) + '.html">Ders testlerine git →</a></details>';
     }).join('');
@@ -118,7 +120,7 @@
       if (!response.ok) throw new Error("Çıkış tamamlanamadı.");
       try {
         localStorage.setItem('testcoz-resume-auth-epoch-v1', String(Date.now()) + '-' + Math.random());
-        sessionStorage.removeItem('testcoz-learning-resume-v1');
+        sessionStorage.removeItem('testcoz-learning-resume-v1');sessionStorage.removeItem('testcoz-normal-resume-v1');
         sessionStorage.removeItem('testcoz-test-favorites-v1');
       } catch (_) { /* Keeping the session in memory is not required for logout. */ }
       window.location.replace("index.html");

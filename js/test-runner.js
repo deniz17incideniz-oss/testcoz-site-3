@@ -231,6 +231,7 @@
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({
           testSlug: test.slug,
+          resumeScope: summary.resumeScope,
           classLevel: test.classLevel,
           subject: test.subject,
           topic: test.topic,
@@ -276,6 +277,8 @@
   }
 
   function showResult() {
+    const resumeScope = resumeControl?.activeScope();
+    resumeControl?.finish();
     const correct = answers.filter(function (answer, index) { return answer === test.questions[index].correctAnswer; }).length;
     const wrongIndexes = answers.map(function (answer, index) { return answer !== null && answer !== test.questions[index].correctAnswer ? index : -1; }).filter(function (index) { return index >= 0; });
     const reviewIndexes = answers.map(function (answer, index) { return answer === null || answer !== test.questions[index].correctAnswer ? index : -1; }).filter(function (index) { return index >= 0; });
@@ -308,7 +311,7 @@
     document.querySelector("[role=progressbar]").setAttribute("aria-valuenow", "100");
     resultArea.setAttribute("tabindex", "-1");
     const motivation = percentage >= 80 ? "Harika ilerliyorsun!" : percentage >= 60 ? "Güzel gidiyor, biraz daha çalışmayla çok daha iyi olacak!" : "Her deneme öğrenmenin bir parçası; yeniden deneyebilirsin!";
-    resultArea.innerHTML = '<div class="result-card"><div class="result-emoji">' + (percentage >= 80 ? "🏆" : percentage >= 60 ? "👍" : "💪") + '</div>' +
+    resultArea.innerHTML = '<div class="result-card"><div class="result-emoji"><img src="/images/studio/chart.svg" alt="" width="96" height="68"></div>' +
       '<div class="result-score">%' + percentage + '</div><div class="result-label">' + motivation + '</div>' +
       '<div class="result-stats"><div class="result-stat"><div class="result-stat-val val-correct">' + correct + '</div><div class="result-stat-lbl">Doğru</div></div>' +
       '<div class="result-stat"><div class="result-stat-val val-wrong">' + wrongIndexes.length + '</div><div class="result-stat-lbl">Yanlış</div></div>' +
@@ -318,8 +321,9 @@
       continuationLinks() + '<a href="index.html" class="btn btn-outline">Ana Sayfaya Dön</a><a href="' + topicUrl() + '" class="btn btn-outline">Ders Sayfasına Dön</a></div></div>' + reviews;
     attachRetry(resultArea,reviewIndexes);
     resultArea.insertAdjacentHTML("afterbegin", '<div id="resultSaveStatus" class="result-save-note">Sonuç kaydı kontrol ediliyor…</div>');
-    saveResultIfPossible({ correct, wrong: wrongIndexes.length, empty, wrongQuestionIds, blankQuestionIds, wrongSkills, blankSkills, wrongQuestionTypes, blankQuestionTypes });
+    saveResultIfPossible({ resumeScope, correct, wrong: wrongIndexes.length, empty, wrongQuestionIds, blankQuestionIds, wrongSkills, blankSkills, wrongQuestionTypes, blankQuestionTypes });
     document.getElementById("restartTest").addEventListener("click", function () {
+      resumeControl?.reset();
       answers = new Array(test.questions.length).fill(null);
       currentIndex = 0;
       resultArea.style.display = "none";
@@ -367,8 +371,9 @@
     modeBox.append(document.createTextNode(learningMode ? "Öğrenme modu açık. " : "Normal test modu açık. "), modeLink, document.createTextNode(" · Mod değişince bu çalışma baştan başlar."));
     document.getElementById("testPurposeBox").after(modeBox);
     renderQuestion();
-    if (learningMode && window.TestCozLearningResume) {
+    if (window.TestCozLearningResume) {
       resumeControl = window.TestCozLearningResume.start({
+        normal: !learningMode,
         test: test,
         container: modeBox,
         questionArea: document.getElementById('questionArea'),

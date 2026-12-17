@@ -1,5 +1,5 @@
 import { appendRows, getRowsFromSheet, getSheetsConfigurationIssues } from "./_lib/sheets.js";
-import { bodyTooLarge, originAllowed, rateLimited } from "./_lib/security.js";
+import { cookieValue, sessionResumeScope, bodyTooLarge, originAllowed, rateLimited } from "./_lib/security.js";
 import { requireSessionUser } from "./_lib/session-user.js";
 import { computeResult, loadTests } from "./_lib/test-data.js";
 
@@ -37,6 +37,10 @@ export default async function handler(req, res) {
   try {
     const user = await requireSessionUser(req, res);
     if (!user) return;
+    if (req.body?.resumeScope !== undefined) {
+      const scope = sessionResumeScope(cookieValue(req, "testcoz_session"), process.env.JWT_SECRET);
+      if (!scope || scope !== req.body.resumeScope) return reply(res, 409, {message:"Devam edilen testin oturumu değişti. Sonuç kaydedilmedi."});
+    }
     const { testsBySlug, questions } = loadTests();
     const testSlug = String(req.body?.testSlug || "").trim();
     const personalTestId = String(req.body?.personalTestId || "").trim();

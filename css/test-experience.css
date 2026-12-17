@@ -1,3 +1,7 @@
+.normal-resume { display:flex; align-items:center; flex-wrap:wrap; gap:8px; margin:8px 0; font-size:.88rem; color:#344365; }
+.normal-resume p { flex:1 1 220px; margin:0; }
+.normal-resume button { min-height:44px; white-space:normal; }
+.normal-resume:has(p:empty):not(:has(button)) { display:none; }
 /* Test and results: calm surfaces, clear actions and readable feedback. */
 body[data-page="test"] { background: #f3f7ff; }
 body[data-page="test"] .test-info-bar {
@@ -54,3 +58,9 @@ body[data-page="test"] .result-stat-lbl { color: #344b6c; }
   body[data-page="test"] .test-bar-fill,
   body[data-page="test"] .option-btn { transition: none; }
 }
+
+#resultArea .result-card{background:linear-gradient(#f0eeff,white 55%);border:1px solid #d4d8f3;border-radius:24px}
+#resultArea .result-stat{flex:1 1 76px;background:#fff;border:1px solid #d7dfeb;border-radius:16px;padding:12px 6px}
+#resultArea .result-stats{gap:10px}
+#resultArea .result-emoji{line-height:1;margin:0}
+#resultArea .result-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}

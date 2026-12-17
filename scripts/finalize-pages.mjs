@@ -10,6 +10,10 @@ for(const file of walk('.')) {
  $('.footer-brand p').each((_,e)=>{if(/Türkiye Yüzyılı Maarif Modeli.ne uygun/.test($(e).text()))$(e).text('1–4. sınıflar için seviyeli ve açıklamalı ilkokul konu testleri.');});
  $('footer p').each((_,e)=>{if(/Türk müfredatına uygun/.test($(e).text()))$(e).text('1–4. sınıf öğrencileri için ücretsiz konu testleri.');});
  $('meta[name="twitter:description"]').each((_,e)=>{const value=$(e).attr('content')||'';if(/Türkiye Yüzyılı Maarif Modeli.ne uygun/.test(value))$(e).attr('content','1–4. sınıflar için açıklamalı ilkokul testleri. Kolay, orta ve zor seviyelerde konu çalışmaları.');});
+ // Pre-approval: verify ownership without initiating advertising requests.
+ $('script[src*="adsbygoogle.js"]').remove();
+ if(key==='index.html' && !$('meta[name="google-adsense-account"]').length)
+  $('head').append('<meta name="google-adsense-account" content="ca-pub-1287455375559097">');
  if(isExcluded(key)) {
   $('meta[name="robots"]').remove();$('head').append('<meta name="robots" content="noindex, follow">');
   $('script[src*="adsbygoogle.js"]').remove();
