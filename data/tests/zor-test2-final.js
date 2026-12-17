@@ -10896,59 +10896,62 @@
     "questions": [
       {
         "id": "T2-G3-MATE-NESNEL-11",
-        "question": "Dört eş kare, aralarında boşluk kalmadan yan yana diziliyor. Dış sınırı izlediğimizde hangi şekil oluşur?",
+        "question": "İki kâğıt da çizgiden kesilince iki eş parça çıkıyor. Kesmeden önce çizgiden katlasaydık hangisinin kenarları tam örtüşürdü?",
         "choices": [
-          "Dikdörtgen",
-          "Üçgen",
-          "Çember"
+          "İkisinin de",
+          "Yalnız karenin",
+          "Yalnız dikdörtgenin"
         ],
-        "correctAnswer": 0,
-        "explanation": "Dört karenin toplam uzunluğu tek karenin kenarından büyük olur. Dış sınırın karşılıklı kenarları eşit olan bir dikdörtgen oluşur.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Karede köşegen katı bitişik eş kenarları üst üste getirir. Kare olmayan dikdörtgende iki parça eş olsa bile birinin kısa kenarı ötekinin uzun kenarına gelir; kat izi simetri doğrusu değildir.",
+        "image": "images/tests/g3-sym-corner-fold-comparison-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "İki farklı köşegen katı. Solda kare, sağda kare olmayan bir dikdörtgen var. Her ikisinde de sol üst köşeden sağ alt köşeye bir çizgi çizilmiş."
       },
       {
         "id": "T2-G3-MATE-NESNEL-12",
-        "question": "Bir kâğıdın sol yarısına küçük bir üçgen çiziliyor. Kâğıt dikey çizgiden katlanınca iki yarıdaki şekiller tam örtüşüyor. Sağdaki üçgen için ne söylenebilir?",
+        "question": "Üstteki işaretler sabit. Alt taraftaki kare ve daire sırasıyla hangi harflere taşınırsa yatay simetri oluşur?",
         "choices": [
-          "Soldakiyle aynı yerde bulunur.",
-          "Soldakinin simetriğidir.",
-          "Soldakinden daha büyüktür."
+          "B ve A",
+          "A ve D",
+          "A ve B"
         ],
-        "correctAnswer": 1,
-        "explanation": "Katlama çizgisinin iki yanında aynı uzaklıkta bulunan ve katlanınca örtüşen şekiller birbirinin simetriğidir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Kareyi aynı sütunda alt tarafta çizgiden üç kare uzaklığa, A’ya koyarız. Daireyi aynı sütunda alt tarafta çizgiye bitişik olan B’ye koyarız.",
+        "image": "images/tests/g3-sym-shift-both-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "İki işaretin yerini düzelt. 8 sütun, 6 satırlı kareli alan. Yatay simetri doğrusu ortada. Konumlar soldan sütun, üstten satır sırasıyla verilir. kare: sütun 2, satır 1. daire: sütun 4, satır 3. kare: sütun 3, satır 6. daire: sütun 4, satır 5. A: sütun 2, satır 6. B: sütun 4, satır 4. C: sütun 3, satır 4. D: sütun 4, satır 6."
       },
       {
         "id": "T2-G3-MATE-NESNEL-13",
-        "question": "Bir küpün yalnız üst ve alt yüzü boyanıyor. Boyanmayan kaç yüzü kalır?",
+        "question": "Dairede başlayıp “1 aşağı, 2 sağa, 1 aşağı” ile çizilen parçanın yatay çizgiye göre eşi çizilecek. Yeni başlangıç ve bitiş hangisidir?",
         "choices": [
-          "3",
-          "5",
-          "4"
+          "A ve B",
+          "A ve C",
+          "D ve B"
         ],
-        "correctAnswer": 2,
-        "explanation": "Küpün 6 yüzü vardır. İkisi boyanınca 6 − 2 = 4 yüz boyanmamış kalır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Başlangıcın karşılığı aynı sütundaki A. Alttan başlarken “1 yukarı, 2 sağa, 1 yukarı” izlenir; sağa değişmez ve B’ye varılır.",
+        "image": "images/tests/g3-sym-reflected-destination-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Yatay çizginin iki yanında. 8 sütun, 6 satırlı kareli alan. Yatay simetri doğrusu ortada. Konumlar soldan sütun, üstten satır sırasıyla verilir. daire: sütun 2, satır 1. kare: sütun 2, satır 2. kare: sütun 3, satır 2. kare: sütun 4, satır 2. kare: sütun 4, satır 3. A: sütun 2, satır 6. B: sütun 4, satır 4. C: sütun 4, satır 6. D: sütun 2, satır 4."
       },
       {
         "id": "T2-G3-MATE-NESNEL-14",
-        "question": "Ece kareyi, Ali dikdörtgeni anlatıyor. İkisinin de kendi şekli için söyleyebileceği özellik hangisidir?",
+        "question": "Bir çember biçimindeki kâğıt çerçeveye desen ekleniyor. Desensiz çerçeve her merkez çizgisinden katlanınca örtüşüyordu. Şimdi yalnız üst yarıya bir işaret kondu. Yatay merkez çizgisinde ne olur?",
         "choices": [
-          "Dört köşesi vardır.",
-          "Bütün kenarları her zaman eşittir.",
-          "Üç kenarı vardır."
+          "İşaret çemberi değiştirmediği için bütün desen örtüşür.",
+          "Çerçeve örtüşür ama işaretin karşılığı olmadığından desen örtüşmez.",
+          "Çerçevenin kenarı da artık örtüşmez."
         ],
-        "correctAnswer": 0,
-        "explanation": "Kare de dikdörtgen de dört kenarlı ve dört köşelidir. Her dikdörtgenin bütün kenarları eşit olmak zorunda değildir.",
+        "correctAnswer": 1,
+        "explanation": "Çerçevenin biçimi aynı kaldığı için kenar örtüşür. Desenin de örtüşmesi için işaretin yatay çizginin altında aynı uzaklıkta bir eşi olmalıdır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -10956,44 +10959,46 @@
       },
       {
         "id": "T2-G3-MATE-NESNEL-15",
-        "question": "Bir örüntüde sıra kare, üçgen, çember biçiminde tekrar ediyor. İlk şekil kare olduğuna göre 8. şekil hangisidir?",
+        "question": "Ortadaki dikey çizgide katlandığında işaretler eşleşiyor. Aynı panonun yatay ortasından katlandığında ne olur?",
         "choices": [
-          "Çember",
-          "Üçgen",
-          "Kare"
+          "Hem kareler hem daireler kendi biçimiyle örtüşür.",
+          "Yalnız daireler birbiriyle örtüşür.",
+          "Daireler karelerle aynı yere gelir, bu yüzden biçimler örtüşmez."
         ],
-        "correctAnswer": 1,
-        "explanation": "Örüntü üçlü gruplardan oluşur. 6. şekilden sonra 7. kare, 8. üçgen gelir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Yatay ortadan katlanınca üstteki daireler aynı sütunda alttaki karelerin üzerine gelir. Konum eşleşse de biçim eşleşmez.",
+        "image": "images/tests/g3-sym-pair-each-row-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Dört işaretin katlama izi. 8 sütun, 6 satırlı kareli alan. Dikey simetri doğrusu ortada. Konumlar soldan sütun, üstten satır sırasıyla verilir. daire: sütun 2, satır 2. daire: sütun 7, satır 2. kare: sütun 2, satır 5. kare: sütun 7, satır 5."
       },
       {
         "id": "T2-G3-MATE-NESNEL-16",
-        "question": "Bir silindiri düz yüzlerinden biri üzerine koyan çocuk, bu yüzün çevresini kâğıda çiziyor. Hangi çizgiyi elde eder?",
+        "question": "Panonun hem gösterilen dikey ortasında hem de yatay ortasında katlandığında boyalı kareler tam örtüşmeli. Hangi kare boyanırsa iki koşul da sağlanır?",
         "choices": [
-          "Kare",
-          "Üçgen",
-          "Çember"
+          "A",
+          "B",
+          "C"
         ],
-        "correctAnswer": 2,
-        "explanation": "Silindirin düz tabanı daire biçimindedir. Dairenin çevresini çizince çember elde edilir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "A, alt soldaki karenin dikey çizginin öbür yanındaki eşi ve üst sağdaki karenin yatay çizginin öbür yanındaki eşidir. Bir kare iki eksendeki eksikliği tamamlar.",
+        "image": "images/tests/g3-sym-missing-to-both-axes-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "İki katlamada da örtüşsün. 8 sütun, 6 satırlı kareli alan. Dikey simetri doğrusu ortada. Konumlar soldan sütun, üstten satır sırasıyla verilir. kare: sütun 3, satır 2. kare: sütun 6, satır 2. kare: sütun 3, satır 5. A: sütun 6, satır 5. B: sütun 6, satır 4. C: sütun 5, satır 5."
       },
       {
         "id": "T2-G3-MATE-NESNEL-17",
-        "question": "Bir kare yalnız bir köşegeni boyunca kesiliyor. Oluşan iki parça için hangi ifade doğrudur?",
+        "question": "Yatay çizgiye göre simetri çizilecektir. Noktadan “2 sağa, 1 aşağı, 1 sola, 1 yukarı” komutu izleniyor. Karşı taraftaki nokta için doğru komut hangisi?",
         "choices": [
-          "İki eş üçgen oluşur.",
-          "İki farklı büyüklükte kare oluşur.",
-          "Bir kare ve bir çember oluşur."
+          "2 sola, 1 yukarı, 1 sağa, 1 aşağı",
+          "2 sağa, 1 yukarı, 1 sola, 1 aşağı",
+          "2 sağa, 1 aşağı, 1 sola, 1 yukarı"
         ],
-        "correctAnswer": 0,
-        "explanation": "Köşegen, karenin karşılıklı iki köşesini birleştirir ve kareyi aynı büyüklükte iki üçgene ayırır.",
+        "correctAnswer": 1,
+        "explanation": "Yatay simetride yalnız dikey hareketler ters döner. Sağa ve sola aynı kalır; aşağı yukarıya, yukarı aşağıya dönüşür.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -11001,29 +11006,30 @@
       },
       {
         "id": "T2-G3-MATE-NESNEL-18",
-        "question": "Bir çocuk küp ile dikdörtgenler prizmasını karşılaştırıyor. Hangisi bu iki cismin ortak özelliğidir?",
+        "question": "Daireden “2 sağa, 1 yukarı” gidilerek parça çizildi. Dikey çizgiye göre yansıyan parçanın başlangıç ve bitişini sırayla seç.",
         "choices": [
-          "Köşelerinin bulunmaması",
-          "Altı yüzünün bulunması",
-          "Bütün yüzlerinin kare olması"
+          "A, C",
+          "D, B",
+          "A, B"
         ],
-        "correctAnswer": 1,
-        "explanation": "Her iki cismin de 6 yüzü vardır. Dikdörtgenler prizmasının bütün yüzlerinin kare olması gerekmez.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Dairenin sağdaki karşılığı A’dır. Başlangıçtan iki sola ve bir yukarı gidince B’ye varılır; yatay yön tersine dönerken yukarı yönü aynı kalır.",
+        "image": "images/tests/g3-sym-start-two-steps-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Daireden yola çık. 8 sütun, 6 satırlı kareli alan. Dikey simetri doğrusu ortada. Konumlar soldan sütun, üstten satır sırasıyla verilir. daire: sütun 2, satır 5. kare: sütun 3, satır 5. kare: sütun 4, satır 5. kare: sütun 4, satır 4. A: sütun 7, satır 5. B: sütun 5, satır 4. C: sütun 7, satır 4. D: sütun 6, satır 5."
       },
       {
         "id": "T2-G3-MATE-NESNEL-19",
-        "question": "Bir üçgenin her kenarının ortasına bir nokta, her köşesine de bir nokta konuyor. Toplam kaç nokta vardır?",
+        "question": "Kare desenli bir levhanın iki simetri doğrusu vardı. Sağ üst köşesine tek bir yıldız ekleniyor. Yatay ve dikey çizgilerin ikisi de simetri doğrusu olarak kalsın diye başka nereye birer yıldız eklenmeli?",
         "choices": [
-          "3",
-          "9",
-          "6"
+          "Kalan üç köşeye",
+          "Yalnız sol üst köşeye",
+          "Yalnız sağ alt ve sol üst köşeye"
         ],
-        "correctAnswer": 2,
-        "explanation": "Üçgenin 3 kenarı ve 3 köşesi vardır. Kenar ortalarındaki 3 nokta ile köşelerdeki 3 nokta toplam 6 eder.",
+        "correctAnswer": 0,
+        "explanation": "Sağ üst yıldızın yatay eşi sağ altta, dikey eşi sol üsttedir. Eklenen bu yıldızların da karşılığı olsun diye sol alta da bir yıldız gerekir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -11031,18 +11037,19 @@
       },
       {
         "id": "T2-G3-MATE-NESNEL-20",
-        "question": "Üç eş kare L biçiminde birleştiriliyor: iki kare yan yana, üçüncü kare soldakinin üstündedir. Dış sınırda kaç kare kenarı uzunluğunda parça vardır?",
+        "question": "Sol çift yerinde kalacak. Sağ üstteki kare yerinde kalacak. Sağ alttaki kare nereye taşınırsa yatay çizgiden katlandığında tam eşleşme olur?",
         "choices": [
-          "8",
-          "10",
-          "12"
+          "B",
+          "A",
+          "C"
         ],
-        "correctAnswer": 0,
-        "explanation": "Üç karenin toplam 12 kenarı vardır. Ortak olan iki kenar çifti dış sınırda sayılmaz: 12 − 4 = 8.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Sağ üstteki kare çizginin üstünde üçüncü karede. Aynı sütunda aşağıdaki üçüncü kare A’dır. Sütun değişirse üst üste gelmez.",
+        "image": "images/tests/g3-sym-move-only-square-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Hangi kare yer değiştirmeli?. 8 sütun, 6 satırlı kareli alan. Yatay simetri doğrusu ortada. Konumlar soldan sütun, üstten satır sırasıyla verilir. kare: sütun 2, satır 2. kare: sütun 2, satır 5. kare: sütun 5, satır 1. kare: sütun 5, satır 5. A: sütun 5, satır 6. B: sütun 6, satır 5. C: sütun 6, satır 6."
       }
     ]
   },
