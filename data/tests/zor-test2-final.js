@@ -10214,104 +10214,78 @@
     "questions": [
       {
         "id": "T2-G3-MATE-SAYILA-01",
-        "question": "Bir şifreli kasanın şifresi 3 basamaklı bir doğal sayıdır. Şifreyle ilgili ipuçları şunlardır:\n- Yüzler basamağındaki rakam, en büyük tek rakamdır.\n- Onlar basamağının basamak değeri 40'tır.\n- Birler basamağındaki rakam, yüzler ve onlar basamağındaki rakamların farkına eşittir.\nBu kasanın şifresi aşağıdakilerden hangisidir?",
+        "question": "Kartlardan biri en yakın yüzlüğe 400, en yakın onluğa 350 olarak yuvarlanıyor. Hangisi iki koşulu sağlar?",
         "choices": [
-          "945",
-          "943",
-          "845"
+          "A",
+          "B",
+          "C"
         ],
-        "correctAnswer": 0,
-        "explanation": "Yüzler: 9, Onlar: 4, Birler: 9-4=5. Şifre: 945",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "348 en yakın yüzlüğe 300 olur. 355 en yakın onluğa 360 olur. 351 en yakın onluğa 350, en yakın yüzlüğe 400 olarak yuvarlanır; B iki koşulu da karşılar.",
+        "image": "images/tests/g3-number1-two-number-constraints-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu1_dogal_sayilar_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Aday sayı kartları. Kart, Sayı. A, 348. B, 351. C, 355."
       },
       {
         "id": "T2-G3-MATE-SAYILA-02",
-        "question": "Zeynep, 14'ten başlayarak ileriye doğru yedişer yedişer ritmik saymaktadır. Kerem ise 65'ten başlayarak geriye doğru beşer beşer ritmik saymaktadır.\nZeynep'in söylediği 4. sayı ile Kerem'in söylediği 3. sayının toplamı kaçtır?",
+        "question": "Oklar boyunca her adımda aynı miktarda geriye sayılıyor. Boş kutuya hangi sayı gelir?",
         "choices": [
-          "90",
-          "85",
-          "95"
+          "50",
+          "46",
+          "48"
         ],
-        "correctAnswer": 0,
-        "explanation": "Zeynep: 14, 21, 28, 35 (4. sayı 35). Kerem: 65, 60, 55 (3. sayı 55). 35 + 55 = 90",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "72’den 64’e, 64’ten 56’ya sekizer azalmış. 56 − 8 = 48 ve 48 − 8 = 40 olduğundan boş kutu 48’dir.",
+        "image": "images/tests/g3-number1-count-eight-back-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu1_dogal_sayilar_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Geriye sekizer say. Soldan sağa, oklarla bağlı kutular: 72, 64, 56, ?, 40."
       },
       {
         "id": "T2-G3-MATE-SAYILA-03",
-        "question": "Ekranda verilen abaküste yüzler basamağında 4, onlar basamağında 0, birler basamağında 7 boncuk vardır.\nBu abaküse toplam 5 boncuk daha eklenerek yazılabilecek **en büyük** üç basamaklı sayı kaçtır?",
+        "question": "Basamak sütunlarına 5 pul daha eklenecek; her sütunda en fazla 9 pul bulunabilir. Oluşabilecek en büyük üç basamaklı sayı nedir?",
         "choices": [
+          "907",
           "457",
-          "547",
-          "907"
+          "547"
         ],
-        "correctAnswer": 2,
-        "explanation": "Sayı 407. En büyük olması için 5 boncuğun tamamını yüzler basamağına ekleriz: 4+5=9. Sayı 907 olur.",
+        "correctAnswer": 0,
+        "explanation": "Başlangıçta 407 görülür. Bir yüzlük pul 100, bir onluk pul 10, bir birlik pul 1 değerindedir. En büyük artış için 5 pulun hepsini yüzler sütununa ekleriz: 4 + 5 = 9; sayı 907 olur.",
         "image": "images/tests/3-sinif-matematik-sayilar-ve-nicelikler-1-zor-test-2-soru-3.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu1_dogal_sayilar_3",
         "sourceType": "EXISTING_V4B",
-        "visual": {
-          "type": "finalDiagram",
-          "title": "Abaküs",
-          "data": {
-            "kind": "abacus"
-          }
-        },
-        "imageAlt": "Abaküs"
+        "imageAlt": "Üç basamaklı sayı. Başlangıç: yüzler sütununda 4, onlar sütununda 0, birler sütununda 7 pul var."
       },
       {
         "id": "T2-G3-MATE-SAYILA-04",
-        "question": "Aşağıdaki tabloda üç farklı dağın yükseklikleri verilmiştir:\n- K Dağı: Sekiz yüz on iki metre\n- L Dağı: 8 yüzlük + 2 onluk\n- M Dağı: 800 + 4\nBu dağların yüksekliklerinin büyükten küçüğe doğru sıralanışı hangisidir?",
+        "question": "Rafları kitap sayısı en çok olandan en az olana doğru sıralarsak hangi sıra doğru olur?",
         "choices": [
-          "L > M > K",
-          "K > M > L",
-          "L > K > M"
+          "K, L, M",
+          "L, K, M",
+          "L, M, K"
         ],
-        "correctAnswer": 2,
-        "explanation": "K: 812, L: 820, M: 804. Sıralama: 820 > 812 > 804 yani L > K > M",
+        "correctAnswer": 1,
+        "explanation": "K: 812, L: 8 yüzlük ve 2 onluk yani 820, M: 804. Bu nedenle 820 > 812 > 804; sıra L, K, M olur.",
         "image": "images/tests/3-sinif-matematik-sayilar-ve-nicelikler-1-zor-test-2-soru-4.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu1_dogal_sayilar_4",
         "sourceType": "EXISTING_V4B",
-        "visual": {
-          "type": "finalDiagram",
-          "title": "Dağların yükseklikleri",
-          "data": {
-            "kind": "mountains",
-            "rows": [
-              [
-                "K",
-                "Sekiz yüz on iki metre"
-              ],
-              [
-                "L",
-                "8 yüzlük + 2 onluk"
-              ],
-              [
-                "M",
-                "800 + 4"
-              ]
-            ]
-          }
-        },
-        "imageAlt": "Dağların yükseklikleri"
+        "imageAlt": "Kütüphane kayıt kartı. Raf, Kitap sayısı. K, Sekiz yüz on iki. L, 8 yüzlük + 2 onluk. M, 800 + 4."
       },
       {
         "id": "T2-G3-MATE-SAYILA-05",
-        "question": "\"7, 0, 4\" rakamlarının tamamı birer kez kullanılarak yazılabilecek;\n- En büyük üç basamaklı çift sayı ile\n- En küçük üç basamaklı tek sayının\nfarkı kaçtır?",
+        "question": "7, 0 ve 4 rakamlarını birer kez kullanarak hem üç basamaklı hem tek sayı oluşturuyoruz. En küçük uygun sayı hangisidir?",
         "choices": [
-          "333",
-          "337",
-          "343"
+          "470",
+          "704",
+          "407"
         ],
-        "correctAnswer": 0,
-        "explanation": "En büyük çift: 740. En küçük tek: 407. 740 - 407 = 333",
+        "correctAnswer": 2,
+        "explanation": "Tek olması için birler basamağı 7 olmalı. 0 yüzler basamağına gelemez, bu yüzden 4 yüzler ve 0 onlar olur. Uygun en küçük sayı 407’dir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu1_dogal_sayilar_5",
@@ -10319,29 +10293,30 @@
       },
       {
         "id": "T2-G3-MATE-SAYILA-06",
-        "question": "Bir sayı örüntüsü şu kurala göre ilerlemektedir: \"Önce 5 artır, sonra 2 azalt.\"\nÖrüntü 18 sayısıyla başladığına göre, bu örüntünün 6. adımındaki sayı kaçtır?",
+        "question": "Adımlar aynı sayıda kare eklenerek devam eder. Dördüncü adım kaç kare gerektirir?",
         "choices": [
-          "24",
-          "27",
-          "29"
+          "16",
+          "15",
+          "20"
         ],
-        "correctAnswer": 2,
-        "explanation": "İlk terim 18'dir. Sırayla +5 ve −2 uygulanınca 18, 23, 21, 26, 24, 29 elde edilir; altıncı terim 29'dur.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Sırasıyla 4, 8, 12 kare var. Her adımda dört kare eklenmiş. 12 + 4 = 16 kare gerekir.",
+        "image": "images/tests/g3-number1-infer-next-shape-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu1_dogal_sayilar_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Kare örüntüsü. 1. adımda 4 kare var. 2. adımda 8 kare var. 3. adımda 12 kare var. 4. adım eksik."
       },
       {
         "id": "T2-G3-MATE-SAYILA-07",
-        "question": "Bir otobüsteki yolcu sayısı en yakın onluğa yuvarlandığında 50 olmaktadır.\nBu otobüste en fazla kaç yolcu olabilir?",
+        "question": "Bir çift sayıya tek sayı, sonra bir tek sayı daha eklenirse toplam tek mi çift mi olur?",
         "choices": [
-          "49",
-          "54",
-          "55"
+          "Her zaman tek.",
+          "Her zaman çift.",
+          "Sayıları bilmeden karar verilemez."
         ],
         "correctAnswer": 1,
-        "explanation": "50'ye yuvarlanan sayılar: 45,46,47,48,49,50,51,52,53,54. En fazla 54 olur.",
+        "explanation": "İlk çift sayı tam eşleşen ikililerden oluşur. Eklenen iki tek sayının eşleşmemiş birer nesnesi birleşince yeni bir ikili oluşur. Hiç tek nokta kalmadığı için sonuç çifttir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu1_dogal_sayilar_7",
@@ -10349,29 +10324,30 @@
       },
       {
         "id": "T2-G3-MATE-SAYILA-08",
-        "question": "4A3 sayısı, 450 sayısından küçüktür. Buna göre \"A\" yerine yazılabilecek rakamların toplamı kaçtır?",
+        "question": "Adaylardan yüzler basamağı 4 olan, birler basamağı 3 olan ve 450’den küçük olan sayı hangisidir?",
         "choices": [
-          "15",
-          "12",
-          "10"
+          "C",
+          "B",
+          "A"
         ],
         "correctAnswer": 2,
-        "explanation": "A yerine 0, 1, 2, 3, 4 gelebilir (403, 413, 423, 433, 443). 0+1+2+3+4 = 10",
-        "image": null,
+        "explanation": "Üç kartta yüzler 4, birler 3. 450’den küçük sayı için onlar basamağı 5’ten küçük olmalı. 443 bu koşulu sağlayan tek karttır.",
+        "image": "images/tests/g3-number1-one-digit-rule-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu1_dogal_sayilar_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Üç sayı adayı. Kart, Sayı. A, 443. B, 453. C, 463."
       },
       {
         "id": "T2-G3-MATE-SAYILA-09",
-        "question": "Aşağıdaki sayılardan hangisinin hem yüzler basamağındaki rakamın sayı değeri hem de birler basamağındaki rakamın basamak değeri **aynıdır**?",
+        "question": "Yüzler basamağındaki rakam ile birler basamağındaki rakam aynı olmalı. Ayrıca sayı tek olmalı. Hangi sayı iki koşulu da sağlar?",
         "choices": [
-          "353",
-          "Her ikisi de",
+          "535",
+          "550",
           "404"
         ],
-        "correctAnswer": 1,
-        "explanation": "353: Yüzler basamağı rakamı 3, birler basamağı değeri 3. 404: Yüzler rakamı 4, birler değeri 4.",
+        "correctAnswer": 0,
+        "explanation": "535’in yüzler ve birler rakamları 5 ve 5’tir. Birler 5 olduğundan sayı tektir. 550’nin rakamları eşit değil; 404 ise çift sayıdır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu1_dogal_sayilar_9",
@@ -10379,18 +10355,19 @@
       },
       {
         "id": "T2-G3-MATE-SAYILA-10",
-        "question": "Yüzler basamağı 6 olan üç basamaklı en küçük tek sayının rakamları toplamı kaçtır?",
+        "question": "Bir öğrenci her bölgenin nokta sayısını yaklaşık olarak belirleyip bütün noktaları tahmin edecek. Hangi tahmin bu görsele en uygun olur?",
         "choices": [
-          "8",
-          "7",
-          "9"
+          "50",
+          "75",
+          "100"
         ],
         "correctAnswer": 1,
-        "explanation": "Sayı 601'dir. Rakamları toplamı 6+0+1 = 7",
-        "image": null,
+        "explanation": "Her bölge yaklaşık 15 nokta içeriyor. Beş benzer bölge için 15 + 15 + 15 + 15 + 15 = 75 yaklaşık noktadır.",
+        "image": "images/tests/g3-number1-sample-five-areas-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu1_dogal_sayilar_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Benzer beş noktacık alanı. 1. bölgede 14 nokta. 2. bölgede 16 nokta. 3. bölgede 15 nokta. 4. bölgede 14 nokta. 5. bölgede 15 nokta."
       }
     ]
   },
