@@ -13242,29 +13242,30 @@
     "questions": [
       {
         "id": "T2-G3-FEN -TOPRAĞ-01",
-        "question": "İki eş saksıya aynı tür tohum ekiliyor. Birine her gün, diğerine hiç su verilmiyor. Bu deneyde hangi etkenin etkisi araştırılır?",
+        "question": "Tepsilerin eğimi, toprak türü ve toprak miktarı aynı. Yalnız bitki örtüsünün etkisini ölçmek için görseldeki düzende hangi değişiklik yapılmalı?",
         "choices": [
-          "Suyun",
-          "Saksı renginin",
-          "Tohum türünün"
+          "İki tepsiye eşit miktarda su verilmeli.",
+          "İkisinin de üzeri örtülmeli.",
+          "İki tepsiye farklı türde toprak konmalı."
         ],
         "correctAnswer": 0,
-        "explanation": "Saksı ve tohum aynı tutulmuş, yalnız su verme durumu değiştirilmiştir. Bu yüzden suyun etkisi araştırılır.",
-        "image": null,
+        "explanation": "Tabloda tepsilerin eğimi ve toprağı aynı, örtü ve su miktarı farklı. Su eşitlenirse yalnız örtü farklı kalır.",
+        "image": "images/tests/g3-soil-soil-cover-control-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Yağmur modeli için iki tepsi. Tepsi, Örtü, Su. K, Var, 40 mL. L, Yok, 60 mL."
       },
       {
         "id": "T2-G3-FEN -TOPRAĞ-02",
-        "question": "Bir bahçenin eğimli bölümünde yağmurdan sonra toprağın aşağı taşındığı görülüyor. Bitki dikmek neden yardımcı olur?",
+        "question": "İki bitki grubunda ışık, su ve sıcaklık eşit tutulmuş. K’de 6, L’de 4 yeni yaprak gözlenmiş. Öğrenci L grubunun köklerinin daha kısa olduğunu ileri sürüyor. Hangi ek gözlem bu iddiayı doğrudan sınar?",
         "choices": [
-          "Bitkiler eğimi yok eder.",
-          "Kökler toprağı tutar.",
-          "Yapraklar bütün yağmuru durdurur."
+          "Saksıları tartmak",
+          "Her iki grubun kök uzunluğunu aynı yöntemle ölçmek",
+          "Yaprak sayılarını tekrar toplamak"
         ],
         "correctAnswer": 1,
-        "explanation": "Bitki kökleri toprağın tutunmasını sağlar ve suyla taşınmasını azaltır. Yağmuru tamamen kesmez veya eğimi ortadan kaldırmaz.",
+        "explanation": "Yaprak sayısı kök uzunluğunu ölçmez. Her iki grubun köklerini aynı yöntemle ölçmek, öne sürülen farkı doğrudan karşılaştırır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -13272,29 +13273,30 @@
       },
       {
         "id": "T2-G3-FEN -TOPRAĞ-03",
-        "question": "Bir öğrenci kuru toprak örneğine yavaşça su dökünce kabarcıklar görüyor. Bu gözlem neyi gösterir?",
+        "question": "Üç farklı kayıt, iki tekrarda tepsilerden kaplara taşınan toprağı gösteriyor. Hangi kayıtta aynı tepsi, iki tekrarda da diğerinden daha az toprak kaybetmiş?",
         "choices": [
-          "Toprağın yalnız sudan oluştuğunu",
-          "Bütün taşların eridiğini",
-          "Toprağın boşluklarında hava bulunduğunu"
+          "A kaydı",
+          "B kaydı",
+          "C kaydı"
         ],
         "correctAnswer": 2,
-        "explanation": "Su boşluklara girerken oradaki hava dışarı çıkar ve kabarcık oluşturur.",
-        "image": null,
+        "explanation": "A kaydında az olan K’den L’ye dönüyor; B’de ilk ölçüm eşit. C’de K, 1<3 ve 2<4 olduğu için iki tekrarda da daha az toprak kaybetmiş.",
+        "image": "images/tests/g3-soil-repeat-consistency-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Kapta biriken toprak (kaşık). Kayıt, İlk (K / L), İkinci (K / L). A, 1 / 3, 4 / 2. B, 2 / 2, 1 / 4. C, 1 / 3, 2 / 4."
       },
       {
         "id": "T2-G3-FEN -TOPRAĞ-04",
-        "question": "Bir çiftçi aynı tarlayı uzun süre aşırı suluyor ve bitkilerin kök çevresi sürekli su içinde kalıyor. Hangi değişiklik daha uygundur?",
+        "question": "İki saksının üst kısmı kurumuş görünüyor. Öğretmen sulamadan önce her ikisinde de biraz daha derindeki toprağın nemini kontrol ediyor. Bu ek gözlemin amacı nedir?",
         "choices": [
-          "Toprağın ve bitkinin ihtiyacına göre sulamak",
-          "Her gün daha çok su vermek",
-          "Bitkileri tamamen karanlığa taşımak"
+          "Yüzeyin altındaki nemin farklı olabileceğini kontrol etmek",
+          "Her iki saksının kesinlikle aynı miktarda suya ihtiyacı olduğunu göstermek",
+          "Yalnız saksı renginin sulama zamanını belirlediğini kanıtlamak"
         ],
         "correctAnswer": 0,
-        "explanation": "Aşırı su köklerin hava almasını güçleştirebilir. Sulama, toprağın nemine ve bitkinin gereksinimine göre ayarlanmalıdır.",
+        "explanation": "Toprağın yüzeyi kurumuş görünse de aşağıda nem kalabilir. Ek gözlem, sadece yüzeye bakarak gereksiz sulama yapmayı önlemeye yardımcı olur.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -13302,29 +13304,30 @@
       },
       {
         "id": "T2-G3-FEN -TOPRAĞ-05",
-        "question": "Toprak örneğinde küçük taşlar, kurumuş yaprak parçaları ve ince tanecikler var. Hangi sonuç çıkarılabilir?",
+        "question": "Aynı tür iki fide başta farklı sayıda yaprak taşıyor. Hafta içindeki kayıtlara bakarak hangi yorum doğrudur?",
         "choices": [
-          "Toprakta hiçbir canlı izi yoktur.",
-          "Toprak farklı maddeler içerir.",
-          "Toprak tek tür taştan oluşur."
+          "Y’nin artışı X’ten 2 yaprak fazladır.",
+          "X’in artışı Y’den 2 yaprak fazladır.",
+          "Son gün eşit yaprak sayıları olduğundan artışları da eşittir."
         ],
         "correctAnswer": 1,
-        "explanation": "Gözlenen taş, yaprak ve tanecikler farklı bileşenlerdir. Yaprak parçaları canlı kalıntılarına da örnektir.",
-        "image": null,
+        "explanation": "X’te 9 − 4 = 5, Y’de 9 − 6 = 3 yaprak artmış. 5 − 3 = 2. Son sayılar eşit olsa da başlangıçlar farklıdır.",
+        "image": "images/tests/g3-soil-equal-final-leaves-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Hafta başı ve sonu: yapraklar. Fide, Başta, Sonda. X, 4, 9. Y, 6, 9."
       },
       {
         "id": "T2-G3-FEN -TOPRAĞ-06",
-        "question": "Aynı tür iki fideye eşit su veriliyor. Biri verimli toprağa, diğeri yalnız çakıla dikiliyor. Hangi gözlem toprağın önemini destekler?",
+        "question": "Aynı bahçeden alınan iki örnekte birinde yaprak kalıntısı bulundu, diğerinde görülmedi. Hangi sonuç eldeki gözlemden daha geniş bir iddia kurmaz?",
         "choices": [
-          "İki saksının aynı rafta durması",
-          "Sulama kabının aynı renkte olması",
-          "Verimli topraktaki fidenin daha iyi gelişmesi"
+          "Bahçenin tamamında yaprak kalıntısı vardır.",
+          "İkinci örneğin alındığı yerde bitki yetişmez.",
+          "İncelenen iki örneğin görülen içeriği aynı değildir."
         ],
         "correctAnswer": 2,
-        "explanation": "Aynı koşullarda toprak farkıyla gelişimin değişmesi toprağın önemini gösterir.",
+        "explanation": "Gözlem yalnız iki örneği karşılaştırır. Birinde yaprak kalıntısı görülürken diğerinde görülmemesi, bahçenin tamamını veya bitki yetişip yetişmeyeceğini belirlemez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -13332,59 +13335,62 @@
       },
       {
         "id": "T2-G3-FEN -TOPRAĞ-07",
-        "question": "Eğimli bir tarlada yağmurdan sonra toprağın aşağı taşındığı görülüyor. Toprağı korumaya hangi uygulama yardımcı olur?",
+        "question": "Görselde öğretmenin kuru toprağa yavaşça su eklemesinden önceki ve sonraki gözlemleri var. Bu kayıt hangi düşünceyi destekler?",
         "choices": [
-          "Bitki örtüsünü artırmak",
-          "Bütün bitkileri sökmek",
-          "Toprağı sürekli çıplak bırakmak"
+          "Toprak parçalarının arasındaki boşluklarda hava bulunabileceğini",
+          "Her kabarcığın yeni oluşmuş bir taş olduğunu",
+          "Toprağın sadece sudan oluştuğunu"
         ],
         "correctAnswer": 0,
-        "explanation": "Bitki kökleri toprağı tutarak suyla taşınmasını azaltır.",
-        "image": null,
+        "explanation": "Su tanecikler arasındaki boşluklara girerken boşluklardaki hava kabarcık olarak çıkabilir. Bu gözlem, toprağın yalnız sudan oluştuğunu ya da kabarcıkların taş olduğunu göstermez.",
+        "image": "images/tests/g3-soil-air-gaps-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Su eklenmeden önce ve sonra. Kuru toprakta tanecikler arasında boşluklar görülüyor. Öğretmen su ekleyince toprak içinden su yüzeyine doğru kabarcıklar çıkıyor."
       },
       {
         "id": "T2-G3-FEN -TOPRAĞ-08",
-        "question": "Bir tarladaki plastik atıklar toprağa karışmış. Toprağı korumak için hangi uygulama sorunun kaynağına yöneliktir?",
+        "question": "Aynı bahçe bölümünde her yağmurdan sonra ne kadar süre su biriktiği kaydedilmiş. Hangi iddiayı bu üç kayıt yanlışlıyor?",
         "choices": [
-          "Tarlaya daha çok plastik bırakmak",
-          "Atıkları uygun biçimde toplayıp ayrıştırmak",
-          "Atıkları toprağın altına saklamak"
+          "Suyun kaybolma süresi her yağmurdan sonra aynıdır.",
+          "Bazı yağmurlardan sonra su daha uzun süre kalabilir.",
+          "En uzun ve en kısa kayıt arasında 3 saat fark vardır."
         ],
-        "correctAnswer": 1,
-        "explanation": "Atıkları toplamak kirletici maddeleri ortamdan uzaklaştırır. Gömmek sorunu çözmez.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Kayıtlarda süreler 2, 5 ve 2 saat. Hepsi aynı değil; en uzun ile en kısa arasındaki fark 5 − 2 = 3 saat.",
+        "image": "images/tests/g3-soil-rain-intervals-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Aynı yerde üç yağmur sonrası. Yağmur, Su kalma süresi. A, 2 saat. B, 5 saat. C, 2 saat."
       },
       {
         "id": "T2-G3-FEN -TOPRAĞ-09",
-        "question": "Bir çiftçi ürününü hasat ettikten sonra yeni ekim yapacak. Toprağın durumunu incelemesi neden yararlıdır?",
+        "question": "Öğrenciler toprağın iki görünümünü karşılaştırıp kuru yaprak kalıntılarının bulunduğu, taşların da yok olmadığı bir örnek seçiyor. Hangi örnek iki koşulu da karşılar?",
         "choices": [
-          "Tohumların hiç su istememesini sağlamak için",
-          "Bütün bitkilerin aynı gün büyümesini sağlamak için",
-          "Uygun bakım ve ekim koşullarını belirlemek için"
+          "A",
+          "B",
+          "C"
         ],
         "correctAnswer": 2,
-        "explanation": "Toprağın nemi ve yapısı ekim ve bakım kararlarını etkiler. İnceleme bitkilerin gereksinimini ortadan kaldırmaz.",
-        "image": null,
+        "explanation": "A’da taş var ama yaprak kalıntısı yok. B’de yaprak kalıntısı var ama taş görülmüyor. Yalnız C’de iki tür parça birlikte bulunuyor.",
+        "image": "images/tests/g3-soil-two-components-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Üç örnekteki parçalar. Örnek, Taş, Yaprak. A, 5, 0. B, 0, 4. C, 2, 2."
       },
       {
         "id": "T2-G3-FEN -TOPRAĞ-10",
-        "question": "Bir öğrenci fasulye yetiştirirken toprağı her gün çok fazla suluyor. Toprak sürekli su içinde kalıyor. En uygun değişiklik hangisidir?",
+        "question": "Bir grup, fidelerin gelişimini araştırırken başlangıç boylarını yazmamış. Son gün A 8 cm, B 9 cm. Eldeki bilgiye göre hangi cümle doğru?",
         "choices": [
-          "Bitkinin gereksinimine göre yeterli su vermek",
-          "Her gün daha çok su eklemek",
-          "Bitkiyi kökünden kesmek"
+          "B sonda daha uzun, ama kimin daha çok uzadığı bilinmez.",
+          "B mutlaka daha çok uzamıştır.",
+          "A mutlaka daha çok uzamıştır."
         ],
         "correctAnswer": 0,
-        "explanation": "Bitkiler yeterli suya ihtiyaç duyar; aşırı sulama köklerin hava almasını güçleştirir.",
+        "explanation": "Son ölçüm B’nin o gün daha uzun olduğunu gösterir. Uzama, son boydan ilk boy çıkarılarak hesaplanır. Başlangıç ölçümleri olmadığı için artışları karşılaştıramayız.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
