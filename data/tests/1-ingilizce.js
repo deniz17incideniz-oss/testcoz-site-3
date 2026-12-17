@@ -229,3 +229,127 @@
   }
   window.TESTCOZ_TESTS=(window.TESTCOZ_TESTS||[]).concat(tests);
 })();
+
+// Reviewed items keyed by stable test slug and one-based question number.
+(function () {
+  const revisions = {
+    "1-sinif-ingilizce-numbers-kolay-test-1": {
+      1: {"question":"“one sun” sözünde “one” ne anlama gelir?","explanation":"“one sun” ifadesi “bir güneş” demektir. Burada “one” sözcüğünün anlamı “bir” olur."},
+      2: {"question":"“two eyes” sözünde “two” ne anlama gelir?","explanation":"“two eyes” ifadesi “iki göz” demektir. Burada “two” sözcüğünün anlamı “iki” olur."},
+      3: {"question":"“three pens” sözünde “three” ne anlama gelir?","explanation":"“three pens” ifadesi “üç kalem” demektir. Burada “three” sözcüğünün anlamı “üç” olur."},
+      4: {"question":"“four bags” sözünde “four” ne anlama gelir?","explanation":"“four bags” ifadesi “dört çanta” demektir. Burada “four” sözcüğünün anlamı “dört” olur."},
+      5: {"question":"“five stars” sözünde “five” ne anlama gelir?","explanation":"“five stars” ifadesi “beş yıldız” demektir. Burada “five” sözcüğünün anlamı “beş” olur."},
+      6: {"question":"“six books” sözünde “six” ne anlama gelir?","explanation":"“six books” ifadesi “altı kitap” demektir. Burada “six” sözcüğünün anlamı “altı” olur."},
+      7: {"question":"“seven birds” sözünde “seven” ne anlama gelir?","explanation":"“seven birds” ifadesi “yedi kuş” demektir. Burada “seven” sözcüğünün anlamı “yedi” olur."},
+      8: {"question":"“eight cats” sözünde “eight” ne anlama gelir?","explanation":"“eight cats” ifadesi “sekiz kedi” demektir. Burada “eight” sözcüğünün anlamı “sekiz” olur."},
+      9: {"question":"“nine balls” sözünde “nine” ne anlama gelir?","explanation":"“nine balls” ifadesi “dokuz top” demektir. Burada “nine” sözcüğünün anlamı “dokuz” olur."},
+      10: {"question":"“ten cars” sözünde “ten” ne anlama gelir?","explanation":"“ten cars” ifadesi “on araba” demektir. Burada “ten” sözcüğünün anlamı “on” olur."},
+    },
+    "1-sinif-ingilizce-colours-kolay-test-1": {
+      1: {"question":"“a red apple” sözünde “red” ne anlama gelir?","explanation":"“a red apple” ifadesi “kırmızı elma” demektir. Burada “red” sözcüğünün anlamı “kırmızı” olur."},
+      2: {"question":"“a blue bag” sözünde “blue” ne anlama gelir?","explanation":"“a blue bag” ifadesi “mavi çanta” demektir. Burada “blue” sözcüğünün anlamı “mavi” olur."},
+      3: {"question":"“a yellow sun” sözünde “yellow” ne anlama gelir?","explanation":"“a yellow sun” ifadesi “sarı güneş” demektir. Burada “yellow” sözcüğünün anlamı “sarı” olur."},
+      4: {"question":"“a green leaf” sözünde “green” ne anlama gelir?","explanation":"“a green leaf” ifadesi “yeşil yaprak” demektir. Burada “green” sözcüğünün anlamı “yeşil” olur."},
+      6: {"question":"“a purple hat” sözünde “purple” ne anlama gelir?","explanation":"“a purple hat” ifadesi “mor şapka” demektir. Burada “purple” sözcüğünün anlamı “mor” olur."},
+      7: {"question":"“a pink rose” sözünde “pink” ne anlama gelir?","explanation":"“a pink rose” ifadesi “pembe gül” demektir. Burada “pink” sözcüğünün anlamı “pembe” olur."},
+      8: {"question":"“a black cat” sözünde “black” ne anlama gelir?","explanation":"“a black cat” ifadesi “siyah kedi” demektir. Burada “black” sözcüğünün anlamı “siyah” olur."},
+      9: {"question":"“a white cloud” sözünde “white” ne anlama gelir?","explanation":"“a white cloud” ifadesi “beyaz bulut” demektir. Burada “white” sözcüğünün anlamı “beyaz” olur."},
+    },
+    "1-sinif-ingilizce-classroom-kolay-test-1": {
+      1: {"question":"“my book” sözünde “book” ne anlama gelir?","explanation":"“my book” ifadesi “kitabım” demektir. Burada “book” sözcüğünün anlamı “kitap” olur."},
+      3: {"question":"“an eraser” sözünde “eraser” ne anlama gelir?","explanation":"“an eraser” ifadesi “bir silgi” demektir. Burada “eraser” sözcüğünün anlamı “silgi” olur."},
+      4: {"question":"“a long ruler” sözünde “ruler” ne anlama gelir?","explanation":"“a long ruler” ifadesi “uzun bir cetvel” demektir. Burada “ruler” sözcüğünün anlamı “cetvel” olur."},
+      5: {"question":"“a school bag” sözünde “bag” ne anlama gelir?","explanation":"“a school bag” ifadesi “okul çantası” demektir. Burada “bag” sözcüğünün anlamı “çanta” olur."},
+      6: {"question":"“my desk” sözünde “desk” ne anlama gelir?","explanation":"“my desk” ifadesi “sıram” demektir. Burada “desk” sözcüğünün anlamı “sıra” olur."},
+      7: {"question":"“a clean board” sözünde “board” ne anlama gelir?","explanation":"“a clean board” ifadesi “temiz bir tahta” demektir. Burada “board” sözcüğünün anlamı “tahta” olur."},
+    },
+    "1-sinif-ingilizce-family-kolay-test-1": {
+      1: {"question":"“my mother” sözünde “mother” ne anlama gelir?","explanation":"“my mother” ifadesi “annem” demektir. Burada “mother” sözcüğünün anlamı “anne” olur."},
+      2: {"question":"“my father” sözünde “father” ne anlama gelir?","explanation":"“my father” ifadesi “babam” demektir. Burada “father” sözcüğünün anlamı “baba” olur."},
+      7: {"question":"“a baby” sözünde “baby” ne anlama gelir?","explanation":"“a baby” ifadesi “bir bebek” demektir. Burada “baby” sözcüğünün anlamı “bebek” olur."},
+      8: {"question":"“my family” sözünde “family” ne anlama gelir?","explanation":"“my family” ifadesi “ailem” demektir. Burada “family” sözcüğünün anlamı “aile” olur."},
+    },
+    "1-sinif-ingilizce-animals-kolay-test-1": {
+      1: {"question":"“a cat” sözünde “cat” ne anlama gelir?","explanation":"“a cat” ifadesi “bir kedi” demektir. Burada “cat” sözcüğünün anlamı “kedi” olur."},
+      2: {"question":"“a dog” sözünde “dog” ne anlama gelir?","explanation":"“a dog” ifadesi “bir köpek” demektir. Burada “dog” sözcüğünün anlamı “köpek” olur."},
+      3: {"question":"“a bird” sözünde “bird” ne anlama gelir?","explanation":"“a bird” ifadesi “bir kuş” demektir. Burada “bird” sözcüğünün anlamı “kuş” olur."},
+      4: {"question":"“a fish” sözünde “fish” ne anlama gelir?","explanation":"“a fish” ifadesi “bir balık” demektir. Burada “fish” sözcüğünün anlamı “balık” olur."},
+      5: {"question":"“a cow” sözünde “cow” ne anlama gelir?","explanation":"“a cow” ifadesi “bir inek” demektir. Burada “cow” sözcüğünün anlamı “inek” olur."},
+      6: {"question":"“a horse” sözünde “horse” ne anlama gelir?","explanation":"“a horse” ifadesi “bir at” demektir. Burada “horse” sözcüğünün anlamı “at” olur."},
+      8: {"question":"“a frog” sözünde “frog” ne anlama gelir?","explanation":"“a frog” ifadesi “bir kurbağa” demektir. Burada “frog” sözcüğünün anlamı “kurbağa” olur."},
+      9: {"question":"“a lion” sözünde “lion” ne anlama gelir?","explanation":"“a lion” ifadesi “bir aslan” demektir. Burada “lion” sözcüğünün anlamı “aslan” olur."},
+      10: {"question":"“a duck” sözünde “duck” ne anlama gelir?","explanation":"“a duck” ifadesi “bir ördek” demektir. Burada “duck” sözcüğünün anlamı “ördek” olur."},
+    },
+    "1-sinif-ingilizce-greetings-orta-test-1": {
+      7: {"explanation":"See you yeniden görüşme dileğidir. “See you tomorrow” ifadesini “Yarın görüşürüz” diye okuyabilirsin."},
+    },
+    "1-sinif-ingilizce-numbers-orta-test-1": {
+      2: {"explanation":"One birden sonra two iki gelir. “one, two” ifadesini “bir, iki” diye okuyabilirsin."},
+      5: {"explanation":"Five sözcüğü beş sayısını anlatır. “five fingers” ifadesini “beş parmak” diye okuyabilirsin."},
+      8: {"explanation":"Sekizin İngilizce adı eight’tir. “eight toys” ifadesini “sekiz oyuncak” diye okuyabilirsin."},
+    },
+    "1-sinif-ingilizce-numbers-zor-test-1": {
+      7: {"explanation":"5 + 2 = 7, seven yedi demektir. “seven fingers” ifadesini “yedi parmak” diye okuyabilirsin."},
+    },
+    "1-sinif-ingilizce-colours-orta-test-1": {
+      2: {"explanation":"Blue mavi anlamına gelir. “blue sky” ifadesini “mavi gökyüzü” diye okuyabilirsin."},
+      4: {"explanation":"Green yeşil demektir. “green leaf” ifadesini “yeşil yaprak” diye okuyabilirsin."},
+      7: {"explanation":"Pink pembe renk demektir. “pink ribbon” ifadesini “pembe kurdele” diye okuyabilirsin."},
+      8: {"explanation":"Black siyah, white beyaz demektir. “black bag” ifadesini “siyah çanta” diye okuyabilirsin."},
+      9: {"explanation":"White beyaz anlamına gelir. “white paper” ifadesini “beyaz kâğıt” diye okuyabilirsin."},
+    },
+    "1-sinif-ingilizce-colours-zor-test-1": {
+      2: {"explanation":"Blue mavi, bag çantadır, çanta mavi renktedir. “blue bag” ifadesini “mavi çanta” diye okuyabilirsin."},
+      5: {"explanation":"Orange turuncu, ball top demektir. “orange ball” ifadesini “turuncu top” diye okuyabilirsin."},
+      6: {"explanation":"Purple mor, flower çiçek anlamına gelir. “purple flower” ifadesini “mor çiçek” diye okuyabilirsin."},
+      8: {"explanation":"Black siyah, cat kedi demektir. “black cat” ifadesini “siyah kedi” diye okuyabilirsin."},
+      9: {"explanation":"White beyaz, paper kâğıttır. “white paper” ifadesini “beyaz kâğıt” diye okuyabilirsin."},
+    },
+    "1-sinif-ingilizce-classroom-orta-test-1": {
+      5: {"explanation":"Bag çanta demektir. “my bag” ifadesini “çantam” diye okuyabilirsin."},
+      7: {"explanation":"Board sınıf tahtasıdır. “the board” ifadesini “tahta” diye okuyabilirsin."},
+      8: {"explanation":"Notebook defter anlamına gelir. “my notebook” ifadesini “defterim” diye okuyabilirsin."},
+      9: {"explanation":"Teacher öğretmen demektir. “our teacher” ifadesini “öğretmenimiz” diye okuyabilirsin."},
+      10: {"explanation":"Student öğrenci anlamına gelir. “a student” ifadesini “bir öğrenci” diye okuyabilirsin."},
+    },
+    "1-sinif-ingilizce-classroom-zor-test-1": {
+      1: {"explanation":"Close kapatmak, book kitap demektir. “Close your book” ifadesini “Kitabını kapat” diye okuyabilirsin."},
+      7: {"explanation":"Look at bak, board tahta demektir. “Look at the board” ifadesini “Tahtaya bak” diye okuyabilirsin."},
+    },
+    "1-sinif-ingilizce-family-orta-test-1": {
+      1: {"explanation":"Mother anne demektir. “my mother” ifadesini “annem” diye okuyabilirsin."},
+      3: {"explanation":"Sister kız kardeş demektir. “my sister” ifadesini “kız kardeşim” diye okuyabilirsin."},
+      4: {"explanation":"Brother erkek kardeş anlamındadır. “my brother” ifadesini “erkek kardeşim” diye okuyabilirsin."},
+      5: {"explanation":"Grandmother büyükanne demektir. “my grandmother” ifadesini “büyükannem” diye okuyabilirsin."},
+      10: {"explanation":"Daughter kız evlat anlamına gelir. “my daughter” ifadesini “kızım” diye okuyabilirsin."},
+    },
+    "1-sinif-ingilizce-family-zor-test-1": {
+      2: {"explanation":"Father baba demektir. “my father” ifadesini “babam” diye okuyabilirsin."},
+      5: {"explanation":"Annenin annesi büyükanne, yani grandmother’dır. “my mother’s mother” ifadesini “annemin annesi” diye okuyabilirsin."},
+      8: {"explanation":"Family photo aile fotoğrafıdır. “family photo” ifadesini “aile fotoğrafı” diye okuyabilirsin."},
+    },
+    "1-sinif-ingilizce-animals-orta-test-1": {
+      3: {"explanation":"Bird kuş demektir. “a little bird” ifadesini “küçük bir kuş” diye okuyabilirsin."},
+      5: {"explanation":"Cow inek demektir. “a cow” ifadesini “bir inek” diye okuyabilirsin."},
+      6: {"explanation":"Horse at anlamına gelir. “a horse” ifadesini “bir at” diye okuyabilirsin."},
+      7: {"explanation":"Rabbit tavşan demektir. “a rabbit” ifadesini “bir tavşan” diye okuyabilirsin."},
+      8: {"explanation":"Frog kurbağa anlamındadır. “a frog” ifadesini “bir kurbağa” diye okuyabilirsin."},
+      9: {"explanation":"Lion aslan demektir. “a lion” ifadesini “bir aslan” diye okuyabilirsin."},
+      10: {"explanation":"Duck ördek demektir. “a duck” ifadesini “bir ördek” diye okuyabilirsin."},
+    },
+    "1-sinif-ingilizce-animals-zor-test-1": {
+      2: {"explanation":"Dog köpek, runs koşar demektir. “My dog runs” ifadesini “Köpeğim koşar” diye okuyabilirsin."},
+      5: {"explanation":"Cow inek, grass ot demektir. “The cow is eating” ifadesini “İnek yemek yiyor” diye okuyabilirsin."},
+      6: {"explanation":"Horse at, run koşmak anlamına gelir. “A horse can run” ifadesini “Bir at koşabilir” diye okuyabilirsin."},
+    },
+  };
+  for (const test of window.TESTCOZ_TESTS) {
+    const items = revisions[test.slug];
+    if (!items) continue;
+    for (const [number, edit] of Object.entries(items)) {
+      const question = test.questions[Number(number) - 1];
+      Object.assign(question, edit);
+      if (edit.choices) question.options = edit.choices.slice();
+    }
+  }
+})();

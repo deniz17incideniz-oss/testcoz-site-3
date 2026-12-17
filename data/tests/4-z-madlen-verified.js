@@ -24,3 +24,21 @@
     questionType: 'gorsel-okuma', subSkill: 'Şekil grafiğini yorumlama ve problem çözme'
   });
 })();
+
+// Reviewed items keyed by stable test slug and one-based question number.
+(function () {
+  const revisions = {
+    "4-sinif-matematik-veri-zor-test-1": {
+      9: {"question":"Bir okulda 4-A ve 4-B sınıflarının bir haftada kütüphaneden ödünç aldığı kitap türleri grafikte gösterilmiştir.\nI. İki sınıfın ödünç aldığı toplam şiir kitabı sayısı 20’dir.\nII. 4-A’nın masal kitabı sayısı, 4-B’ninkinden 8 fazladır.\nIII. 4-B’nin toplam kitap sayısı, 4-A’nın toplamından 4 fazladır.\nGrafiğe göre hangi ifadeler doğrudur?"},
+    },
+  };
+  for (const test of window.TESTCOZ_TESTS) {
+    const items = revisions[test.slug];
+    if (!items) continue;
+    for (const [number, edit] of Object.entries(items)) {
+      const question = test.questions[Number(number) - 1];
+      Object.assign(question, edit);
+      if (edit.choices) question.options = edit.choices.slice();
+    }
+  }
+})();

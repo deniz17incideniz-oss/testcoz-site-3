@@ -412,3 +412,25 @@
 
   window.TESTCOZ_TESTS = (window.TESTCOZ_TESTS || []).concat(tests);
 })();
+
+// Reviewed items keyed by stable test slug and one-based question number.
+(function () {
+  const revisions = {
+    "3-sinif-hayat-bilgisi-sagligim-ve-guvenligim-orta-test-1": {
+      2: {"question":"“Öğretmen alanı kullanıma kapattı.” cümlesinden hemen önce ne oldu?","choices":["Sude gevşek bir salıncak fark etti.","Öğretmen alanı kullanıma kapattı.","Durumu nöbetçi öğretmene bildirdi.","Sude salıncağı kendi onardı."],"correctAnswer":2,"explanation":"Son adım “Öğretmen alanı kullanıma kapattı.” cümlesidir. Bir önceki satıra döndüğümüzde “Durumu nöbetçi öğretmene bildirdi.” cümlesini buluruz.","visual":{"type":"readingBoard","title":"Öncesini bul","data":{"lines":["Sude gevşek bir salıncak fark etti.","Durumu nöbetçi öğretmene bildirdi.","Öğretmen alanı kullanıma kapattı."]}},"imageAlt":"1. Sude gevşek bir salıncak fark etti. 2. Durumu nöbetçi öğretmene bildirdi. 3. Öğretmen alanı kullanıma kapattı."},
+      10: {"question":"“Zamanında Uyarı” metninin vermek istediği mesaj nedir?","choices":["İşe uygun araç seçmek önemlidir.","Tehlikeyi görevliye bildirmek başkalarını korur.","Ortak işe küçük bir katkı bile değer katar.","Kayıtlar kültürümüzü aktarmaya yardımcı olur."],"correctAnswer":1,"explanation":"“Durumu nöbetçi öğretmene bildirdi.” ve “Öğretmen alanı kullanıma kapattı.” cümlelerini birlikte okuyalım. Buradan şu düşünceye ulaşırız: Tehlikeyi görevliye bildirmek başkalarını korur.","visual":{"type":"readingBoard","title":"Ana düşünce","data":{"lines":["Sude gevşek bir salıncak fark etti.","Durumu nöbetçi öğretmene bildirdi.","Öğretmen alanı kullanıma kapattı."]}},"imageAlt":"1. Sude gevşek bir salıncak fark etti. 2. Durumu nöbetçi öğretmene bildirdi. 3. Öğretmen alanı kullanıma kapattı."},
+    },
+    "3-sinif-hayat-bilgisi-sagligim-ve-guvenligim-zor-test-1": {
+      2: {"question":"Sude hakkındaki notlarda hangi adım eksik?","choices":["Sude salıncağı kendi onardı.","Daha ince bir fırça seçti.","Oraya çizdiği bayrağı astı.","Durumu nöbetçi öğretmene bildirdi."],"correctAnswer":3,"explanation":"Başlangıçtaki durum ile “Öğretmen alanı kullanıma kapattı.” sonucu arasında bir adım gerekiyor. “Durumu nöbetçi öğretmene bildirdi.” bu bağlantıyı kurar.","visual":{"type":"readingBoard","title":"Kayıp adım","data":{"lines":["Sude gevşek bir salıncak fark etti.","…","Öğretmen alanı kullanıma kapattı."]}},"imageAlt":"1. Sude gevşek bir salıncak fark etti. 2. … 3. Öğretmen alanı kullanıma kapattı."},
+    },
+  };
+  for (const test of window.TESTCOZ_TESTS) {
+    const items = revisions[test.slug];
+    if (!items) continue;
+    for (const [number, edit] of Object.entries(items)) {
+      const question = test.questions[Number(number) - 1];
+      Object.assign(question, edit);
+      if (edit.choices) question.options = edit.choices.slice();
+    }
+  }
+})();

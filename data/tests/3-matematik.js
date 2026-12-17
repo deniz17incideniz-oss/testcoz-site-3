@@ -407,3 +407,59 @@
 
   window.TESTCOZ_TESTS = (window.TESTCOZ_TESTS || []).concat(tests);
 })();
+
+// Reviewed items keyed by stable test slug and one-based question number.
+(function () {
+  const revisions = {
+    "3-sinif-matematik-sayilar-ve-nicelikler-1-kolay-test-1": {
+      2: {"question":"Görseldeki yüzlük-onluk-birlik modeli hangi sayıyı gösterir?","explanation":"Sırayla yüzlük, onluk ve birlik değerlerini topla. 200 + 30 + 4 = 234.","imageAlt":"Yüzlük 2, Onluk 3, Birlik 4."},
+      5: {"question":"Her adımda aynı miktar ekleniyor. 120, 130, 140, … dizisinde sıradaki sayı kaçtır?","explanation":"İlk iki terimin farkı 130 − 120 = 10. Bir önceki sayıya aynı miktarı ekle. 140 + 10 = 150.","visual":{"type":"equation","title":"Sayı dizisi","data":{"text":"120, 130, 140, ?"}},"imageAlt":"Dizi 120, 130, 140, boşluk."},
+      6: {"question":"348 sayısının bir eksiği ile bir fazlasının toplamı kaçtır?","explanation":"Ortadaki sayı 348. Bir eksik ile bir fazla birbirini dengeler. 347 + 349 = 696."},
+      8: {"question":"Görselde eşit adımlarla ilerleyen dizide hangi sayı eksiktir?","explanation":"İlk iki terimin farkı 130 − 120 = 10. Bir önceki sayıya aynı miktarı ekle. 130 + 10 = 140.","imageAlt":"120, 130, ?, 150"},
+      9: {"question":"2 yüzlük, 3 onluk ve 4 birlikten oluşan sayının 10 fazlası kaçtır?","explanation":"Önce basamaklardan 234 sayısını oluştur. Ardından istenen artışı ekle. 234 + 10 = 244."},
+      10: {"question":"Görselde 248 ile 348 arasındaki fark soruluyor. Fark kaçtır?","explanation":"Onlar ve birler basamakları aynı. Yüzler basamağındaki bir birim farkın değeri 100 olduğu için sonuç 100 olur.","imageAlt":"Büyük 348, Küçük 248."},
+    },
+    "3-sinif-matematik-sayilar-ve-nicelikler-1-orta-test-1": {
+      2: {"question":"Bir öğrenci görseldeki onluk ve birlikleri karıştırarak 485 yazdı. Doğru sayı hangisidir?","explanation":"Sırayla yüzlük, onluk ve birlik değerlerini topla. 400 + 50 + 8 = 458.","imageAlt":"Yüzlük 4, Onluk 5, Birlik 8."},
+      5: {"question":"Bir kumbarada 225 TL var. Her hafta 25 TL ekleniyor. Üçüncü eklemeden sonra toplam kaç lira olur?","explanation":"Her hafta bir kez 25 TL ekle. 225 → 250 → 275 → 300. Üçüncü eklemede 300 TL olur.","visual":{"type":"equation","title":"Sayı dizisi","data":{"text":"225, 250, 275, ?"}},"imageAlt":"Dizi 225, 250, 275, boşluk."},
+      6: {"question":"Bir sayının önceki ve sonraki komşuları 571 ve 573. Bu iki komşunun toplamı kaçtır?","explanation":"Ortadaki sayı 572. Bir eksik ile bir fazla birbirini dengeler. 571 + 573 = 1144."},
+      8: {"question":"Görseldeki sayılar eşit artıyor. Son sayıdan bir adım geriye gidersen hangi sayıya ulaşırsın?","explanation":"İlk iki terimin farkı 250 − 225 = 25. Bir önceki sayıya aynı miktarı ekle. 250 + 25 = 275.","imageAlt":"225, 250, ?, 300"},
+      9: {"question":"458 parçalık bir yapboza 25 parça daha ekleniyor. Yeni toplam kaç olur?","explanation":"Önce basamaklardan 458 sayısını oluştur. Ardından istenen artışı ekle. 458 + 25 = 483."},
+      10: {"question":"Kısa sütunun değeri kaç artarsa iki sütun eşit olur?","explanation":"Onlar ve birler basamakları aynı. Yüzler basamağındaki bir birim farkın değeri 100 olduğu için sonuç 100 olur.","imageAlt":"Büyük 572, Küçük 472."},
+    },
+    "3-sinif-matematik-sayilar-ve-nicelikler-1-zor-test-1": {
+      2: {"question":"Basamak modelinde onluk yok. Buna göre hangi üç basamaklı sayı modellenmiş?","explanation":"Sırayla yüzlük, onluk ve birlik değerlerini topla. 700 + 0 + 6 = 706.","imageAlt":"Yüzlük 7, Onluk 0, Birlik 6."},
+      5: {"question":"Her adımda aynı miktar ekleniyor. 338, 378, 418, … dizisinde sıradaki sayı kaçtır?","explanation":"İlk iki terimin farkı 378 − 338 = 40. Bir önceki sayıya aynı miktarı ekle. 418 + 40 = 458.","visual":{"type":"equation","title":"Sayı dizisi","data":{"text":"338, 378, 418, ?"}},"imageAlt":"Dizi 338, 378, 418, boşluk."},
+      6: {"question":"893 sayısının bir eksiği ile bir fazlasının toplamı kaçtır?","explanation":"Ortadaki sayı 893. Bir eksik ile bir fazla birbirini dengeler. 892 + 894 = 1786."},
+      8: {"question":"Dizinin ilk iki terimi arasındaki farkı korursak boşluğa hangi sayı yazılmalı?","explanation":"İlk iki terimin farkı 378 − 338 = 40. Bir önceki sayıya aynı miktarı ekle. 378 + 40 = 418.","imageAlt":"338, 378, ?, 458"},
+      9: {"question":"7 yüzlük, 0 onluk ve 6 birlikten oluşan sayının 40 fazlası kaçtır?","explanation":"Önce basamaklardan 706 sayısını oluştur. Ardından istenen artışı ekle. 706 + 40 = 746."},
+      10: {"question":"Görselde 793 ile 893 arasındaki fark soruluyor. Fark kaçtır?","explanation":"Onlar ve birler basamakları aynı. Yüzler basamağındaki bir birim farkın değeri 100 olduğu için sonuç 100 olur.","imageAlt":"Büyük 893, Küçük 793."},
+    },
+    "3-sinif-matematik-islemlerden-cebirsel-dusunmeye-kolay-test-1": {
+      1: {"question":"Okul şenliğinde sabah 126, öğleden sonra 53 bilet satıldı. Toplam kaç bilet satılmıştır?","explanation":"Aynı günün iki satışını birlikte saymak için toplama yaparız. 126 + 53 = 179."},
+      2: {"question":"Görselde kutuda önce 126 top vardır. 53 top çıkarılınca kaç top kalır?","explanation":"Kutudan çıkarılan topları başlangıçtaki sayıdan düşeriz. 126 - 53 = 73.","imageAlt":"126 - 53 = ?"},
+      3: {"question":"Kütüphaneye 126 kitap geldi. 53 kitap daha eklenip 28 kitap sınıflara verildi. Rafta kaç kitap kaldı?","explanation":"Yeni kitaplar rafı doldurur, verilen kitaplar sayıyı azaltır. Önce topla, sonra çıkar. 126 + 53 = 179; 179 - 28 = 151."},
+      6: {"question":"Dört tabağın her birinde altı kurabiye var. Toplam kaç kurabiye olur?","explanation":"Her gruptaki kurabiye sayısını grup sayısı kadar toplarız. 6 + 6 + 6 + 6 = 24."},
+    },
+    "3-sinif-matematik-islemlerden-cebirsel-dusunmeye-orta-test-1": {
+      1: {"question":"Bir okulda sabahçı 247, öğlenci 128 öğrenci var. Her öğrenci yalnız bir gruptaysa okulda kaç öğrenci vardır?","explanation":"İki ayrı grubu toplarız. 247 + 100 = 347 ve 347 + 28 = 375 öğrenci eder."},
+      2: {"question":"Görseldeki çıkarma işlemini toplamayla kontrol edeceğiz. 128 ile hangi sayının toplamı 247 eder?","explanation":"Eksik toplananı bulmak için 247 − 128 = 119 işlemini yaparız. Kontrol için 128 + 119 = 247 olur.","imageAlt":"247 - 128 = ?"},
+      3: {"question":"Bir müzeyi sabah 247, öğleden sonra 128 kişi gezdi. Ziyaretçilerin 65 kişisi yetişkin, geri kalanı çocuktu. Kaç çocuk geldi?","explanation":"Toplam 247 + 128 = 375 ziyaretçi var. Yetişkinleri ayırınca 375 − 65 = 310 çocuk kalır."},
+      6: {"question":"Altı tabakta yedişer kurabiye vardır. Toplam kaç kurabiye olur?","explanation":"Her gruptaki kurabiye sayısını grup sayısı kadar toplarız. 7 + 7 + 7 + 7 + 7 + 7 = 42."},
+    },
+    "3-sinif-matematik-islemlerden-cebirsel-dusunmeye-zor-test-1": {
+      1: {"question":"Okul şenliğinde sabah 468, öğleden sonra 237 bilet satıldı. Toplam kaç bilet satılmıştır?","explanation":"Aynı günün iki satışını birlikte saymak için toplama yaparız. 468 + 237 = 705."},
+      2: {"question":"Görselde kutuda önce 468 top vardır. 237 top çıkarılınca kaç top kalır?","explanation":"Kutudan çıkarılan topları başlangıçtaki sayıdan düşeriz. 468 - 237 = 231.","imageAlt":"468 - 237 = ?"},
+      3: {"question":"Kütüphaneye 468 kitap geldi. 237 kitap daha eklenip 124 kitap sınıflara verildi. Rafta kaç kitap kaldı?","explanation":"Yeni kitaplar rafı doldurur, verilen kitaplar sayıyı azaltır. Önce topla, sonra çıkar. 468 + 237 = 705; 705 - 124 = 581."},
+    },
+  };
+  for (const test of window.TESTCOZ_TESTS) {
+    const items = revisions[test.slug];
+    if (!items) continue;
+    for (const [number, edit] of Object.entries(items)) {
+      const question = test.questions[Number(number) - 1];
+      Object.assign(question, edit);
+      if (edit.choices) question.options = edit.choices.slice();
+    }
+  }
+})();

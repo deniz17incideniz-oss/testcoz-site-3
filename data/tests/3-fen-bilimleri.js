@@ -486,3 +486,33 @@
   }); });
   window.TESTCOZ_TESTS=(window.TESTCOZ_TESTS||[]).concat(tests);
 })();
+
+// Reviewed items keyed by stable test slug and one-based question number.
+(function () {
+  const revisions = {
+    "3-sinif-fen-bilimleri-bilimsel-kesif-yolculugu-zor-test-1": {
+      3: {"question":"Buzun erime hızını karşılaştırırken hangi iki koşulu aynı tutmak gerekir?","choices":["Buzların bulunduğu ışık koşulunu ve yeri","Başlangıçtaki buz miktarını ve kap türünü","Yalnız gözlem yapan kişinin adını","Bir kaptaki su miktarını her dakika artırmayı"],"correctAnswer":1,"explanation":"Güneş alan yer ile gölgeyi karşılaştırıyoruz. Buz miktarı ve kap türü farklı olursa erime süresini bunlar da etkileyebilir."},
+    },
+    "3-sinif-fen-bilimleri-yer-bilimciler-is-basinda-zor-test-1": {
+      3: {"question":"Kayaçtaki tanelerin farklı renklerde olması hangi araştırma sorusuna götürür?","choices":["Tanelerin parlaklık ve sertlik özellikleri de farklı mı?","Tüm kayaçlar mutlaka aynı renkte mi?","Kayaçları saymadan sayıları bilinebilir mi?","Resimdeki yazı tipi değişirse kayaç değişir mi?"],"correctAnswer":0,"explanation":"Renk farkı tek başına mineral türünü belirlemez. Başka özellikleri de karşılaştırmak yorumu sınamaya yardım eder."},
+    },
+    "3-sinif-fen-bilimleri-maddeyi-taniyalim-karistirip-ayiralim-zor-test-1": {
+      3: {"question":"Mıknatısın çektiği demir parçalarına bakarak hangi sonuca henüz varamayız?","choices":["Bu deneyde demir parçaları hareket etti.","Bütün metaller mıknatısa çekilir.","Demir parçaları çekilmeye örnektir.","Mıknatıs bazı maddeleri hareket ettirebilir."],"correctAnswer":1,"explanation":"Denemede demir kullanılmış. Bu gözlemden bütün metaller için aynı sonucu çıkaramayız. Başka malzemeleri de sınamak gerekir."},
+    },
+    "3-sinif-fen-bilimleri-yasamimizi-kolaylastiran-elektrik-zor-test-1": {
+      3: {"question":"Lambanın sönmesinde düğmenin etkisini araştırmak için hangi deneme en uygundur?","choices":["Pili ve ampulü aynı anda değiştirmek","Her denemede başka bir devre kullanmak","Kabloyu çıkarıp pili de değiştirmek","Aynı pilli devrede yalnız düğmenin konumunu değiştirmek"],"correctAnswer":3,"explanation":"Pil, ampul ve kablolar aynı kalırsa değişen tek koşul düğmenin konumudur. Böylece lambadaki değişimi yorumlamak kolaylaşır."},
+    },
+    "3-sinif-fen-bilimleri-canlilarin-yasam-alanlarina-yolculuk-zor-test-1": {
+      3: {"question":"Göletteki kayıt hangi canlı gruplarının birlikte bulunduğunu destekliyor?","choices":["Yalnız hayvanlar","Bitkiler ve hayvanlar","Yalnız bitkiler","Sadece kuşlar ve balıklar"],"correctAnswer":1,"explanation":"Kurbağa ve böcek hayvandır. Su bitkisi de kaydedildiği için aynı yerde iki farklı canlı grubu gözlenmiştir."},
+    },
+  };
+  for (const test of window.TESTCOZ_TESTS) {
+    const items = revisions[test.slug];
+    if (!items) continue;
+    for (const [number, edit] of Object.entries(items)) {
+      const question = test.questions[Number(number) - 1];
+      Object.assign(question, edit);
+      if (edit.choices) question.options = edit.choices.slice();
+    }
+  }
+})();
