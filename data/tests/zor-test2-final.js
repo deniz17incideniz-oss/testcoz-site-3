@@ -13591,44 +13591,46 @@
     "questions": [
       {
         "id": "T2-G3-INGI-SCHOOL-01",
-        "question": "It is 15:00 in the afternoon. You see your teacher in the school garden. What do you say?",
+        "question": "Eda wants to find Mr Green. Which sentence gives the place?",
         "choices": [
-          "Good night!",
-          "Good morning!",
-          "Good afternoon!"
+          "He is in the office.",
+          "He is eight.",
+          "It is October."
         ],
-        "correctAnswer": 2,
-        "explanation": "Saat 15:00 öğleden sonradır. Good afternoon öğleden sonra selamı, good morning sabah selamıdır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "“Where is Mr Green?” yerini sorar. Ali “He is in the office.” yani idari odada diyerek konumu bildiriyor.",
+        "image": "images/tests/g3-school-help-office-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu1_greetings_feelings_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "At school. Eda: Where is Mr Green?. Ali: He is in the office.. Eda: Thank you!."
       },
       {
         "id": "T2-G3-INGI-SCHOOL-02",
-        "question": "A: \"How old are you, Ali?\"\nB: \"I am ________. (9)\"\nWhich number completes the blank?",
+        "question": "Which pupil is eight and has a birthday in April?",
         "choices": [
-          "eight",
-          "ten",
-          "nine"
+          "Can.",
+          "Ece.",
+          "Lina."
         ],
         "correctAnswer": 2,
-        "explanation": "Parantezde 9 yazıyor. Dokuz sayısının İngilizcesi nine'dır; eight 8, ten 10 demektir.",
-        "image": null,
+        "explanation": "Lina 8 yaşında, doğum ayı April (Nisan). Can da Nisan ayında doğmuş ama 9 yaşında; Ece 8 yaşında ama May (Mayıs).",
+        "image": "images/tests/g3-school-birthday-age-month-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu1_greetings_feelings_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Birthday records. Name, Age, Birthday. Lina, 8, April. Can, 9, April. Ece, 8, May."
       },
       {
         "id": "T2-G3-INGI-SCHOOL-03",
-        "question": "My mother's sister is my ________.",
+        "question": "You meet a teacher at school after lunch. Which greeting is suitable?",
         "choices": [
-          "uncle",
-          "aunt",
-          "grandmother"
+          "Good night!",
+          "Good afternoon!",
+          "Happy birthday!"
         ],
         "correctAnswer": 1,
-        "explanation": "Mother's sister annenin kız kardeşidir. İngilizcede teyze aunt sözcüğüyle ifade edilir.",
+        "explanation": "Öğle yemeğinden sonraki vakit afternoon, yani öğleden sonradır. Selamlaşırken “Good afternoon!” denir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu1_greetings_feelings_3",
@@ -13636,52 +13638,46 @@
       },
       {
         "id": "T2-G3-INGI-SCHOOL-04",
-        "question": "Look at the picture. The man has got white hair and a walking stick.\nHe is my ________. He is ________.",
+        "question": "Which two-part sentence is true?",
         "choices": [
-          "baby / young",
-          "brother / tall",
-          "grandfather / old"
+          "Mina is in the library and Can is in the office.",
+          "Ozan is in the office and Mina is in the gym.",
+          "Mina is in the art room and Can is in the library."
         ],
         "correctAnswer": 2,
-        "explanation": "White hair beyaz saç, walking stick baston demektir. Bu ipuçları ‘grandfather / old’ seçeneğindeki yaşlı dede betimlemesiyle uyuşur.",
+        "explanation": "Planda Mina art room (sanat odası), Can library (kütüphane) bölümünde. İkinci bir bilgiyi de kontrol etmek gerekir; iki bölüm de doğru olmalı.",
         "image": "images/tests/3-sinif-ingilizce-school-life-zor-test-2-soru-4.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu1_greetings_feelings_4",
         "sourceType": "EXISTING_V4B",
-        "visual": {
-          "type": "finalDiagram",
-          "title": "Aileden biri",
-          "data": {
-            "kind": "grandfather"
-          }
-        },
-        "imageAlt": "Aileden biri"
+        "imageAlt": "School map. Art room: Mina. Music room: Ozan. Office: empty. Library: Can."
       },
       {
         "id": "T2-G3-INGI-SCHOOL-05",
-        "question": "A: \"I am very ________. I want a big hamburger.\"\nWhich feeling completes the sentence?",
+        "question": "A pupil asks, “Who can help me find a book?” Which picture shows a clue to the right person?",
         "choices": [
-          "hungry",
-          "thirsty",
-          "angry"
+          "A",
+          "B",
+          "C"
         ],
         "correctAnswer": 0,
-        "explanation": "Hungry aç demektir. Büyük bir hamburger istemesi açlığa işaret eder; thirsty susamış demektir.",
-        "image": null,
+        "explanation": "Kitap bulmaya yardım eden kişi librarian (kütüphaneci) olabilir. A’da kitaplık; B’de süpürge ve C’de ilk yardım çantası var.",
+        "image": "images/tests/g3-school-school-job-and-place-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu1_greetings_feelings_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "School picture cards. A: a shelf of books. B: a broom. C: a first aid bag."
       },
       {
         "id": "T2-G3-INGI-SCHOOL-06",
-        "question": "Jane lost her favorite toy. She is crying.\nHow does Jane feel?",
+        "question": "“My birthday is in the month after May.” Which sentence means the same thing?",
         "choices": [
-          "Happy",
-          "Surprised",
-          "Sad"
+          "My birthday is in April.",
+          "My birthday is in June.",
+          "My birthday is in July."
         ],
-        "correctAnswer": 2,
-        "explanation": "Jane sevdiği oyuncağı kaybetmiş ve ağlıyor. Bu durum sad, yani üzgün, olduğunu gösterir.",
+        "correctAnswer": 1,
+        "explanation": "Ayların sırası April (Nisan), May (Mayıs), June (Haziran), July (Temmuz). May’den hemen sonra June gelir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu1_greetings_feelings_6",
@@ -13689,44 +13685,46 @@
       },
       {
         "id": "T2-G3-INGI-SCHOOL-07",
-        "question": "Tom runs very fast in the park. Now, he is drinking a lot of water.\nTom is ________.",
+        "question": "Read the notice. Which sentence is correct?",
         "choices": [
-          "angry and hungry",
-          "tired and thirsty",
-          "energetic and sad"
+          "It is Children’s Day in April.",
+          "We must bring a cake to the music room.",
+          "The Republic Day event is on the sports field."
         ],
-        "correctAnswer": 1,
-        "explanation": "Koşu yorgunluğa, çok su içmek susamaya işaret eder. Tired yorgun, thirsty susamış anlamındadır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Duyuru 29 October Republic Day ve Sports field (spor sahası) bilgilerini veriyor. Öğrencilerden flag (bayrak) getirmeleri istenmiş.",
+        "image": "images/tests/g3-school-republic-notice-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu1_greetings_feelings_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "School event. 29 October Republic Day Sports field Bring a flag.."
       },
       {
         "id": "T2-G3-INGI-SCHOOL-08",
-        "question": "Read the description: \"He is short. He has got a red nose and a big mouth. He makes people laugh.\"\nWho is he?",
+        "question": "The teacher says, “Bring the cake and the gift.” Which two pupils have these things?",
         "choices": [
-          "A doctor",
-          "A clown",
-          "A teacher"
+          "Ada and Can.",
+          "Can and Efe.",
+          "Efe and Ada."
         ],
-        "correctAnswer": 1,
-        "explanation": "Kırmızı burun ve insanları güldürme ipuçları palyaçoyu anlatır. Clown palyaço demektir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Görselde Ada’nın cake (pasta), Can’ın gift (hediye), Efe’nin balloon (balon) getirdiği görülüyor. Öğretmen ilk iki eşyayı istedi.",
+        "image": "images/tests/g3-school-party-contribution-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu1_greetings_feelings_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Party preparations. Ada: a cake. Can: a gift. Efe: a balloon."
       },
       {
         "id": "T2-G3-INGI-SCHOOL-09",
-        "question": "A: \"Is she your sister?\"\nB: \"No, she ________.\"",
+        "question": "A: How old is your classmate? B: “It is in October.” Which reply corrects the mistake?",
         "choices": [
-          "isn't",
-          "is",
-          "aren't"
+          "She is in the library.",
+          "She is nine years old.",
+          "Good afternoon!"
         ],
-        "correctAnswer": 0,
-        "explanation": "Is she sorusuna olumsuz yanıt ‘No, she isn't’ olur. She üçüncü tekil kişi olduğu için aren't kullanılmaz.",
+        "correctAnswer": 1,
+        "explanation": "“How old” yaş sorar; dokuz yaşındaki kişi için “She is nine years old.” uygun cevaptır. Ekim ayı, “When is her birthday?” sorusuna cevap olabilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu1_greetings_feelings_9",
@@ -13734,18 +13732,19 @@
       },
       {
         "id": "T2-G3-INGI-SCHOOL-10",
-        "question": "Find the odd one out. (Farklı olan kelimeyi bulunuz).",
+        "question": "Which two groups are described correctly in the party list?",
         "choices": [
-          "Apple",
-          "Happy",
-          "Sad"
+          "There is one gift and three balloons.",
+          "There are five gifts and one cake.",
+          "There are three gifts and five balloons."
         ],
-        "correctAnswer": 0,
-        "explanation": "Apple bir meyvedir, diğerleri duygudur.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Listede gifts (hediyeler) 3, balloons (balonlar) 5. Çoğul iki grubun doğru sayıları “three gifts and five balloons” ile ifade edilir.",
+        "image": "images/tests/g3-school-birthday-plan-check-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu1_greetings_feelings_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Birthday party list. Item, Number. Cakes, 1. Gifts, 3. Balloons, 5."
       }
     ]
   },
