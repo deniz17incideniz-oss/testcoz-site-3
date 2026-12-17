@@ -10407,44 +10407,46 @@
     "questions": [
       {
         "id": "T2-G3-MATE-SAYILA-11",
-        "question": "Ali'nin 245 TL'si, Burak'ın ise Ali'den 130 TL fazla parası vardır. Can'ın parası ise Ali ve Burak'ın paralarının toplamından 50 TL eksiktir.\nBuna göre Can'ın kaç TL'si vardır?",
+        "question": "Öğrenciler aynı uzunluktaki iki şeritte üçer parçayı işaretledi. İşaretler için hangi gösterim doğrudur?",
         "choices": [
-          "520",
-          "570",
-          "620"
+          "Defne 3/6; Ege 3/8",
+          "İkisi de 3/8",
+          "Defne 3/8; Ege 3/6"
         ],
-        "correctAnswer": 1,
-        "explanation": "Ali: 245, Burak: 245+130=375. Toplam: 620. Can: 620-50=570",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "İkisinde de üç parça seçildiği için paylar 3. Defne’nin bütünü 8, Ege’nin bütünü 6 eş parçaya ayrıldığı için paydalar farklıdır.",
+        "image": "images/tests/g3-quantity2-same-numerator-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu2_dort_islem_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İki eş uzunlukta şerit. Defne’nin şeridi: 8 eş parça, soldan 3 parça işaretli. Ege’nin şeridi: 6 eş parça, soldan 3 parça işaretli."
       },
       {
         "id": "T2-G3-MATE-SAYILA-12",
-        "question": "Zeynep, 43 ve 28 sayılarını zihinden toplarken şu yöntemi kullanmıştır:\n1. Adım: 40 + 20 = 60\n2. Adım: 3 + 8 = 11\n3. Adım: 60 + 11 = 71\nZeynep'in kullandığı zihinden işlem stratejisi aşağıdakilerden hangisidir?",
+        "question": "Ölçümden daha kısa ve ölçüme 6 saniyeden daha yakın bir tahmin arıyoruz. Kimin tahmini iki koşulu da sağlıyor?",
         "choices": [
-          "Sayıları en yakın onluğa yuvarlayarak toplama",
-          "Üzerine sayarak toplama",
-          "Onlukları ve birlikleri ayırarak toplama"
+          "Aylin",
+          "Bora",
+          "Eren"
         ],
-        "correctAnswer": 2,
-        "explanation": "43, 40 + 3; 28, 20 + 8 olarak ayrılmıştır. Önce onluklar, sonra birlikler toplanıp iki sonuç birleştirilir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Aylin 60 − 55 = 5 saniye eksik tahmin etmiş. Bora yakın ama tahmini daha uzun. Eren daha kısa tahmin etmiş ama farkı 10 saniyedir.",
+        "image": "images/tests/g3-quantity2-both-under-and-close-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu2_dort_islem_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Tahminle ölçümü karşılaştır. Öğrenci, Tahmin, Ölçüm. Aylin, 55 sn, 60 sn. Bora, 61 sn, 60 sn. Eren, 50 sn, 60 sn."
       },
       {
         "id": "T2-G3-MATE-SAYILA-13",
-        "question": "Bir kırtasiyeci tanesi 15 TL olan defterlerden 8 tane, tanesi 6 TL olan kalemlerden 12 tane satmıştır. Kırtasiyeci bu satışlardan toplam kaç TL gelir elde etmiştir?",
+        "question": "Defne 1 kg’lık pakete eş kütle elde etmek için iki adet 500 g kullanıyor. Eren aynı amaç için 10 adet 100 g kullanıyor. Kim başarılı?",
         "choices": [
-          "192",
-          "180",
-          "212"
+          "Yalnız Defne",
+          "İkisi de",
+          "Yalnız Eren"
         ],
-        "correctAnswer": 0,
-        "explanation": "Defter: 15x8=120, Kalem: 6x12=72. Toplam: 120+72=192",
+        "correctAnswer": 1,
+        "explanation": "500 + 500 = 1000 gram; on tane 100 gram da 1000 gram eder. İkisi de 1 kilogramla aynı kütleyi oluşturur.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu2_dort_islem_3",
@@ -10452,59 +10454,62 @@
       },
       {
         "id": "T2-G3-MATE-SAYILA-14",
-        "question": "Ayşe Hanım 145 sayfalık bir romanın her gün 15 sayfasını okumaktadır. 6 gün boyunca düzenli kitap okuyan Ayşe Hanım'ın kitabı bitirmek için kaç sayfası kalmıştır?",
+        "question": "Bir 20 TL ve bir 5 TL’lik kâğıt parayı aynı toplam değerde, içinde en az bir madenî para bulunan bir kutuyla değiştireceğiz. Hangi kutuyu seçmeliyiz?",
         "choices": [
-          "55",
-          "45",
-          "65"
+          "C",
+          "A",
+          "B"
         ],
-        "correctAnswer": 0,
-        "explanation": "15 x 6 = 90. 145 - 90 = 55",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Başlangıç değeri 25 TL’dir. A’da 23 TL var. C’de 25 TL var ama madenî para yok. B’de 20 TL’ye beş tane 1 TL eklenmiş, yani iki koşul da sağlanıyor.",
+        "image": "images/tests/g3-quantity2-exchange-at-least-one-coin-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu2_dort_islem_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Para değişim seçenekleri. Kutu, Kâğıt para, Madenî para. A, 2 tane 10 TL, 3 tane 1 TL. B, 1 tane 20 TL, 5 tane 1 TL. C, 20 TL + 5 TL, Yok."
       },
       {
         "id": "T2-G3-MATE-SAYILA-15",
-        "question": "Bir manav 85 kilogram elmayı, her biri 5 kilogram elma alabilen kasalara dolduracaktır. Manavın bu iş için kaç adet kasaya ihtiyacı vardır?",
+        "question": "Gösterim akşam. Programda bu saatin doğru dijital karşılığı hangisidir?",
         "choices": [
-          "15",
-          "16",
-          "17"
+          "19:25",
+          "07:25",
+          "19:05"
         ],
-        "correctAnswer": 2,
-        "explanation": "85 / 5 = 17",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Yelkovan 5’te, yani 25. dakikada. Akrep 7 ile 8 arasında olduğundan saat 7’yi geçti. Akşam olduğu için 24 saatlik biçimde 19:25 yazarız.",
+        "image": "images/tests/g3-quantity2-evening-digital-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu2_dort_islem_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Akşam gösterimi. Akrep 7 ile 8 arasında. Yelkovan 5 işaretinde."
       },
       {
         "id": "T2-G3-MATE-SAYILA-16",
-        "question": "\"84 / 4\" işleminin sonucunu tahmin etmek isteyen bir öğrenci, bölünen sayıyı en yakın onluğa yuvarlayarak tahminde bulunuyor. Öğrencinin tahmini sonucu ile gerçek sonuç arasındaki fark kaçtır?",
+        "question": "Mina şeridi 8 cm tahmin etti. Cetveldeki gerçek ölçümle tahmini karşılaştırınca ne görür?",
         "choices": [
-          "2",
-          "1",
-          "3"
+          "Tahmini 1 cm eksik.",
+          "Tahmini 2 cm fazla.",
+          "Tahmini 3 cm fazla."
         ],
         "correctAnswer": 1,
-        "explanation": "84 en yakın onluğa yuvarlandığında 80 olur. Tahmin: 80 / 4 = 20. Gerçek sonuç: 84 / 4 = 21. Fark: 21 - 20 = 1",
-        "image": null,
+        "explanation": "Şerit 3 cm çizgisinde başlayıp 9 cm çizgisinde bitiyor: 9 − 3 = 6 cm. 8 cm tahmin ölçümden 2 cm daha uzundur.",
+        "image": "images/tests/g3-quantity2-compare-measurement-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu2_dort_islem_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İkinci cetvel kaydı. Cetvel 0’dan 10’a kadar. Şeridin sol ucu 3 cm, sağ ucu 9 cm işaretinde."
       },
       {
         "id": "T2-G3-MATE-SAYILA-17",
-        "question": "Eşit kollu bir terazinin sol kefesinde 3 adet 20 gramlık ağırlık, sağ kefesinde ise 1 adet 15 gramlık ağırlık ve bir elma vardır. Terazi dengede olduğuna göre elmanın ağırlığı kaç gramdır?",
+        "question": "Bir görev 1 dakika 20 saniye, ikincisi 75 saniye sürüyor. İlk görev gerçekten daha uzun mu?",
         "choices": [
-          "45",
-          "40",
-          "35"
+          "Hayır, ikinci görev 5 saniye daha uzun.",
+          "Hayır, ikisi eşit.",
+          "Evet, ilk görev 5 saniye daha uzun."
         ],
-        "correctAnswer": 0,
-        "explanation": "Sol: 3x20=60. Sağ: 15+Elma=60. Elma=45",
+        "correctAnswer": 2,
+        "explanation": "1 dakika 20 saniye, 60 + 20 = 80 saniye eder. 80 − 75 = 5 saniye olduğu için ilk görev daha uzun.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu2_dort_islem_7",
@@ -10512,29 +10517,30 @@
       },
       {
         "id": "T2-G3-MATE-SAYILA-18",
-        "question": "Aklından bir sayı tutan Efe, \"Tuttuğum sayıyı 4 ile çarpıp 12 çıkardığımda 36 buluyorum.\" demiştir. Efe'nin aklından tuttuğu sayı kaçtır? (İpucu: Ters işlem yapmalısın).",
+        "question": "Bir yolun tamamı 0’dan 1’e kadar gösterilmiş. K’ya kadar yürüdük. Yolun ne kadarı kaldı?",
         "choices": [
-          "10",
-          "12",
-          "14"
+          "5/8",
+          "3/8",
+          "4/8"
         ],
-        "correctAnswer": 1,
-        "explanation": "Ters işlem: 36 + 12 = 48. 48 / 4 = 12",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Bütün 8 eş aralık. 0’dan K’ya 3 aralık yürünmüş, geriye 8 − 3 = 5 aralık kalmış. Kalan bölüm 5/8’dir.",
+        "image": "images/tests/g3-quantity2-read-leftover-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu2_dort_islem_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Yolun bir bölümü. 0 ile 1 arası 8 eş aralığa ayrılmış. K noktası 0’dan sonraki 3. çizgide."
       },
       {
         "id": "T2-G3-MATE-SAYILA-19",
-        "question": "Bir bölme işleminde bölen 7, bölüm 12'dir. Kalan sayının alabileceği en büyük değere sahip olduğu biliniyor. Buna göre bölünen sayı kaçtır?",
+        "question": "Ölçüm formuna arabanın kütlesini yazacağız. “3 m” biçimindeki kayıt niçin uygun değildir?",
         "choices": [
-          "84",
-          "89",
-          "90"
+          "Metre, saniyeden daha küçük olduğu için.",
+          "Metre uzunluk ölçer; kütle için uygun birim seçmeliyiz.",
+          "Metre yalnız küçük kütleleri ölçtüğü için."
         ],
-        "correctAnswer": 2,
-        "explanation": "Bölen 7 ise kalan en fazla 6 olabilir. Bölünen = (7x12)+6 = 84+6=90",
+        "correctAnswer": 1,
+        "explanation": "Metre bir uzunluk birimidir ve arabanın kütlesini göstermez. Araba gibi büyük kütleler kilogramla ya da tonla ifade edilebilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu2_dort_islem_9",
@@ -10542,18 +10548,19 @@
       },
       {
         "id": "T2-G3-MATE-SAYILA-20",
-        "question": "Aşağıdakilerden hangisi bir \"Problem Kurma\" örneğidir?",
+        "question": "En az 176 cm, en fazla 185 cm uzunluğunda şerit gerekiyor. Hangi şerit iki sınırın arasında kalır?",
         "choices": [
-          "45 ile 12'yi toplayıp sonucu söyler misin?",
-          "Tanesi 5 TL olan kalemlerden 3 tane alırsam kaç TL öderim, sorusunun çözümü nedir?",
-          "Çözümü \"25 x 4 = 100 ve 100 - 15 = 85\" olacak şekilde bir alışveriş hikayesi yazınız."
+          "C",
+          "A",
+          "B"
         ],
         "correctAnswer": 2,
-        "explanation": "Problem kurmada verilen işlemlere uygun yeni bir olay ve soru yazılır. Diğer seçenekler hazırlanmış bir işlemi veya soruyu çözmeyi ister.",
-        "image": null,
+        "explanation": "A 175 cm ile alt sınırın altında. B, 100 + 80 = 180 cm ile aralıkta. C, 2 metre yani 200 cm ile üst sınırı aşıyor.",
+        "image": "images/tests/g3-quantity2-bridge-lengths-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu2_dort_islem_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Ölçüm kartı. Şerit, Uzunluk. A, 175 cm. B, 1 m 80 cm. C, 2 m."
       }
     ]
   },
