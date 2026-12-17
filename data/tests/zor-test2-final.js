@@ -10733,59 +10733,62 @@
     "questions": [
       {
         "id": "T2-G3-MATE-NESNEL-01",
-        "question": "İki ucundan da istenildiği kadar uzatılabilen ve dümdüz olan çizgi modeline ne ad verilir? (Örnek: İki yöne doğru uzayıp giden otoyol).",
+        "question": "Boyalı şeklin dışını çevreleyen yol kaç santimetredir? Her kare kenarı 1 cm.",
         "choices": [
-          "Doğru Parçası",
-          "Doğru",
-          "Işın"
+          "10 cm",
+          "14 cm",
+          "12 cm"
         ],
-        "correctAnswer": 1,
-        "explanation": "Doğru her iki yönde sonsuza uzatılabilir. Işının bir başlangıcı, doğru parçasının iki ucu vardır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "İlk 3’e 2 dikdörtgenin çevresi 10 cm. Alt kareye bir dış kenar ortak olur; o kenar artık sayılmaz, yerine üç yeni kenar eklenir. 10 − 1 + 3 = 12 cm.",
+        "image": "images/tests/g3-solid-four-corners-courtyard-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu4_geometri_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bahçenin dış sınırı. Bir santimetre kenarlı kareli alan. İki sırada üçer kare bitişik bir 3’e 2 dikdörtgen oluşturuyor. Bir kare, ikinci sıranın en sağındaki karenin hemen altında."
       },
       {
         "id": "T2-G3-MATE-NESNEL-02",
-        "question": "Aşağıdakilerden hangisi bir \"ışın\" modeline örnektir?",
+        "question": "Dar kaptaki suya 50 mL daha ekleniyor. Geniş kaptan da 50 mL alınıyor. Son ölçüme göre hangi kapta daha fazla su vardır?",
         "choices": [
-          "İki ucu da kesilmiş bir ip",
-          "Boyutları belli olan 30 cm'lik cetvel",
-          "Bir ucundan ışık saçan el feneri"
+          "Dar kapta 50 mL fazla.",
+          "Geniş kapta 50 mL fazla.",
+          "İkisi eşit."
         ],
-        "correctAnswer": 2,
-        "explanation": "Işın bir noktadan başlar, diğer yöne sonsuza gider.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Dar kabın 150 mL olan suyu 200 mL’ye çıkar. Geniş kaptaki 200 mL su 150 mL’ye iner. Dar kapta 50 mL fazla kalır.",
+        "image": "images/tests/g3-solid-more-water-after-topup-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu4_geometri_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İki kabın miktarları. Dar kap: 0, 50, 100, 150, 200 mL işaretleri var; su çizgisi 150 mL işaretinde. Geniş kap: 0, 100, 200, 300, 400 mL işaretleri var; su çizgisi 200 mL işaretinde."
       },
       {
         "id": "T2-G3-MATE-NESNEL-03",
-        "question": "Akrep ve yelkovanı olan bir duvar saati tam 03:00'ü gösterirken, akrep ile yelkovan arasında oluşan açı hangi tür açıdır?",
+        "question": "Kurala göre şeklin kapalı olması ve üç düz kenarının bulunması gerekiyor. Hangi kart seçilmeli?",
         "choices": [
-          "Dar Açı",
-          "Geniş Açı",
-          "Dik Açı"
+          "A",
+          "C",
+          "B"
         ],
-        "correctAnswer": 2,
-        "explanation": "Saat üçte yelkovan 12'yi, akrep 3'ü gösterir. Aralarında çemberin dörtte biri, yani 90 derecelik dik açı oluşur.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "A kapalı ama beş kenarlı; B üç düz çizgi içeriyor ama açık. C hem kapalı hem üç düz kenarlı, iki koşulu da sağlıyor.",
+        "image": "images/tests/g3-solid-rule-check-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu4_geometri_3",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Hangi şekil kurala uyar?. A: 5 düz kenarlı kapalı şekil. B: iki ucu birleşmeyen açık çizgi, 3 düz parça. C: yana dönük 3 düz kenarlı kapalı şekil."
       },
       {
         "id": "T2-G3-MATE-NESNEL-04",
-        "question": "Aşağıdaki harflerden hangisinin simetri doğrusu (aynası) **yoktur**? (Yani ortadan ikiye katlandığında iki tarafı birbirine uymaz).",
+        "question": "Bir öğrenci küpün bir yüzü ile bir ayrıtını ayrı ayrı kâğıda gösterecek. Hangi iki çizim doğru sıradadır?",
         "choices": [
-          "G",
-          "E",
-          "A"
+          "Üçgen ve bir düz çizgi parçası",
+          "Kare ve bir nokta",
+          "Kare ve bir düz çizgi parçası"
         ],
-        "correctAnswer": 0,
-        "explanation": "Standart büyük blok G harfi katlandığında iki eş yarı oluşturmaz. A'nın dikey, E'nin yatay simetri doğrusu bulunabilir.",
+        "correctAnswer": 2,
+        "explanation": "Küpün yüzü karedir. Ayrıt, iki yüzün birleştiği doğru parçasıdır; bir nokta ise köşeyi işaretleyebilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu4_geometri_4",
@@ -10793,29 +10796,30 @@
       },
       {
         "id": "T2-G3-MATE-NESNEL-05",
-        "question": "Masanın üzerine konulan bir kağıda \"M\" harfi çizilmiş ve yanına dikey bir simetri aynası yerleştirilmiştir. Aynadaki yansıma görüntüsü aşağıdakilerden hangisi olur?",
+        "question": "Tahminin ölçümden küçük ve farkın 30 mL’den az olduğu bir kap arıyoruz. Hangi kayıt iki koşulu da sağlıyor?",
         "choices": [
-          "M",
-          "W",
-          "E"
+          "K",
+          "Hiçbiri",
+          "L"
         ],
-        "correctAnswer": 0,
-        "explanation": "M harfinin dikey simetrisi yine M'dir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "K küçük tahmin ama fark 50 mL. L’nin farkı 20 mL ama tahmini ölçümden büyük. M’nin tahmini küçük ama fark 60 mL. Hiçbiri iki koşulu birden sağlamıyor.",
+        "image": "images/tests/g3-solid-cup-checks-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu4_geometri_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Üç su tahmini. Başlıklar: Kap, Tahmin, Ölçüm. K: 150 mL: 200 mL. L: 300 mL: 280 mL. M: 400 mL: 460 mL."
       },
       {
         "id": "T2-G3-MATE-NESNEL-06",
-        "question": "Geometrik cisimlerden \"Küp\" ile ilgili verilen bilgilerden hangisi **yanlıştır**?",
+        "question": "Aynı büyüklükteki karelerden bir sıra yapılıyor. Yeni kare, sıranın sonuna tam bir kenarı ortak olacak biçimde eklenirse dış sınır nasıl değişir?",
         "choices": [
-          "Bütün yüzleri kare şeklindedir.",
-          "8 tane köşesi vardır.",
-          "Sadece 4 tane yüzü vardır."
+          "Tam iki küçük kare kenarı kadar uzar.",
+          "Dört küçük kare kenarı kadar uzar.",
+          "Dış sınır değişmez."
         ],
-        "correctAnswer": 2,
-        "explanation": "Küpün 6 yüzü vardır.",
+        "correctAnswer": 0,
+        "explanation": "Yeni kareden üç yeni kenar görünür. Sıranın eski uç kenarı artık içeride kalır. 3 yeni kenardan 1 eski kenarı çıkarınca dış sınır 2 kenar boyu uzar.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu4_geometri_6",
@@ -10823,44 +10827,46 @@
       },
       {
         "id": "T2-G3-MATE-NESNEL-07",
-        "question": "Alt ve üst yüzeyi daire şeklinde olan geometrik cisim hangisidir? (Örnek: Konserve kutusu.)",
+        "question": "Şeridin uzunluğu önce 7 cm olarak tahmin edildi. Görseldeki ölçüme göre tahmin ve ölçüm arasında nasıl bir fark var?",
         "choices": [
-          "Küre",
-          "Silindir",
-          "Koni"
+          "Tahmin 2 cm eksik.",
+          "Tahmin 1 cm fazla.",
+          "Tahmin ölçüme eşit."
         ],
         "correctAnswer": 1,
-        "explanation": "Silindirin iki daire biçimli düz tabanı ve eğri yan yüzeyi vardır. Kürenin tabanı yoktur; koninin yalnız bir tabanı ve tepesi vardır.",
-        "image": null,
+        "explanation": "Bitiş 9, başlangıç 3 cm’dir. Gerçek ölçüm 9 − 3 = 6 cm. 7 cm tahmin, ölçümden 1 cm fazladır.",
+        "image": "images/tests/g3-solid-different-ruler-start-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu4_geometri_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İşaretler arası ölçüm. Sol uç 3 cm, sağ uç 9 cm işaretinde."
       },
       {
         "id": "T2-G3-MATE-NESNEL-08",
-        "question": "Kalemimizin kağıt üzerinde bıraktığı ize ne ad verilir?",
+        "question": "Bahçenin yalnız iki kısa kenarına ve uzun kenarlarından birine çit çekilecek. 20 m tel yeter mi?",
         "choices": [
-          "Nokta",
-          "Doğru",
-          "Çizgi"
+          "Hayır, 6 m eksik kalır.",
+          "Evet, hiçbir tel artmaz.",
+          "Evet, 3 m artar."
         ],
-        "correctAnswer": 0,
-        "explanation": "Kalemin ucu kâğıda bir kez dokundurulduğunda nokta modeli oluşur. Kalem hareket ettirilirse çizgi çizilebilir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "İki kısa kenar 4 + 4, seçilen uzun kenar 9 m. Gereken toplam 17 m’dir. 20 − 17 = 3 m tel artar.",
+        "image": "images/tests/g3-solid-one-side-short-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu4_geometri_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bahçedeki çit. Dikdörtgen. Üst, sağ, alt ve sol kenarlar sırasıyla 9 m, 4 m, 9 m, 4 m."
       },
       {
         "id": "T2-G3-MATE-NESNEL-09",
-        "question": "Makasın ağzı çok hafif açıldığında oluşan açıya ........., makasın ağzı sonuna kadar (iyice) açıldığında oluşan açıya ise ......... denir.\nBoşluklara sırasıyla hangileri gelmelidir?",
+        "question": "Defne 1 litre su tahmin etti, son ölçüm 900 mL çıktı. İki sonucu karşılaştırmak için en doğru ilk adım hangisi?",
         "choices": [
-          "Dik Açı / Dar Açı",
-          "Geniş Açı / Dik Açı",
-          "Dar Açı / Geniş Açı"
+          "1 litreyi 1000 mL olarak yazmak",
+          "1’i 900 ile doğrudan çıkarmak",
+          "İki sonucu eşit saymak"
         ],
-        "correctAnswer": 2,
-        "explanation": "90 dereceden küçük açıklık dar açı, 90 ile 180 derece arasındaki açıklık geniş açıdır. Açı türünü açıklığın ölçüsü belirler.",
+        "correctAnswer": 0,
+        "explanation": "Litre ve mililitre farklı büyüklükte birimlerdir. 1 litre 1000 mL olarak yazılınca aynı birimde karşılaştırabilir ve tahminin 100 mL fazla olduğunu görebiliriz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu4_geometri_9",
@@ -10868,18 +10874,19 @@
       },
       {
         "id": "T2-G3-MATE-NESNEL-10",
-        "question": "Bir üçgenin kenar sayısı ile bir karenin köşe sayısının toplamı kaçtır?",
+        "question": "Çizimde H köşesinden üç kesikli ayrıt çıkıyor. Bu ayrıtlar H’yi hangi üç köşeye bağlıyor?",
         "choices": [
-          "6",
-          "7",
-          "8"
+          "A, F, G",
+          "D, E, G",
+          "B, C, E"
         ],
         "correctAnswer": 1,
-        "explanation": "Üçgenin kenarı 3, Karenin köşesi 4. 3+4=7",
-        "image": null,
+        "explanation": "H’den yukarı çıkınca D’ye ulaşırız. Alttaki yüzde H, E ve G ile komşudur. Bu üç kesikli çizgi daha az görünse de prizmanın ayrıtlarıdır.",
+        "image": "images/tests/g3-solid-prism-hidden-edge-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu4_geometri_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Saydam prizmanın köşeleri. Üst köşeler çevrede A, B, C, D. Alt köşeler aynı sırada E, F, G, H. H’ye ulaşan üç ayrıt kesikli. A’nın tam altında E, B’nin altında F, C’nin altında G, D’nin altında H var."
       }
     ]
   },
