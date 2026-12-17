@@ -11059,29 +11059,30 @@
     "questions": [
       {
         "id": "T2-G3-MATE-VERIYE-01",
-        "question": "Bir sınıfta 9 öğrenci elma, 7 öğrenci muz, 8 öğrenci çilek seçiyor. Her öğrenci tek seçim yaptığına göre ankete kaç öğrenci katılmıştır?",
+        "question": "Bugün 24 öğrenci ankete katılıp birer oyun seçti. Körebe sayısı tablodaki ip atlamadan en az 2 fazla mı?",
         "choices": [
-          "24",
-          "23",
-          "25"
+          "Evet, 2 fazla.",
+          "Hayır, yalnız 1 fazla.",
+          "Hayır, 1 eksik."
         ],
-        "correctAnswer": 0,
-        "explanation": "Üç grubun sayıları toplanır: 9 + 7 + 8 = 24 öğrenci.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Seksek ve ip atlama toplam 15 seçim almış. Körebe 24 − 15 = 9 kez seçilmiş; 9 − 8 = 1 fark var.",
+        "image": "images/tests/g3-data-nearest-gap-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Bugünkü oyun anketi. Başlıklar: Oyun, Öğrenci. Seksek: 7. İp atlama: 8. Körebe: ?."
       },
       {
         "id": "T2-G3-MATE-VERIYE-02",
-        "question": "Bir nesne grafiğinde her kitap resmi 3 kitabı gösteriyor. Pazartesi 4, salı 6 resim var. Salı günü kaç kitap daha fazla okunmuştur?",
+        "question": "Öğrenciler kütüphaneye bugün kaç kez gittiklerini birer kez bildirdi. Hangi işlemin sonucu kütüphaneye tam 1 kez giden öğrenci sayısıdır?",
         "choices": [
-          "10",
-          "6",
-          "2"
+          "1’i yatay sıradaki en büyük sayıdan çıkarmak",
+          "1’den büyük sayıların üstündeki noktaları saymak",
+          "Yalnız 1’in üstündeki noktaları saymak"
         ],
-        "correctAnswer": 1,
-        "explanation": "İki günün farkı 6 − 4 = 2 resimdir. Her resim 3 kitabı gösterdiğinden fark 2 × 3 = 6 kitaptır.",
+        "correctAnswer": 2,
+        "explanation": "Yatay sıradaki 1, ziyaret sayısıdır. Tam bir kez gidenlerin kaç kişi olduğunu yalnız o değerin üstündeki noktalar gösterir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -11089,29 +11090,30 @@
       },
       {
         "id": "T2-G3-MATE-VERIYE-03",
-        "question": "Spor anketinde futbolu 12, basketbolu 9, voleybolu 7 öğrenci seçti. Basketbolu seçen 3 öğrenci fikrini voleybol olarak değiştirirse en az hangi spor seçilir?",
+        "question": "Öğrenci “En az iki pul getirenler, hiç pul getirmeyenlerden 4 fazla” diyor. Grafik bu iddiayı destekliyor mu?",
         "choices": [
-          "Voleybol",
-          "Futbol",
-          "Basketbol"
+          "Evet, 2 veya 3 pul getiren 6, hiç getirmeyen 2 öğrenci var.",
+          "Hayır, yalnız tam 2 pul getirenleri saymak gerekir.",
+          "Hayır, hiç pul getirmeyenler ankete katılmamıştır."
         ],
-        "correctAnswer": 2,
-        "explanation": "Basketbol 9 − 3 = 6, voleybol 7 + 3 = 10 olur. Futbol 12 olduğundan en küçük sayı basketboldadır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "“En az iki” değerleri 2 ve 3’ü içerir. 4 + 2 = 6 öğrenci pul getirmiş ve 2 öğrenci hiç getirmemiştir; 6 − 2 = 4.",
+        "image": "images/tests/g3-data-two-or-more-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Sınıfa getirilen pullar. Her nokta bir öğrenci. Yatay eksen: Pul sayısı. 0 değerinin üstünde 2 nokta var. 1 değerinin üstünde 3 nokta var. 2 değerinin üstünde 4 nokta var. 3 değerinin üstünde 2 nokta var."
       },
       {
         "id": "T2-G3-MATE-VERIYE-04",
-        "question": "Bir haftanın beş okul gününde hava 2 gün güneşli, 1 gün yağmurlu, kalan günler bulutludur. Kaç gün bulutludur?",
+        "question": "Öğrencilerin geçen hafta kaç gün açık havada oynadığını öğrenmek için hangi iki kayıt birlikte kullanılabilir?",
         "choices": [
-          "2",
-          "3",
-          "4"
+          "Bugünkü oyun süresi ve geçen haftanın oyun günleri",
+          "Geçen haftanın oyun günleri ve bu haftanın oyun günleri",
+          "Geçen haftanın aynı pazartesi–pazar aralığına ait iki sınıfın oyun günleri"
         ],
-        "correctAnswer": 0,
-        "explanation": "Bilinen günler 2 + 1 = 3 eder. Beş günden çıkarılır: 5 − 3 = 2 bulutlu gün.",
+        "correctAnswer": 2,
+        "explanation": "İki kayıt aynı şeyi saymalı ve aynı zamanı kapsamalıdır. Geçen haftanın aynı yedi günü için iki sınıftan cevap toplarsak kayıtları bu soru için kullanabiliriz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -11119,29 +11121,30 @@
       },
       {
         "id": "T2-G3-MATE-VERIYE-05",
-        "question": "Bir tabloda Ali 15, Ece 18, Can 12 sayfa okumuştur. Ali ile Can birlikte Ece’den kaç sayfa fazla okumuştur?",
+        "question": "Her öğrenci bir müzik aleti seçti. 2 yeni öğrenci flütü, 1 yeni öğrenci davulu seçti. En çok seçilen alet şimdi hangisi?",
         "choices": [
-          "15",
-          "9",
-          "6"
+          "Flüt ve davul eşit",
+          "Flüt",
+          "Davul"
         ],
-        "correctAnswer": 1,
-        "explanation": "Ali ve Can toplam 15 + 12 = 27 sayfa okur. 27 − 18 = 9 sayfa fazladır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Flütün ilk çetelesi 8, davulunki 9’dur. Yeni kayıtlarla flüt 8 + 2 = 10, davul 9 + 1 = 10 olur. Tef 7’de kalır.",
+        "image": "images/tests/g3-data-new-tally-votes-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Alet seçimi: ilk çetele. Flüt: 1 beşlik grup, 3 tek çizgi. Davul: 1 beşlik grup, 4 tek çizgi. Tef: 1 beşlik grup, 2 tek çizgi."
       },
       {
         "id": "T2-G3-MATE-VERIYE-06",
-        "question": "Bir grafikte her çiçek resmi 2 fidanı temsil ediyor. 14 fidanı göstermek için kaç çiçek resmi gerekir?",
+        "question": "Bir grup yalnızca 3-A sınıfına sordu ve “Okulda en çok tercih edilen meyve elma” yazdı. Eldeki kanıta daha uygun sonuç hangisi?",
         "choices": [
-          "12",
-          "16",
-          "7"
+          "Okuldaki bütün öğrenciler elmayı seçti.",
+          "Ankete katılan 3-A öğrencileri arasında en çok elma seçildi.",
+          "Başka sınıflarda en az elma seçilir."
         ],
-        "correctAnswer": 2,
-        "explanation": "14 fidan, ikişerli gruplara ayrılır: 14 ÷ 2 = 7 resim gerekir.",
+        "correctAnswer": 1,
+        "explanation": "Kayıtlar yalnız ankete katılan 3-A öğrencilerini temsil eder. Diğer sınıfların verileri olmadan bütün okul için aynı sonuca varamayız.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -11149,29 +11152,30 @@
       },
       {
         "id": "T2-G3-MATE-VERIYE-07",
-        "question": "Sınıftaki öğrencilerin en sevdiği oyun araştırılacaktır. Hangi soru bu araştırma için uygun veri sağlar?",
+        "question": "Çeteledeki her işaret bir öğrenciyi gösteriyor. Türkçe ve resim seçimlerinin toplamı müzik ve beden eğitimi seçimlerinin toplamından ne kadar fazla?",
         "choices": [
-          "En sevdiğin oyun hangisidir?",
-          "Bugün kaç kalem getirdin?",
-          "Evin okula ne kadar uzak?"
+          "3",
+          "4",
+          "2"
         ],
-        "correctAnswer": 0,
-        "explanation": "Araştırma oyun tercihini öğrenmek istiyor. Doğrudan en sevilen oyunu soran soru bu bilgiye ulaşır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Türkçe 8 ve resim 7: 8 + 7 = 15. Müzik 6 ve beden eğitimi 7: 6 + 7 = 13. Aradaki fark 15 − 13 = 2’dir.",
+        "image": "images/tests/g3-data-tally-sum-gap-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Etkinlik seçimleri. Türkçe: 1 beşlik grup, 3 tek çizgi. Resim: 1 beşlik grup, 2 tek çizgi. Müzik: 1 beşlik grup, 1 tek çizgi. Beden eğ.: 1 beşlik grup, 2 tek çizgi."
       },
       {
         "id": "T2-G3-MATE-VERIYE-08",
-        "question": "Bir kantinde sabah 16, öğlen 21 ayran satıldı. Günlük toplamın 50 olması için öğleden sonra kaç ayran satılmalıdır?",
+        "question": "Sorulan konu “Her öğrenci geçen hafta kaç farklı türde kitap okudu?” Bir öğrenci iki masal ve bir şiir okudu. Bu öğrenci hangi değer üzerine bir nokta koymalı?",
         "choices": [
-          "29",
-          "13",
-          "17"
+          "1",
+          "2",
+          "3"
         ],
         "correctAnswer": 1,
-        "explanation": "Sabah ve öğlen toplamı 16 + 21 = 37’dir. Hedefe ulaşmak için 50 − 37 = 13 ayran daha satılmalıdır.",
+        "explanation": "Araştırma kitap sayısını değil farklı tür sayısını soruyor. İki masal tek tür, şiir ikinci türdür; nokta 2’nin üzerine konur.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -11179,33 +11183,35 @@
       },
       {
         "id": "T2-G3-MATE-VERIYE-09",
-        "question": "Bir çetelede kırmızı için iki beşlik grup ve iki çizgi, mavi için bir beşlik grup ve dört çizgi vardır. Kırmızı maviye göre kaç fazladır?",
+        "question": "Grafikteki öğrenciler toplam kaç fide dikti?",
         "choices": [
-          "2",
-          "5",
-          "3"
+          "11",
+          "18",
+          "20"
         ],
-        "correctAnswer": 2,
-        "explanation": "Kırmızı 5 + 5 + 2 = 12, mavi 5 + 4 = 9’dur. Fark 12 − 9 = 3.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Bir fide diken 3, iki fide diken 4, üç fide diken 1, dört fide diken 1 öğrenci var. 3 + 8 + 3 + 4 = 18 fide dikilmiş; sıfırın üzerindeki noktalar fide sayısına eklemez.",
+        "image": "images/tests/g3-data-number-vs-frequency-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Öğrencilerin diktiği fideler. Her nokta bir öğrenci. Yatay eksen: Fide sayısı. 0 değerinin üstünde 2 nokta var. 1 değerinin üstünde 3 nokta var. 2 değerinin üstünde 4 nokta var. 3 değerinin üstünde 1 nokta var. 4 değerinin üstünde 1 nokta var."
       },
       {
         "id": "T2-G3-MATE-VERIYE-10",
-        "question": "Bir kitaplıkta masal 20, şiir 14, öykü 18 adettir. Hangi iki türün toplamı 38 kitaptır?",
+        "question": "Başlangıçta 22 öğrenci birer etkinlik seçti. Dansı seçen bir öğrenci fikrini değiştirip dramayı seçti. Son tabloda en çok seçim alan hangisi?",
         "choices": [
-          "Masal ve öykü",
-          "Masal ve şiir",
-          "Şiir ve öykü"
+          "Drama",
+          "Dans",
+          "Drama ve dans eşit"
         ],
-        "correctAnswer": 0,
-        "explanation": "Masal ve öykü 20 + 18 = 38 eder. Diğer iki toplam 34 ve 32’dir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "İlk tabloda drama 7, dans 9’dur; kukla 22 − 16 = 6’dır. Bir kayıt danstan dramaya taşınınca ikisi de 8’e ulaşır, kukla 6’da kalır.",
+        "image": "images/tests/g3-data-switch-to-tie-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "İlk etkinlik tablosu. Başlıklar: Etkinlik, Sıklık. Drama: 7. Dans: 9. Kukla: ?."
       }
     ]
   },
