@@ -13411,29 +13411,30 @@
     "questions": [
       {
         "id": "T2-G3-FEN -CANLIL-11",
-        "question": "Bir göldeki sazlıklar tamamen kaldırılırsa burada yuva yapan kuşlar en doğrudan nasıl etkilenir?",
+        "question": "Eşit büyüklükteki iki bitki alanında aynı süre gözlem yapılmış. Hangi ifade kayıtlarla uyumludur?",
         "choices": [
-          "Barınabilecekleri alan azalır.",
-          "Hepsi denizde yaşamaya başlar.",
-          "Besine ihtiyaçları kalmaz."
+          "A’da daha çok birey, B’de daha çok çeşit görülmüş.",
+          "B’de hem daha çok birey hem daha çok çeşit görülmüş.",
+          "İki alanda da canlı çeşitliliği eşit."
         ],
         "correctAnswer": 0,
-        "explanation": "Sazlıklar kuşların barınma ve yuvalama alanıdır; kaldırılması bu alanı azaltır.",
-        "image": null,
+        "explanation": "A’da 6 + 3 = 9 birey ve iki çeşit, B’de 3 + 2 + 1 = 6 birey ve üç çeşit görülmüş. Toplam birey ve farklı çeşit sayısı ayrı karşılaştırılır.",
+        "image": "images/tests/g3-habitat-more-and-more-types-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "İki alandaki gözlem. Canlı çeşidi, A alanı, B alanı. Uğur böceği, 6, 3. Karınca, 3, 2. Kelebek, 0, 1."
       },
       {
         "id": "T2-G3-FEN -CANLIL-12",
-        "question": "Bir kuş ormandaki ağaçlara yuva yapıyor ve böceklerle besleniyor. Ağaçların kesilmesi hangi iki ihtiyacını etkileyebilir?",
+        "question": "Gölette suya yakın sazların bir kısmı yok olmuş. Daha önce sazlar arasında yuva görüldüğü biliniyor. Öğrenciler hangi yeni kaydı toplarsa yuvalarla ilgili değişimi daha iyi inceleyebilir?",
         "choices": [
-          "Yalnız uyku saati",
-          "Barınma ve beslenme",
-          "Yalnız oyun oynama"
+          "Sazların rengini tek bir gün yazmak",
+          "Kalan sazlıklarda aynı süreyle uzaktan gözlem yapıp yuva kayıtlarını karşılaştırmak",
+          "Yuva görmek için sazları eğip içlerine bakmak"
         ],
         "correctAnswer": 1,
-        "explanation": "Ağaçlar kuşa yuva alanı sağlar; çevredeki besin canlılarının yaşamını da destekler.",
+        "explanation": "Önceki sorunun konusu yuvalardır. Benzer biçimde ve uzaktan yeni gözlem yapmak, gözlenen yuvalarda bir değişim olup olmadığını anlamaya yardım eder.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -13441,29 +13442,30 @@
       },
       {
         "id": "T2-G3-FEN -CANLIL-13",
-        "question": "Ormanda yaşayan bir sincabın beslenip saklanabilmesi için hangi ortam daha uygundur?",
+        "question": "Üç yolun da sonu göletteki gözlem noktası. Sınıf çiçekliğe ve yuvanın çevresindeki işaretli bölgeye girmemeli. Haritadaki hangi yol iki alandan da kaçınıyor?",
         "choices": [
-          "Tamamı betonla kaplı boş alan",
-          "Hiç bitki bulunmayan kapalı otopark",
-          "Ağaçların ve doğal bitkilerin korunduğu alan"
+          "Yol 1",
+          "Yol 2",
+          "Yol 3"
         ],
         "correctAnswer": 2,
-        "explanation": "Ağaçlar sincaba besin ve saklanma alanı sağlar.",
-        "image": null,
+        "explanation": "Yol 1 çiçekliğe, Yol 2 yuva bölgesine giriyor. Yol 3 ikisini de dışarıdan dolaşarak gözlem noktasına ulaşıyor.",
+        "image": "images/tests/g3-habitat-three-trails-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Gölet için üç gözlem yolu. Başlangıçtan gözlem noktasına üç yol gider. Üstteki Yol 1 çiçekliğe girer. Ortadaki Yol 2 yuva bölgesine girer. Alttaki Yol 3 iki bölgeye de girmez."
       },
       {
         "id": "T2-G3-FEN -CANLIL-14",
-        "question": "Bir dere temizlendikten sonra daha çok su canlısı gözleniyor. Hangi çıkarım bu gözlemle uyumludur?",
+        "question": "Bir derede, kıyıdaki çöpler toplandıktan sonraki ilk gözlemde daha fazla su canlısı görüldü. Hangi sonuç eldeki kanıtı aşmaz?",
         "choices": [
-          "Temiz çevre canlıların yaşamasını destekleyebilir.",
-          "Bütün canlılar kirli suyu tercih eder.",
-          "Temizlenen derede hiç besin bulunmaz."
+          "İlk yeni kayıtta daha çok su canlısı görülmüş; farkın nedenini anlamak için başka gözlemler gerekir.",
+          "Yalnız çöp toplamanın etkili olduğu kanıtlanmış.",
+          "Deredeki bütün canlılar artık sayılmıştır."
         ],
         "correctAnswer": 0,
-        "explanation": "Kirliliğin azalması canlıların yaşam koşullarını iyileştirebilir. Tek gözlem bütün canlılar için kesin sayı vermez.",
+        "explanation": "Sayıdaki fark gözlenmiş bir sonuçtur. Tek önce-sonra kaydı, hava, saat ve başka değişkenleri ayırmadığı için farkın kesin nedenini göstermez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -13471,29 +13473,30 @@
       },
       {
         "id": "T2-G3-FEN -CANLIL-15",
-        "question": "Bir dereye çöp atıldığında yalnız suyun görünümü değişmez. Hangi sonuç canlıların yaşam alanının zarar gördüğünü gösterir?",
+        "question": "Öğrenciler iki gözlemde de kaydedilen canlı çeşitlerini bulmak istiyor. Hangi ikili her iki günde de görülmüş?",
         "choices": [
-          "Derenin adının değişmemesi",
-          "Deredeki balıkların yaşam koşullarının bozulması",
-          "Kıyıdaki taşların sayısının aynı kalması"
+          "Kelebek ve serçe",
+          "Karınca ve papatya",
+          "Salyangoz ve papatya"
         ],
         "correctAnswer": 1,
-        "explanation": "Su kirliliği balıkların sağlıklı yaşamasını güçleştirir.",
-        "image": null,
+        "explanation": "İki sütunda da karınca ve papatya var. Kelebek ve serçe yalnız ilk, salyangoz yalnız ikinci kayıtta görülmüş.",
+        "image": "images/tests/g3-habitat-two-day-overlap-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "İki güne ait gözlem kartı. 1. gün, 2. gün. Karınca, Salyangoz. Kelebek, Papatya. Serçe, Karınca. Papatya, Uğur böceği."
       },
       {
         "id": "T2-G3-FEN -CANLIL-16",
-        "question": "Bir okul bahçesine yerel bitkiler dikiliyor. Bu uygulama küçük canlılara nasıl yarar sağlayabilir?",
+        "question": "Bahçede yeni bitkiler dikilirse küçük canlıların daha çeşitli olacağı düşünülüyor. Bunu incelemek için en uygun karşılaştırma hangisidir?",
         "choices": [
-          "Bütün canlıların su ihtiyacını yok eder.",
-          "Bahçeye hiçbir canlı gelmesini engeller.",
-          "Besin ve barınma alanları oluşturabilir."
+          "Yalnız bitkilerin yüksekliğini ölçmek",
+          "Bahçenin tamamında gördüğümüz her karıncayı tek sayıya eklemek",
+          "Benzer alanlarda, aynı süreyle kaç farklı canlının görüldüğünü kaydetmek"
         ],
         "correctAnswer": 2,
-        "explanation": "Bitkiler bazı canlılara besin, gölge ve saklanma alanı sağlayarak yaşam alanını destekler.",
+        "explanation": "İddia tek tek bireylerin sayısıyla değil çeşitlilikle ilgili. Benzer alanlarda ve eşit zamanda farklı canlı çeşitlerini kaydetmek soruyu doğrudan inceler.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -13501,44 +13504,46 @@
       },
       {
         "id": "T2-G3-FEN -CANLIL-17",
-        "question": "Doğa gezisinde bir yuvada yavru kuşlar görülüyor. Hangi davranış yaşam alanını korur?",
+        "question": "Üç nottan hangileri, aynı kıyı şeridinin hem yiyecek hem saklanma yeri sunduğuna doğrudan kanıt verir?",
         "choices": [
-          "Yuvaya dokunmadan uzaktan gözlemlemek",
-          "Yuvayı sınıfa götürmek",
-          "Yavruları sürekli elden ele dolaştırmak"
+          "1 ve 2",
+          "1 ve 3",
+          "2 ve 3"
         ],
         "correctAnswer": 0,
-        "explanation": "Uzaktan gözlem, kuşları ve yuvalarını rahatsız etmeden bilgi edinmeyi sağlar.",
-        "image": null,
+        "explanation": "1’de ördeklerin kıyıda besin aradığı, 2’de küçük balıkların sudaki kıyı bitkileri arasında saklandığı görülmüş. 3, kıyının bir ölçümü ama yiyeceğe ya da saklanma yerine kanıt değil.",
+        "image": "images/tests/g3-habitat-evidence-two-needs-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Aynı kıyı şeridinden üç not. 1: Ördekler kıyıda besin aradı. 2: Balıklar kıyı bitkilerine saklandı. 3: Kıyı yolu 10 metre uzunlukta."
       },
       {
         "id": "T2-G3-FEN -CANLIL-18",
-        "question": "Bir ormanda tek bir tür bitki değil, çok farklı bitkiler ve hayvanlar bulunuyor. Bu gözlem neyi gösterir?",
+        "question": "Bir ekip her gözlemde aynı alana ve aynı süreyle bakıyor. Hangi günde yalnız birey sayısı artmış, canlı çeşidi sayısı artmamış?",
         "choices": [
-          "Ormanda yalnız ağaçların yaşadığını",
-          "Yaşam alanında canlı çeşitliliği bulunduğunu",
-          "Bütün canlıların aynı besini yediğini"
+          "2. günde, 1. güne göre",
+          "3. günde, 2. güne göre",
+          "Her iki karşılaştırmada da"
         ],
-        "correctAnswer": 1,
-        "explanation": "Farklı bitki ve hayvan türleri, aynı yaşam alanındaki canlı çeşitliliğine örnektir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "1. günden 2. güne toplam birey 4’ten 7’ye çıkıyor ama çeşit sayısı 2 kalıyor. 3. günde çeşit sayısı da 3 oluyor.",
+        "image": "images/tests/g3-habitat-same-variety-more-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Bahçede üç günlük sayım. Gün, Birey sayısı, Çeşit sayısı. 1, 4, 2. 2, 7, 2. 3, 8, 3."
       },
       {
         "id": "T2-G3-FEN -CANLIL-19",
-        "question": "Bir sulak alana bina yapmak için su boşaltılıyor. Burada yaşayan kurbağalar için beklenen sorun hangisidir?",
+        "question": "Doğa gezisinde bazı hayvanlar suyun kıyısında görülüyor. Bir öğrenci onların başka yerlerde de bulunup bulunmadığını merak ediyor. Hangi yeni veri daha yararlı olur?",
         "choices": [
-          "Hepsinin kanat geliştirmesi",
-          "Artık suya ihtiyaç duymamaları",
-          "Uygun yaşam ve üreme alanlarının azalması"
+          "Canlıların en çok göze çarpan rengini kaydetmek",
+          "Farklı noktalarda eşit zaman ayırarak nerede görüldüklerini yazmak",
+          "Farklı günlerde aynı yere sadece birer fotoğraf çekmek"
         ],
-        "correctAnswer": 2,
-        "explanation": "Sulak alanın kaybı, suya bağlı canlıların barınma ve üreme koşullarını azaltır.",
+        "correctAnswer": 1,
+        "explanation": "Soru canlının farklı yerlerde görülüp görülmediğiyle ilgili. Farklı noktaları eşit süreyle gözleyip konumu kaydetmek yeri karşılaştırmayı sağlar.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -13546,18 +13551,19 @@
       },
       {
         "id": "T2-G3-FEN -CANLIL-20",
-        "question": "Bir öğrenci doğada bulduğu taşı kaldırıp altındaki küçük canlıları gözlemliyor. Gözlemden sonra ne yapması uygundur?",
+        "question": "Üç alanda görülen canlı çeşitleri ve iki kurbağa gözlemi tabloda. En yüksek çeşit sayısına ulaşan ve iki gözlemde de kurbağa görülen alan hangisidir?",
         "choices": [
-          "Taşı canlılara zarar vermeden eski yerine bırakmak",
-          "Canlıları güneşte açıkta bırakmak",
-          "Taşın altına deterjan dökmek"
+          "A",
+          "C",
+          "B"
         ],
-        "correctAnswer": 0,
-        "explanation": "Taşı dikkatle yerine koymak küçük canlıların barınma ortamının korunmasına yardım eder.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "A’da dört çeşit var ama ikinci kayıtta kurbağa görülmemiş. C’de iki kayıtta da kurbağa görülmüş ama iki çeşit var. B, dört çeşitle en yüksek sayıda ve iki kayıtta da kurbağa görülmüş.",
+        "image": "images/tests/g3-habitat-variety-and-frogs-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Kurbağa ve çeşitlilik kayıtları. A: 4 çeşit, kurbağa ilk gözlemde var, sonda yok. B: 4 çeşit, kurbağa iki gözlemde de var. C: 2 çeşit, kurbağa iki gözlemde de var."
       }
     ]
   },
