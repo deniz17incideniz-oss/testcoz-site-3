@@ -10577,44 +10577,46 @@
     "questions": [
       {
         "id": "T2-G3-MATE-IŞLEML-01",
-        "question": "Bir pastayı 8 eş dilime bölen Can, bu dilimlerden 1 tanesini yemiştir. Can'ın yediği pasta miktarı, aşağıdaki kesirlerden hangisi ile ifade edilir?",
+        "question": "Tüm nesneler kutuya girecek. En sonda dolmayan kutu da kullanılabilir. En az kaç kutu gerekir?",
         "choices": [
-          "Çeyrek",
-          "Birim kesir (Sekizde bir)",
-          "Yarım"
+          "7",
+          "6",
+          "8"
         ],
-        "correctAnswer": 1,
-        "explanation": "Pasta sekiz eş parçaya ayrılmış ve bir parça yenmiştir. Bu miktar 1/8'dir; payı 1 olduğu için birim kesirdir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "38 ÷ 6 sonucunda 6 kutuya 36 nesne sığar. Artan 2 nesne de yerleştirileceği için bir kutu daha, toplam 7 kutu gerekir.",
+        "image": "images/tests/g3-operations-complete-or-all-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu3_kesirler_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Eş grup kuralı. Kayıt, Sayı. Nesne, 38. Bir kutuya, 6."
       },
       {
         "id": "T2-G3-MATE-IŞLEML-02",
-        "question": "Aşağıdaki birim kesirlerden hangisi en büyüktür? (İpucu: Bir pastayı kaç kişi paylaşırsa dilimler o kadar küçük olur?)",
+        "question": "B kartının toplamı A kartının toplamıyla aynı olmalı. Boşluk kaçtır?",
         "choices": [
-          "1/3 (Üçte bir)",
-          "1/6 (Altıda bir)",
-          "1/9 (Dokuzda bir)"
+          "24",
+          "28",
+          "32"
         ],
-        "correctAnswer": 0,
-        "explanation": "Aynı bütün üç eş parçaya bölününce her parça, altı veya dokuz parçaya bölünmesinden daha büyük olur. Bu nedenle 1/3 en büyüktür.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "A’da 74 + 28 = 102. B’nin ilk sayısı 74 yerine 70 olduğuna göre ikincisi 4 artmalı: 28 + 4 = 32.",
+        "image": "images/tests/g3-operations-same-sum-new-card-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu3_kesirler_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Kitap sayısı kartları. Kart, İşlem. A, 74 + 28. B, 70 + ?."
       },
       {
         "id": "T2-G3-MATE-IŞLEML-03",
-        "question": "\"2/5\" kesri için aşağıda verilen bilgilerden hangisi **yanlıştır**?",
+        "question": "46 nesne 7’şerli tam paketlendi, geriye 4 nesne kaldı. Altı tam paketi ve kalanı hangi işlem birlikte kontrol eder?",
         "choices": [
-          "İçinde 5 adet \"1/2\" birim kesri barındırır.",
-          "Bir bütünün 5 eş parçaya bölünüp 2 parçasının alındığını gösterir.",
-          "Payı 2, paydası 5'tir."
+          "46 + 7 + 4",
+          "6 × 7 + 4",
+          "7 × 4 + 6"
         ],
-        "correctAnswer": 0,
-        "explanation": "İçinde 2 adet \"1/5\" birim kesri barındırır.",
+        "correctAnswer": 1,
+        "explanation": "Altı pakette 6 × 7 = 42 nesne var. Kalan 4 de eklenince 46 olur. Böylece hem bölüm hem kalan kontrol edilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu3_kesirler_3",
@@ -10622,59 +10624,62 @@
       },
       {
         "id": "T2-G3-MATE-IŞLEML-04",
-        "question": "Ali parasının 3/7'sini, Veli parasının 1/7'sini, Can ise parasının 5/7'sini harcamıştır. (Üçünün de başlangıçtaki parası aynıdır).\nEn çok para harcayandan en az harcayana doğru sıralama nasıl olmalıdır?",
+        "question": "Oyun yönergesi sırayla uygulanırsa son sayı kaç olur?",
         "choices": [
-          "Veli > Ali > Can",
-          "Ali > Can > Veli",
-          "Can > Ali > Veli"
+          "6",
+          "7",
+          "12"
         ],
-        "correctAnswer": 2,
-        "explanation": "Paydalar eşitse payı büyük olan büyüktür. 5/7 > 3/7 > 1/7",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "18 × 3 = 54. Sonra 54 − 6 = 48. Son adımda 48 ÷ 8 = 6.",
+        "image": "images/tests/g3-operations-follow-steps-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu3_kesirler_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Oyun yönergesi. Adım, İşlem. 1, 18 ile başla. 2, 3 ile çarp. 3, 6 çıkar. 4, 8’e böl."
       },
       {
         "id": "T2-G3-MATE-IŞLEML-05",
-        "question": "Bir çiftlikteki 60 hayvanın 1/4'ü (çeyreği) koyun, 1/3'ü inek, geriye kalanlar ise tavuktur. Bu çiftlikte kaç adet tavuk vardır?",
+        "question": "Kayıttaki verilenlerle hangi soru uyumludur?",
         "choices": [
-          "15",
-          "35",
-          "25"
+          "35 nesne 5 eş pakete ayrılırsa pakette kaç nesne olur?",
+          "35 nesneden 6’şarlı tam paket yapılırsa kaç paket olur ve kaç nesne kalır?",
+          "5 paketin her birine 35 nesne konursa toplam kaç nesne olur?"
         ],
-        "correctAnswer": 2,
-        "explanation": "Koyun: 60/4=15. İnek: 60/3=20. Toplam: 35. Tavuk: 60-35=25",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Kayıtta paket sayısı, pakete düşen sayı ve kalan birlikte veriliyor. 35 nesne altışarlı paketlenirse 5 tam paket ve 5 kalan elde edilir.",
+        "image": "images/tests/g3-operations-remainder-stories-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu3_kesirler_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İşlemi bir öyküyle eşleştir. Toplam, 35 nesne. Her pakete, 6 nesne. Tam paket, 5. Dışarıda, 5 nesne."
       },
       {
         "id": "T2-G3-MATE-IŞLEML-06",
-        "question": "Sayı doğrusu üzerinde 0 ile 1 arası 6 eşit parçaya bölünmüştür. Ok işaretiyle gösterilen yer, sıfırdan itibaren sayıldığında 4. çizginin üzerindedir.\nBuna göre ok ile gösterilen kesir aşağıdakilerden hangisidir?",
+        "question": "Her nokta bir kurabiyeyi gösteriyor. İki açıkta duran kurabiyeyi de eklemek için bir tepsideki 4 sayısını değiştirmeden hangi işlem kullanılır?",
         "choices": [
-          "4/6",
-          "1/4",
-          "6/4"
+          "6 + 4 + 2",
+          "6 × 4 − 2",
+          "6 × 4 + 2"
         ],
-        "correctAnswer": 0,
-        "explanation": "Birim aralık altı eş parçadır; her adım 1/6'dır. Sıfırdan dört adım ilerlemek 4/6'yı gösterir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Altı tepsinin her birinde dört kurabiye olduğu için 6 × 4 = 24. Açıkta kalan 2 daha eklenir: 26.",
+        "image": "images/tests/g3-operations-rows-and-pieces-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu3_kesirler_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Eş tepsiler ve kalanlar. 6 sıra var. Her sırada 4 nokta. Sıraların dışında 2 nokta var."
       },
       {
         "id": "T2-G3-MATE-IŞLEML-07",
-        "question": "Ahmet, okuması gereken 72 sayfalık kitabın 4/8'ini okumuştur. Ahmet'in okuduğu sayfa sayısı kaçtır?",
+        "question": "Bir bahçede 16 sıranın her birinde 5 bitki var. İki sıradaki bitkiler taşınıyor. Aşağıdaki hangi işlem bahçede kaç bitki kaldığını gösterir?",
         "choices": [
-          "48",
-          "42",
-          "36"
+          "14 × 5",
+          "16 × 5 − 2",
+          "16 × 3"
         ],
-        "correctAnswer": 2,
-        "explanation": "72 / 8 = 9. 9 x 4 = 36. Ya da 4/8 yarımdır, 72'nin yarısı 36'dır.",
+        "correctAnswer": 0,
+        "explanation": "İki sıra taşınınca 16 − 2 = 14 sıra kalır. Her birinde yine 5 bitki vardır; toplam 14 × 5 = 70 olur.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu3_kesirler_7",
@@ -10682,29 +10687,30 @@
       },
       {
         "id": "T2-G3-MATE-IŞLEML-08",
-        "question": "Bir tepsi böreği 12 eşit dilime bölen anne, çocuklarına böreğin 7/12'sini vermiştir. Tepside kalan börek miktarını ifade eden kesir aşağıdakilerden hangisidir?",
+        "question": "Kimin tahmini gerçek toplama daha yakın ve aradaki fark kaç?",
         "choices": [
-          "6/12",
-          "5/12",
-          "7/12"
+          "Arda, 7",
+          "Ece, 3",
+          "Ece, 10"
         ],
         "correctAnswer": 1,
-        "explanation": "Tamamı 12/12. Kalan: 12-7 = 5. Cevap 5/12",
-        "image": null,
+        "explanation": "Ece’nin tahmini 183 − 180 = 3 eksik. Arda’nınki 190 − 183 = 7 fazla. 3 daha küçük farktır.",
+        "image": "images/tests/g3-operations-closest-cart-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu3_kesirler_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Taşıma kayıtları. Kayıt, Sayı. Gerçek toplam, 183. Ece’nin tahmini, 180. Arda’nın tahmini, 190."
       },
       {
         "id": "T2-G3-MATE-IŞLEML-09",
-        "question": "Aşağıdaki kesirlerden hangisi bir \"bütün\"ü (tamamı) ifade eder?",
+        "question": "Yirmi dört boncuk dört çocuğa eşit paylaştırıldı. Sonra her çocuk 2 boncukla şekil yaptı. Bir çocuğun kaç boncuğu kaldığını hangi işlem verir?",
         "choices": [
-          "3/5",
-          "7/8",
-          "4/4"
+          "24 ÷ 4 + 2",
+          "24 − 4 − 2",
+          "24 ÷ 4 − 2"
         ],
         "correctAnswer": 2,
-        "explanation": "Dört eş parçanın dördü de alındığında bütün alınmış olur: 4/4 = 1. Diğer kesirlerde pay paydadan küçüktür.",
+        "explanation": "Önce bir çocuğun payını buluruz: 24 ÷ 4 = 6. Bir çocuk kendi payından 2 kullanınca 6 − 2 = 4 boncuk kalır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu3_kesirler_9",
@@ -10712,18 +10718,19 @@
       },
       {
         "id": "T2-G3-MATE-IŞLEML-10",
-        "question": "Merve, 50 TL olan harçlığının 1/5'i ile kalem, 2/5'i ile defter alıyor. Merve'nin geriye kaç TL'si kalmıştır?",
+        "question": "Mavi takımdan kırmızı takıma 4 sayı aktarılıyor. Yeni kayıtta mavi ve kırmızı takımın sayıları sırayla kaç olur?",
         "choices": [
-          "10",
-          "20",
-          "30"
+          "63 ve 61",
+          "71 ve 53",
+          "63 ve 57"
         ],
-        "correctAnswer": 1,
-        "explanation": "Toplam harcanan 3/5. Kalan 2/5. 50/5 = 10. 10x2 = 20 TL kalır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "İlk kırmızı takımın sayısı 124 − 67 = 57. Maviden 4 gidince 63, kırmızıya 4 gelince 61 olur; 63 + 61 yine 124 eder.",
+        "image": "images/tests/g3-operations-does-not-change-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu3_kesirler_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İki takımın toplamı: ilk kayıt. Üstte toplam 124. Alttaki iki parçadan soldakinde Mavi: 67, sağdakinde soru işareti var."
       }
     ]
   },
