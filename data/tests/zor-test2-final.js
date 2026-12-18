@@ -7908,52 +7908,46 @@
     "questions": [
       {
         "id": "T2-G2-INGI-SCHOOL-01",
-        "question": "A: \"Good morning!\"\nB: \"________\"\nWhich of the following completes the dialogue?",
+        "question": "What day do the pupils go to the canteen?",
         "choices": [
-          "Good night!",
-          "Good morning!",
-          "Goodbye!"
+          "Monday.",
+          "Wednesday.",
+          "Thursday."
         ],
-        "correctAnswer": 1,
-        "explanation": "Good morning sabah verilen selamdır. Karşılık olarak aynı selam kullanılır; good night geceye, goodbye ayrılışa aittir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Canteen (kantin), Thursday (Perşembe) satırında. Monday bahçe, Wednesday kütüphane.",
+        "image": "images/tests/g2-english-school-find-the-day-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu1_words_colors_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "School plan. Day, Place. Monday, Garden. Wednesday, Library. Thursday, Canteen."
       },
       {
         "id": "T2-G2-INGI-SCHOOL-02",
-        "question": "Look at the picture. The apple is ________.",
+        "question": "Which child is in the garden according to the map?",
         "choices": [
-          "blue",
-          "yellow",
-          "red"
+          "Can.",
+          "Ada.",
+          "Efe."
         ],
-        "correctAnswer": 2,
-        "explanation": "Görselde elma kırmızı çizilmiştir. Kırmızı red, mavi blue, sarı yellow olarak söylenir.",
+        "correctAnswer": 0,
+        "explanation": "Garden (bahçe) kutusunda Can yazıyor. Ada sınıfta, Efe kütüphanede.",
         "image": "images/tests/2-sinif-ingilizce-school-life-zor-test-2-soru-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu1_words_colors_2",
         "sourceType": "EXISTING_V4B",
-        "visual": {
-          "type": "finalDiagram",
-          "title": "Meyve",
-          "data": {
-            "kind": "apple"
-          }
-        },
-        "imageAlt": "Meyve"
+        "imageAlt": "School map. Classroom: Ada. Library: Efe. Garden: Can. Canteen: Lina."
       },
       {
         "id": "T2-G2-INGI-SCHOOL-03",
-        "question": "If you mix **BLUE** and **YELLOW**, you get ________.",
+        "question": "A: Good afternoon! I’m Asya. B: _____.",
         "choices": [
-          "green",
-          "black",
-          "pink"
+          "It is Wednesday.",
+          "Hello, Asya!",
+          "It is my classroom."
         ],
-        "correctAnswer": 0,
-        "explanation": "Blue mavi, yellow sarı boyadır. Bu iki boya karıştırıldığında yeşil elde edilir; yeşilin İngilizcesi green sözcüğüdür.",
+        "correctAnswer": 1,
+        "explanation": "Good afternoon iyi günler demektir. Hello, Asya! selam vererek karşılar; diğer cümleler selamlaşma değildir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu1_words_colors_3",
@@ -7961,44 +7955,46 @@
       },
       {
         "id": "T2-G2-INGI-SCHOOL-04",
-        "question": "A: \"What is your name?\"\nB: \"________\"",
+        "question": "Who says “My name is Ada”?",
         "choices": [
-          "I am fine.",
-          "I am eight.",
-          "My name is Ayşe."
+          "Lina.",
+          "Both children.",
+          "Ada."
         ],
         "correctAnswer": 2,
-        "explanation": "Name ad demektir. Soru adı öğrenmek istediği için My name is Ayşe yanıtı uygundur; diğerleri durum veya yaş bildirir.",
-        "image": null,
+        "explanation": "İkinci konuşma balonunda Ada kendini tanıtıyor. “My name is Ada.” Benim adım Ada demektir.",
+        "image": "images/tests/g2-english-school-school-names-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu1_words_colors_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "At school. Lina: What’s your name?. Ada: My name is Ada.. Lina: Nice to meet you.."
       },
       {
         "id": "T2-G2-INGI-SCHOOL-05",
-        "question": "\"Five + Four = ?\"\nWhat is the answer?",
+        "question": "Who is the principal in the school list?",
         "choices": [
-          "Eight",
-          "Nine",
-          "Ten"
+          "Ms Ece.",
+          "Mr Can.",
+          "Lina."
         ],
-        "correctAnswer": 1,
-        "explanation": "Five beş, four dört demektir. 5 + 4 = 9 olduğundan İngilizce nine yanıtı gerekir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Role sütununda Ms Ece için Principal (okul müdürü) yazıyor. Mr Can öğretmen, Lina öğrenci.",
+        "image": "images/tests/g2-english-school-school-role-list-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu1_words_colors_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "School list. Name, Role. Ms Ece, Principal. Mr Can, Teacher. Lina, Pupil."
       },
       {
         "id": "T2-G2-INGI-SCHOOL-06",
-        "question": "How do you say \"Nasılsın?\" in English?",
+        "question": "Teacher: Come here, please. Which Turkish meaning matches?",
         "choices": [
-          "What is this?",
-          "How are you?",
-          "How old are you?"
+          "Lütfen otur.",
+          "Lütfen buraya gel.",
+          "Lütfen vedalaş."
         ],
         "correctAnswer": 1,
-        "explanation": "How are you, nasılsın anlamına gelir. What is this nesneyi, how old are you yaşı sorar.",
+        "explanation": "Come here, please lütfen buraya gel demektir. Come gelmek, here buraya/burada anlamında.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu1_words_colors_6",
@@ -8006,44 +8002,46 @@
       },
       {
         "id": "T2-G2-INGI-SCHOOL-07",
-        "question": "Complete the number sequence: One, two, three, ________, five.",
+        "question": "Which picture shows a classroom, not a garden or library?",
         "choices": [
-          "six",
-          "seven",
-          "four"
+          "A",
+          "B",
+          "C"
         ],
         "correctAnswer": 2,
-        "explanation": "One, two, three sayıları 1, 2, 3’tür. Sonraki sayı 4, yani four olur; ardından five gelir.",
-        "image": null,
+        "explanation": "C’de tahta ve sıra bulunan classroom (sınıf) var. A bahçe, B kütüphane.",
+        "image": "images/tests/g2-english-school-three-school-places-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu1_words_colors_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "School places. A: a garden with flowers. B: a library with bookshelves. C: a classroom with a board."
       },
       {
         "id": "T2-G2-INGI-SCHOOL-08",
-        "question": "It is the color of the sun and a banana. Which color is it?",
+        "question": "Where do the pupils celebrate Children’s Day on the poster?",
         "choices": [
-          "Yellow",
-          "Green",
-          "White"
+          "In the sports hall.",
+          "In the garden.",
+          "In the library."
         ],
         "correctAnswer": 0,
-        "explanation": "Soruda sarı renk tarif ediliyor. Yellow sarı, green yeşil, white beyaz demektir.",
-        "image": null,
+        "explanation": "23 April Children’s Day afişinde Sports hall (spor salonu) yazıyor. Soru where ile kutlamanın yerini soruyor.",
+        "image": "images/tests/g2-english-school-where-children-celebrate-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu1_words_colors_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "School festival. 23 April Children’s Day Sports hall."
       },
       {
         "id": "T2-G2-INGI-SCHOOL-09",
-        "question": "A: \"How old are you?\"\nB: \"I am ________. (7)\"",
+        "question": "Your teacher says “See you tomorrow!” What is a suitable reply?",
         "choices": [
-          "seven",
-          "six",
-          "eight"
+          "I am in the library.",
+          "See you tomorrow!",
+          "It is Friday."
         ],
-        "correctAnswer": 0,
-        "explanation": "How old are you yaş sorusudur. Parantezde 7 verildiği için seven kullanılır.",
+        "correctAnswer": 1,
+        "explanation": "See you tomorrow yarın görüşürüz demektir. Aynı sözle arkadaşça vedalaşmak uygundur.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu1_words_colors_9",
@@ -8051,18 +8049,19 @@
       },
       {
         "id": "T2-G2-INGI-SCHOOL-10",
-        "question": "When you leave school, what do you say to your teacher?",
+        "question": "Which two pupils are in the garden?",
         "choices": [
-          "Hello!",
-          "Good morning!",
-          "Goodbye!"
+          "Efe and Can.",
+          "Can and Ada.",
+          "Efe and Ada."
         ],
         "correctAnswer": 2,
-        "explanation": "Leave school okuldan ayrılmak demektir. Ayrılırken goodbye söylenir; hello ve good morning karşılaşma selamlarıdır.",
-        "image": null,
+        "explanation": "Garden (bahçe) Efe ve Ada satırlarında yazıyor. Can canteen (kantin) satırında. İki öğrenciyi birlikte bulmalıyız.",
+        "image": "images/tests/g2-english-school-where-and-who-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu1_words_colors_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "School places. Name, Place. Efe, Garden. Can, Canteen. Ada, Garden."
       }
     ]
   },
