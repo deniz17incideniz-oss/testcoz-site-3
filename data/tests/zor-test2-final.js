@@ -58,7 +58,7 @@
       },
       {
         "id": "T2-G1-TÜRK-GÜZELD-04",
-        "question": "Hangi ikili zıt anlamlı sözcüklerden oluşmaz?",
+        "question": "Hangi ikili zıt anlamlı sözcüklerden **oluşmaz**?",
         "choices": [
           "Genç - Çocuk",
           "Uzun - Kısa",
@@ -7908,52 +7908,46 @@
     "questions": [
       {
         "id": "T2-G2-INGI-SCHOOL-01",
-        "question": "A: \"Good morning!\"\nB: \"________\"\nWhich of the following completes the dialogue?",
+        "question": "What day do the pupils go to the canteen?",
         "choices": [
-          "Good night!",
-          "Good morning!",
-          "Goodbye!"
+          "Monday.",
+          "Wednesday.",
+          "Thursday."
         ],
-        "correctAnswer": 1,
-        "explanation": "Good morning sabah verilen selamdır. Karşılık olarak aynı selam kullanılır; good night geceye, goodbye ayrılışa aittir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Canteen (kantin), Thursday (Perşembe) satırında. Monday bahçe, Wednesday kütüphane.",
+        "image": "images/tests/g2-english-school-find-the-day-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu1_words_colors_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "School plan. Day, Place. Monday, Garden. Wednesday, Library. Thursday, Canteen."
       },
       {
         "id": "T2-G2-INGI-SCHOOL-02",
-        "question": "Look at the picture. The apple is ________.",
+        "question": "Which child is in the garden according to the map?",
         "choices": [
-          "blue",
-          "yellow",
-          "red"
+          "Can.",
+          "Ada.",
+          "Efe."
         ],
-        "correctAnswer": 2,
-        "explanation": "Görselde elma kırmızı çizilmiştir. Kırmızı red, mavi blue, sarı yellow olarak söylenir.",
+        "correctAnswer": 0,
+        "explanation": "Garden (bahçe) kutusunda Can yazıyor. Ada sınıfta, Efe kütüphanede.",
         "image": "images/tests/2-sinif-ingilizce-school-life-zor-test-2-soru-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu1_words_colors_2",
         "sourceType": "EXISTING_V4B",
-        "visual": {
-          "type": "finalDiagram",
-          "title": "Meyve",
-          "data": {
-            "kind": "apple"
-          }
-        },
-        "imageAlt": "Meyve"
+        "imageAlt": "School map. Classroom: Ada. Library: Efe. Garden: Can. Canteen: Lina."
       },
       {
         "id": "T2-G2-INGI-SCHOOL-03",
-        "question": "If you mix **BLUE** and **YELLOW**, you get ________.",
+        "question": "A: Good afternoon! I’m Asya. B: _____.",
         "choices": [
-          "green",
-          "black",
-          "pink"
+          "It is Wednesday.",
+          "Hello, Asya!",
+          "It is my classroom."
         ],
-        "correctAnswer": 0,
-        "explanation": "Blue mavi, yellow sarı boyadır. Bu iki boya karıştırıldığında yeşil elde edilir; yeşilin İngilizcesi green sözcüğüdür.",
+        "correctAnswer": 1,
+        "explanation": "Good afternoon iyi günler demektir. Hello, Asya! selam vererek karşılar; diğer cümleler selamlaşma değildir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu1_words_colors_3",
@@ -7961,44 +7955,46 @@
       },
       {
         "id": "T2-G2-INGI-SCHOOL-04",
-        "question": "A: \"What is your name?\"\nB: \"________\"",
+        "question": "Who says “My name is Ada”?",
         "choices": [
-          "I am fine.",
-          "I am eight.",
-          "My name is Ayşe."
+          "Lina.",
+          "Both children.",
+          "Ada."
         ],
         "correctAnswer": 2,
-        "explanation": "Name ad demektir. Soru adı öğrenmek istediği için My name is Ayşe yanıtı uygundur; diğerleri durum veya yaş bildirir.",
-        "image": null,
+        "explanation": "İkinci konuşma balonunda Ada kendini tanıtıyor. “My name is Ada.” Benim adım Ada demektir.",
+        "image": "images/tests/g2-english-school-school-names-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu1_words_colors_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "At school. Lina: What’s your name?. Ada: My name is Ada.. Lina: Nice to meet you.."
       },
       {
         "id": "T2-G2-INGI-SCHOOL-05",
-        "question": "\"Five + Four = ?\"\nWhat is the answer?",
+        "question": "Who is the principal in the school list?",
         "choices": [
-          "Eight",
-          "Nine",
-          "Ten"
+          "Ms Ece.",
+          "Mr Can.",
+          "Lina."
         ],
-        "correctAnswer": 1,
-        "explanation": "Five beş, four dört demektir. 5 + 4 = 9 olduğundan İngilizce nine yanıtı gerekir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Role sütununda Ms Ece için Principal (okul müdürü) yazıyor. Mr Can öğretmen, Lina öğrenci.",
+        "image": "images/tests/g2-english-school-school-role-list-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu1_words_colors_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "School list. Name, Role. Ms Ece, Principal. Mr Can, Teacher. Lina, Pupil."
       },
       {
         "id": "T2-G2-INGI-SCHOOL-06",
-        "question": "How do you say \"Nasılsın?\" in English?",
+        "question": "Teacher: Come here, please. Which Turkish meaning matches?",
         "choices": [
-          "What is this?",
-          "How are you?",
-          "How old are you?"
+          "Lütfen otur.",
+          "Lütfen buraya gel.",
+          "Lütfen vedalaş."
         ],
         "correctAnswer": 1,
-        "explanation": "How are you, nasılsın anlamına gelir. What is this nesneyi, how old are you yaşı sorar.",
+        "explanation": "Come here, please lütfen buraya gel demektir. Come gelmek, here buraya/burada anlamında.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu1_words_colors_6",
@@ -8006,44 +8002,46 @@
       },
       {
         "id": "T2-G2-INGI-SCHOOL-07",
-        "question": "Complete the number sequence: One, two, three, ________, five.",
+        "question": "Which picture shows a classroom, not a garden or library?",
         "choices": [
-          "six",
-          "seven",
-          "four"
+          "A",
+          "B",
+          "C"
         ],
         "correctAnswer": 2,
-        "explanation": "One, two, three sayıları 1, 2, 3’tür. Sonraki sayı 4, yani four olur; ardından five gelir.",
-        "image": null,
+        "explanation": "C’de tahta ve sıra bulunan classroom (sınıf) var. A bahçe, B kütüphane.",
+        "image": "images/tests/g2-english-school-three-school-places-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu1_words_colors_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "School places. A: a garden with flowers. B: a library with bookshelves. C: a classroom with a board."
       },
       {
         "id": "T2-G2-INGI-SCHOOL-08",
-        "question": "It is the color of the sun and a banana. Which color is it?",
+        "question": "Where do the pupils celebrate Children’s Day on the poster?",
         "choices": [
-          "Yellow",
-          "Green",
-          "White"
+          "In the sports hall.",
+          "In the garden.",
+          "In the library."
         ],
         "correctAnswer": 0,
-        "explanation": "Soruda sarı renk tarif ediliyor. Yellow sarı, green yeşil, white beyaz demektir.",
-        "image": null,
+        "explanation": "23 April Children’s Day afişinde Sports hall (spor salonu) yazıyor. Soru where ile kutlamanın yerini soruyor.",
+        "image": "images/tests/g2-english-school-where-children-celebrate-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu1_words_colors_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "School festival. 23 April Children’s Day Sports hall."
       },
       {
         "id": "T2-G2-INGI-SCHOOL-09",
-        "question": "A: \"How old are you?\"\nB: \"I am ________. (7)\"",
+        "question": "Your teacher says “See you tomorrow!” What is a suitable reply?",
         "choices": [
-          "seven",
-          "six",
-          "eight"
+          "I am in the library.",
+          "See you tomorrow!",
+          "It is Friday."
         ],
-        "correctAnswer": 0,
-        "explanation": "How old are you yaş sorusudur. Parantezde 7 verildiği için seven kullanılır.",
+        "correctAnswer": 1,
+        "explanation": "See you tomorrow yarın görüşürüz demektir. Aynı sözle arkadaşça vedalaşmak uygundur.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu1_words_colors_9",
@@ -8051,18 +8049,19 @@
       },
       {
         "id": "T2-G2-INGI-SCHOOL-10",
-        "question": "When you leave school, what do you say to your teacher?",
+        "question": "Which two pupils are in the garden?",
         "choices": [
-          "Hello!",
-          "Good morning!",
-          "Goodbye!"
+          "Efe and Can.",
+          "Can and Ada.",
+          "Efe and Ada."
         ],
         "correctAnswer": 2,
-        "explanation": "Leave school okuldan ayrılmak demektir. Ayrılırken goodbye söylenir; hello ve good morning karşılaşma selamlarıdır.",
-        "image": null,
+        "explanation": "Garden (bahçe) Efe ve Ada satırlarında yazıyor. Can canteen (kantin) satırında. İki öğrenciyi birlikte bulmalıyız.",
+        "image": "images/tests/g2-english-school-where-and-who-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu1_words_colors_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "School places. Name, Place. Efe, Garden. Can, Canteen. Ada, Garden."
       }
     ]
   },
@@ -10214,104 +10213,78 @@
     "questions": [
       {
         "id": "T2-G3-MATE-SAYILA-01",
-        "question": "Bir şifreli kasanın şifresi 3 basamaklı bir doğal sayıdır. Şifreyle ilgili ipuçları şunlardır:\n- Yüzler basamağındaki rakam, en büyük tek rakamdır.\n- Onlar basamağının basamak değeri 40'tır.\n- Birler basamağındaki rakam, yüzler ve onlar basamağındaki rakamların farkına eşittir.\nBu kasanın şifresi aşağıdakilerden hangisidir?",
+        "question": "Kartlardan biri en yakın yüzlüğe 400, en yakın onluğa 350 olarak yuvarlanıyor. Hangisi iki koşulu sağlar?",
         "choices": [
-          "945",
-          "943",
-          "845"
+          "A",
+          "B",
+          "C"
         ],
-        "correctAnswer": 0,
-        "explanation": "Yüzler: 9, Onlar: 4, Birler: 9-4=5. Şifre: 945",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "348 en yakın yüzlüğe 300 olur. 355 en yakın onluğa 360 olur. 351 en yakın onluğa 350, en yakın yüzlüğe 400 olarak yuvarlanır; B iki koşulu da karşılar.",
+        "image": "images/tests/g3-number1-two-number-constraints-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu1_dogal_sayilar_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Aday sayı kartları. Kart, Sayı. A, 348. B, 351. C, 355."
       },
       {
         "id": "T2-G3-MATE-SAYILA-02",
-        "question": "Zeynep, 14'ten başlayarak ileriye doğru yedişer yedişer ritmik saymaktadır. Kerem ise 65'ten başlayarak geriye doğru beşer beşer ritmik saymaktadır.\nZeynep'in söylediği 4. sayı ile Kerem'in söylediği 3. sayının toplamı kaçtır?",
+        "question": "Oklar boyunca her adımda aynı miktarda geriye sayılıyor. Boş kutuya hangi sayı gelir?",
         "choices": [
-          "90",
-          "85",
-          "95"
+          "50",
+          "46",
+          "48"
         ],
-        "correctAnswer": 0,
-        "explanation": "Zeynep: 14, 21, 28, 35 (4. sayı 35). Kerem: 65, 60, 55 (3. sayı 55). 35 + 55 = 90",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "72’den 64’e, 64’ten 56’ya sekizer azalmış. 56 − 8 = 48 ve 48 − 8 = 40 olduğundan boş kutu 48’dir.",
+        "image": "images/tests/g3-number1-count-eight-back-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu1_dogal_sayilar_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Geriye sekizer say. Soldan sağa, oklarla bağlı kutular: 72, 64, 56, ?, 40."
       },
       {
         "id": "T2-G3-MATE-SAYILA-03",
-        "question": "Ekranda verilen abaküste yüzler basamağında 4, onlar basamağında 0, birler basamağında 7 boncuk vardır.\nBu abaküse toplam 5 boncuk daha eklenerek yazılabilecek **en büyük** üç basamaklı sayı kaçtır?",
+        "question": "Basamak sütunlarına 5 pul daha eklenecek; her sütunda en fazla 9 pul bulunabilir. Oluşabilecek en büyük üç basamaklı sayı nedir?",
         "choices": [
+          "907",
           "457",
-          "547",
-          "907"
+          "547"
         ],
-        "correctAnswer": 2,
-        "explanation": "Sayı 407. En büyük olması için 5 boncuğun tamamını yüzler basamağına ekleriz: 4+5=9. Sayı 907 olur.",
+        "correctAnswer": 0,
+        "explanation": "Başlangıçta 407 görülür. Bir yüzlük pul 100, bir onluk pul 10, bir birlik pul 1 değerindedir. En büyük artış için 5 pulun hepsini yüzler sütununa ekleriz: 4 + 5 = 9; sayı 907 olur.",
         "image": "images/tests/3-sinif-matematik-sayilar-ve-nicelikler-1-zor-test-2-soru-3.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu1_dogal_sayilar_3",
         "sourceType": "EXISTING_V4B",
-        "visual": {
-          "type": "finalDiagram",
-          "title": "Abaküs",
-          "data": {
-            "kind": "abacus"
-          }
-        },
-        "imageAlt": "Abaküs"
+        "imageAlt": "Üç basamaklı sayı. Başlangıç: yüzler sütununda 4, onlar sütununda 0, birler sütununda 7 pul var."
       },
       {
         "id": "T2-G3-MATE-SAYILA-04",
-        "question": "Aşağıdaki tabloda üç farklı dağın yükseklikleri verilmiştir:\n- K Dağı: Sekiz yüz on iki metre\n- L Dağı: 8 yüzlük + 2 onluk\n- M Dağı: 800 + 4\nBu dağların yüksekliklerinin büyükten küçüğe doğru sıralanışı hangisidir?",
+        "question": "Rafları kitap sayısı en çok olandan en az olana doğru sıralarsak hangi sıra doğru olur?",
         "choices": [
-          "L > M > K",
-          "K > M > L",
-          "L > K > M"
+          "K, L, M",
+          "L, K, M",
+          "L, M, K"
         ],
-        "correctAnswer": 2,
-        "explanation": "K: 812, L: 820, M: 804. Sıralama: 820 > 812 > 804 yani L > K > M",
+        "correctAnswer": 1,
+        "explanation": "K: 812, L: 8 yüzlük ve 2 onluk yani 820, M: 804. Bu nedenle 820 > 812 > 804; sıra L, K, M olur.",
         "image": "images/tests/3-sinif-matematik-sayilar-ve-nicelikler-1-zor-test-2-soru-4.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu1_dogal_sayilar_4",
         "sourceType": "EXISTING_V4B",
-        "visual": {
-          "type": "finalDiagram",
-          "title": "Dağların yükseklikleri",
-          "data": {
-            "kind": "mountains",
-            "rows": [
-              [
-                "K",
-                "Sekiz yüz on iki metre"
-              ],
-              [
-                "L",
-                "8 yüzlük + 2 onluk"
-              ],
-              [
-                "M",
-                "800 + 4"
-              ]
-            ]
-          }
-        },
-        "imageAlt": "Dağların yükseklikleri"
+        "imageAlt": "Kütüphane kayıt kartı. Raf, Kitap sayısı. K, Sekiz yüz on iki. L, 8 yüzlük + 2 onluk. M, 800 + 4."
       },
       {
         "id": "T2-G3-MATE-SAYILA-05",
-        "question": "\"7, 0, 4\" rakamlarının tamamı birer kez kullanılarak yazılabilecek;\n- En büyük üç basamaklı çift sayı ile\n- En küçük üç basamaklı tek sayının\nfarkı kaçtır?",
+        "question": "7, 0 ve 4 rakamlarını birer kez kullanarak hem üç basamaklı hem tek sayı oluşturuyoruz. En küçük uygun sayı hangisidir?",
         "choices": [
-          "333",
-          "337",
-          "343"
+          "470",
+          "704",
+          "407"
         ],
-        "correctAnswer": 0,
-        "explanation": "En büyük çift: 740. En küçük tek: 407. 740 - 407 = 333",
+        "correctAnswer": 2,
+        "explanation": "Tek olması için birler basamağı 7 olmalı. 0 yüzler basamağına gelemez, bu yüzden 4 yüzler ve 0 onlar olur. Uygun en küçük sayı 407’dir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu1_dogal_sayilar_5",
@@ -10319,29 +10292,30 @@
       },
       {
         "id": "T2-G3-MATE-SAYILA-06",
-        "question": "Bir sayı örüntüsü şu kurala göre ilerlemektedir: \"Önce 5 artır, sonra 2 azalt.\"\nÖrüntü 18 sayısıyla başladığına göre, bu örüntünün 6. adımındaki sayı kaçtır?",
+        "question": "Adımlar aynı sayıda kare eklenerek devam eder. Dördüncü adım kaç kare gerektirir?",
         "choices": [
-          "24",
-          "27",
-          "29"
+          "16",
+          "15",
+          "20"
         ],
-        "correctAnswer": 2,
-        "explanation": "İlk terim 18'dir. Sırayla +5 ve −2 uygulanınca 18, 23, 21, 26, 24, 29 elde edilir; altıncı terim 29'dur.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Sırasıyla 4, 8, 12 kare var. Her adımda dört kare eklenmiş. 12 + 4 = 16 kare gerekir.",
+        "image": "images/tests/g3-number1-infer-next-shape-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu1_dogal_sayilar_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Kare örüntüsü. 1. adımda 4 kare var. 2. adımda 8 kare var. 3. adımda 12 kare var. 4. adım eksik."
       },
       {
         "id": "T2-G3-MATE-SAYILA-07",
-        "question": "Bir otobüsteki yolcu sayısı en yakın onluğa yuvarlandığında 50 olmaktadır.\nBu otobüste en fazla kaç yolcu olabilir?",
+        "question": "Bir çift sayıya tek sayı, sonra bir tek sayı daha eklenirse toplam tek mi çift mi olur?",
         "choices": [
-          "49",
-          "54",
-          "55"
+          "Her zaman tek.",
+          "Her zaman çift.",
+          "Sayıları bilmeden karar verilemez."
         ],
         "correctAnswer": 1,
-        "explanation": "50'ye yuvarlanan sayılar: 45,46,47,48,49,50,51,52,53,54. En fazla 54 olur.",
+        "explanation": "İlk çift sayı tam eşleşen ikililerden oluşur. Eklenen iki tek sayının eşleşmemiş birer nesnesi birleşince yeni bir ikili oluşur. Hiç tek nokta kalmadığı için sonuç çifttir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu1_dogal_sayilar_7",
@@ -10349,29 +10323,30 @@
       },
       {
         "id": "T2-G3-MATE-SAYILA-08",
-        "question": "4A3 sayısı, 450 sayısından küçüktür. Buna göre \"A\" yerine yazılabilecek rakamların toplamı kaçtır?",
+        "question": "Adaylardan yüzler basamağı 4 olan, birler basamağı 3 olan ve 450’den küçük olan sayı hangisidir?",
         "choices": [
-          "15",
-          "12",
-          "10"
+          "C",
+          "B",
+          "A"
         ],
         "correctAnswer": 2,
-        "explanation": "A yerine 0, 1, 2, 3, 4 gelebilir (403, 413, 423, 433, 443). 0+1+2+3+4 = 10",
-        "image": null,
+        "explanation": "Üç kartta yüzler 4, birler 3. 450’den küçük sayı için onlar basamağı 5’ten küçük olmalı. 443 bu koşulu sağlayan tek karttır.",
+        "image": "images/tests/g3-number1-one-digit-rule-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu1_dogal_sayilar_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Üç sayı adayı. Kart, Sayı. A, 443. B, 453. C, 463."
       },
       {
         "id": "T2-G3-MATE-SAYILA-09",
-        "question": "Aşağıdaki sayılardan hangisinin hem yüzler basamağındaki rakamın sayı değeri hem de birler basamağındaki rakamın basamak değeri **aynıdır**?",
+        "question": "Yüzler basamağındaki rakam ile birler basamağındaki rakam aynı olmalı. Ayrıca sayı tek olmalı. Hangi sayı iki koşulu da sağlar?",
         "choices": [
-          "353",
-          "Her ikisi de",
+          "535",
+          "550",
           "404"
         ],
-        "correctAnswer": 1,
-        "explanation": "353: Yüzler basamağı rakamı 3, birler basamağı değeri 3. 404: Yüzler rakamı 4, birler değeri 4.",
+        "correctAnswer": 0,
+        "explanation": "535’in yüzler ve birler rakamları 5 ve 5’tir. Birler 5 olduğundan sayı tektir. 550’nin rakamları eşit değil; 404 ise çift sayıdır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu1_dogal_sayilar_9",
@@ -10379,18 +10354,19 @@
       },
       {
         "id": "T2-G3-MATE-SAYILA-10",
-        "question": "Yüzler basamağı 6 olan üç basamaklı en küçük tek sayının rakamları toplamı kaçtır?",
+        "question": "Bir öğrenci her bölgenin nokta sayısını yaklaşık olarak belirleyip bütün noktaları tahmin edecek. Hangi tahmin bu görsele en uygun olur?",
         "choices": [
-          "8",
-          "7",
-          "9"
+          "50",
+          "75",
+          "100"
         ],
         "correctAnswer": 1,
-        "explanation": "Sayı 601'dir. Rakamları toplamı 6+0+1 = 7",
-        "image": null,
+        "explanation": "Her bölge yaklaşık 15 nokta içeriyor. Beş benzer bölge için 15 + 15 + 15 + 15 + 15 = 75 yaklaşık noktadır.",
+        "image": "images/tests/g3-number1-sample-five-areas-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu1_dogal_sayilar_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Benzer beş noktacık alanı. 1. bölgede 14 nokta. 2. bölgede 16 nokta. 3. bölgede 15 nokta. 4. bölgede 14 nokta. 5. bölgede 15 nokta."
       }
     ]
   },
@@ -13614,44 +13590,46 @@
     "questions": [
       {
         "id": "T2-G3-INGI-SCHOOL-01",
-        "question": "It is 15:00 in the afternoon. You see your teacher in the school garden. What do you say?",
+        "question": "Eda wants to find Mr Green. Which sentence gives the place?",
         "choices": [
-          "Good night!",
-          "Good morning!",
-          "Good afternoon!"
+          "He is in the office.",
+          "He is eight.",
+          "It is October."
         ],
-        "correctAnswer": 2,
-        "explanation": "Saat 15:00 öğleden sonradır. Good afternoon öğleden sonra selamı, good morning sabah selamıdır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "“Where is Mr Green?” yerini sorar. Ali “He is in the office.” yani idari odada diyerek konumu bildiriyor.",
+        "image": "images/tests/g3-school-help-office-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu1_greetings_feelings_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "At school. Eda: Where is Mr Green?. Ali: He is in the office.. Eda: Thank you!."
       },
       {
         "id": "T2-G3-INGI-SCHOOL-02",
-        "question": "A: \"How old are you, Ali?\"\nB: \"I am ________. (9)\"\nWhich number completes the blank?",
+        "question": "Which pupil is eight and has a birthday in April?",
         "choices": [
-          "eight",
-          "ten",
-          "nine"
+          "Can.",
+          "Ece.",
+          "Lina."
         ],
         "correctAnswer": 2,
-        "explanation": "Parantezde 9 yazıyor. Dokuz sayısının İngilizcesi nine'dır; eight 8, ten 10 demektir.",
-        "image": null,
+        "explanation": "Lina 8 yaşında, doğum ayı April (Nisan). Can da Nisan ayında doğmuş ama 9 yaşında; Ece 8 yaşında ama May (Mayıs).",
+        "image": "images/tests/g3-school-birthday-age-month-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu1_greetings_feelings_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Birthday records. Name, Age, Birthday. Lina, 8, April. Can, 9, April. Ece, 8, May."
       },
       {
         "id": "T2-G3-INGI-SCHOOL-03",
-        "question": "My mother's sister is my ________.",
+        "question": "You meet a teacher at school after lunch. Which greeting is suitable?",
         "choices": [
-          "uncle",
-          "aunt",
-          "grandmother"
+          "Good night!",
+          "Good afternoon!",
+          "Happy birthday!"
         ],
         "correctAnswer": 1,
-        "explanation": "Mother's sister annenin kız kardeşidir. İngilizcede teyze aunt sözcüğüyle ifade edilir.",
+        "explanation": "Öğle yemeğinden sonraki vakit afternoon, yani öğleden sonradır. Selamlaşırken “Good afternoon!” denir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu1_greetings_feelings_3",
@@ -13659,52 +13637,46 @@
       },
       {
         "id": "T2-G3-INGI-SCHOOL-04",
-        "question": "Look at the picture. The man has got white hair and a walking stick.\nHe is my ________. He is ________.",
+        "question": "Which two-part sentence is true?",
         "choices": [
-          "baby / young",
-          "brother / tall",
-          "grandfather / old"
+          "Mina is in the library and Can is in the office.",
+          "Ozan is in the office and Mina is in the gym.",
+          "Mina is in the art room and Can is in the library."
         ],
         "correctAnswer": 2,
-        "explanation": "White hair beyaz saç, walking stick baston demektir. Bu ipuçları ‘grandfather / old’ seçeneğindeki yaşlı dede betimlemesiyle uyuşur.",
+        "explanation": "Planda Mina art room (sanat odası), Can library (kütüphane) bölümünde. İkinci bir bilgiyi de kontrol etmek gerekir; iki bölüm de doğru olmalı.",
         "image": "images/tests/3-sinif-ingilizce-school-life-zor-test-2-soru-4.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu1_greetings_feelings_4",
         "sourceType": "EXISTING_V4B",
-        "visual": {
-          "type": "finalDiagram",
-          "title": "Aileden biri",
-          "data": {
-            "kind": "grandfather"
-          }
-        },
-        "imageAlt": "Aileden biri"
+        "imageAlt": "School map. Art room: Mina. Music room: Ozan. Office: empty. Library: Can."
       },
       {
         "id": "T2-G3-INGI-SCHOOL-05",
-        "question": "A: \"I am very ________. I want a big hamburger.\"\nWhich feeling completes the sentence?",
+        "question": "A pupil asks, “Who can help me find a book?” Which picture shows a clue to the right person?",
         "choices": [
-          "hungry",
-          "thirsty",
-          "angry"
+          "A",
+          "B",
+          "C"
         ],
         "correctAnswer": 0,
-        "explanation": "Hungry aç demektir. Büyük bir hamburger istemesi açlığa işaret eder; thirsty susamış demektir.",
-        "image": null,
+        "explanation": "Kitap bulmaya yardım eden kişi librarian (kütüphaneci) olabilir. A’da kitaplık; B’de süpürge ve C’de ilk yardım çantası var.",
+        "image": "images/tests/g3-school-school-job-and-place-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu1_greetings_feelings_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "School picture cards. A: a shelf of books. B: a broom. C: a first aid bag."
       },
       {
         "id": "T2-G3-INGI-SCHOOL-06",
-        "question": "Jane lost her favorite toy. She is crying.\nHow does Jane feel?",
+        "question": "“My birthday is in the month after May.” Which sentence means the same thing?",
         "choices": [
-          "Happy",
-          "Surprised",
-          "Sad"
+          "My birthday is in April.",
+          "My birthday is in June.",
+          "My birthday is in July."
         ],
-        "correctAnswer": 2,
-        "explanation": "Jane sevdiği oyuncağı kaybetmiş ve ağlıyor. Bu durum sad, yani üzgün, olduğunu gösterir.",
+        "correctAnswer": 1,
+        "explanation": "Ayların sırası April (Nisan), May (Mayıs), June (Haziran), July (Temmuz). May’den hemen sonra June gelir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu1_greetings_feelings_6",
@@ -13712,44 +13684,46 @@
       },
       {
         "id": "T2-G3-INGI-SCHOOL-07",
-        "question": "Tom runs very fast in the park. Now, he is drinking a lot of water.\nTom is ________.",
+        "question": "Read the notice. Which sentence is correct?",
         "choices": [
-          "angry and hungry",
-          "tired and thirsty",
-          "energetic and sad"
+          "It is Children’s Day in April.",
+          "We must bring a cake to the music room.",
+          "The Republic Day event is on the sports field."
         ],
-        "correctAnswer": 1,
-        "explanation": "Koşu yorgunluğa, çok su içmek susamaya işaret eder. Tired yorgun, thirsty susamış anlamındadır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Duyuru 29 October Republic Day ve Sports field (spor sahası) bilgilerini veriyor. Öğrencilerden flag (bayrak) getirmeleri istenmiş.",
+        "image": "images/tests/g3-school-republic-notice-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu1_greetings_feelings_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "School event. 29 October Republic Day Sports field Bring a flag.."
       },
       {
         "id": "T2-G3-INGI-SCHOOL-08",
-        "question": "Read the description: \"He is short. He has got a red nose and a big mouth. He makes people laugh.\"\nWho is he?",
+        "question": "The teacher says, “Bring the cake and the gift.” Which two pupils have these things?",
         "choices": [
-          "A doctor",
-          "A clown",
-          "A teacher"
+          "Ada and Can.",
+          "Can and Efe.",
+          "Efe and Ada."
         ],
-        "correctAnswer": 1,
-        "explanation": "Kırmızı burun ve insanları güldürme ipuçları palyaçoyu anlatır. Clown palyaço demektir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Görselde Ada’nın cake (pasta), Can’ın gift (hediye), Efe’nin balloon (balon) getirdiği görülüyor. Öğretmen ilk iki eşyayı istedi.",
+        "image": "images/tests/g3-school-party-contribution-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu1_greetings_feelings_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Party preparations. Ada: a cake. Can: a gift. Efe: a balloon."
       },
       {
         "id": "T2-G3-INGI-SCHOOL-09",
-        "question": "A: \"Is she your sister?\"\nB: \"No, she ________.\"",
+        "question": "A: How old is your classmate? B: “It is in October.” Which reply corrects the mistake?",
         "choices": [
-          "isn't",
-          "is",
-          "aren't"
+          "She is in the library.",
+          "She is nine years old.",
+          "Good afternoon!"
         ],
-        "correctAnswer": 0,
-        "explanation": "Is she sorusuna olumsuz yanıt ‘No, she isn't’ olur. She üçüncü tekil kişi olduğu için aren't kullanılmaz.",
+        "correctAnswer": 1,
+        "explanation": "“How old” yaş sorar; dokuz yaşındaki kişi için “She is nine years old.” uygun cevaptır. Ekim ayı, “When is her birthday?” sorusuna cevap olabilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu1_greetings_feelings_9",
@@ -13757,18 +13731,19 @@
       },
       {
         "id": "T2-G3-INGI-SCHOOL-10",
-        "question": "We can say “I feel happy” or “I feel sad”. Which word names a fruit instead of a feeling?",
+        "question": "Which two groups are described correctly in the party list?",
         "choices": [
-          "Apple",
-          "Happy",
-          "Sad"
+          "There is one gift and three balloons.",
+          "There are five gifts and one cake.",
+          "There are three gifts and five balloons."
         ],
-        "correctAnswer": 0,
-        "explanation": "“Happy” mutlu, “sad” üzgün anlamındadır. “Apple” bir meyvenin, elmanın adıdır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Listede gifts (hediyeler) 3, balloons (balonlar) 5. Çoğul iki grubun doğru sayıları “three gifts and five balloons” ile ifade edilir.",
+        "image": "images/tests/g3-school-birthday-plan-check-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu1_greetings_feelings_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Birthday party list. Item, Number. Cakes, 1. Gifts, 3. Balloons, 5."
       }
     ]
   },
@@ -13785,29 +13760,30 @@
     "questions": [
       {
         "id": "T2-G3-INGI-CLASSR-01",
-        "question": "\"It has got a long tail. You can fly it in the sky on a windy day.\"\nWhat toy is this?",
+        "question": "It is Monday at ten o’clock. Which lesson begins now?",
         "choices": [
-          "A ball",
-          "A car",
-          "A kite"
+          "Music.",
+          "English.",
+          "Maths."
         ],
         "correctAnswer": 2,
-        "explanation": "Kuyruğu olan ve rüzgârda uçurulan oyuncak kite, yani uçurtmadır. Ball top, car arabadır.",
-        "image": null,
+        "explanation": "Pazartesi sütununda 10:00 satırında Maths (matematik) yazıyor. Salı sütununda aynı saatte English var ama bugün Monday.",
+        "image": "images/tests/g3-classroom-two-conditions-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu2_toys_house_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "School timetable. Time, Monday, Tuesday. 9:00, Music, Maths. 10:00, Maths, English. 11:00, English, PE."
       },
       {
         "id": "T2-G3-INGI-CLASSR-02",
-        "question": "A: \"Have you got a teddy bear?\"\nB: \"No, ________. But I have got a doll.\"\nWhich of the following completes the dialogue?",
+        "question": "Teacher: Work in pairs, please. What should pupils do?",
         "choices": [
-          "I haven't",
-          "I have",
-          "I don't"
+          "Work with a partner.",
+          "Work alone.",
+          "Close their books."
         ],
         "correctAnswer": 0,
-        "explanation": "Have you got sorusunun olumsuz kısa yanıtı ‘No, I haven't’ biçimindedir. Sonraki cümlede oyuncak bebeği olduğu söylenir.",
+        "explanation": "“Work in pairs” ikili çalışmak demektir. Her öğrenci bir arkadaşıyla çalışır; tek başına çalışmak değildir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu2_toys_house_2",
@@ -13815,67 +13791,62 @@
       },
       {
         "id": "T2-G3-INGI-CLASSR-03",
-        "question": "Look at the box. Where is the blue ball?",
+        "question": "Which two devices can you use to type and to move the cursor, in this order?",
         "choices": [
-          "It is ON the box.",
-          "It is UNDER the box.",
-          "It is IN the box."
+          "B and C.",
+          "A and B.",
+          "C and A."
         ],
-        "correctAnswer": 2,
-        "explanation": "Görselde top kutunun içindeyse in kullanılır. On üstünde, under altında anlamındadır.",
+        "correctAnswer": 1,
+        "explanation": "Type yazı yazmak, move the cursor imleci hareket ettirmek demektir. Önce A (keyboard), sonra B (mouse) gerekir.",
         "image": "images/tests/3-sinif-ingilizce-classroom-life-zor-test-2-soru-3.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu2_toys_house_3",
         "sourceType": "EXISTING_V4B",
-        "visual": {
-          "type": "finalDiagram",
-          "title": "Kutu ve top",
-          "data": {
-            "kind": "ballBox"
-          }
-        },
-        "imageAlt": "Kutu ve top"
+        "imageAlt": "Classroom devices. A: a keyboard. B: a computer mouse. C: a microphone."
       },
       {
         "id": "T2-G3-INGI-CLASSR-04",
-        "question": "I want to wash my hands and my face. Which room should I go to?",
+        "question": "Whose picture shows a windy winter day?",
         "choices": [
-          "Kitchen",
-          "Bathroom",
-          "Living room"
+          "Ada’s.",
+          "Ece’s.",
+          "Can’s."
         ],
-        "correctAnswer": 1,
-        "explanation": "Ellerimizi ve yüzümüzü yıkadığımız oda bathroom, yani banyodur. Living room oturma odasıdır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Can’ın satırında hem winter (kış) hem windy (rüzgârlı) yazıyor. Ada da kış projesi yapıyor fakat sunny (güneşli) günü gösteriyor.",
+        "image": "images/tests/g3-classroom-seasons-in-project-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu2_toys_house_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Season picture dictionary. Pupil, Season, Weather. Ada, Winter, Sunny. Ece, Spring, Rainy. Can, Winter, Windy."
       },
       {
         "id": "T2-G3-INGI-CLASSR-05",
-        "question": "My mother is cooking dinner. Where is she?",
+        "question": "Who has got the same number of pens and rulers?",
         "choices": [
-          "She is in the kitchen.",
-          "She is in the bedroom.",
-          "She is in the garden."
+          "Lina.",
+          "Bora.",
+          "Elif."
         ],
         "correctAnswer": 0,
-        "explanation": "Cooking dinner akşam yemeği pişirmek demektir. Yemek pişirilen oda kitchen, yani mutfaktır.",
-        "image": null,
+        "explanation": "Lina’nın pens (kalem) ve rulers (cetvel) sayıları 3 ve 3, yani aynı. Bora 2 ve 3, Elif 3 ve 2.",
+        "image": "images/tests/g3-classroom-same-number-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu2_toys_house_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "School materials. Name, Pens, Rulers. Elif, 3, 2. Bora, 2, 3. Lina, 3, 3."
       },
       {
         "id": "T2-G3-INGI-CLASSR-06",
-        "question": "\"Let's play ________! I like white and black pieces on the board.\"",
+        "question": "“It is twenty-five.” Which number should you write?",
         "choices": [
-          "football",
-          "chess",
-          "hide and seek"
+          "52",
+          "25",
+          "35"
         ],
         "correctAnswer": 1,
-        "explanation": "Siyah beyaz taşlarla bir tahta üzerinde oynanan oyun chess, yani satrançtır.",
+        "explanation": "Twenty-five 25 demektir: twenty 20 ve five 5. 52 için fifty-two, 35 için thirty-five denir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu2_toys_house_6",
@@ -13883,52 +13854,46 @@
       },
       {
         "id": "T2-G3-INGI-CLASSR-07",
-        "question": "Look at the picture. The cat is sleeping ________ the table.",
+        "question": "Which reply is correct for the classroom clock?",
         "choices": [
-          "under",
-          "in",
-          "on"
+          "It’s nine o’clock.",
+          "It’s twelve o’clock.",
+          "It’s eleven o’clock."
         ],
-        "correctAnswer": 0,
-        "explanation": "Görselde kedi masanın altındadır. Under altında, on üstünde, in içinde anlamına gelir.",
+        "correctAnswer": 2,
+        "explanation": "Kısa akrep 11’de, uzun yelkovan 12’de. Bu yüzden saat on bir, “It’s eleven o’clock.” denir.",
         "image": "images/tests/3-sinif-ingilizce-classroom-life-zor-test-2-soru-7.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu2_toys_house_7",
         "sourceType": "EXISTING_V4B",
-        "visual": {
-          "type": "finalDiagram",
-          "title": "Masa ve kedi",
-          "data": {
-            "kind": "catTable"
-          }
-        },
-        "imageAlt": "Masa ve kedi"
+        "imageAlt": "Lesson clock. Hour hand at 11; minute hand at 12."
       },
       {
         "id": "T2-G3-INGI-CLASSR-08",
-        "question": "A: \"Where is my book?\"\nB: \"It is ________ the desk.\"",
+        "question": "What did the teacher ask the pupil to do?",
         "choices": [
-          "in",
-          "under",
-          "on"
+          "Say the letters of the word.",
+          "Draw a pen.",
+          "Close the book."
         ],
-        "correctAnswer": 2,
-        "explanation": "Masa yüzeyinin üstündeki kitap için on the desk denir. Under altını, in içini anlatır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "“Spell the word” kelimeyi harf harf söylemektir. Öğrenci pen kelimesinin harflerini P - E - N olarak söylüyor.",
+        "image": "images/tests/g3-classroom-teacher-clarification-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu2_toys_house_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "In the lesson. Teacher: Spell the word, please.. Pupil: P - E - N.. Teacher: Great job!."
       },
       {
         "id": "T2-G3-INGI-CLASSR-09",
-        "question": "We sit on the sofa and watch TV in this room. What is the name of the room?",
+        "question": "A: How many notebooks have you got? B: _____.",
         "choices": [
-          "Bedroom",
-          "Living room",
-          "Bathroom"
+          "There is a notebook.",
+          "I’ve got four notebooks.",
+          "It is a notebook."
         ],
         "correctAnswer": 1,
-        "explanation": "Kanepeye oturup televizyon izlediğimiz oda living room, yani oturma odasıdır.",
+        "explanation": "How many kaç tane, have you got sende var mı anlamı verir. “I’ve got four notebooks.” kendi dört defterinin olduğunu bildirir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu2_toys_house_9",
@@ -13936,18 +13901,19 @@
       },
       {
         "id": "T2-G3-INGI-CLASSR-10",
-        "question": "Which shape is round? (Hangi şekil yuvarlaktır?)",
+        "question": "Which sentence matches BOTH the desks and chairs?",
         "choices": [
-          "Square",
-          "Triangle",
-          "Circle"
+          "There are twenty-nine desks and twenty-eight chairs.",
+          "There are twenty desks and twenty-nine chairs.",
+          "There are twenty-eight desks and twenty-nine chairs."
         ],
         "correctAnswer": 2,
-        "explanation": "Circle çember/daire biçiminde yuvarlaktır. Square kare, triangle üçgendir.",
-        "image": null,
+        "explanation": "Desks (sıralar) 28, chairs (sandalyeler) 29. Twenty-eight 28, twenty-nine 29. İki sayının sırası önemlidir.",
+        "image": "images/tests/g3-classroom-classroom-counts-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu2_toys_house_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Classroom record. Item, Number. Desks, 28. Chairs, 29. Lockers, 20."
       }
     ]
   },
@@ -13964,44 +13930,46 @@
     "questions": [
       {
         "id": "T2-G3-INGI-PERSON-01",
-        "question": "I want to buy some bread and cookies. Where should I go?",
+        "question": "Which sentence matches group B in the picture?",
         "choices": [
-          "Bakery",
-          "Hospital",
-          "Library"
+          "There are three teeth.",
+          "There is one tooth.",
+          "There are three feet."
         ],
         "correctAnswer": 0,
-        "explanation": "Bread ekmek, cookies kurabiye demektir. Bu ürünler bakery, yani fırından alınır.",
-        "image": null,
+        "explanation": "B’de üç diş var. Tooth bir diş, teeth birden çok diş demektir. Feet ise ayaklar anlamındadır.",
+        "image": "images/tests/g3-personal-teeth-groups-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu3_city_transport_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Picture groups. A: one tooth. B: three teeth."
       },
       {
         "id": "T2-G3-INGI-PERSON-02",
-        "question": "A: \"Where is the ________?\"\nB: \"It is over there. You can read many books.\"",
+        "question": "Who has got straight black hair?",
         "choices": [
-          "Park",
-          "Bank",
-          "Library"
+          "Ada.",
+          "Lina.",
+          "Can."
         ],
         "correctAnswer": 2,
-        "explanation": "Kitapların okunabildiği yer library, yani kütüphanedir. Park açık alan, bank banka anlamındadır.",
-        "image": null,
+        "explanation": "Can’ın saçı hem siyah hem düz. Ada siyah saçlı ama kıvırcık; Lina kahverengi kıvırcık saçlıdır. İki özelliğe birlikte bakılır.",
+        "image": "images/tests/g3-personal-two-hair-details-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu3_city_transport_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Picture cards. Ada: curly black hair. Efe: straight brown hair. Lina: curly brown hair. Can: straight black hair."
       },
       {
         "id": "T2-G3-INGI-PERSON-03",
-        "question": "If you are sick, you go to the ________ to see a doctor.",
+        "question": "A: I’m so excited! It is my birthday today. B: _____.",
         "choices": [
-          "School",
-          "Hospital",
-          "Supermarket"
+          "Happy birthday!",
+          "It is windy.",
+          "I have got a coat."
         ],
-        "correctAnswer": 1,
-        "explanation": "Sick hasta, doctor doktor demektir. Doktoru görmek için gidilen sağlık kurumu hospital, yani hastanedir.",
+        "correctAnswer": 0,
+        "explanation": "A doğum gününün bugün olduğunu söylüyor. “Happy birthday!” iyi ki doğdun, doğum günün kutlu olsun anlamında uygun bir dilektir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu3_city_transport_3",
@@ -14009,44 +13977,46 @@
       },
       {
         "id": "T2-G3-INGI-PERSON-04",
-        "question": "Look at the traffic sign. It is RED. What does it mean?",
+        "question": "Who is wearing a jumper AND jeans?",
         "choices": [
-          "Go!",
-          "Stop!",
-          "Turn left!"
+          "Ece.",
+          "Can.",
+          "Ali."
         ],
         "correctAnswer": 1,
-        "explanation": "Kırmızı trafik ışığı stop, yani dur, anlamına gelir. Go ilerle komutudur.",
-        "image": null,
+        "explanation": "Can’ın üst giysisi jumper (kazak), alt giysisi jeans (kot pantolon). Ece’nin kazağı var ama etek giyiyor, Ali ceket giyiyor.",
+        "image": "images/tests/g3-personal-party-outfit-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu3_city_transport_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Party clothes. Name, Top, Bottom. Ece, Jumper, Skirt. Ali, Jacket, Jeans. Can, Jumper, Jeans."
       },
       {
         "id": "T2-G3-INGI-PERSON-05",
-        "question": "\"It is a big vehicle. It flies in the sky. It has wings.\"\nWhat is it?",
+        "question": "Which picture shows the back of a person?",
         "choices": [
-          "A plane",
-          "A ship",
-          "A train"
+          "A",
+          "B",
+          "Both A and B"
         ],
-        "correctAnswer": 0,
-        "explanation": "Gökyüzünde uçan kanatlı taşıt plane, yani uçaktır. Ship gemi, train trendir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "B’de kişinin arkası, A’da yüzü ve ön tarafı çizilmiş. Back sırt veya arka taraf demektir.",
+        "image": "images/tests/g3-personal-person-back-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu3_city_transport_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Front and back. A shows the front of a person; B shows the back of a person."
       },
       {
         "id": "T2-G3-INGI-PERSON-06",
-        "question": "How do you go to school every morning?\n\"I go to school by ________.\"",
+        "question": "“I have got some socks, but I haven’t got any boots.” Which sentence is true?",
         "choices": [
-          "plane",
-          "school bus",
-          "ship"
+          "I have got boots and socks.",
+          "I haven’t got socks.",
+          "I have got socks, not boots."
         ],
-        "correctAnswer": 1,
-        "explanation": "School bus okul servisi demektir ve öğrencileri okula taşır. Plane ve ship bu günlük yolculuğun olağan aracı değildir.",
+        "correctAnswer": 2,
+        "explanation": "İlk bölüm çoraplarının olduğunu, ikinci bölüm çizmesinin olmadığını söylüyor. “Some socks” çoraplar, “not any boots” hiç çizme yok anlamındadır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu3_city_transport_6",
@@ -14054,44 +14024,46 @@
       },
       {
         "id": "T2-G3-INGI-PERSON-07",
-        "question": "A ________ travels on the sea.",
+        "question": "What does Ada like?",
         "choices": [
-          "train",
-          "car",
-          "ship"
+          "Jeans, not skirts.",
+          "Skirts, not jeans.",
+          "Both skirts and jeans."
         ],
-        "correctAnswer": 2,
-        "explanation": "Sea denizdir; denizde ilerleyen taşıt ship, yani gemidir. Tren rayda, araba karada gider.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Ada skirts (etekler) sorusuna “No, I don’t.”, jeans (kot pantolon) sorusuna “Yes, I do.” diyor. Kot pantolonu seviyor.",
+        "image": "images/tests/g3-personal-dislike-and-like-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu3_city_transport_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Choosing clothes. Ece: Do you like skirts?. Ada: No, I don’t.. Ece: Do you like jeans?. Ada: Yes, I do.."
       },
       {
         "id": "T2-G3-INGI-PERSON-08",
-        "question": "A: \"Excuse me, how can I go to the museum?\"\nB: \"Go straight ahead and ________.\"",
+        "question": "On which day does the plan say to wear boots?",
         "choices": [
-          "turn right",
-          "jump up",
-          "fly away"
+          "Friday.",
+          "Tuesday.",
+          "Monday."
         ],
-        "correctAnswer": 0,
-        "explanation": "Go straight ahead düz git, turn right sağa dön demektir. Jump up ve fly away yol tarifi değildir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Tuesday (Salı) satırında rainy (yağmurlu) ve boots (çizmeler) yazıyor. Bu planda Salı günü çizme giyiliyor.",
+        "image": "images/tests/g3-personal-weather-pairs-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu3_city_transport_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Holiday plan. Day, Weather, Wear. Monday, Cold, Coat. Tuesday, Rainy, Boots. Friday, Sunny, Sunglasses."
       },
       {
         "id": "T2-G3-INGI-PERSON-09",
-        "question": "Where is the train?",
+        "question": "“She has got curly hair.” Which question asks for this information?",
         "choices": [
-          "It is in the sky.",
-          "It is on the sea.",
-          "It is on the railways."
+          "Whose bag is it?",
+          "What is she wearing?",
+          "What’s her hair like?"
         ],
         "correctAnswer": 2,
-        "explanation": "Railways demiryollarıdır. Tren raylar üzerinde ilerlediği için on the railways yanıtı uygundur.",
+        "explanation": "“What’s her hair like?” saçı nasıl diye sorar. Curly hair kıvırcık saç demektir. Giysi ve sahiplik soruları başka bilgi ister.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu3_city_transport_9",
@@ -14099,18 +14071,19 @@
       },
       {
         "id": "T2-G3-INGI-PERSON-10",
-        "question": "You can see many animals like monkeys, lions, and bears here. Where is it?",
+        "question": "The owner of the boots is Can. Who owns the sunglasses?",
         "choices": [
-          "Bakery",
-          "Museum",
-          "Zoo"
+          "Lina.",
+          "Ada.",
+          "Ece."
         ],
-        "correctAnswer": 2,
-        "explanation": "Maymun, aslan ve ayı gibi hayvanların görülebildiği yer zoo, yani hayvanat bahçesidir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Görselde sunglasses (güneş gözlüğü) Lina’nın etiketinde. Can boots, Ada bag ve Ece skirt sahibidir.",
+        "image": "images/tests/g3-personal-who-owns-the-clothes-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu3_city_transport_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Suitcase labels. Lina: sunglasses. Can: boots. Ece: a skirt. Ada: a bag."
       }
     ]
   },
@@ -14127,44 +14100,46 @@
     "questions": [
       {
         "id": "T2-G3-INGI-FAMILY-01",
-        "question": "Look out of the window. The sun is smiling in the sky.\nWhat is the weather like today?",
+        "question": "Who are Grandpa Bora’s grandchildren?",
         "choices": [
-          "It is snowy.",
-          "It is sunny.",
-          "It is rainy."
+          "Mia and Efe.",
+          "Eda and Mert.",
+          "Eda and Mia."
         ],
-        "correctAnswer": 1,
-        "explanation": "Sun güneş demektir. Güneşli hava için sunny söylenir; snowy karlı, rainy yağmurludur.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Şemada Bora’nın çocukları Eda ve Mert, onların çocukları Mia ve Efe. Grandchildren torunlar demektir; Mia ve Efe, Bora’nın torunlarıdır.",
+        "image": "images/tests/g3-family-aunts-and-uncles-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu4_weather_nature_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Family tree. Grandpa Bora has two children: Eda and Mert. Eda is the parent of Mia, and Mert is the parent of Efe."
       },
       {
         "id": "T2-G3-INGI-FAMILY-02",
-        "question": "It is raining outside. Take your ________!",
+        "question": "How old is the person listed as Ada’s aunt?",
         "choices": [
-          "sunglasses",
-          "shorts",
-          "umbrella"
+          "Thirty-six.",
+          "Ten.",
+          "Forty-one."
         ],
         "correctAnswer": 2,
-        "explanation": "Yağmurda ıslanmamak için umbrella, yani şemsiye alınır. Güneş gözlüğü ve şort yağmura karşı korumaz.",
-        "image": null,
+        "explanation": "Ada’nın Aunt (teyze/hala) satırında Lina ve yaş 41 yazıyor. Forty-one kırk bir demektir.",
+        "image": "images/tests/g3-family-family-age-check-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu4_weather_nature_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Ada’s family. Name, Relation, Age. Mert, Dad, 36. Lina, Aunt, 41. Can, Cousin, 10."
       },
       {
         "id": "T2-G3-INGI-FAMILY-03",
-        "question": "\"It is very cold and white everywhere. I can make a snowman.\"\nWhat is the weather like?",
+        "question": "Your uncle is preparing dinner. You want to help. What can you say?",
         "choices": [
-          "Sunny",
-          "Hot",
-          "Snowy"
+          "Where is the hospital?",
+          "Can I help you?",
+          "How old is the guitar?"
         ],
-        "correctAnswer": 2,
-        "explanation": "Her yer beyaz ve kardan adam yapılabiliyor. Bu ipuçları snowy, yani karlı havayı gösterir.",
+        "correctAnswer": 1,
+        "explanation": "Yardım teklif etmek için “Can I help you?” (Sana yardım edebilir miyim?) uygun bir cümledir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu4_weather_nature_3",
@@ -14172,67 +14147,62 @@
       },
       {
         "id": "T2-G3-INGI-FAMILY-04",
-        "question": "A: \"Is it windy today?\"\nB: \"Yes, ________.\"",
+        "question": "Who can cook but can’t swim in this record?",
         "choices": [
-          "I am",
-          "it isn't",
-          "it is"
+          "Eda.",
+          "Mert.",
+          "Ali."
         ],
         "correctAnswer": 2,
-        "explanation": "Is it windy sorusunun olumlu kısa yanıtı ‘Yes, it is’ olur. It isn't olumsuzdur.",
-        "image": null,
+        "explanation": "Ali’nin Cook sütunu Yes, Swim sütunu No. Cook yemek yapmak, swim yüzmek demektir; iki koşula bakılır.",
+        "image": "images/tests/g3-family-abilities-with-but-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu4_weather_nature_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Family abilities. Name, Cook, Swim. Eda, Yes, Yes. Ali, Yes, No. Mert, No, Yes."
       },
       {
         "id": "T2-G3-INGI-FAMILY-05",
-        "question": "What animal lives in the river and can swim very well?",
+        "question": "Which activity is after dinner in the plan?",
         "choices": [
-          "A bird",
-          "A frog",
-          "A cat"
+          "Read a book.",
+          "Do homework.",
+          "Go home."
         ],
-        "correctAnswer": 1,
-        "explanation": "Frog kurbağadır ve suda yüzebilir. Bird kuş, cat kedi demektir; ikisi de bu betime uymaz.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Akşam yemeği 18:00’da, kitap okuma 20:00’da. “After dinner” akşam yemeğinden sonra anlamına gelir.",
+        "image": "images/tests/g3-family-after-school-times-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu4_weather_nature_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "After school. Time, Activity. 15:00, Go home. 16:00, Do homework. 18:00, Have dinner. 20:00, Read a book."
       },
       {
         "id": "T2-G3-INGI-FAMILY-06",
-        "question": "Look at the picture. There are many trees and animals. Where are we?",
+        "question": "“Could you wash the dishes, please?” Which person has the picture for this chore?",
         "choices": [
-          "In the forest",
-          "In the bedroom",
-          "In the hospital"
+          "Efe.",
+          "Ada.",
+          "Mert."
         ],
-        "correctAnswer": 0,
-        "explanation": "Çok sayıda ağaç ve hayvan bulunan doğal alan forest, yani ormandır.",
+        "correctAnswer": 1,
+        "explanation": "Ada kartında lavaboda tabaklar var. Wash the dishes bulaşıkları yıkamak demektir. Efe’nin kartı yatak, Mert’in kartı tencere.",
         "image": "images/tests/3-sinif-ingilizce-family-life-zor-test-2-soru-6.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu4_weather_nature_7",
         "sourceType": "EXISTING_V4B",
-        "visual": {
-          "type": "finalDiagram",
-          "title": "Doğal yaşam alanı",
-          "data": {
-            "kind": "forest"
-          }
-        },
-        "imageAlt": "Doğal yaşam alanı"
+        "imageAlt": "Family chores. Efe: a bed. Ada: dishes in a sink. Mert: a cooking pot."
       },
       {
         "id": "T2-G3-INGI-FAMILY-07",
-        "question": "\"In spring, you can see beautiful ________ everywhere. They are red, yellow, and pink.\"\nWhich word completes the blank?",
+        "question": "“My cousin plays basketball every Sunday.” Which question asks about the habit?",
         "choices": [
-          "flowers",
-          "snowmen",
-          "cars"
+          "Who is your cousin?",
+          "Can your cousin cook?",
+          "What does your cousin do on Sundays?"
         ],
-        "correctAnswer": 0,
-        "explanation": "İlkbaharda açan kırmızı, sarı ve pembe bitki bölümleri flowers, yani çiçeklerdir.",
+        "correctAnswer": 2,
+        "explanation": "Her pazar yapılan etkinliği soran “What does your cousin do on Sundays?” uygundur. Sunday pazar, every her anlamına gelir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu4_weather_nature_8",
@@ -14240,29 +14210,30 @@
       },
       {
         "id": "T2-G3-INGI-FAMILY-08",
-        "question": "I like sunny days because I can ________.",
+        "question": "What does Can ask for in the dinner conversation?",
         "choices": [
-          "swim in the sea",
-          "wear my winter coat",
-          "make a snowman"
+          "Some water.",
+          "Some bread.",
+          "A book."
         ],
         "correctAnswer": 0,
-        "explanation": "Güneşli günde denize girip yüzmek mümkün olabilir. Kardan adam yapmak karlı hava gerektirir.",
-        "image": null,
+        "explanation": "Can “Can I have some water, please?” diyor. Some water biraz su, please lütfen demektir.",
+        "image": "images/tests/g3-family-request-at-dinner-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu4_weather_nature_9",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "At dinner. Can: Can I have some water, please?. Mum: Of course.. Can: Thank you!."
       },
       {
         "id": "T2-G3-INGI-FAMILY-09",
-        "question": "Which color is a leaf (yaprak) in spring?",
+        "question": "A: Could you give me a hand with the table? B: _____.",
         "choices": [
-          "Black",
-          "Green",
-          "White"
+          "It is a red table.",
+          "No problem!",
+          "I am ten."
         ],
         "correctAnswer": 1,
-        "explanation": "İlkbaharda açan pek çok yaprak green, yani yeşildir. Black siyah, white beyazdır.",
+        "explanation": "“Give me a hand” yardım etmek anlamında kullanılır. “No problem!” (Sorun değil!) yardım isteğine olumlu cevap verir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu4_weather_nature_10",
@@ -14270,18 +14241,19 @@
       },
       {
         "id": "T2-G3-INGI-FAMILY-10",
-        "question": "What is the correct translation for 'Göl' in an English story?",
+        "question": "Which sentence describes Lina’s chess record from Monday to Friday?",
         "choices": [
-          "Dictionary",
-          "Window",
-          "Lake"
+          "She never plays chess.",
+          "She plays chess every day.",
+          "She plays chess on three days."
         ],
         "correctAnswer": 2,
-        "explanation": "“Göl” sözcüğünün İngilizce karşılığı “Lake”dır.",
-        "image": null,
+        "explanation": "Mon (Pzt), Wed (Çrş), Fri (Cuma) satırlarında Yes. Üç gün satranç oynamış, diğer iki gün oynamamış. Every day her gün demektir.",
+        "image": "images/tests/g3-family-frequency-check-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Lina’s hobbies. Day, Play chess. Mon, Yes. Tue, No. Wed, Yes. Thu, No. Fri, Yes."
       }
     ]
   },
@@ -14298,44 +14270,46 @@
     "questions": [
       {
         "id": "T2-G3-INGI-HOMES,-01",
-        "question": "The red house is between the school and the shop. What is next to the red house?",
+        "question": "Which pen has three rabbits?",
         "choices": [
-          "The school",
-          "A mountain",
-          "The sea"
+          "Pen C.",
+          "Pen A.",
+          "Pen B."
         ],
-        "correctAnswer": 0,
-        "explanation": "Between iki yerin arasında demektir. Ev okul ve dükkânın arasındaysa okul evin yanındadır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "B’de üç tavşan (rabbits) çizilmiş. A’da iki inek, C’de bir keçi var. Hayvanı tanı ve doğru sayıyı bul.",
+        "image": "images/tests/g3-farm-animal-pens-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Farm map. Pen A: 2 cows. Pen B: 3 rabbits. Pen C: 1 goat. Pen D: 2 hens."
       },
       {
         "id": "T2-G3-INGI-HOMES,-02",
-        "question": "The ball is under the chair. Where must I look for it?",
+        "question": "Which sentence describes what Ece is doing RIGHT NOW?",
         "choices": [
-          "Above the chair",
-          "Below the chair",
-          "On the chair"
+          "She is feeding the goats.",
+          "She collects eggs now.",
+          "She feeds goats every day."
         ],
-        "correctAnswer": 1,
-        "explanation": "Under the chair sandalyenin altında demektir. Below the chair aynı alt konumu anlatır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Right now sütununda Feed the goats (keçileri beslemek) var. Şu an yapılan iş “She is feeding the goats.” biçiminde anlatılır.",
+        "image": "images/tests/g3-farm-routine-vs-now-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Ece’s farm day. Every day, Right now. Collect eggs, Feed the goats."
       },
       {
         "id": "T2-G3-INGI-HOMES,-03",
-        "question": "There are two bedrooms and one kitchen. How many rooms are named?",
+        "question": "A: Is there a tractor on your farm? B: Yes, _____.",
         "choices": [
-          "Two",
-          "Four",
-          "Three"
+          "there are.",
+          "there is.",
+          "I am."
         ],
-        "correctAnswer": 2,
-        "explanation": "Two bedrooms iki yatak odası, one kitchen bir mutfaktır. 2 + 1 = 3 oda adı verilmiştir.",
+        "correctAnswer": 1,
+        "explanation": "Soru tek bir traktörün varlığını soruyor: Is there a tractor? Olumlu kısa yanıt Yes, there is.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -14343,44 +14317,46 @@
       },
       {
         "id": "T2-G3-INGI-HOMES,-04",
-        "question": "The book is on the desk, and the desk is by the window. Where is the book?",
+        "question": "Which animal is found on both farms in the SAME number?",
         "choices": [
-          "On the desk",
-          "Under the window",
-          "In the bag"
+          "Ducks.",
+          "Cows.",
+          "Sheep."
         ],
-        "correctAnswer": 0,
-        "explanation": "On the desk masanın üzerinde demektir. Masanın pencere yanında olması kitabın masanın üzerindeki yerini değiştirmez.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Sheep (koyun) iki çiftlikte de 2. Ördek sayıları 3 ve 1, inek sayıları 1 ve 0. Aynı sayı koşulunu yalnız koyunlar karşılıyor.",
+        "image": "images/tests/g3-farm-compare-two-farms-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Two farms. Animal, Hill Farm, Lake Farm. Ducks, 3, 1. Sheep, 2, 2. Cows, 1, 0."
       },
       {
         "id": "T2-G3-INGI-HOMES,-05",
-        "question": "What is the correct translation for 'Ev' in an English story?",
+        "question": "What is true about Efe’s farm?",
         "choices": [
-          "Okul",
-          "House",
-          "Dictionary"
+          "There is a barn, but no rabbits.",
+          "There are rabbits, but no barn.",
+          "There are neither barns nor rabbits."
         ],
-        "correctAnswer": 1,
-        "explanation": "“Ev” sözcüğünün İngilizce karşılığı “House”dır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Efe ahır için Yes, there is; tavşanlar için No, there aren’t diyor. Ahır var, tavşan yok.",
+        "image": "images/tests/g3-farm-what-is-on-the-farm-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Farm chat. Can: Is there a barn?. Efe: Yes, there is.. Can: Are there any rabbits?. Efe: No, there aren’t.."
       },
       {
         "id": "T2-G3-INGI-HOMES,-06",
-        "question": "What is the correct translation for 'Yıldız' in an English story?",
+        "question": "“I collect eggs every morning, but today I am watering the vegetables.” What is happening today?",
         "choices": [
-          "Dictionary",
-          "Student",
-          "Star"
+          "I collect eggs.",
+          "I am watering the vegetables.",
+          "I plant trees every day."
         ],
-        "correctAnswer": 2,
-        "explanation": "“Yıldız” sözcüğünün İngilizce karşılığı “Star”dır.",
+        "correctAnswer": 1,
+        "explanation": "But iki bilgiyi ayırır. Every morning her sabah yapılan iş; today I am watering the vegetables ise bugün sebzeleri suladığını belirtir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -14388,44 +14364,46 @@
       },
       {
         "id": "T2-G3-INGI-HOMES,-07",
-        "question": "The bathroom is upstairs. I am downstairs. What should I do to reach it?",
+        "question": "Which card shows a horse?",
         "choices": [
-          "Go up the stairs",
-          "Go into the garden",
-          "Stay downstairs"
+          "A",
+          "C",
+          "B"
         ],
-        "correctAnswer": 0,
-        "explanation": "Upstairs üst katta, downstairs alt katta demektir. Üst kattaki banyoya ulaşmak için merdivenden yukarı çıkılır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "B’de uzun bacaklı ve yeleli at (horse) çizilmiş. A boynuzlu keçi (goat), C tavuk (hen).",
+        "image": "images/tests/g3-farm-choose-farm-animal-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Farm pictures. A: a goat. B: a horse. C: a hen."
       },
       {
         "id": "T2-G3-INGI-HOMES,-08",
-        "question": "What is the correct translation for 'Su' in an English story?",
+        "question": "Who is watering plants NOW, not later?",
         "choices": [
-          "Dictionary",
-          "Teacher",
-          "Water"
+          "Ece.",
+          "Can.",
+          "Ada."
         ],
-        "correctAnswer": 2,
-        "explanation": "“Su” sözcüğünün İngilizce karşılığı “Water”dır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Ece’nin Job sütununda Water plants ve Time sütununda Now yazıyor. Can daha sonra yumurta toplayacak; Ada tavuk besliyor.",
+        "image": "images/tests/g3-farm-farm-tasks-check-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Farm jobs. Name, Job, Time. Ada, Feed hens, Now. Ece, Water plants, Now. Can, Collect eggs, Later."
       },
       {
         "id": "T2-G3-INGI-HOMES,-09",
-        "question": "Our neighbour lives in the house next to ours. Who is our neighbour?",
+        "question": "A: Look! There are beautiful flowers on the farm. B: _____.",
         "choices": [
-          "The person on television",
-          "Every person in the world",
-          "The person living next door"
+          "I am a farmer.",
+          "How beautiful!",
+          "There is no barn."
         ],
-        "correctAnswer": 2,
-        "explanation": "Neighbour komşudur; next to ours evimizin yanında demektir. Bu kişi yan evde yaşayandır.",
+        "correctAnswer": 1,
+        "explanation": "“How beautiful!” ne kadar güzel! demektir ve çiçeklere yönelik doğal bir tepkidir. Diğer cümleler beğeni ifade etmez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -14433,18 +14411,19 @@
       },
       {
         "id": "T2-G3-INGI-HOMES,-10",
-        "question": "The table has four chairs. Three people sit down. How many chairs are empty?",
+        "question": "Which statement exactly matches the farm note?",
         "choices": [
-          "One",
-          "Three",
-          "Four"
+          "There are two sheep and three goats.",
+          "There are three barns and one goat.",
+          "There are three sheep and two goats."
         ],
-        "correctAnswer": 0,
-        "explanation": "Dört sandalyenin üçüne oturulursa 4 − 3 = 1 sandalye boş kalır. One bir demektir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Notta üç koyun (three sheep) ve iki keçi (two goats) yazıyor. Ayrıca bir ahır var; iki hayvanın sayısını karıştırmayalım.",
+        "image": "images/tests/g3-farm-family-farm-note-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Our little farm. There is one barn. There are three sheep. There are two goats.."
       }
     ]
   },
@@ -14461,44 +14440,46 @@
     "questions": [
       {
         "id": "T2-G3-INGI-LIFEIN-01",
-        "question": "I need bread and medicine. First I visit the bakery. Where should I go next?",
+        "question": "You want soup, but you want water, not tea. Which lunch choice matches?",
         "choices": [
-          "To the pharmacy.",
-          "To the bakery again.",
-          "To the playground."
+          "Meal A.",
+          "Meal B.",
+          "Meal C."
         ],
-        "correctAnswer": 0,
-        "explanation": "Bread ekmek, medicine ilaçtır. Ekmek fırından alındıktan sonra ilaç için pharmacy yani eczaneye gidilir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "C satırında soup (çorba) ve water (su) birlikte bulunuyor. A’da çorba var fakat içecek çay, B’de su var fakat yemek makarna.",
+        "image": "images/tests/g3-city-food-two-clues-menu-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Lunch choices. Meal, Food, Drink. A, Soup, Tea. B, Pasta, Water. C, Soup, Water."
       },
       {
         "id": "T2-G3-INGI-LIFEIN-02",
-        "question": "The museum opens at nine. We arrive at ten. Is it after opening time?",
+        "question": "What have Can and Ada got for breakfast?",
         "choices": [
-          "It is eight oclock.",
-          "Yes, it is.",
-          "No, it is before nine."
+          "Some cheese, but no olives.",
+          "Some olives, but no cheese.",
+          "Both cheese and olives."
         ],
-        "correctAnswer": 1,
-        "explanation": "Müze 9'da açılır; 10, 9'dan sonradır. Bu nedenle ‘Yes, it is’ uygun yanıttır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Ada olives (zeytin) için “No, we haven’t.”, cheese (peynir) için “Yes, we have.” diyor. Peynir var, zeytin yok.",
+        "image": "images/tests/g3-city-food-can-have-olives-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "At breakfast. Can: Have we got any olives?. Ada: No, we haven’t.. Can: Have we got any cheese?. Ada: Yes, we have.."
       },
       {
         "id": "T2-G3-INGI-LIFEIN-03",
-        "question": "The bus goes to the library. The train goes to the airport. I want to borrow books. Which vehicle should I take?",
+        "question": "A: Dinner is ready! B: Great! What’s for dinner? A: _____.",
         "choices": [
-          "The train.",
-          "Either vehicle.",
-          "The bus."
+          "I am nine years old.",
+          "We have got some pasta.",
+          "It is in March."
         ],
-        "correctAnswer": 2,
-        "explanation": "Borrow books kitap ödünç almak demektir. Bu amaç için library gerekir; kütüphaneye giden araç otobüstür.",
+        "correctAnswer": 1,
+        "explanation": "“What’s for dinner?” akşam yemeğinde ne var diye sorar. “We have got some pasta.” makarnamız var demektir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -14506,44 +14487,46 @@
       },
       {
         "id": "T2-G3-INGI-LIFEIN-04",
-        "question": "I buy fruit at the market and then walk home. What do I buy?",
+        "question": "Which item is NOT available in the restaurant menu?",
         "choices": [
-          "Fruit",
-          "Tickets",
-          "Medicine"
+          "Soup.",
+          "Pasta.",
+          "Salad."
         ],
-        "correctAnswer": 0,
-        "explanation": "Market alışverişinde alınan ürün fruit, yani meyvedir. Tickets bilet, medicine ilaçtır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Salad (salata) için Sold out, yani tükenmiş yazıyor. Pasta ve soup için Available (mevcut) var.",
+        "image": "images/tests/g3-city-food-restaurant-sold-out-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Restaurant menu. Salad: Sold out. Pasta: Available. Soup: Available."
       },
       {
         "id": "T2-G3-INGI-LIFEIN-05",
-        "question": "The park is opposite the library. I am at the library. Where can I see the park?",
+        "question": "Who wants pasta and fruit juice?",
         "choices": [
-          "Under the library",
-          "Across from me",
-          "Inside the library"
+          "Ada.",
+          "Can.",
+          "Ece."
         ],
-        "correctAnswer": 1,
-        "explanation": "Opposite karşısında demektir. Kütüphanenin karşısındaki parkı across from me yönünde görürüz.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Ada’nın siparişinde pasta (makarna) ve juice (meyve suyu) birlikte yazıyor. Can makarna ve çay, Ece çorba ve su istiyor.",
+        "image": "images/tests/g3-city-food-order-check-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Table order. Name, Food, Drink. Can, Pasta, Tea. Ece, Soup, Water. Ada, Pasta, Juice."
       },
       {
         "id": "T2-G3-INGI-LIFEIN-06",
-        "question": "We want to see old objects and learn about the past. Which city place fits our plan?",
+        "question": "Customer: I want some soup, please. Waiter: Here you are. What does the customer ask for?",
         "choices": [
-          "A supermarket.",
-          "A bus stop.",
-          "A museum."
+          "A sandwich.",
+          "Some soup.",
+          "Some tea."
         ],
-        "correctAnswer": 2,
-        "explanation": "Old objects eski nesneler, the past geçmiş demektir. Bunları inceleyip geçmişi öğrenebileceğimiz yer museum yani müzedir.",
+        "correctAnswer": 1,
+        "explanation": "Customer müşteri demektir. “I want some soup, please.” biraz çorba istiyorum, lütfen demektir. Garson “Here you are.” diyerek sunar.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -14551,44 +14534,46 @@
       },
       {
         "id": "T2-G3-INGI-LIFEIN-07",
-        "question": "A visitor asks, \"Where is the station?\" Which answer gives a place instead of a time?",
+        "question": "Which picture shows a drink rather than a food?",
         "choices": [
-          "Next to the hospital.",
-          "At eight o’clock.",
-          "On Monday morning."
+          "A",
+          "C",
+          "B"
         ],
-        "correctAnswer": 0,
-        "explanation": "Where yer sorar. Next to the hospital hastanenin yanında demektir; diğer iki cevap zaman bildirir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "B kartında meyve suyu (fruit juice) var, bu bir drink (içecek). A makarna, C sandviç; ikisi yiyecektir.",
+        "image": "images/tests/g3-city-food-drink-food-choice-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Food and drink cards. A: pasta. B: fruit juice. C: a sandwich."
       },
       {
         "id": "T2-G3-INGI-LIFEIN-08",
-        "question": "We must keep the city clean. Which action helps?",
+        "question": "According to this menu, which meal has rice and salad?",
         "choices": [
-          "Leaving bottles in the park",
-          "Putting litter in a bin",
-          "Dropping litter on the road"
+          "Lunch.",
+          "Breakfast.",
+          "Dinner."
         ],
-        "correctAnswer": 1,
-        "explanation": "Litter çöp, bin çöp kutusudur. Çöpü kutuya koymak sokağı temiz tutar; yola bırakmak kirletir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Daily menu listesinde Lunch için rice (pilav) ve salad (salata) yazıyor. Lunch öğle yemeği, breakfast kahvaltı, dinner akşam yemeğidir.",
+        "image": "images/tests/g3-city-food-breakfast-lunch-dinner-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Daily menu. Breakfast: bread and cheese Lunch: rice and salad Dinner: soup and pasta."
       },
       {
         "id": "T2-G3-INGI-LIFEIN-09",
-        "question": "A bus carries many passengers. Which place is suitable for waiting for it?",
+        "question": "Waiter: What do you want to drink? You decide to have tea. What do you say?",
         "choices": [
-          "A bathroom",
-          "A rooftop",
-          "A bus stop"
+          "I have got some salad.",
+          "I’ll take some tea, please.",
+          "I want rice."
         ],
-        "correctAnswer": 2,
-        "explanation": "Bus stop otobüs durağıdır. Yolcular otobüsü durakta bekler; çatı veya banyo uygun yer değildir.",
+        "correctAnswer": 1,
+        "explanation": "“I’ll take some tea, please.” biraz çay alayım, lütfen demektir. Drink sorusu içecek ister; salata ve pilav yiyecek.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -14596,18 +14581,19 @@
       },
       {
         "id": "T2-G3-INGI-LIFEIN-10",
-        "question": "The school is closed on Sunday. Today is Sunday. Can we attend our usual class today?",
+        "question": "What does the customer ask for after the meal?",
         "choices": [
-          "No, the school is closed.",
-          "Yes, it is Monday.",
-          "Yes, it is a school day."
+          "More food.",
+          "A glass of milk.",
+          "The bill."
         ],
-        "correctAnswer": 0,
-        "explanation": "Bugün pazar ve okulun kapalı olduğu söyleniyor. Olağan sınıf dersine bugün katılınamaz.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Son cümlede “Can I have the bill, please?” diyor. Bill hesabı ifade eder; müşteri yemek sonrası hesabı istiyor.",
+        "image": "images/tests/g3-city-food-bill-dialogue-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "After dinner. Customer: I am full. Thank you.. Waiter: You’re welcome.. Customer: Can I have the bill, please?."
       }
     ]
   },
