@@ -8418,44 +8418,46 @@
     "questions": [
       {
         "id": "T2-G2-INGI-FAMILY-01",
-        "question": "We sleep in this room. There is a bed here. What room is it?",
+        "question": "Who is the grandfather on Ece’s family list?",
         "choices": [
-          "Bedroom",
-          "Bathroom",
-          "Kitchen"
+          "Nisa.",
+          "Ada.",
+          "Mert."
         ],
-        "correctAnswer": 0,
-        "explanation": "Sleep uyumak, bed yatak demektir. Yatak bulunan ve uyunan oda bedroom, yani yatak odasıdır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Mert satırında Grandfather (büyükbaba) yazıyor. Nisa anne, Ada kız kardeş.",
+        "image": "images/tests/g2-family-family-roles-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu4_house_vehicles_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Ece’s family. Name, Relation. Ada, Sister. Mert, Grandfather. Nisa, Mother."
       },
       {
         "id": "T2-G2-INGI-FAMILY-02",
-        "question": "My mother is cooking food in the ________.",
+        "question": "Which sentence correctly describes Ali’s mother in the cards?",
         "choices": [
-          "garden",
-          "living room",
-          "kitchen"
+          "She has blond hair.",
+          "She has black hair.",
+          "She has curly brown hair."
         ],
-        "correctAnswer": 2,
-        "explanation": "Cooking food yemek pişirmek demektir. Bunun için kullanılan oda kitchen, yani mutfaktır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Lina’nın kartında Mother yazıyor ve sarı saçlı. Blond hair sarı saç demektir; Ada siyah saçlı kız kardeş.",
+        "image": "images/tests/g2-family-mother-hair-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu4_house_vehicles_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Ali’s family. Lina: Mother, blond hair. Can: Brother, curly brown hair. Ada: Sister, black hair."
       },
       {
         "id": "T2-G2-INGI-FAMILY-03",
-        "question": "Which of the following is a fruit?",
+        "question": "A: Is Can your father? B: Yes, he is. Which statement is correct?",
         "choices": [
-          "Banana",
-          "Table",
-          "Car"
+          "Can is my brother.",
+          "Can is my father.",
+          "Can is my grandfather."
         ],
-        "correctAnswer": 0,
-        "explanation": "Fruit meyve demektir. Banana muz olduğu için meyvedir; table masa, car arabadır.",
+        "correctAnswer": 1,
+        "explanation": "Yes, he is olumlu cevap. Is Can your father? Can baban mı? Bu durumda Can is my father doğru.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu4_house_vehicles_3",
@@ -8463,44 +8465,46 @@
       },
       {
         "id": "T2-G2-INGI-FAMILY-04",
-        "question": "There is a sofa in our living room. Where is the sofa?",
+        "question": "Whose grandmother is Nisa in the family tree?",
         "choices": [
-          "bathroom",
-          "living room",
-          "bedroom"
+          "Only Can’s.",
+          "Only Ece’s.",
+          "Ali’s and Ada’s."
         ],
-        "correctAnswer": 1,
-        "explanation": "Soruda kanepenin oturma odasında olduğu belirtilir. Living room oturma odasıdır; bathroom banyo, bedroom yatak odasıdır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Nisa’nın çocukları Can ve Ece; onların çocukları Ali ve Ada. Nisa hem Ali’nin hem Ada’nın büyükannesi.",
+        "image": "images/tests/g2-family-grandma-of-two-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu4_house_vehicles_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Family tree. Grandma Nisa has two children: Can and Ece. Can is the parent of Ali, and Ece is the parent of Ada."
       },
       {
         "id": "T2-G2-INGI-FAMILY-05",
-        "question": "It is a big vehicle. It goes on the sea. What is it?",
+        "question": "What colour is Ada’s grandfather’s hair on the chart?",
         "choices": [
-          "A plane",
-          "A ship",
-          "A car"
+          "Grey.",
+          "Black.",
+          "Blond."
         ],
-        "correctAnswer": 1,
-        "explanation": "Sea deniz demektir. Ship gemidir ve denizde yol alır; plane uçak, car arabadır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Grandfather satırında Grey yazıyor. Grey gri; black siyah, blond sarı saç demektir.",
+        "image": "images/tests/g2-family-describe-grandpa-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu4_house_vehicles_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Ada’s family. Relation, Hair. Grandfather, Grey. Father, Black. Brother, Blond."
       },
       {
         "id": "T2-G2-INGI-FAMILY-06",
-        "question": "How do you say \"Elma\" in English?",
+        "question": "“She is my mother’s mother.” Who is she?",
         "choices": [
-          "Orange",
-          "Lemon",
-          "Apple"
+          "My sister.",
+          "My grandmother.",
+          "My daughter."
         ],
-        "correctAnswer": 2,
-        "explanation": "Apple elma demektir. Orange portakal, lemon limon anlamına gelir.",
+        "correctAnswer": 1,
+        "explanation": "Annenin annesi anneannedir. Grandmother hem anneanne hem babaanne için kullanılır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu4_house_vehicles_6",
@@ -8508,44 +8512,46 @@
       },
       {
         "id": "T2-G2-INGI-FAMILY-07",
-        "question": "It travels in the sky very fast. You can go to other countries with it.",
+        "question": "Who is shorter (daha kısa boylu) than Nisa and Can in the chart?",
         "choices": [
-          "Plane",
-          "Train",
-          "Bus"
+          "Nisa.",
+          "Can.",
+          "Ali."
         ],
-        "correctAnswer": 0,
-        "explanation": "Sky gökyüzüdür. Plane uçak anlamındadır ve gökyüzünde yol alır; train tren, bus otobüstür.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Ali’nin çubuğu Nisa ve Can’ın çubuklarından kısa. Shorter daha kısa boylu demektir.",
+        "image": "images/tests/g2-family-compare-family-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu4_house_vehicles_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Family height chart. Same baseline. Ali: 95 units high. Nisa: 138 units high. Can: 150 units high."
       },
       {
         "id": "T2-G2-INGI-FAMILY-08",
-        "question": "What color is a lemon?",
+        "question": "Which pair matches the family talk?",
         "choices": [
-          "Red",
-          "Blue",
-          "Yellow"
+          "Efe: Can’s son; Ada: Nisa’s daughter.",
+          "Efe: Nisa’s son; Ada: Can’s daughter.",
+          "Efe: Can’s brother; Ada: Nisa’s sister."
         ],
-        "correctAnswer": 2,
-        "explanation": "Lemon limon, yellow sarı demektir. Red kırmızı, blue mavi anlamındadır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Can Efe’yi son (erkek evlat), Nisa Ada’yı daughter (kız evlat) diye tanıtıyor. Her iki aile bağı da doğru olmalı.",
+        "image": "images/tests/g2-family-daughter-son-talk-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu4_house_vehicles_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Family talk. Can: This is my son, Efe. Nisa: And this is my daughter, Ada.."
       },
       {
         "id": "T2-G2-INGI-FAMILY-09",
-        "question": "This room has a bath and a sink. We wash our face here. What room is it?",
+        "question": "“I am Ada’s brother.” How is Ada related to the speaker?",
         "choices": [
-          "garden",
-          "kitchen",
-          "bathroom"
+          "She is his mother.",
+          "She is his sister.",
+          "She is his grandmother."
         ],
-        "correctAnswer": 2,
-        "explanation": "Bathroom banyo demektir. Bu soru kişisel temizlik için kullanılan banyo lavabosunu anlatır.",
+        "correctAnswer": 1,
+        "explanation": "Konuşan kişi Ada’nın erkek kardeşidir. Ada da onun kız kardeşidir: sister.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu4_house_vehicles_9",
@@ -8553,18 +8559,19 @@
       },
       {
         "id": "T2-G2-INGI-FAMILY-10",
-        "question": "Choo-choo! It goes on railways. What vehicle is this?",
+        "question": "Which sentence matches Ada’s card in Ece’s family?",
         "choices": [
-          "Bike",
-          "Train",
-          "Car"
+          "She is Ece’s mother.",
+          "She has black hair.",
+          "She is Ece’s sister and has blond hair."
         ],
-        "correctAnswer": 1,
-        "explanation": "Railways demiryolları anlamına gelir. Train tren demektir ve raylarda ilerler; bike bisiklet, car arabadır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Ada’nın kartında Sister yazıyor ve saçları sarı. Nisa Mother, Ali Brother; Ada hem aile bağı hem saç rengi ipucuna uyuyor.",
+        "image": "images/tests/g2-family-sister-role-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu4_house_vehicles_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Ece’s family. Ali: Brother, blond hair. Ada: Sister, blond hair. Nisa: Mother, black hair."
       }
     ]
   },
