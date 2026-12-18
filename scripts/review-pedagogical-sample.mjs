@@ -152,7 +152,7 @@ const falseRows = falsePositives.length
   : "| — | — | Yok |";
 const visualRows = visualSample.map((item) => `| ${item.grade} | ${item.subjectName} | ${item.difficulty} | ${item.id} | ${item.status} | ${item.byteSize} |`).join("\n");
 
-fs.writeFileSync("docs/PEDAGOGICAL-SAMPLE-REVIEW.md", `# Pedagojik örnekleme — 20 Eylül 2026
+fs.writeFileSync("docs/PEDAGOGICAL-SAMPLE-REVIEW.md", `# Pedagojik örnekleme — sabit örneklem
 
 ## Yöntem
 
@@ -190,7 +190,7 @@ ${visualRows}
 
 ## Karar
 
-${realProblems.length ? "**FAIL:** Kesin örneklem problemleri düzeltilmeden production gate geçmez." : "**PASS:** Deterministik örneklemde kesin yapısal, cevap, dosya veya belirgin çeldirici hatası bulunmadı."} WARNING satırları gerçek hata olarak sayılmaz; bağlamı ve öğretim hedefi nedeniyle editoryal takip önerisidir. 3.720 sorunun tamamının öğretmen onayı aldığı iddia edilmez.
+${realProblems.length ? "**FAIL:** Kesin örneklem problemleri düzeltilmeden production gate geçmez." : "**PASS:** Deterministik örneklemde kesin yapısal, cevap, dosya veya belirgin çeldirici hatası bulunmadı."} WARNING satırları gerçek hata olarak sayılmaz; bağlamı ve öğretim hedefi nedeniyle editoryal takip önerisidir. ${tests.reduce((sum, test) => sum + test.questions.length, 0).toLocaleString("tr-TR")} sorunun tamamının öğretmen onayı aldığı iddia edilmez.
 `);
 
 console.log(JSON.stringify({ sampledQuestions: sampled.length, combinations: combinations.length, byGrade: report.byGrade, bySubject: report.bySubject, byDifficulty: report.byDifficulty, statusCounts, realProblems: realProblems.length, reviewSuggestions: reviewSuggestions.length, falsePositives: falsePositives.length, visualSample: visualSample.length, visualFailures: visualSample.filter((item) => item.status === "FAIL").length }));
