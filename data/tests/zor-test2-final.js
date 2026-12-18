@@ -14101,44 +14101,46 @@
     "questions": [
       {
         "id": "T2-G3-INGI-FAMILY-01",
-        "question": "Look out of the window. The sun is smiling in the sky.\nWhat is the weather like today?",
+        "question": "Who are Grandpa Bora’s grandchildren?",
         "choices": [
-          "It is snowy.",
-          "It is sunny.",
-          "It is rainy."
+          "Mia and Efe.",
+          "Eda and Mert.",
+          "Eda and Mia."
         ],
-        "correctAnswer": 1,
-        "explanation": "Sun güneş demektir. Güneşli hava için sunny söylenir; snowy karlı, rainy yağmurludur.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Şemada Bora’nın çocukları Eda ve Mert, onların çocukları Mia ve Efe. Grandchildren torunlar demektir; Mia ve Efe, Bora’nın torunlarıdır.",
+        "image": "images/tests/g3-family-aunts-and-uncles-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu4_weather_nature_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Family tree. Grandpa Bora has two children: Eda and Mert. Eda is the parent of Mia, and Mert is the parent of Efe."
       },
       {
         "id": "T2-G3-INGI-FAMILY-02",
-        "question": "It is raining outside. Take your ________!",
+        "question": "How old is the person listed as Ada’s aunt?",
         "choices": [
-          "sunglasses",
-          "shorts",
-          "umbrella"
+          "Thirty-six.",
+          "Ten.",
+          "Forty-one."
         ],
         "correctAnswer": 2,
-        "explanation": "Yağmurda ıslanmamak için umbrella, yani şemsiye alınır. Güneş gözlüğü ve şort yağmura karşı korumaz.",
-        "image": null,
+        "explanation": "Ada’nın Aunt (teyze/hala) satırında Lina ve yaş 41 yazıyor. Forty-one kırk bir demektir.",
+        "image": "images/tests/g3-family-family-age-check-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu4_weather_nature_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Ada’s family. Name, Relation, Age. Mert, Dad, 36. Lina, Aunt, 41. Can, Cousin, 10."
       },
       {
         "id": "T2-G3-INGI-FAMILY-03",
-        "question": "\"It is very cold and white everywhere. I can make a snowman.\"\nWhat is the weather like?",
+        "question": "Your uncle is preparing dinner. You want to help. What can you say?",
         "choices": [
-          "Sunny",
-          "Hot",
-          "Snowy"
+          "Where is the hospital?",
+          "Can I help you?",
+          "How old is the guitar?"
         ],
-        "correctAnswer": 2,
-        "explanation": "Her yer beyaz ve kardan adam yapılabiliyor. Bu ipuçları snowy, yani karlı havayı gösterir.",
+        "correctAnswer": 1,
+        "explanation": "Yardım teklif etmek için “Can I help you?” (Sana yardım edebilir miyim?) uygun bir cümledir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu4_weather_nature_3",
@@ -14146,67 +14148,62 @@
       },
       {
         "id": "T2-G3-INGI-FAMILY-04",
-        "question": "A: \"Is it windy today?\"\nB: \"Yes, ________.\"",
+        "question": "Who can cook but can’t swim in this record?",
         "choices": [
-          "I am",
-          "it isn't",
-          "it is"
+          "Eda.",
+          "Mert.",
+          "Ali."
         ],
         "correctAnswer": 2,
-        "explanation": "Is it windy sorusunun olumlu kısa yanıtı ‘Yes, it is’ olur. It isn't olumsuzdur.",
-        "image": null,
+        "explanation": "Ali’nin Cook sütunu Yes, Swim sütunu No. Cook yemek yapmak, swim yüzmek demektir; iki koşula bakılır.",
+        "image": "images/tests/g3-family-abilities-with-but-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu4_weather_nature_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Family abilities. Name, Cook, Swim. Eda, Yes, Yes. Ali, Yes, No. Mert, No, Yes."
       },
       {
         "id": "T2-G3-INGI-FAMILY-05",
-        "question": "What animal lives in the river and can swim very well?",
+        "question": "Which activity is after dinner in the plan?",
         "choices": [
-          "A bird",
-          "A frog",
-          "A cat"
+          "Read a book.",
+          "Do homework.",
+          "Go home."
         ],
-        "correctAnswer": 1,
-        "explanation": "Frog kurbağadır ve suda yüzebilir. Bird kuş, cat kedi demektir; ikisi de bu betime uymaz.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Akşam yemeği 18:00’da, kitap okuma 20:00’da. “After dinner” akşam yemeğinden sonra anlamına gelir.",
+        "image": "images/tests/g3-family-after-school-times-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu4_weather_nature_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "After school. Time, Activity. 15:00, Go home. 16:00, Do homework. 18:00, Have dinner. 20:00, Read a book."
       },
       {
         "id": "T2-G3-INGI-FAMILY-06",
-        "question": "Look at the picture. There are many trees and animals. Where are we?",
+        "question": "“Could you wash the dishes, please?” Which person has the picture for this chore?",
         "choices": [
-          "In the forest",
-          "In the bedroom",
-          "In the hospital"
+          "Efe.",
+          "Ada.",
+          "Mert."
         ],
-        "correctAnswer": 0,
-        "explanation": "Çok sayıda ağaç ve hayvan bulunan doğal alan forest, yani ormandır.",
+        "correctAnswer": 1,
+        "explanation": "Ada kartında lavaboda tabaklar var. Wash the dishes bulaşıkları yıkamak demektir. Efe’nin kartı yatak, Mert’in kartı tencere.",
         "image": "images/tests/3-sinif-ingilizce-family-life-zor-test-2-soru-6.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu4_weather_nature_7",
         "sourceType": "EXISTING_V4B",
-        "visual": {
-          "type": "finalDiagram",
-          "title": "Doğal yaşam alanı",
-          "data": {
-            "kind": "forest"
-          }
-        },
-        "imageAlt": "Doğal yaşam alanı"
+        "imageAlt": "Family chores. Efe: a bed. Ada: dishes in a sink. Mert: a cooking pot."
       },
       {
         "id": "T2-G3-INGI-FAMILY-07",
-        "question": "\"In spring, you can see beautiful ________ everywhere. They are red, yellow, and pink.\"\nWhich word completes the blank?",
+        "question": "“My cousin plays basketball every Sunday.” Which question asks about the habit?",
         "choices": [
-          "flowers",
-          "snowmen",
-          "cars"
+          "Who is your cousin?",
+          "Can your cousin cook?",
+          "What does your cousin do on Sundays?"
         ],
-        "correctAnswer": 0,
-        "explanation": "İlkbaharda açan kırmızı, sarı ve pembe bitki bölümleri flowers, yani çiçeklerdir.",
+        "correctAnswer": 2,
+        "explanation": "Her pazar yapılan etkinliği soran “What does your cousin do on Sundays?” uygundur. Sunday pazar, every her anlamına gelir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu4_weather_nature_8",
@@ -14214,29 +14211,30 @@
       },
       {
         "id": "T2-G3-INGI-FAMILY-08",
-        "question": "I like sunny days because I can ________.",
+        "question": "What does Can ask for in the dinner conversation?",
         "choices": [
-          "swim in the sea",
-          "wear my winter coat",
-          "make a snowman"
+          "Some water.",
+          "Some bread.",
+          "A book."
         ],
         "correctAnswer": 0,
-        "explanation": "Güneşli günde denize girip yüzmek mümkün olabilir. Kardan adam yapmak karlı hava gerektirir.",
-        "image": null,
+        "explanation": "Can “Can I have some water, please?” diyor. Some water biraz su, please lütfen demektir.",
+        "image": "images/tests/g3-family-request-at-dinner-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu4_weather_nature_9",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "At dinner. Can: Can I have some water, please?. Mum: Of course.. Can: Thank you!."
       },
       {
         "id": "T2-G3-INGI-FAMILY-09",
-        "question": "Which color is a leaf (yaprak) in spring?",
+        "question": "A: Could you give me a hand with the table? B: _____.",
         "choices": [
-          "Black",
-          "Green",
-          "White"
+          "It is a red table.",
+          "No problem!",
+          "I am ten."
         ],
         "correctAnswer": 1,
-        "explanation": "İlkbaharda açan pek çok yaprak green, yani yeşildir. Black siyah, white beyazdır.",
+        "explanation": "“Give me a hand” yardım etmek anlamında kullanılır. “No problem!” (Sorun değil!) yardım isteğine olumlu cevap verir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu4_weather_nature_10",
@@ -14244,18 +14242,19 @@
       },
       {
         "id": "T2-G3-INGI-FAMILY-10",
-        "question": "What is the correct translation for 'Göl' in an English story?",
+        "question": "Which sentence describes Lina’s chess record from Monday to Friday?",
         "choices": [
-          "Dictionary",
-          "Window",
-          "Lake"
+          "She never plays chess.",
+          "She plays chess every day.",
+          "She plays chess on three days."
         ],
         "correctAnswer": 2,
-        "explanation": "“Göl” sözcüğünün İngilizce karşılığı “Lake”dır.",
-        "image": null,
+        "explanation": "Mon (Pzt), Wed (Çrş), Fri (Cuma) satırlarında Yes. Üç gün satranç oynamış, diğer iki gün oynamamış. Every day her gün demektir.",
+        "image": "images/tests/g3-family-frequency-check-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Lina’s hobbies. Day, Play chess. Mon, Yes. Tue, No. Wed, Yes. Thu, No. Fri, Yes."
       }
     ]
   },
