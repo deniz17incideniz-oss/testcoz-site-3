@@ -19,14 +19,14 @@ const sets = {
     "3": [
       "g3-number1-ordered-number-cards.svg",
       "Kartları sıralama. Kart, Sayı. A, 465. B, 456. C, 405.",
-      "B",
-      "Yüzler basamaklarının hepsi 4"
+      "C → B → A",
+      "405 en küçük sayıdır"
     ],
     "4": [
       "g3-number1-odd-even-pair.svg",
       "Noktaları ikili gruplandır. A: 4 ikili grup, dışarıda nokta yok. B: 3 ikili grup ve tek başına bir nokta. C: 3 ikili grup, dışarıda nokta yok.",
-      "B",
-      "B’de üç ikili grup ve bir eşleşmeyen nokta var: 7 tek sayıdır"
+      "B grubunda 7",
+      "B’de üç ikili grup ve bir eşleşmeyen nokta var"
     ],
     "5": [
       "g3-number1-growing-by-three.svg",
@@ -63,8 +63,8 @@ const sets = {
     "2": [
       "g3-number1-round-hundred.svg",
       "Yüzlükler arasında. Eş aralıklı çizgiler soldan sağa: 500, 520, 540, 560, 580, 600. K noktası soldan 4. işaretin üzerinde.",
-      "600",
-      "K 560’ı gösteriyor"
+      "600’e 40 birim",
+      "Çizgiler yirmişer artıyor"
     ],
     "3": [
       "g3-number1-backward-nine.svg",

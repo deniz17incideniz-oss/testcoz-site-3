@@ -24,7 +24,7 @@ const sets = {
   },
   zor: {
     1: [original('zor',2), /L dört eş parçalı, ikisi boyalı/, 'K ile L', 'dört çeyrek ederek bütünü'],
-    3: ['g2-num2-exact-price.svg', /Mert’te 1 TL ve iki 25 kuruş/, 'Mert', '1 TL 50 kuruş'],
+    3: ['g2-num2-exact-price.svg', /Mert’te 1 TL ve iki 25 kuruş/, "Mert, toplam 150 kuruşla", "1 TL 100 kuruştur"],
     4: [original('zor',5), /8’e yakın/, '8’e çeyrek var.', 'Saat 7.45'],
     6: ['g2-num2-equal-offset.svg', /B şeridi 5 ile 10/, 'Boyları eşittir.', '10 − 5 = 5 cm'],
     7: [original('zor',8), /Ölçülen uzunluk 24 cm/, 'İki tahmin ölçüme eşit uzaklıktadır.', 'Farklar eşit'],

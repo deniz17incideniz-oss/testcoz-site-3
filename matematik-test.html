@@ -1,117 +1,160 @@
-<!DOCTYPE html><html><head>
+<!DOCTYPE html><html lang="tr"><head>
 
   <meta charset="UTF-8">
-  <title>TestÇöz</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İlkokul Matematik Testleri | TestÇöz</title>
+  <meta name="description" content="1, 2, 3 ve 4. sınıf matematik testlerinden sınıfını seç. Konu ve zorluk düzeyine göre çalış, çözümleri incele.">
 
-  <style>
-    body {
-      font-family: Arial;
-      background: #f3f4f6;
-      padding: 20px;
-    }
+  <link rel="canonical" href="https://testcoz.pro/matematik-test.html">
 
-    /* 2 sütun */
-    .grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 20px;
-    }
 
-    /* soru kartı */
-    .question {
-      background: white;
-      padding: 15px;
-      border-radius: 12px;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
-    }
 
-    /* görseller küçült */
-    .question img {
-      max-width: 100%;
-      height: auto;
-      border-radius: 8px;
-      margin: 10px 0;
-    }
-
-    /* şık buton */
-    .option {
-      display: block;
-      width: 100%;
-      margin: 6px 0;
-      padding: 10px;
-      border: none;
-      border-radius: 8px;
-      background: #e5e7eb;
-      cursor: pointer;
-      text-align: left;
-    }
-
-    .option:hover {
-      background: #c7d2fe;
-    }
-
-    .correct {
-      background: #4ade80 !important;
-    }
-
-    .wrong {
-      background: #f87171 !important;
-    }
-
-    button.finish {
-      margin-top: 20px;
-      padding: 12px 20px;
-      border: none;
-      border-radius: 10px;
-      background: #3b82f6;
-      color: white;
-      cursor: pointer;
-    }
-  </style>
+    <link rel="icon" type="image/png" href="/logo.png">
+  <link rel="apple-touch-icon" href="/logo.png">
+  <link rel="stylesheet" href="css/style.css">
 <meta name="robots" content="noindex, follow"></head>
 
-<body>
+<body data-page="math-overview"><a class="skip-link" href="#main-content">İçeriğe geç</a>
 
-  <h1>TestÇöz</h1>
+  <!-- HEADER -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon" aria-hidden="true">T</div>
+        <span class="logo-text">Test<span>Çöz</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Ana menü"><a href="/index.html#siniflar">Test Çöz</a><a href="/ogren/index.html">Öğrenme Atölyesi</a><a href="/calisma-kagitlari.html">Çalışma Kâğıtları</a><a href="/panel.html">Gelişimim</a><a href="/rehber/index.html">Rehberler</a><a href="/giris.html" class="nav-account">Giriş Yap</a></nav>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menüyü aç/kapat" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
 
-  <div class="grid" id="test"></div>
+  <nav class="mobile-nav" id="mobileMenu" aria-label="Mobil menü"><a href="/index.html#siniflar">Test Çöz</a><a href="/ogren/index.html">Öğrenme Atölyesi</a><a href="/calisma-kagitlari.html">Çalışma Kâğıtları</a><a href="/panel.html">Gelişimim</a><a href="/rehber/index.html">Rehberler</a><a href="/giris.html" class="nav-account">Giriş Yap</a>
+    <a href="index.html">Ana Sayfa</a>
+    <a href="sinif-1.html">1. Sınıf</a>
+    <a href="sinif-2.html">2. Sınıf</a>
+    <a href="sinif-3.html">3. Sınıf</a>
+    <a href="sinif-4.html">4. Sınıf</a>
+    <a href="veli.html">Veliler için</a>
+    <a href="hakkimizda.html">Hakkımızda</a>
+    <a href="iletisim.html">İletişim</a>
+  </nav>
 
-  <button class="finish" onclick="finish()">Testi Bitir</button>
+  <main id="main-content">
 
-  <div id="result"></div>
+    <!-- BREADCRUMB -->
+    <div class="container">
+      <nav class="breadcrumb" id="breadcrumb" aria-label="Sayfa yolu">
+        <a href="index.html">Ana Sayfa</a>
+        <span class="breadcrumb-sep">›</span>
+        <span class="breadcrumb-current" id="breadcrumbCurrent">Matematik</span>
+      </nav>
+    </div>
 
-  <script>
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="container">
+        <h1 id="pageHeroTitle">Matematik testleri</h1>
+        <p id="pageHeroSub">Sınıfını seç, sonra çalışmak istediğin konuyu bul.</p>
+      </div>
+    </section>
 
-    /* BURAYA WORD'DEN GELEN İÇERİK */
-    const raw = `BURAYA WORD HTML GELİCEK`;
+    <!-- SUBJECT GRID -->
 
-    /* basit parse (geliştireceğiz sonra) */
-    const questions = raw.split("<p>").filter(x => x.trim() !== "");
 
-    const container = document.getElementById("test");
+    <!-- SINIF SEÇİMİ (DİĞER SINIFLAR) -->
+    <section class="section-sm bg-gray">
+      <div class="container">
+        <h2 style="margin-bottom: 24px; text-align:center;">Kaçıncı sınıftasın?</h2>
+        <div class="class-grid">
+          <a class="class-card" href="ders/1-sinif-matematik.html" data-class="1" aria-label="1. sınıf matematik testleri">
+            <span class="class-card-emoji" aria-hidden="true">🌱</span>
+            <div class="class-card-title">1. Sınıf</div>
+            <div class="class-card-subtitle">Matematik</div>
+          </a>
+          <a class="class-card" href="ders/2-sinif-matematik.html" data-class="2" aria-label="2. sınıf matematik testleri">
+            <span class="class-card-emoji" aria-hidden="true">🌿</span>
+            <div class="class-card-title">2. Sınıf</div>
+            <div class="class-card-subtitle">Matematik</div>
+          </a>
+          <a class="class-card" href="ders/3-sinif-matematik.html" data-class="3" aria-label="3. sınıf matematik testleri">
+            <span class="class-card-emoji" aria-hidden="true">🌳</span>
+            <div class="class-card-title">3. Sınıf</div>
+            <div class="class-card-subtitle">Matematik</div>
+          </a>
+          <a class="class-card" href="ders/4-sinif-matematik.html" data-class="4" aria-label="4. sınıf matematik testleri">
+            <span class="class-card-emoji" aria-hidden="true">🎓</span>
+            <div class="class-card-title">4. Sınıf</div>
+            <div class="class-card-subtitle">Matematik</div>
+          </a>
+        </div>
+        <section class="study-content">
+          <h2>Bir soruyu birlikte çözelim</h2>
+          <p>Bir kutuda 8 kırmızı, 5 mavi kalem var. Kırmızı kalemler mavi kalemlerden kaç tane fazla?</p>
+          <details><summary>Çözümü göster</summary>
+            <p>Her mavi kalemin yanına bir kırmızı kalem koy. Beş çift olur. Geriye eşleşmeyen üç kırmızı kalem kalır. Farkı bulmak için 8’den 5 çıkarırız. Sonuç 3’tür.</p>
+            <p>Şimdi soruyu değiştir. Kutuda toplam kaç kalem var? Bu kez iki grubu birleştirirsin. 8 + 5 = 13 kalem eder.</p>
+          </details>
+        </section>
+      </div>
+    </section>
 
-    questions.forEach((q, i) => {
-      const div = document.createElement("div");
-      div.className = "question";
-      div.innerHTML = "<b>" + (i + 1) + ". Soru</b><br>" + q;
+  </main>
 
-      // demo şıklar (geçici)
-      ["A", "B", "C", "D"].forEach((s) => {
-        const btn = document.createElement("button");
-        btn.className = "option";
-        btn.innerText = s + ") seçenek";
-        btn.onclick = () => btn.classList.add("correct");
-        div.appendChild(btn);
-      });
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon" aria-hidden="true">T</div>
+            <span class="logo-text">Test<span>Çöz</span></span>
+          </a>
+          <p>1–4. sınıf öğrencileri için ücretsiz konu testleri.</p>
+        </div>
+        <div class="footer-col">
+          <h2>Sınıflar</h2>
+          <ul>
+            <li><a href="sinif-1.html">1. Sınıf</a></li>
+            <li><a href="sinif-2.html">2. Sınıf</a></li>
+            <li><a href="sinif-3.html">3. Sınıf</a></li>
+            <li><a href="sinif-4.html">4. Sınıf</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Sayfalar</h2>
+          <ul>
+            <li><a href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a href="veli.html">Veliler için</a></li>
+            <li><a href="iletisim.html">İletişim</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Yasal</h2>
+          <ul>
+            <li><a href="gizlilik-politikasi.html">Gizlilik Politikası</a></li>
+            <li><a href="kullanim-sartlari.html">Kullanım Şartları</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 TestÇöz. Tüm hakları saklıdır.</p>
+        <div class="footer-bottom-links">
+          <a href="gizlilik-politikasi.html">Gizlilik</a>
+          <a href="kullanim-sartlari.html">Şartlar</a>
+          <a href="iletisim.html">İletişim</a>
+        </div>
+      </div>
+    <p class="footer-note">1–4. sınıf öğrencileri için seviyeli ve açıklamalı ilkokul testleri. testcoz.pro, Millî Eğitim Bakanlığı’nın resmî sitesi değildir.</p></div>
+  </footer>
 
-      container.appendChild(div);
-    });
+  <script src="js/utils.js?v=20260630-2"></script>
 
-    function finish() {
-      document.getElementById("result").innerHTML = "Test tamamlandı";
-    }
 
-  </script>
+  <script src="js/main.js?v=20260630" defer=""></script>
+
+
 
 
 

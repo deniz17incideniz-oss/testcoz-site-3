@@ -125,8 +125,8 @@ const sets = {
     "7": [
       "g3-classroom-finish-class-steps.svg",
       "On the board. 1. Work in pairs. 2. Match the words. 3. Spell the word.",
-      "Spell the word.",
-      "Kelimeleri eşleştirme ikinci adımdır"
+      "Work in pairs, then spell the word.",
+      "Eşleştirme ikinci adım"
     ],
     "9": [
       "g3-classroom-weather-and-season.svg",

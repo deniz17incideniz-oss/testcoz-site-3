@@ -20,7 +20,7 @@ const sets = {
     6: ['g2-data-two-days-make-ten.svg', /Çarşamba 4, Perşembe 5/, 'Salı ve çarşamba', '6 + 4 = 10'],
     7: [original('orta',8), /Bir nokta, iki öğrenci/, '4', '10 − 6 = 4'],
     8: ['g2-data-missing-vote-count.svg', /Mendil Kapmaca boş, Toplam 12/, '4', '12 − 8 = 4'],
-    9: [original('orta',10), /B kutusunda 6 kalem ve 4 silgi/, 'B', 'ikisi de yeter'],
+    9: [original('orta',10), /B kutusunda 6 kalem ve 4 silgi/, "B kutusu, 10 eşya", "A’da yalnız üç silgi, C’de yalnız beş kalem var"],
   },
   zor: {
     1: [original('zor',2), /Seksek 6 ve 6/, 'Seksek', 'Yalnız Seksek’in oy sayıları eşit'],

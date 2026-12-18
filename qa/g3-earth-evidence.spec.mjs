@@ -31,8 +31,8 @@ const sets = {
     "8": [
       "g3-earth-stone-use.svg",
       "Sınıf sergisi kayıtları. A: Kuvars: mineral örneği B: Mermer: yapı kaplaması örneği C: Kabuk izi: fosil sergisi",
-      "B",
-      "B satırındaki mermer örneği yapı kaplaması olarak belirtilmiş"
+      "B kaydında mermeri",
+      "Yapı kaplaması bilgisi B satırındadır"
     ],
     "9": [
       "g3-earth-simple-stages.svg",

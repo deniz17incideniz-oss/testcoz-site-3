@@ -358,6 +358,7 @@
     renderPurpose();
     if (!learningMode && window.TestCozFavorites) {
       const favoriteBox = document.createElement('section');
+      favoriteBox.className = "test-favorite-slot";
       favoriteBox.setAttribute('aria-label', 'Test favorileri');
       document.getElementById('testPurposeBox').after(favoriteBox);
       window.TestCozFavorites.start({container:favoriteBox, current:test});

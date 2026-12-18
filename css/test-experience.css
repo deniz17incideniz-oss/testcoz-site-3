@@ -64,3 +64,11 @@ body[data-page="test"] .result-stat-lbl { color: #344b6c; }
 #resultArea .result-stats{gap:10px}
 #resultArea .result-emoji{line-height:1;margin:0}
 #resultArea .result-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+/* Keep progress and question controls still while the favorites session loads. */
+.test-favorite-slot { min-block-size: 3.875rem; }
+@media (max-width: 640px) {
+  .test-favorite-slot { min-block-size: 5.5rem; }
+}
+@media (max-width: 350px) {
+  .test-favorite-slot { min-block-size: 7.625rem; }
+}

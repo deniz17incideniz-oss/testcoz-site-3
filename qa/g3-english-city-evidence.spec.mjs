@@ -43,8 +43,8 @@ const sets = {
     "9": [
       "g3-city-food-cafe-order-note.svg",
       "Café order. Lina: soup Efe: sandwich Both: water.",
-      "Water.",
-      "Notta “Both: water” yazıyor"
+      "They want water.",
+      "“Both” ikisi de demektir"
     ]
   },
   "orta": {
