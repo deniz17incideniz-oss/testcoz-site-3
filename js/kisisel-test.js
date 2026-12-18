@@ -91,13 +91,17 @@
     resultArea.innerHTML = '<div class="result-card"><div class="result-score">%' + percentage + '</div><div class="result-label">Kişiye özel çalışmanı tamamladın.</div><div class="result-stats"><div class="result-stat"><div class="result-stat-val val-correct">' + correct + '</div><div class="result-stat-lbl">Doğru</div></div><div class="result-stat"><div class="result-stat-val val-wrong">' + wrong + '</div><div class="result-stat-lbl">Yanlış</div></div><div class="result-stat"><div class="result-stat-val val-empty">' + empty + '</div><div class="result-stat-lbl">Boş</div></div></div><div class="result-actions"><a href="panel.html" class="btn btn-primary">Panele Dön</a><button type="button" class="btn btn-outline" id="restartTest">Tekrar Çöz</button></div></div>' + reviews;
     resultArea.insertAdjacentHTML("afterbegin", '<div id="personalSaveStatus" class="result-save-note" role="status">Sonuç kaydı kontrol ediliyor…</div>');
     const saveStatus = document.getElementById("personalSaveStatus");
-    fetch("/api/save-test-result", {
+    const submittedAnswers = answers.slice();
+    import("./result-version.js").then(({ resultVersion }) => resultVersion(test.questions))
+      .then(version => fetch("/api/save-test-result", {
       method: "POST",
       headers: { "Content-Type": "application/json", Accept: "application/json" },
-      body: JSON.stringify({ personalTestId: test.id, questionIds: test.questions.map(function (q) { return q.id; }), answers })
-    }).then(async function (response) {
+      body: JSON.stringify({ personalTestId: test.id, questionIds: test.questions.map(function (q) { return q.id; }), answers: submittedAnswers, resultVersion: version })
+    })).then(async function (response) {
       const result = await response.json().catch(function () { return null; });
-      if (response.status === 401) {
+      if (response.status === 409 && result?.code === "CONTENT_CHANGED") {
+        saveStatus.textContent = "Sorular güncellendi. Cevapların yeni sorularla karışmaması için bu sonuç kaydedilmedi. Sayfayı yenileyebilirsin.";
+      } else if (response.status === 401) {
         saveStatus.textContent = "Oturumunuz sona erdi. Sonuç kaydı doğrulanamadı; devam etmek için yeniden giriş yapabilirsiniz.";
       } else if (!response.ok || !result || result.success !== true) {
         saveStatus.textContent = "Sonucunuz ekranda gösterildi. Kalıcı kayıt doğrulanamadı; bilgilerinizi panelinizden kontrol edebilirsiniz.";

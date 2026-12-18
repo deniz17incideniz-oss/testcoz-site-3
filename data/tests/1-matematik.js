@@ -335,3 +335,74 @@
 
   window.TESTCOZ_TESTS = (window.TESTCOZ_TESTS || []).concat(tests);
 })();
+
+// Reviewed items keyed by stable test slug and one-based question number.
+(function () {
+  const revisions = {
+    "1-sinif-matematik-sayilar-ve-nicelikler-kolay-test-1": {
+      10: {"explanation":"İki dörtlük grubu birleştirince 8 top olur. Tek topu da sayınca 9 top buluruz.","imageAlt":"Gruplardaki nesne sayıları sırasıyla 4, 4, 1."},
+    },
+    "1-sinif-matematik-uzunluk-ve-kutle-olcme-zor-test-1": {
+      3: {"explanation":"Ölçüm tahminden büyük. 7 silgiden 9 silgiye ulaşmak için 2 silgi daha gerekir."},
+    },
+    "1-sinif-matematik-paralarimiz-kolay-test-1": {
+      5: {"explanation":"20 TL iki tane 10 TL eder. Bu yüzden 20 TL olan kartın değeri daha büyüktür.","imageAlt":"Para kartları soldan sağa 10, 20 TL."},
+    },
+    "1-sinif-matematik-paralarimiz-zor-test-1": {
+      4: {"explanation":"İki kart da 10 TL değerinde. İki onluğu birleştirince 20 TL elde ederiz."},
+      5: {"explanation":"İki tane 5 TL kartını birleştir. 5 + 5 = 10 TL olur. Tek kart kullanırsan 5 TL eksik kalır.","imageAlt":"Para kartları soldan sağa 5, 5, 10 TL."},
+      8: {"explanation":"İki küçük kartın toplamı 50 + 50 = 100 TL olur. Kart sayıları farklı olsa da değerler eşittir."},
+    },
+    "1-sinif-matematik-toplama-ve-cikarma-kolay-test-1": {
+      4: {"explanation":"İki grupta da 6 parça var. Hepsini bulmak için 6 + 6 = 12 işlemini yaparız."},
+      6: {"explanation":"Kuşların yediği 4 yemi toplamdan çıkarırız. 15 − 4 = 11 yem kalır."},
+    },
+    "1-sinif-matematik-toplama-ve-cikarma-orta-test-1": {
+      1: {"explanation":"Önce bulduğu taşları ekleriz. 8 + 5 = 13 taş olur. Verdiği 2 taşı çıkarınca 11 taş kalır."},
+      3: {"explanation":"Önce inenleri çıkarırız. 14 − 4 = 10 yolcu kalır. Binenleri ekleyince 10 + 3 = 13 olur."},
+      5: {"explanation":"7’den sonra 8, 9, 10, 11, 12 diye say. Beş adım ilerledin. Eksik sayı 5 olur."},
+      6: {"explanation":"Ödünç verilenlerle kitap sayısı 18 − 7 = 11 olur. Geri gelen 2 kitapla 13 kitaba ulaşırız."},
+      8: {"explanation":"Sol taraf 5 + 4 = 9 eder. Sağda 3 var. İki tarafı eşitlemek için 9 − 3 = 6 ekleriz."},
+      9: {"explanation":"İlk gruptan sonra dışarıda 16 − 5 = 11 civciv kalır. 2 civciv daha girince dışarıda 9 kalır."},
+      10: {"explanation":"İleri giderken toplarız, 10 + 4 = 14 olur. Geri dönerken çıkarırız, 14 − 3 = 11 olur."},
+    },
+    "1-sinif-matematik-toplama-ve-cikarma-zor-test-1": {
+      1: {"explanation":"Önce kazanılan puanları topla. 7 + 5 = 12 puan eder. Silinen 3 puanı çıkarınca 9 kalır."},
+      2: {"explanation":"İki kutunun toplamı 16 boncuk. İlk kutudaki 9 boncuğu çıkarınca diğer kutuya 7 boncuk kalır."},
+      3: {"explanation":"Rafta 13 kitaptan 8 tanesi kaldı. Eksilen kitapları bulmak için 13 − 8 = 5 işlemini yaparız."},
+      5: {"explanation":"Önce toplamı bul. 8 + 4 = 12 eder. 15 ile 12 arasındaki fark 3 olduğu için 15 − 3 yazmalısın."},
+      6: {"explanation":"İki seferde 6 + 5 = 11 bilye çıktı. Başlangıçtaki 20 bilyeden 11 çıkarınca 9 bilye kalır."},
+      8: {"explanation":"Önce üç grubu birleştir. 4 + 7 + 5 = 16 oyuncak olur. Alınan 6 oyuncağı çıkarınca 10 kalır.","imageAlt":"1. raf 4, 2. raf 7, 3. raf 5."},
+    },
+    "1-sinif-matematik-geometrik-sekiller-kolay-test-1": {
+      10: {"explanation":"Üçgenin üç köşesi vardır. Kare ve dikdörtgende dört köşe vardır. Çemberin köşesi yoktur."},
+    },
+    "1-sinif-matematik-geometrik-sekiller-orta-test-1": {
+      8: {"explanation":"Üçgenin çevresinde üç düz kenar sayarız. Bu yüzden üç kenarlı şekillerle aynı gruba girer."},
+    },
+    "1-sinif-matematik-veriye-dayali-arastirma-kolay-test-1": {
+      8: {"explanation":"İki renkteki topları birlikte sayarız. 3 kırmızı ve 5 yeşil top toplam 8 top eder.","imageAlt":"Kırmızı 3, Yeşil 5."},
+    },
+    "1-sinif-matematik-veriye-dayali-arastirma-orta-test-1": {
+      2: {"explanation":"Farkı bulmak için daha az seçilenin sayısını büyük sayıdan çıkarırız. 6 − 3 = 3 seçim.","imageAlt":"Masal 6, Şiir 3, Bilgi 5."},
+      4: {"explanation":"İki meyvenin çizgilerini bir arada sayarız. 7 çizgiye 5 çizgi ekleyince 12 çizgi olur."},
+      5: {"explanation":"Yalnız otobüs ve bisiklet oylarını toplarız. 7 + 6 = 13 oy eder.","imageAlt":"Otobüs 7, Yürüyüş 4, Bisiklet 6."},
+      7: {"explanation":"Mavi ve sarı yıldızları eşleştirince 5 çift oluşur. Mavi sütunda 8 − 5 = 3 yıldız artar."},
+    },
+    "1-sinif-matematik-veriye-dayali-arastirma-zor-test-1": {
+      1: {"explanation":"İki oyunun oylarını önce topla. 8 + 7 = 15 eder. Sekseğin 5 oyunu çıkarınca fark 10 olur."},
+      2: {"explanation":"En büyük sayı 9, en küçük sayı 6. Bu iki günün farkını 9 − 6 = 3 işlemiyle buluruz.","imageAlt":"Pzt 6, Salı 9, Çrş 7."},
+      4: {"explanation":"A için 4 okuma var. B için 7 okuma var. Eşitlik için A’ya 7 − 4 = 3 okuma eklenmelidir."},
+      5: {"explanation":"A ile C toplam 5 + 6 = 11 işarettir. B için 8 işaret var. Aralarındaki fark 11 − 8 = 3 olur.","imageAlt":"A 5, B 8, C 6."},
+    },
+  };
+  for (const test of window.TESTCOZ_TESTS) {
+    const items = revisions[test.slug];
+    if (!items) continue;
+    for (const [number, edit] of Object.entries(items)) {
+      const question = test.questions[Number(number) - 1];
+      Object.assign(question, edit);
+      if (edit.choices) question.options = edit.choices.slice();
+    }
+  }
+})();

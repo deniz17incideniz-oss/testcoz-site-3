@@ -74,7 +74,7 @@ const sets = {
     ],
     "5": [
       "g3-classroom-step-by-step.svg",
-      "Teacher’s instructions. 1. Open page 24. 2. Circle the word. 3. Colour the picture..",
+      "Teacher’s instructions. 1. Open page 24. 2. Circle the word. 3. Colour the picture.",
       "Circle the word.",
       "Sıralı yönergede sayfayı açmak birinci, kelimeyi daire içine almak ikinci adım"
     ],
@@ -124,7 +124,7 @@ const sets = {
     ],
     "7": [
       "g3-classroom-finish-class-steps.svg",
-      "On the board. 1. Work in pairs. 2. Match the words. 3. Spell the word..",
+      "On the board. 1. Work in pairs. 2. Match the words. 3. Spell the word.",
       "Spell the word.",
       "Kelimeleri eşleştirme ikinci adımdır"
     ],

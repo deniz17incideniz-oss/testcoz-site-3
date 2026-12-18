@@ -68,7 +68,7 @@ const sets = {
     ],
     "7": [
       "g3-habitat-protect-paths.svg",
-      "Benzer iki bahçe yolu. A: Patikada kal levhası var. Yol yanında çiçekler var.. B: Patikada kal levhası yok. Yol yanında çiçekler var..",
+      "Benzer iki bahçe yolu. A: Patikada kal levhası var. Yol yanında çiçekler var.. B: Patikada kal levhası yok. Yol yanında çiçekler var.",
       "Patika levhası olan ve olmayan benzer iki yerde aynı sürede ezilen çiçekleri kaydetmek",
       "Görselde iki yerde de yol kenarında çiçek var, ama yalnız A’da levha var"
     ],

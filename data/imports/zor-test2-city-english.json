@@ -21,7 +21,7 @@
     "correctAnswer": 0,
     "explanation": "Ada olives (zeytin) için “No, we haven’t.”, cheese (peynir) için “Yes, we have.” diyor. Peynir var, zeytin yok.",
     "image": "images/tests/g3-city-food-can-have-olives-zor-test-2.svg",
-    "imageAlt": "At breakfast. Can: Have we got any olives?. Ada: No, we haven’t.. Can: Have we got any cheese?. Ada: Yes, we have.."
+    "imageAlt": "At breakfast. Can: Have we got any olives?. Ada: No, we haven’t.. Can: Have we got any cheese?. Ada: Yes, we have."
   },
   "T2-G3-INGI-LIFEIN-03": {
     "question": "A: Dinner is ready! B: Great! What’s for dinner? A: _____.",

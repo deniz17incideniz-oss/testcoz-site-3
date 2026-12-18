@@ -1,5 +1,6 @@
 import { test, expect } from '@playwright/test';
 import crypto from 'node:crypto';
+import { resultVersion } from "../js/result-version.js";
 import saveResult from '../api/save-test-result.js';
 import { signSession } from '../api/_lib/security.js';
 import { loadTests } from '../api/_lib/test-data.js';
@@ -17,6 +18,7 @@ function response() {
 }
 async function submit(body, user = account) {
   const {out,res} = response();
+  body = {resultVersion:await resultVersion(baseTest.questions), ...body};
   const token = signSession(user, process.env.JWT_SECRET);
   await saveResult({method:'POST',headers:{origin:'https://testcoz.pro',cookie:`testcoz_session=${encodeURIComponent(token)}`,'x-forwarded-for':crypto.randomUUID()},body,socket:{}},res);
   return out;
@@ -73,5 +75,18 @@ test('changed session cannot save a resumed result', async()=>{
   const answers=baseTest.questions.map(q=>q.correctAnswer);
   const rejected=await submit({testSlug:baseTest.slug,answers,resumeScope:'X'.repeat(43)});
   expect(rejected.status).toBe(409);
+  expect(writes).toBe(0);
+});
+
+test('old tabs and changed options cannot be saved against a new answer key', async()=>{
+  const answers=baseTest.questions.map(q=>q.correctAnswer);
+  const changed=baseTest.questions.map((q,i)=>i===0?{...q,choices:[...q.choices].reverse()}:q);
+  for(const version of [undefined,await resultVersion(changed)]){
+    for(const target of [{testSlug:baseTest.slug},{personalTestId:personalId,questionIds:ids}]){
+      const result=await submit({...target,answers,resultVersion:version});
+      expect(result.status).toBe(409);
+      expect(result.body.code).toBe('CONTENT_CHANGED');
+    }
+  }
   expect(writes).toBe(0);
 });

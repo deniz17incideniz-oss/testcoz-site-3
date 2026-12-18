@@ -229,3 +229,127 @@
   }
   window.TESTCOZ_TESTS=(window.TESTCOZ_TESTS||[]).concat(tests);
 })();
+
+// Reviewed items keyed by stable test slug and one-based question number.
+(function () {
+  const revisions = {
+    "1-sinif-ingilizce-numbers-kolay-test-1": {
+      1: {"question":"Elif “one star” dedi. Defterine kaç yıldız çizersin?","explanation":"“One” bir demektir. Tek bir yıldız çizdiğinde görev biter."},
+      2: {"question":"“Two” yazan karta her kutu için bir pul koy. Kaç pul gerekir?","explanation":"Kartta iki kutu var. Her kutuya bir pul koyarsan iki pul kullanırsın.","visual":{"type":"countFrame","title":"Pul kutuları","data":{"count":2,"empty":true}},"imageAlt":"Yan yana iki boş kutu."},
+      3: {"question":"“Two, three, four” sayışmasında ortadaki sayı kaçtır?","explanation":"Ortadaki sözcük “three” olur. İki ile dört arasındaki sayı üçtür."},
+      4: {"question":"Tom “four balls” istiyor. Sepete kaç top koyarsın?","explanation":"“Balls” topları anlatır. Kaç tane istendiğini “four”, yani dört söyler."},
+      5: {"question":"Boncukların sayısını İngilizce söyle.","explanation":"Beş boncuk var. Birden başlayarak “one, two, three, four, five” diye sayarız.","choices":["one","two","five"],"correctAnswer":2,"visual":{"type":"countFrame","title":"Boncuklar","data":{"count":5,"empty":false}},"imageAlt":"Tek sırada 5 boncuk."},
+      6: {"question":"“Five” dedikten sonra bir adım daha say. Hangi sözcüğü söylersin?","explanation":"“Five” beştir. Bir adım daha sayınca altıya, yani “six” sözcüğüne ulaşırız.","choices":["four","six","seven"],"correctAnswer":1},
+      7: {"question":"İki sıradaki pulları birlikte say. Hangi İngilizce kartı seçersin?","explanation":"Üstte beş, altta iki pul var. Beşin üzerine iki sayınca yedi olur. Yedi İngilizcede “seven”dır.","choices":["seven","five","two"],"correctAnswer":0,"visual":{"type":"countFrame","title":"Pullar","data":{"count":7,"empty":false}},"imageAlt":"Üst sırada 5, alt sırada 2 pul."},
+      8: {"question":"“Seven, ___, nine” dizisinde hangi sayı saklı?","explanation":"“Seven” yedi, “nine” dokuzdur. Aradaki sekizi “eight” diye söyleriz.","choices":["six","eight","ten"],"correctAnswer":1},
+      9: {"question":"“Ten” sayısına gelmeden hemen önce hangi sözcüğü söylersin?","explanation":"Saymanın sonunda “eight, nine, ten” deriz. Onun hemen öncesindeki sayı dokuzdur.","choices":["one","nine","eight"],"correctAnswer":1},
+      10: {"question":"İki sırayı da sayan Ada hangi İngilizce sayıda durur?","explanation":"Her sırada beş pul var. İkinci sıranın sonuna geldiğimizde on, yani “ten” deriz.","choices":["five","eight","ten"],"correctAnswer":2,"visual":{"type":"countFrame","title":"Pullar","data":{"count":10,"empty":false}},"imageAlt":"Üst sırada 5, alt sırada 5 pul."},
+    },
+    "1-sinif-ingilizce-colours-kolay-test-1": {
+      1: {"question":"Öğretmenin “red” dedi. Hangi renk kalemi uzatırsın?","explanation":"“Red” kırmızıdır. Sarı için “yellow”, mavi için “blue” denir."},
+      2: {"question":"Çantanın etiketinde “blue bag” yazıyor. Çantanın rengi ne?","explanation":"“Bag” çantayı, başındaki “blue” sözcüğü mavi rengi anlatır."},
+      3: {"question":"Sarı güneşin altına hangi renk adını yazarsın?","explanation":"Sarı için “yellow” yazılır. “Orange” turuncu, “purple” mordur.","choices":["orange","purple","yellow"],"correctAnswer":2},
+      4: {"question":"“Green leaf” sözündeki yaprağı boyamak için hangi boya gerekir?","explanation":"“Green” yeşil demektir. “Leaf” ise boyayacağımız yapraktır."},
+      6: {"question":"Mor şapkayı seçmek isteyen Ece hangi etiketi aramalı?","explanation":"Üç etikette de “hat” şapka demektir. Moru belirten sözcük “purple”dır.","choices":["blue hat","brown hat","purple hat"],"correctAnswer":2},
+      7: {"question":"“Pink” ile “white” kurdelelerden beyazı gitti. Hangi renk kaldı?","explanation":"“White” beyazdır. Geriye kalan “pink” kurdele pembedir."},
+      8: {"question":"Siyah kedi için “___ cat” yazacağım. Boşluğa ne gelir?","explanation":"“Cat” kedi demektir. Siyah rengini söylemek için önüne “black” gelir.","choices":["grey","black","white"],"correctAnswer":1},
+      9: {"question":"Bulutun rengi “white”, ağacın rengi “green”. Bulut ne renk?","explanation":"Bulutun yanında “white” yazıyor. Bu beyaz demektir. “Green” ise ağacın yeşil rengidir."},
+    },
+    "1-sinif-ingilizce-classroom-kolay-test-1": {
+      1: {"question":"Öğretmen “Open your book.” dedi. Hangi eşyayı açarsın?","explanation":"“Open” aç demektir. “Book” kitap olduğu için kitabını açarsın."},
+      3: {"question":"Bir arkadaşın “An eraser, please!” diyor. Ona ne verirsin?","explanation":"“Eraser” silgidir. Arkadaşın yazdığını silmek için silgi istiyor."},
+      4: {"question":"Düz çizgi çizeceksin. Cetvelin üstünde hangi İngilizce ad yazabilir?","explanation":"“Ruler” cetveldir. “Eraser” silgiyi, “desk” sırayı anlatır.","choices":["ruler","eraser","desk"],"correctAnswer":0},
+      5: {"question":"“Put it in your bag.” denince kalem hangi eşyanın içine konur?","explanation":"“In” içinde demektir. “Your bag” senin çantanı anlatır."},
+      6: {"question":"“Desk” etiketini sınıfta hangi eşyaya yapıştırırsın?","explanation":"“Desk” öğrencinin önünde yazı yazdığı sıradır. Pencere için “window” denir."},
+      7: {"question":"Öğretmen “___” yazan kartı tahtaya astı. Kartta ne yazıyor?","explanation":"Tahtanın İngilizcesi “board”dur. “Table” masa, “pencil” kalemdir.","choices":["board","table","pencil"],"correctAnswer":0},
+    },
+    "1-sinif-ingilizce-family-kolay-test-1": {
+      1: {"question":"Ece fotoğrafı gösterip “My mother.” diyor. Gösterdiği kişi kim?","explanation":"“My” benim, “mother” anne demektir. Ece kendi annesini gösteriyor."},
+      2: {"question":"Baban için “My ___” yazan bir kart yapıyorsun. Boşluğa ne yazarsın?","explanation":"“Father” baba demektir. “My father” dediğinde kendi babanı tanıtırsın.","choices":["grandfather","father","mother"],"correctAnswer":1},
+      7: {"question":"Resimlerde bir bebek, bir anne ve bir amca var. “Baby” hangi resme uyar?","explanation":"“Baby” henüz çok küçük olan çocuğu, yani bebeği anlatır."},
+      8: {"question":"“Family” albümüne hangi fotoğrafı koyarsın?","explanation":"“Family” aile demektir. Aile bireylerinin birlikte olduğu fotoğraf bu albüme uyar.","choices":["Okul binası","Annem, babam ve ben","Boş bir sınıf"],"correctAnswer":1},
+    },
+    "1-sinif-ingilizce-animals-kolay-test-1": {
+      1: {"question":"“Cat” kartını hangi sesle eşleştirirsin?","explanation":"“Cat” kedi demektir. Kedi miyavlar. Havlayan hayvan ise köpektir.","choices":["Miyav","Hav hav","Cik cik"],"correctAnswer":0},
+      2: {"question":"Köpeğinin kulübesine bir İngilizce etiket seç. Hangisi uygun?","explanation":"“Dog” köpek demektir. “Fish” balık, “cat” kedi için kullanılır.","choices":["fish","dog","cat"],"correctAnswer":1},
+      3: {"question":"“A bird” yazan sayfaya hangi hayvanın resmini çizersin?","explanation":"“Bird” kuştur. Kuşun gagasını, kanatlarını ve tüylerini çizebilirsin."},
+      4: {"question":"Bir balık gördün. “I see a ___.” cümlesi nasıl tamamlanır?","explanation":"“I see” görüyorum demektir. Balığı anlatmak için “fish” gerekir.","choices":["fish","bird","rabbit"],"correctAnswer":0},
+      5: {"question":"Çiftçi “cow” diyor. Hangi hayvanın yanına gidersin?","explanation":"“Cow” inek anlamına gelir. Kurbağaya “frog”, aslana “lion” deriz."},
+      6: {"question":"Oyuncak atı isteyen çocuk hangi İngilizce sözcüğü kullanır?","explanation":"Atın İngilizcesi “horse” sözcüğüdür. “Dog” köpek, “cat” kedidir.","choices":["dog","cat","horse"],"correctAnswer":2},
+      8: {"question":"“Frog” ile “bird” resimlerinden kuşu ayır. Hangi hayvan kaldı?","explanation":"“Bird” kuştur. Kuşu çıkarınca “frog”, yani kurbağa kalır."},
+      9: {"question":"Aslan maskesi takan çocuk hangi kartı taşımalı?","explanation":"“Lion” aslandır. “Duck” ördek ve “fish” balık maskesi için kullanılır.","choices":["fish","duck","lion"],"correctAnswer":2},
+      10: {"question":"“Duck” diyen arkadaşın hangi oyuncağı arıyor?","explanation":"“Duck” ördektir. Kedinin adı “cat”, kurbağanın adı ise “frog”dur."},
+    },
+    "1-sinif-ingilizce-greetings-orta-test-1": {
+      7: {"explanation":"See you yeniden görüşme dileğidir. “See you tomorrow” ifadesini “Yarın görüşürüz” diye okuyabilirsin."},
+    },
+    "1-sinif-ingilizce-numbers-orta-test-1": {
+      2: {"explanation":"One birden sonra two iki gelir. “one, two” ifadesini “bir, iki” diye okuyabilirsin."},
+      5: {"explanation":"Five sözcüğü beş sayısını anlatır. “five fingers” ifadesini “beş parmak” diye okuyabilirsin."},
+      8: {"explanation":"Sekizin İngilizce adı eight’tir. “eight toys” ifadesini “sekiz oyuncak” diye okuyabilirsin."},
+    },
+    "1-sinif-ingilizce-numbers-zor-test-1": {
+      7: {"explanation":"5 + 2 = 7, seven yedi demektir. “seven fingers” ifadesini “yedi parmak” diye okuyabilirsin."},
+    },
+    "1-sinif-ingilizce-colours-orta-test-1": {
+      2: {"explanation":"Blue mavi anlamına gelir. “blue sky” ifadesini “mavi gökyüzü” diye okuyabilirsin."},
+      4: {"explanation":"Green yeşil demektir. “green leaf” ifadesini “yeşil yaprak” diye okuyabilirsin."},
+      7: {"explanation":"Pink pembe renk demektir. “pink ribbon” ifadesini “pembe kurdele” diye okuyabilirsin."},
+      8: {"explanation":"Black siyah, white beyaz demektir. “black bag” ifadesini “siyah çanta” diye okuyabilirsin."},
+      9: {"explanation":"White beyaz anlamına gelir. “white paper” ifadesini “beyaz kâğıt” diye okuyabilirsin."},
+    },
+    "1-sinif-ingilizce-colours-zor-test-1": {
+      2: {"explanation":"Blue mavi, bag çantadır, çanta mavi renktedir. “blue bag” ifadesini “mavi çanta” diye okuyabilirsin."},
+      5: {"explanation":"Orange turuncu, ball top demektir. “orange ball” ifadesini “turuncu top” diye okuyabilirsin."},
+      6: {"explanation":"Purple mor, flower çiçek anlamına gelir. “purple flower” ifadesini “mor çiçek” diye okuyabilirsin."},
+      8: {"explanation":"Black siyah, cat kedi demektir. “black cat” ifadesini “siyah kedi” diye okuyabilirsin."},
+      9: {"explanation":"White beyaz, paper kâğıttır. “white paper” ifadesini “beyaz kâğıt” diye okuyabilirsin."},
+    },
+    "1-sinif-ingilizce-classroom-orta-test-1": {
+      5: {"explanation":"Bag çanta demektir. “my bag” ifadesini “çantam” diye okuyabilirsin."},
+      7: {"explanation":"Board sınıf tahtasıdır. “the board” ifadesini “tahta” diye okuyabilirsin."},
+      8: {"explanation":"Notebook defter anlamına gelir. “my notebook” ifadesini “defterim” diye okuyabilirsin."},
+      9: {"explanation":"Teacher öğretmen demektir. “our teacher” ifadesini “öğretmenimiz” diye okuyabilirsin."},
+      10: {"explanation":"Student öğrenci anlamına gelir. “a student” ifadesini “bir öğrenci” diye okuyabilirsin."},
+    },
+    "1-sinif-ingilizce-classroom-zor-test-1": {
+      1: {"explanation":"Close kapatmak, book kitap demektir. “Close your book” ifadesini “Kitabını kapat” diye okuyabilirsin."},
+      7: {"explanation":"Look at bak, board tahta demektir. “Look at the board” ifadesini “Tahtaya bak” diye okuyabilirsin."},
+    },
+    "1-sinif-ingilizce-family-orta-test-1": {
+      1: {"explanation":"Mother anne demektir. “my mother” ifadesini “annem” diye okuyabilirsin."},
+      3: {"explanation":"Sister kız kardeş demektir. “my sister” ifadesini “kız kardeşim” diye okuyabilirsin."},
+      4: {"explanation":"Brother erkek kardeş anlamındadır. “my brother” ifadesini “erkek kardeşim” diye okuyabilirsin."},
+      5: {"explanation":"Grandmother büyükanne demektir. “my grandmother” ifadesini “büyükannem” diye okuyabilirsin."},
+      10: {"explanation":"Daughter kız evlat anlamına gelir. “my daughter” ifadesini “kızım” diye okuyabilirsin."},
+    },
+    "1-sinif-ingilizce-family-zor-test-1": {
+      2: {"explanation":"Father baba demektir. “my father” ifadesini “babam” diye okuyabilirsin."},
+      5: {"explanation":"Annenin annesi büyükanne, yani grandmother’dır. “my mother’s mother” ifadesini “annemin annesi” diye okuyabilirsin."},
+      8: {"explanation":"Family photo aile fotoğrafıdır. “family photo” ifadesini “aile fotoğrafı” diye okuyabilirsin."},
+    },
+    "1-sinif-ingilizce-animals-orta-test-1": {
+      3: {"explanation":"Bird kuş demektir. “a little bird” ifadesini “küçük bir kuş” diye okuyabilirsin."},
+      5: {"explanation":"Cow inek demektir. “a cow” ifadesini “bir inek” diye okuyabilirsin."},
+      6: {"explanation":"Horse at anlamına gelir. “a horse” ifadesini “bir at” diye okuyabilirsin."},
+      7: {"explanation":"Rabbit tavşan demektir. “a rabbit” ifadesini “bir tavşan” diye okuyabilirsin."},
+      8: {"explanation":"Frog kurbağa anlamındadır. “a frog” ifadesini “bir kurbağa” diye okuyabilirsin."},
+      9: {"explanation":"Lion aslan demektir. “a lion” ifadesini “bir aslan” diye okuyabilirsin."},
+      10: {"explanation":"Duck ördek demektir. “a duck” ifadesini “bir ördek” diye okuyabilirsin."},
+    },
+    "1-sinif-ingilizce-animals-zor-test-1": {
+      2: {"explanation":"Dog köpek, runs koşar demektir. “My dog runs” ifadesini “Köpeğim koşar” diye okuyabilirsin."},
+      5: {"explanation":"Cow inek, grass ot demektir. “The cow is eating” ifadesini “İnek yemek yiyor” diye okuyabilirsin."},
+      6: {"explanation":"Horse at, run koşmak anlamına gelir. “A horse can run” ifadesini “Bir at koşabilir” diye okuyabilirsin."},
+    },
+  };
+  for (const test of window.TESTCOZ_TESTS) {
+    const items = revisions[test.slug];
+    if (!items) continue;
+    for (const [number, edit] of Object.entries(items)) {
+      const question = test.questions[Number(number) - 1];
+      Object.assign(question, edit);
+      if (edit.choices) question.options = edit.choices.slice();
+    }
+  }
+})();

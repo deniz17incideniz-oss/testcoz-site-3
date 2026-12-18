@@ -12,7 +12,7 @@ const sets = {
     ],
     "1": [
       "g2-english-school-name-dialogue.svg",
-      "At school. Ece: Hello! My name is Ece.. Lina: Hi! I’m Lina..",
+      "At school. Ece: Hello! My name is Ece.. Lina: Hi! I’m Lina.",
       "Lina.",
       "Ece kendini tanıtıyor"
     ],
@@ -144,7 +144,7 @@ const sets = {
     ],
     "3": [
       "g2-english-school-school-names-zor-test-2.svg",
-      "At school. Lina: What’s your name?. Ada: My name is Ada.. Lina: Nice to meet you..",
+      "At school. Lina: What’s your name?. Ada: My name is Ada.. Lina: Nice to meet you.",
       "Ada.",
       "İkinci konuşma balonunda Ada kendini tanıtıyor"
     ],

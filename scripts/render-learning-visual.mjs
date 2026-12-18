@@ -1,6 +1,42 @@
 import { renderFinalVisual } from "./render-final-visual.mjs";
 // Explicit renderers for source-defined diagrams; never infer answer labels.
 export function renderLearningVisual(type, data, esc, shape) {
+ if(type==='countFrame') {
+  const {count,empty}=data;
+  const rows=Math.ceil(count/5);
+  let art='';
+  for(let row=0;row<rows;row++){
+   const size=Math.min(count-row*5,5);
+   const y=134+row*90, left=270-size*46;
+   art+='<rect x="'+left+'" y="'+(y-40)+'" width="'+(size*92)+'" height="80" rx="18" fill="#eef5ff"/>';
+   for(let index=0;index<size;index++){
+    const x=left+46+index*92;
+    if(empty)art+='<rect x="'+(x-30)+'" y="'+(y-30)+'" width="60" height="60" rx="10" fill="white" stroke="#234b81" stroke-width="4"/>';
+    else art+='<circle cx="'+x+'" cy="'+y+'" r="29" fill="'+(row?'#0c796b':'#2057ad')+'"/><circle cx="'+x+'" cy="'+y+'" r="20" fill="none" stroke="white" stroke-opacity=".65" stroke-width="3"/>';
+   }
+  }
+  return {art,width:540,height:110+rows*90};
+ }
+ if(type==='readingBoard') {
+  // Each numbered clue is read in the same order in print and with a screen reader.
+  const bands=['#ecf4ff','#e3f7f3','#fff3dc','#f2ecff'];
+  const inks=['#184997','#066552','#8c4806','#5935ad'];
+  let y=88,art='';
+  data.lines.forEach((line,i)=>{
+   const rows=[''];
+   for(const word of line.split(' ')){
+    const next=(rows.at(-1)+' '+word).trim();
+    if(next.length>26) rows.push(word);
+    else rows[rows.length-1]=next;
+   }
+   const height=rows.length*32+26,mid=y+height/2;
+   art+='<rect x="32" y="'+y+'" rx="14" width="476" height="'+height+'" fill="'+bands[i]+'"/>';
+   art+='<circle cx="67" cy="'+mid+'" r="20" fill="'+inks[i]+'"/><text x="67" y="'+(mid+8)+'" text-anchor="middle" style="font:700 22px Arial;fill:white">'+(i+1)+'</text>';
+   rows.forEach((row,j)=>{art+='<text x="103" y="'+(y+37+32*j)+'" style="font:600 24px Arial;fill:#183451">'+esc(row)+'</text>';});
+   y+=height+10;
+  });
+  return {art,width:540,height:y+22};
+ }
  if(type==='finalDiagram') return renderFinalVisual(data,esc);
  if(type==='dailyBookTable') {
   let art='<rect x="24" y="94" width="312" height="56" rx="9" fill="#dbeafe"/><text x="45" y="130" style="font:700 21px Arial;fill:#1e3a8a">Gün</text><text x="265" y="130" text-anchor="middle" style="font:700 21px Arial;fill:#1e3a8a">Kitap</text>';

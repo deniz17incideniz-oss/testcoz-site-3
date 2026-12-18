@@ -412,3 +412,25 @@
 
   window.TESTCOZ_TESTS = (window.TESTCOZ_TESTS || []).concat(tests);
 })();
+
+// Reviewed items keyed by stable test slug and one-based question number.
+(function () {
+  const revisions = {
+    "3-sinif-hayat-bilgisi-sagligim-ve-guvenligim-orta-test-1": {
+      2: {"question":"Görevli uyarı levhasını koymadan hemen önce ne oldu?","choices":["Sude okul girişinde ıslak zemin gördü.","Görevli uyarı levhası koydu.","Nöbetçi öğretmene haber verdi.","Sude kapıyı açtı."],"correctAnswer":2,"explanation":"Son adım levhanın konmasıdır. Bir önceki adımda Sude durumu öğretmene bildiriyor.","visual":{"type":"readingBoard","title":"Öncesini bul","data":{"lines":["Sude okul girişinde ıslak zemin gördü.","Nöbetçi öğretmene haber verdi.","Görevli uyarı levhası koydu."]}},"imageAlt":"1. Sude okul girişinde ıslak zemin gördü. 2. Nöbetçi öğretmene haber verdi. 3. Görevli uyarı levhası koydu."},
+      10: {"question":"“Zamanında Uyarı” metninin vermek istediği mesaj nedir?","choices":["İşe uygun araç seçmek önemlidir.","Tehlikeyi görevliye bildirmek başkalarını korur.","Ortak işe küçük bir katkı bile değer katar.","Kayıtlar kültürümüzü aktarmaya yardımcı olur."],"correctAnswer":1,"explanation":"“Durumu nöbetçi öğretmene bildirdi.” ve “Öğretmen alanı kullanıma kapattı.” cümlelerini birlikte okuyalım. Buradan şu düşünceye ulaşırız: Tehlikeyi görevliye bildirmek başkalarını korur.","visual":{"type":"readingBoard","title":"Ana düşünce","data":{"lines":["Sude gevşek bir salıncak fark etti.","Durumu nöbetçi öğretmene bildirdi.","Öğretmen alanı kullanıma kapattı."]}},"imageAlt":"1. Sude gevşek bir salıncak fark etti. 2. Durumu nöbetçi öğretmene bildirdi. 3. Öğretmen alanı kullanıma kapattı."},
+    },
+    "3-sinif-hayat-bilgisi-sagligim-ve-guvenligim-zor-test-1": {
+      2: {"question":"Sude hakkındaki notlarda hangi adım eksik?","choices":["Salıncağın rengini seçti.","Oyunun adını sordu.","Salıncağın sırasını saydı.","Durumu nöbetçi öğretmene bildirdi."],"correctAnswer":3,"explanation":"Öğretmenin gevşek salıncaktan haberi olması gerekir. Sude durumu bildirdiğinde öğretmen alanı kapatıp önlem alabilir.","visual":{"type":"readingBoard","title":"Kayıp adım","data":{"lines":["Sude gevşek bir salıncak fark etti.","…","Öğretmen alanı kullanıma kapattı."]}},"imageAlt":"1. Sude gevşek bir salıncak fark etti. 2. … 3. Öğretmen alanı kullanıma kapattı."},
+    },
+  };
+  for (const test of window.TESTCOZ_TESTS) {
+    const items = revisions[test.slug];
+    if (!items) continue;
+    for (const [number, edit] of Object.entries(items)) {
+      const question = test.questions[Number(number) - 1];
+      Object.assign(question, edit);
+      if (edit.choices) question.options = edit.choices.slice();
+    }
+  }
+})();

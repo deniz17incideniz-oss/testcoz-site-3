@@ -94,19 +94,19 @@ const sets = {
   "zor": {
     "1": [
       "2-sinif-hayat-bilgisi-ailem-ve-toplum-zor-test-1-soru-2.svg",
-      "Geçiş: Kapının önünü açık bırak.. Komşular: Alçak sesle konuş..",
+      "Geçiş: Kapının önünü açık bırak.. Komşular: Alçak sesle konuş.",
       "Duvar yanında alçak sesle konuşmak",
       "Girişte hem geçiş yolu açık kalmalı hem ses alçak olmalı"
     ],
     "3": [
       "g2-family-shared-corner.svg",
-      "Ela: Önce çizimimi bitireyim.. Arda: Oyun için yer boş olsun..",
+      "Ela: Önce çizimimi bitireyim.. Arda: Oyun için yer boş olsun.",
       "Önce Ela çizsin; kâğıtları kalkınca Arda oyun alanını kursun.",
       "Ela çizim için kısa süre beklenmesini, Arda boş alan istiyor"
     ],
     "4": [
       "2-sinif-hayat-bilgisi-ailem-ve-toplum-zor-test-1-soru-5.svg",
-      "Sabah • Plan: Kitapları diz, kutuyu kaldır.. Akşam • Son not: Kitapları rafa dizdik..",
+      "Sabah • Plan: Kitapları diz, kutuyu kaldır.. Akşam • Son not: Kitapları rafa dizdik.",
       "Kitapları dizmek doğrulanmış, kutuyu kaldırmak planda.",
       "Kitapların dizildiği son notta açıkça yazıyor"
     ],
@@ -118,7 +118,7 @@ const sets = {
     ],
     "9": [
       "2-sinif-hayat-bilgisi-ailem-ve-toplum-zor-test-1-soru-10.svg",
-      "Çocukların işi: Oyun kartlarını kutuya koy.. Yetişkinlerin işi: Saksıyı taşı, dolabı aç. Kapının menteşesini onar..",
+      "Çocukların işi: Oyun kartlarını kutuya koy.. Yetişkinlerin işi: Saksıyı taşı, dolabı aç. Kapının menteşesini onar.",
       "Oyun kartlarını kutusuna koymak",
       "Duyuru çocuklara oyun kartlarını kutuya koyma görevi veriyor"
     ]
@@ -138,25 +138,25 @@ const sets = {
     ],
     "4": [
       "g2-family-plan-change-zor-test-2.svg",
-      "Arda: Yalnız minderleri dizebilirim.. Ece: Boş kalırsa örtüyü katlarım..",
+      "Arda: Yalnız minderleri dizebilirim.. Ece: Boş kalırsa örtüyü katlarım.",
       "Ece örtüyü katlar, Arda minderleri dizer.",
       "Arda yalnız minder görevine zaman ayırabiliyor"
     ],
     "6": [
       "g2-family-return-two-items-zor-test-2.svg",
-      "Kitap: Leyla’nın. Bugün geri istiyor.. Ayraç: Duru’nun..",
+      "Kitap: Leyla’nın. Bugün geri istiyor.. Ayraç: Duru’nun.",
       "Ayracı sahibine, kitabı ödünç verene bugün geri vermek",
       "Notta kitap ve ayracın sahipleri farklı"
     ],
     "8": [
       "g2-family-courtyard-rules-zor-test-2.svg",
-      "Kurallar: Geçiş açık, ses alçak.. A önerisi: Geçiş açık, ses yüksek.. B önerisi: Geçiş kapalı, ses alçak..",
+      "Kurallar: Geçiş açık, ses alçak.. A önerisi: Geçiş açık, ses yüksek.. B önerisi: Geçiş kapalı, ses alçak.",
       "A yalnız geçiş kuralına, B yalnız ses kuralına uyuyor.",
       "A geçişi açıyor ama yüksek sesle konuşuyor"
     ],
     "9": [
       "g2-family-supported-choice-zor-test-2.svg",
-      "A notu: İki seçeneği anlattık. Seçimi Ege’ye bıraktık.. B notu: Ege’nin yerine biz seçtik..",
+      "A notu: İki seçeneği anlattık. Seçimi Ege’ye bıraktık.. B notu: Ege’nin yerine biz seçtik.",
       "A notundaki destek",
       "A’da yetişkin seçenekleri anlatıp kararı çocuğa bırakıyor"
     ]

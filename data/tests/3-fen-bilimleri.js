@@ -419,7 +419,7 @@
       5: {"question": "Öğrenciler bahçenin iki çiçekli bölümünü aynı süreyle gözlüyor. Kayıtlara göre hangi açıklama doğru?", "choices": ["Kelebekler yalnızca çiçekli yerlerde yaşar.", "İki gözlemde de Y bölümünde kelebek görülmüş.", "X bölümünde artık hiç kelebek yoktur.", "İkinci gözlemde iki bölümde de aynı sayıda kelebek görülmüş."], "correctAnswer": 1, "explanation": "Y’de önce 2, sonra 3 kelebek görülmüş. X’te ikinci gözlemde 0 yazıyor. Bu kayıt yalnız o gözlem süresince X’te kelebek görülmediğini söyler.", "visual": null, "image": "images/tests/g3-habitat-two-visits.svg", "imageAlt": "Eşit süreyle kelebek gözlemi. X bölümünde birinci gözlemde 2, ikincide 0 kelebek; Y bölümünde birincide 2, ikincide 3 kelebek görüldü."},
       6: {"question": "Bir öğrenci ‘Daha çok kuş görürsek canlı çeşitliliği kesin artmıştır’ diyor. Buna hangi örnek karşı kanıttır?", "choices": ["Üç farklı kuş çeşidinden birer birey görülmesi", "Bir alanda bir kuş çeşidi, diğerinde iki kuş çeşidi görülmesi", "Aynı türden 2 kuş yerine 8 kuş görülmesi ama yeni bir çeşit görülmemesi", "Bir kuşun o sırada uçması"], "correctAnswer": 2, "explanation": "İki yerine sekiz kuş görülmüş olsa da hepsi aynı türdense çeşit sayısı bir kalır. Birey sayısı artışı, tek başına çeşit artışı anlamına gelmez.", "visual": null, "image": null, "imageAlt": null},
       7: {"question": "Görselde iki eşit gözlem alanında görülen canlılar listeleniyor. Hangi canlı çeşidi iki alanda da görülmüş?", "choices": ["Salyangoz", "Papatya", "Kelebek", "Karınca"], "correctAnswer": 3, "explanation": "İki çizelgede de karınca var. Salyangoz, papatya ve kelebek ayrı alanlarda kaydedilmiş. Burada yalnız gözlenen canlıların listesi karşılaştırılıyor.", "visual": null, "image": "images/tests/g3-habitat-common-animals.svg", "imageAlt": "Görülen canlı çeşitleri. A alanında karınca, papatya ve kelebek görüldü. B alanında salyangoz, karınca ve yonca görüldü."},
-      8: {"question": "Görselde benzer iki bahçe yolu gösteriliyor. 'Patikada kal' levhası bulunan yerde daha az çiçeğin ezilip ezilmediğini öğrenmek için hangi kayıt tutulmalı?", "choices": ["Patika levhası olan ve olmayan benzer iki yerde aynı sürede ezilen çiçekleri kaydetmek", "Bir yolun adını ve tabelanın rengini kaydetmek", "Önce ezilmemiş çiçekleri kendi elleriyle yere yatırmak", "Yalnız daha uzun patikanın uzunluğunu ölçmek"], "correctAnswer": 0, "explanation": "Görselde iki yerde de yol kenarında çiçek var, ama yalnız A’da levha var. Aynı süreyle ezilen çiçekleri kaydetmek iki yolu karşılaştırmaya yarar.", "visual": null, "image": "images/tests/g3-habitat-protect-paths.svg", "imageAlt": "Benzer iki bahçe yolu. A: Patikada kal levhası var. Yol yanında çiçekler var.. B: Patikada kal levhası yok. Yol yanında çiçekler var.."},
+      8: {"question": "Görselde benzer iki bahçe yolu gösteriliyor. 'Patikada kal' levhası bulunan yerde daha az çiçeğin ezilip ezilmediğini öğrenmek için hangi kayıt tutulmalı?", "choices": ["Patika levhası olan ve olmayan benzer iki yerde aynı sürede ezilen çiçekleri kaydetmek", "Bir yolun adını ve tabelanın rengini kaydetmek", "Önce ezilmemiş çiçekleri kendi elleriyle yere yatırmak", "Yalnız daha uzun patikanın uzunluğunu ölçmek"], "correctAnswer": 0, "explanation": "Görselde iki yerde de yol kenarında çiçek var, ama yalnız A’da levha var. Aynı süreyle ezilen çiçekleri kaydetmek iki yolu karşılaştırmaya yarar.", "visual": null, "image": "images/tests/g3-habitat-protect-paths.svg", "imageAlt": "Benzer iki bahçe yolu. A: Patikada kal levhası var. Yol yanında çiçekler var.. B: Patikada kal levhası yok. Yol yanında çiçekler var."},
       9: {"question": "Ekipler gölette dört farklı not tuttu. Suyun yüzeyinde görülen bir canlıya hangi kayıt örnek verir?", "choices": ["2. kayıt", "1. kayıt", "3. kayıt", "4. kayıt"], "correctAnswer": 1, "explanation": "Kayıt 1’de su yüzeyinde görülen su bitkisi var. Diğerleri kıyıdaki taş, sazlar arasındaki kuş ve kara patikasıyla ilgili ayrı gözlemlerdir.", "visual": null, "image": "images/tests/g3-habitat-pond-four-records.svg", "imageAlt": "Gölet çevresindeki dört not. 1: Su yüzeyinde su bitkisi görüldü. 2: Su kıyısındaki düz taşlar görüldü. 3: Kıyıdaki sazlarda bir kuş görüldü. 4: Kuru patikada karınca görüldü."},
       10: {"question": "İki grup aynı uzunluktaki patikayı birer kez gözledi ancak farklı sayıda kelebek not etti. Bu farkı anlamaya en çok hangi yeni adım yardım eder?", "choices": ["Büyük sayıyı doğru kabul edip diğerini silmek", "Kanat renklerini karşılaştırıp sayımı değiştirmek", "Aynı gözlem saatinde ve yöntemiyle sayımı birkaç kez tekrarlamak", "İki sonucu toplayıp bahçedeki bütün kelebeklerin sayısı ilan etmek"], "correctAnswer": 2, "explanation": "Aynı saat ve yöntemle yinelenen gözlemler, sayı farkının sürekli görülüp görülmediğini anlamaya yardım eder. İki kısa kayıt tüm bahçedeki kelebek sayısını vermez.", "visual": null, "image": null, "imageAlt": null},
     },
@@ -485,4 +485,34 @@
     tests.push({classLevel:3,subject:"fen-bilimleri",subjectName:"Fen Bilimleri",topic:topic,topicName:t.name,difficulty:difficulty,testNumber:1,slug:slug,pageUrl:"tests/"+slug+".html",questions:questions});
   }); });
   window.TESTCOZ_TESTS=(window.TESTCOZ_TESTS||[]).concat(tests);
+})();
+
+// Reviewed items keyed by stable test slug and one-based question number.
+(function () {
+  const revisions = {
+    "3-sinif-fen-bilimleri-bilimsel-kesif-yolculugu-zor-test-1": {
+      3: {"question":"Buzun erime hızını karşılaştırırken hangi iki koşulu aynı tutmak gerekir?","choices":["Buzların bulunduğu ışık koşulunu ve yeri","Başlangıçtaki buz miktarını ve kap türünü","Yalnız gözlem yapan kişinin adını","Bir kaptaki su miktarını her dakika artırmayı"],"correctAnswer":1,"explanation":"Güneş alan yer ile gölgeyi karşılaştırıyoruz. Buz miktarı ve kap türü farklı olursa erime süresini bunlar da etkileyebilir."},
+    },
+    "3-sinif-fen-bilimleri-yer-bilimciler-is-basinda-zor-test-1": {
+      3: {"question":"Kayaçtaki tanelerin farklı renklerde olması hangi araştırma sorusuna götürür?","choices":["Tanelerin parlaklık ve sertlik özellikleri de farklı mı?","Tüm kayaçlar mutlaka aynı renkte mi?","Kayaçları saymadan sayıları bilinebilir mi?","Resimdeki yazı tipi değişirse kayaç değişir mi?"],"correctAnswer":0,"explanation":"Renk farkı tek başına mineral türünü belirlemez. Başka özellikleri de karşılaştırmak yorumu sınamaya yardım eder."},
+    },
+    "3-sinif-fen-bilimleri-maddeyi-taniyalim-karistirip-ayiralim-zor-test-1": {
+      3: {"question":"Mıknatısın çektiği demir parçalarına bakarak hangi sonuca henüz varamayız?","choices":["Bu deneyde demir parçaları hareket etti.","Bütün metaller mıknatısa çekilir.","Demir parçaları çekilmeye örnektir.","Mıknatıs bazı maddeleri hareket ettirebilir."],"correctAnswer":1,"explanation":"Denemede demir kullanılmış. Bu gözlemden bütün metaller için aynı sonucu çıkaramayız. Başka malzemeleri de sınamak gerekir."},
+    },
+    "3-sinif-fen-bilimleri-yasamimizi-kolaylastiran-elektrik-zor-test-1": {
+      3: {"question":"Lambanın sönmesinde düğmenin etkisini araştırmak için hangi deneme en uygundur?","choices":["Pili ve ampulü aynı anda değiştirmek","Her denemede başka bir devre kullanmak","Kabloyu çıkarıp pili de değiştirmek","Aynı pilli devrede yalnız düğmenin konumunu değiştirmek"],"correctAnswer":3,"explanation":"Pil, ampul ve kablolar aynı kalırsa değişen tek koşul düğmenin konumudur. Böylece lambadaki değişimi yorumlamak kolaylaşır."},
+    },
+    "3-sinif-fen-bilimleri-canlilarin-yasam-alanlarina-yolculuk-zor-test-1": {
+      3: {"question":"Göletteki kayıt hangi canlı gruplarının birlikte bulunduğunu destekliyor?","choices":["Yalnız hayvanlar","Bitkiler ve hayvanlar","Yalnız bitkiler","Sadece kuşlar ve balıklar"],"correctAnswer":1,"explanation":"Kurbağa ve böcek hayvandır. Su bitkisi de kaydedildiği için aynı yerde iki farklı canlı grubu gözlenmiştir."},
+    },
+  };
+  for (const test of window.TESTCOZ_TESTS) {
+    const items = revisions[test.slug];
+    if (!items) continue;
+    for (const [number, edit] of Object.entries(items)) {
+      const question = test.questions[Number(number) - 1];
+      Object.assign(question, edit);
+      if (edit.choices) question.options = edit.choices.slice();
+    }
+  }
 })();

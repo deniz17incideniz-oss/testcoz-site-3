@@ -36,7 +36,7 @@ const sets = {
     ],
     "7": [
       "g3-farm-farm-sign.svg",
-      "Welcome to Green Farm. There is a barn. There are four ducks..",
+      "Welcome to Green Farm. There is a barn. There are four ducks.",
       "A barn.",
       "Çiftlik tabelasında “There is a barn.” yazıyor"
     ],
@@ -80,7 +80,7 @@ const sets = {
     ],
     "7": [
       "g3-farm-farm-visit.svg",
-      "Farm visit. First: See the ducks. Next: Visit the barn. Last: See the horses..",
+      "Farm visit. First: See the ducks. Next: Visit the barn. Last: See the horses.",
       "The barn.",
       "First ilk, next sonraki, last son demektir"
     ],
@@ -112,7 +112,7 @@ const sets = {
     ],
     "4": [
       "g3-farm-farm-tour.svg",
-      "A farm visit. Ece: What is there on the farm?. Ada: There is a farmhouse.. Ece: Are there any horses?. Ada: Yes, there are two horses..",
+      "A farm visit. Ece: What is there on the farm?. Ada: There is a farmhouse.. Ece: Are there any horses?. Ada: Yes, there are two horses.",
       "Two.",
       "Ada son yanıtta “there are two horses” (iki at var) diyor"
     ],
@@ -124,7 +124,7 @@ const sets = {
     ],
     "7": [
       "g3-farm-visit-order.svg",
-      "Farm day plan. First: Collect eggs. Next: Water the flowers. Last: Feed the ducks..",
+      "Farm day plan. First: Collect eggs. Next: Water the flowers. Last: Feed the ducks.",
       "Watering the flowers.",
       "Plan önce yumurta toplama, sonra çiçek sulama, son olarak ördek besleme diyor"
     ],
@@ -156,7 +156,7 @@ const sets = {
     ],
     "4": [
       "g3-farm-what-is-on-the-farm-zor-test-2.svg",
-      "Farm chat. Can: Is there a barn?. Efe: Yes, there is.. Can: Are there any rabbits?. Efe: No, there aren’t..",
+      "Farm chat. Can: Is there a barn?. Efe: Yes, there is.. Can: Are there any rabbits?. Efe: No, there aren’t.",
       "There is a barn, but no rabbits.",
       "Efe ahır için Yes, there is; tavşanlar için No, there aren’t diyor"
     ],
@@ -174,7 +174,7 @@ const sets = {
     ],
     "9": [
       "g3-farm-family-farm-note-zor-test-2.svg",
-      "Our little farm. There is one barn. There are three sheep. There are two goats..",
+      "Our little farm. There is one barn. There are three sheep. There are two goats.",
       "There are three sheep and two goats.",
       "Notta üç koyun (three sheep) ve iki keçi (two goats) yazıyor"
     ]

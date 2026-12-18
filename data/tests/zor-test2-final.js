@@ -58,14 +58,14 @@
       },
       {
         "id": "T2-G1-TÜRK-GÜZELD-04",
-        "question": "Aşağıdaki zıt (karşıt) anlamlı kelime çiftlerinden hangisi **yanlıştır**?",
+        "question": "Hangi ikili zıt anlamlı sözcüklerden **oluşmaz**?",
         "choices": [
           "Genç - Çocuk",
           "Uzun - Kısa",
           "Büyük - Küçük"
         ],
         "correctAnswer": 0,
-        "explanation": "Genç kelimesinin zıttı yaşlıdır.",
+        "explanation": "Uzun ile kısa, büyük ile küçük karşıttır. Genç sözcüğünün karşıtı ise yaşlıdır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu1_harf_hece_4",
@@ -73,14 +73,14 @@
       },
       {
         "id": "T2-G1-TÜRK-GÜZELD-05",
-        "question": "\"Göz\" kelimesine aşağıdaki eklerden hangisi getirilirse \"gözleri iyi görmeyenlerin taktığı eşya\" anlamı oluşur?",
+        "question": "“Göz” sözcüğüne hangi eki eklersek görmeye yardımcı olan eşyanın adını buluruz?",
         "choices": [
           "-cü",
           "-lükçü",
           "-lük"
         ],
         "correctAnswer": 2,
-        "explanation": "Gözlük",
+        "explanation": "Göz sözcüğüne -lük eklenince gözlük olur. Gözcü ise çevreyi izleyen kişidir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu1_harf_hece_5",
@@ -88,14 +88,14 @@
       },
       {
         "id": "T2-G1-TÜRK-GÜZELD-06",
-        "question": "Hangi seçenekteki kelimelerin baş harfleri alfabedeki sıraya göre dizilmiştir?",
+        "question": "Hangi dizide hayvan adlarının ilk harfleri alfabe sırasındadır?",
         "choices": [
           "Leylek - Ayı - Kedi",
           "Kedi - Ayı - Leylek",
           "Ayı - Kedi - Leylek"
         ],
         "correctAnswer": 2,
-        "explanation": "A, K, L harfleri sırayladır.",
+        "explanation": "Önce A, sonra K, ardından L gelir. Bu yüzden sıralama ayı, kedi, leylek olur.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu1_harf_hece_6",
@@ -133,14 +133,14 @@
       },
       {
         "id": "T2-G1-TÜRK-GÜZELD-09",
-        "question": "\"Yaşlı adam, ağır poşetleri taşırken yoruldu.\" cümlesindeki altı çizili kelimelerin yerine sırasıyla hangi eş anlamlıları gelmelidir? (Yaşlı - Ağır - Poşet kelimelerinden sadece Yaşlı soruluyor).\nSoru düzeltmesi: \"Yaşlı\" kelimesinin yerine hangisi gelebilir?",
+        "question": "“Yaşlı adam yoruldu.” cümlesinde yaşlı yerine hangi sözcük gelirse anlam değişmez?",
         "choices": [
           "Genç",
           "Hasta",
           "İhtiyar"
         ],
         "correctAnswer": 2,
-        "explanation": "Sözcüğün aynı anlama gelen eş anlamlısı (anlamdaşı) 'İhtiyar' olarak kabul edilir.",
+        "explanation": "İhtiyar ve yaşlı aynı anlama gelir. Genç ise yaşlı sözcüğünün karşıtıdır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu1_harf_hece_9",
@@ -148,14 +148,14 @@
       },
       {
         "id": "T2-G1-TÜRK-GÜZELD-10",
-        "question": "Görselde; kış mevsiminde, karların üzerinde atkı ve beresiyle zıplayarak kartopu oynayan mutlu bir çocuk vardır.\nÇocuğun duygusu ve içinde bulunduğu durum aşağıdakilerden hangisidir?",
+        "question": "Karda zıplayan çocuğun yüzüne bak. Hangi cümle resimdeki duyguyu anlatır?",
         "choices": [
           "Soğuktan çok üşümüş ve üzgündür.",
           "Arkadaşlarına kızgın olduğu için kar topu atmaktadır.",
           "Kar yağdığı için sevinçli ve mutludur."
         ],
         "correctAnswer": 2,
-        "explanation": "Çocuğun duygusu ve içinde bulunduğu durum aşağıdakilerden 'Kar yağdığı için sevinçli ve mutludur.' olarak bilinir.",
+        "explanation": "Çocuğun gülümsemesi ve zıplaması oyundan keyif aldığını gösterir.",
         "image": "images/tests/1-sinif-turkce-guzel-davranislarimiz-zor-test-2-soru-10.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu1_harf_hece_10",
@@ -167,7 +167,7 @@
             "kind": "snow"
           }
         },
-        "imageAlt": "Kış günü"
+        "imageAlt": "Gülümseyen bir çocuk karda kollarını kaldırmış."
       }
     ]
   },
@@ -199,14 +199,14 @@
       },
       {
         "id": "T2-G1-TÜRK-MUSTAF-02",
-        "question": "Aşağıdaki kelime gruplarından hangisi tam bir cümle (iş, hareket bildiren) **değildir**?",
+        "question": "Hangi söz grubunda yapılan iş söylenmediği için anlatım yarım kalmıştır?",
         "choices": [
           "Ayşe ip atladı.",
           "Annem bana yeni masal kitabı",
           "Yarın hava çok soğuk olacakmış."
         ],
         "correctAnswer": 1,
-        "explanation": "Cümlenin sonu eksiktir.",
+        "explanation": "Annem bana yeni masal kitabı sözlerinden sonra ne yaptığını bekleriz. “Aldı” eklenirse cümle tamamlanır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu2_cumle_anlam_2",
@@ -1704,14 +1704,14 @@
       },
       {
         "id": "T2-G1-MATE-PARALA-02",
-        "question": "Bir kurdele 12 karış, başka bir kurdele 8 karış uzunluğundadır. İlki kaç karış daha uzundur?",
+        "question": "Aynı çocuk iki kurdeleyi 12 karış ve 8 karış olarak ölçtü. Uzun olan kaç karış fazladır?",
         "choices": [
           "20 karış",
           "4 karış",
           "8 karış"
         ],
         "correctAnswer": 1,
-        "explanation": "12 − 8 = 4 karış fark vardır.",
+        "explanation": "Aynı karışla ölçüldükleri için uzunlukları karşılaştırabiliriz. Fark 12 − 8 = 4 karıştır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu3_toplama_2",
@@ -1867,14 +1867,14 @@
       },
       {
         "id": "T2-G1-MATE-TOPLAM-02",
-        "question": "Aşağıdaki çıkarma işlemlerinden hangisinin sonucu **yanlıştır**?",
+        "question": "Hangi çıkarma işleminde sonuç yanlış yazılmıştır?",
         "choices": [
           "18 - 6 = 11",
           "15 - 5 = 10",
           "10 - 4 = 6"
         ],
         "correctAnswer": 0,
-        "explanation": "18 - 6 = 12 olmalıdır.",
+        "explanation": "18’den 6 çıkarınca 12 kalır. 11 yazılan işlemi toplamayla kontrol et. 11 + 6 yalnızca 17 eder.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu4_cikarma_2",
@@ -1942,14 +1942,14 @@
       },
       {
         "id": "T2-G1-MATE-TOPLAM-07",
-        "question": "Ali 17 yaşındadır. Kardeşi ise Ali'den 5 yaş küçüktür. Kardeşi kaç yaşındadır?",
+        "question": "Ali 17 yaşında. Kardeşi ondan 5 yaş küçük. Kardeşi kaç yaşında?",
         "choices": [
           "11",
           "13",
           "12"
         ],
         "correctAnswer": 2,
-        "explanation": "17 - 5 = 12",
+        "explanation": "Küçük olanın yaşını bulmak için 17’den 5 çıkarırız. Kardeşi 12 yaşındadır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu4_cikarma_7",
@@ -1957,14 +1957,14 @@
       },
       {
         "id": "T2-G1-MATE-TOPLAM-08",
-        "question": "Görselde bir tabakta 11 tane kurabiye vardır. Kerem bu kurabiyelerin 4 tanesini yemiştir. Tabağın son halinde kaç kurabiye kalmıştır?",
+        "question": "Kerem tabaktaki 11 kurabiyeden 4 tane yedi. Tabakta kaç kurabiye kaldı?",
         "choices": [
           "6",
           "7",
           "8"
         ],
         "correctAnswer": 1,
-        "explanation": "11 - 4 = 7",
+        "explanation": "Yenilenleri toplamdan çıkarırız. 11 − 4 = 7 kurabiye kalır. Geriye 4 eklersek yine 11 olur.",
         "image": "images/tests/1-sinif-matematik-toplama-ve-cikarma-zor-test-2-soru-8.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu4_cikarma_8",
@@ -1976,7 +1976,7 @@
             "kind": "cookies"
           }
         },
-        "imageAlt": "Kurabiyeler"
+        "imageAlt": "Tabakta 11 kurabiye var."
       },
       {
         "id": "T2-G1-MATE-TOPLAM-09",
@@ -2084,14 +2084,14 @@
       },
       {
         "id": "T2-G1-MATE-KONUMV-05",
-        "question": "Tanesi 2 lira olan silgilerden 3 tane alırsak satıcıya ne kadar öderiz?",
+        "question": "Tanesi 2 lira olan silgilerden üç tane alırsak kaç lira öderiz?",
         "choices": [
           "4 Lira",
           "6 Lira",
           "5 Lira"
         ],
         "correctAnswer": 1,
-        "explanation": "2 + 2 + 2 = 6",
+        "explanation": "Üç silginin her biri için 2 lira öderiz. 2 + 2 + 2 = 6 lira gerekir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu5_paralar_5",
@@ -2099,14 +2099,14 @@
       },
       {
         "id": "T2-G1-MATE-KONUMV-06",
-        "question": "Ali'nin 20 lirası vardır. 15 liraya bir hikaye kitabı aldı. Ali'nin kaç lira para üstü alması gerekir?",
+        "question": "Ali 15 liralık kitap için 20 lira verdi. Kaç lira para üstü alır?",
         "choices": [
           "5 Lira",
           "4 Lira",
           "6 Lira"
         ],
         "correctAnswer": 0,
-        "explanation": "20 - 15 = 5",
+        "explanation": "Kitabın fiyatını verilen paradan çıkarırız. 20 − 15 = 5 lira para üstü alır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu5_paralar_6",
@@ -2554,14 +2554,14 @@
       },
       {
         "id": "T2-G1-MATE-VERIYE-10",
-        "question": "\"Hava Durumu Tablosu\"\n- Güneşli gün sayısı: 4\n- Yağmurlu gün sayısı: 2\n- Karlı gün sayısı: 1\nBu tablo toplam kaç günlük hava durumunu göstermektedir?",
+        "question": "Tablodaki üç hava durumu toplam kaç günü gösteriyor?",
         "choices": [
           "5",
           "6",
           "7"
         ],
         "correctAnswer": 2,
-        "explanation": "4 + 2 + 1 = 7",
+        "explanation": "Güneşli ve yağmurlu günler 4 + 2 = 6 gün eder. Karlı günü de eklersek 7 gün buluruz.",
         "image": "images/tests/1-sinif-matematik-veriye-dayali-arastirma-zor-test-2-soru-10.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_matematik_konu7_uzunluk_tablo_10",
@@ -2587,7 +2587,7 @@
             ]
           }
         },
-        "imageAlt": "Hava durumu"
+        "imageAlt": "Güneşli 4 gün, yağmurlu 2 gün, karlı 1 gün."
       }
     ]
   },
@@ -4317,14 +4317,14 @@
       },
       {
         "id": "T2-G1-INGI-FAMILY-06",
-        "question": "My dad is reading. My mum is cooking. Who is reading?",
+        "question": "My dad is reading a book. My mum is cooking. Who is reading?",
         "choices": [
           "My mum",
           "My sister",
           "My dad"
         ],
         "correctAnswer": 2,
-        "explanation": "Reading okumaktır. Metinde okuyan kişi dad, yani babadır.",
+        "explanation": "“Reading” kitap okumayı, “cooking” yemek pişirmeyi anlatır. Okuyan kişi “my dad”, yani babamdır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -4450,14 +4450,14 @@
       },
       {
         "id": "T2-G1-INGI-ANIMAL-04",
-        "question": "Which word tells the number 8 in English?",
+        "question": "I have four red and four blue pens. How many pens do I have?",
         "choices": [
           "Eight",
           "Eighteen",
           "Three"
         ],
         "correctAnswer": 0,
-        "explanation": "Eight sekizdir. Eighteen on sekiz, three üç demektir.",
+        "explanation": "“Four” dört demektir. Dört kırmızı ve dört mavi kalem toplam sekiz kalem eder. Sekiz “eight” diye yazılır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -4549,14 +4549,14 @@
       },
       {
         "id": "T2-G1-INGI-ANIMAL-10",
-        "question": "There are ten crayons in a box. Which word means ten?",
+        "question": "I have six crayons. I get four more. How many crayons do I have now?",
         "choices": [
           "Ten",
           "Two",
           "One"
         ],
         "correctAnswer": 0,
-        "explanation": "Ten on demektir. Two iki, one bir sayısıdır.",
+        "explanation": "“Six” altı, “four” dört demektir. 6 + 4 = 10 olur. On sayısını “ten” ile anlatırız.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -4592,14 +4592,14 @@
       },
       {
         "id": "T2-G2-TÜRK-DEĞERL-02",
-        "question": "Aşağıdaki kelime çiftlerinden hangisi \"zıt (karşıt) anlamlı\" **değildir**?",
+        "question": "Hangi ikilideki sözcükler birbirine karşıt anlam taşımaz?",
         "choices": [
           "Yaşlı - İhtiyar",
           "Ağır - Hafif",
           "Taze - Bayat"
         ],
         "correctAnswer": 0,
-        "explanation": "Yaşlı ve ihtiyar eş anlamlıdır.",
+        "explanation": "Yaşlı ve ihtiyar aynı kişiyi anlatabilir. Ağır ile hafif, taze ile bayat ise zıt anlamlıdır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_turkce_konu1_sozcukte_anlam_2",
@@ -4712,14 +4712,14 @@
       },
       {
         "id": "T2-G2-TÜRK-DEĞERL-10",
-        "question": "Hangi cümlede eş sesli (sesteş) bir kelime kullanılmıştır?",
+        "question": "“Yüz lira” sözündeki “yüz” ile aynı yazılan ama başka anlama gelen sözcük hangi cümlede vardır?",
         "choices": [
-          "Ağacın dallarında küçük bir kuş ötüyordu.",
-          "Annem bana çok güzel bir kazak ördü.",
-          "Dere o kadar sığdı ki yüzmek imkansızdı."
+          "Elif kıyıda oturdu.",
+          "Suda bir balık gördüm.",
+          "Havuza gir ve bana doğru yüz."
         ],
         "correctAnswer": 2,
-        "explanation": "\"Yüzmek\" kelimesi eş seslidir.",
+        "explanation": "Yüz lira derken sayı söyleriz. “Yüz” sözcüğü suda ilerleme komutu olarak kullanıldığında anlam değişir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_turkce_konu1_sozcukte_anlam_10",
@@ -5823,14 +5823,14 @@
       },
       {
         "id": "T2-G2-TÜRK-HAKLAR-08",
-        "question": "Oyun sırasında sıra bekleyen çocuk hangi kurala uyar?",
+        "question": "Oyuna katılmak isteyen başka çocuklar da var. Sıranı beklemek hangi amaca hizmet eder?",
         "choices": [
           "Oyunu bozmak",
           "Herkese oyun fırsatı tanımak",
           "Sırayı zorla almak"
         ],
         "correctAnswer": 1,
-        "explanation": "Sıra beklemek diğer çocukların da oyuna katılmasını sağlar.",
+        "explanation": "Sırasını bekleyen çocuk, arkadaşlarının da oyuna katılması için onlara zaman tanır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -7137,7 +7137,7 @@
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu2_evimizde_hayat_5",
         "sourceType": "EXISTING_V4B",
-        "imageAlt": "Arda: Yalnız minderleri dizebilirim.. Ece: Boş kalırsa örtüyü katlarım.."
+        "imageAlt": "Arda: Yalnız minderleri dizebilirim.. Ece: Boş kalırsa örtüyü katlarım."
       },
       {
         "id": "T2-G2-HAYA-SAĞLIĞ-06",
@@ -7168,7 +7168,7 @@
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu2_evimizde_hayat_7",
         "sourceType": "EXISTING_V4B",
-        "imageAlt": "Kitap: Leyla’nın. Bugün geri istiyor.. Ayraç: Duru’nun.."
+        "imageAlt": "Kitap: Leyla’nın. Bugün geri istiyor.. Ayraç: Duru’nun."
       },
       {
         "id": "T2-G2-HAYA-SAĞLIĞ-08",
@@ -7199,7 +7199,7 @@
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu2_evimizde_hayat_9",
         "sourceType": "EXISTING_V4B",
-        "imageAlt": "Kurallar: Geçiş açık, ses alçak.. A önerisi: Geçiş açık, ses yüksek.. B önerisi: Geçiş kapalı, ses alçak.."
+        "imageAlt": "Kurallar: Geçiş açık, ses alçak.. A önerisi: Geçiş açık, ses yüksek.. B önerisi: Geçiş kapalı, ses alçak."
       },
       {
         "id": "T2-G2-HAYA-SAĞLIĞ-10",
@@ -7215,7 +7215,7 @@
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu2_evimizde_hayat_10",
         "sourceType": "EXISTING_V4B",
-        "imageAlt": "A notu: İki seçeneği anlattık. Seçimi Ege’ye bıraktık.. B notu: Ege’nin yerine biz seçtik.."
+        "imageAlt": "A notu: İki seçeneği anlattık. Seçimi Ege’ye bıraktık.. B notu: Ege’nin yerine biz seçtik."
       }
     ]
   },
@@ -7967,7 +7967,7 @@
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu1_words_colors_4",
         "sourceType": "EXISTING_V4B",
-        "imageAlt": "At school. Lina: What’s your name?. Ada: My name is Ada.. Lina: Nice to meet you.."
+        "imageAlt": "At school. Lina: What’s your name?. Ada: My name is Ada.. Lina: Nice to meet you."
       },
       {
         "id": "T2-G2-INGI-SCHOOL-05",
@@ -9264,14 +9264,14 @@
       },
       {
         "id": "T2-G3-TÜRK-DOĞAYI-03",
-        "question": "\"mi, mı, mu, mü\" soru eki kendinden önceki kelimeden her zaman ayrı yazılır.\nBuna göre hangi cümlede yazım yanlışı yapılmıştır?",
+        "question": "Hangi cümlede soru eki kendinden önceki sözcüğe bitişik yazılmıştır?",
         "choices": [
           "Bugün bizimle gelecek misin?",
           "Akşamları kitap okur musun?",
           "Bu ödevi senmi yaptın?"
         ],
         "correctAnswer": 2,
-        "explanation": "\"sen mi\" ayrı yazılmalıdır.",
+        "explanation": "Soru eki ayrı yazılır. Cümlenin doğru biçimi “Bu ödevi sen mi yaptın?” olmalıdır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_turkce_konu3_dil_bilgisi_3",
@@ -10606,7 +10606,7 @@
           "12"
         ],
         "correctAnswer": 0,
-        "explanation": "18 × 3 = 54. Sonra 54 − 6 = 48. Son adımda 48 ÷ 8 = 6.",
+        "explanation": "Yönergedeki her adımı bir önceki sonuca uygula. Önce 18 × 3 = 54. Sonra 54 − 6 = 48. Son adımda 48 ÷ 8 = 6.",
         "image": "images/tests/g3-operations-follow-steps-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_matematik_konu3_kesirler_4",
@@ -13695,7 +13695,7 @@
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu1_greetings_feelings_7",
         "sourceType": "EXISTING_V4B",
-        "imageAlt": "School event. 29 October Republic Day Sports field Bring a flag.."
+        "imageAlt": "School event. 29 October Republic Day Sports field Bring a flag."
       },
       {
         "id": "T2-G3-INGI-SCHOOL-08",
@@ -14035,7 +14035,7 @@
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu3_city_transport_7",
         "sourceType": "EXISTING_V4B",
-        "imageAlt": "Choosing clothes. Ece: Do you like skirts?. Ada: No, I don’t.. Ece: Do you like jeans?. Ada: Yes, I do.."
+        "imageAlt": "Choosing clothes. Ece: Do you like skirts?. Ada: No, I don’t.. Ece: Do you like jeans?. Ada: Yes, I do."
       },
       {
         "id": "T2-G3-INGI-PERSON-08",
@@ -14344,7 +14344,7 @@
         "source": "zor-test2-final",
         "sourceId": null,
         "sourceType": "NEW_GENERATED",
-        "imageAlt": "Farm chat. Can: Is there a barn?. Efe: Yes, there is.. Can: Are there any rabbits?. Efe: No, there aren’t.."
+        "imageAlt": "Farm chat. Can: Is there a barn?. Efe: Yes, there is.. Can: Are there any rabbits?. Efe: No, there aren’t."
       },
       {
         "id": "T2-G3-INGI-HOMES,-06",
@@ -14422,7 +14422,7 @@
         "source": "zor-test2-final",
         "sourceId": null,
         "sourceType": "NEW_GENERATED",
-        "imageAlt": "Our little farm. There is one barn. There are three sheep. There are two goats.."
+        "imageAlt": "Our little farm. There is one barn. There are three sheep. There are two goats."
       }
     ]
   },
@@ -14467,7 +14467,7 @@
         "source": "zor-test2-final",
         "sourceId": null,
         "sourceType": "NEW_GENERATED",
-        "imageAlt": "At breakfast. Can: Have we got any olives?. Ada: No, we haven’t.. Can: Have we got any cheese?. Ada: Yes, we have.."
+        "imageAlt": "At breakfast. Can: Have we got any olives?. Ada: No, we haven’t.. Can: Have we got any cheese?. Ada: Yes, we have."
       },
       {
         "id": "T2-G3-INGI-LIFEIN-03",
@@ -20144,15 +20144,15 @@
       },
       {
         "id": "T2-G4-SOSY-KÜLTÜR-07",
-        "question": "\"Kişisel ilgi, ihtiyaç ve yeteneklerimiz farklı olabilir.\" Buna göre aşağıdakilerden hangisi bir **ilgi** örneğidir?",
+        "question": "Elif bir etkinliği yalnızca merak ettiği ve sevdiği için seçiyor. Hangisi böyle bir ilgiye örnektir?",
         "choices": [
-          "Susadığımızda su içmek",
-          "Hızlı koşabildiğimiz için yarışmalara katılmak",
-          "Boş zamanlarımızda pul koleksiyonu yapmak",
-          "Soğuk havada kalın giyinmek"
+          "Susadığında su içmek",
+          "Hızlı koşabilmek",
+          "Boş zamanlarında pul biriktirmek",
+          "Soğukta kalın giyinmek"
         ],
         "correctAnswer": 2,
-        "explanation": "A ve D ihtiyaç, B yetenektir",
+        "explanation": "Pul biriktirme merakla sürdürülen bir uğraştır. Su içmek ve sıcak tutan giysiler kullanmak ihtiyaçla ilgilidir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_sosyal_konu1_birey_ve_toplum_7",
@@ -21617,21 +21617,21 @@
     "pageUrl": "tests/4-sinif-ingilizce-cartoon-characters-zor-test-2.html",
     "questions": [
       {
-          "id": "T2-G4-INGI-FREETI-01",
-          "question": "The character must get over the wall without climbing. Which card fits the task?",
-          "choices": [
-            "Nova’s card",
-            "Luma’s card",
-            "Both cards",
-            "Neither card"
-          ],
-          "correctAnswer": 0,
-          "explanation": "Görev, duvarı tırmanmadan aşmak. Nova’nın kartında ‘Can fly: Yes’, yani uçabilir yazıyor. Luma tırmanabiliyor ama uçamıyor. Bu iki karttan göreve uyan Nova’nın kartı.",
-          "image": "images/tests/4-sinif-ingilizce-cartoon-characters-zor-test-2-soru-1.svg",
-          "source": "zor-test2-final",
-          "sourceId": "Q_4_sinif_ingilizce_konu3_cartoon_characters_1",
-          "sourceType": "EXISTING_V4B",
-          "imageAlt": "Görev kartında bir duvar var. Nova: ‘Can fly: Yes. Can climb: No.’ Luma: ‘Can fly: No. Can climb: Yes.’"
+        "id": "T2-G4-INGI-FREETI-01",
+        "question": "The character must get over the wall without climbing. Which card fits the task?",
+        "choices": [
+          "Nova’s card",
+          "Luma’s card",
+          "Both cards",
+          "Neither card"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Görev, duvarı tırmanmadan aşmak. Nova’nın kartında ‘Can fly: Yes’, yani uçabilir yazıyor. Luma tırmanabiliyor ama uçamıyor. Bu iki karttan göreve uyan Nova’nın kartı.",
+        "image": "images/tests/4-sinif-ingilizce-cartoon-characters-zor-test-2-soru-1.svg",
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_ingilizce_konu3_cartoon_characters_1",
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Görev kartında bir duvar var. Nova: ‘Can fly: Yes. Can climb: No.’ Luma: ‘Can fly: No. Can climb: Yes.’"
       },
       {
         "id": "T2-G4-INGI-FREETI-02",
@@ -21714,20 +21714,20 @@
         "sourceType": "EXISTING_V4B"
       },
       {
-          "id": "T2-G4-INGI-FREETI-07",
-          "question": "In this cartoon, the rabbit says, ‘I can jump, but I can’t fly.’ The bird says, ‘I can fly, but I can’t swim.’ Which sentence follows from their words?",
-          "choices": [
-            "The rabbit can jump but cannot fly.",
-            "The bird can fly and swim.",
-            "The rabbit and the bird can both fly.",
-            "The rabbit cannot jump."
-          ],
-          "correctAnswer": 0,
-          "explanation": "Yaşama dair tahmin yapmaya gerek yok; çizgi filmde karakterler becerilerini söylüyor. Tavşanın ‘can jump’ sözü zıplayabildiğini, ‘can't fly’ sözü uçamadığını bildiriyor. Kuşun ise yüzemediği açıkça söyleniyor.",
-          "image": null,
-          "source": "zor-test2-final",
-          "sourceId": "Q_4_sinif_ingilizce_konu3_cartoon_characters_7",
-          "sourceType": "EXISTING_V4B"
+        "id": "T2-G4-INGI-FREETI-07",
+        "question": "In this cartoon, the rabbit says, ‘I can jump, but I can’t fly.’ The bird says, ‘I can fly, but I can’t swim.’ Which sentence follows from their words?",
+        "choices": [
+          "The rabbit can jump but cannot fly.",
+          "The bird can fly and swim.",
+          "The rabbit and the bird can both fly.",
+          "The rabbit cannot jump."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Yaşama dair tahmin yapmaya gerek yok; çizgi filmde karakterler becerilerini söylüyor. Tavşanın ‘can jump’ sözü zıplayabildiğini, ‘can't fly’ sözü uçamadığını bildiriyor. Kuşun ise yüzemediği açıkça söyleniyor.",
+        "image": null,
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_ingilizce_konu3_cartoon_characters_7",
+        "sourceType": "EXISTING_V4B"
       },
       {
         "id": "T2-G4-INGI-FREETI-08",
@@ -21746,25 +21746,25 @@
         "sourceType": "EXISTING_V4B"
       },
       {
-          "id": "T2-G4-INGI-FREETI-09",
-          "question": "Look at both cartoons. Which sentence is supported by the two pictures?",
-          "choices": [
-            "Nilo can swim and carry a shell.",
-            "Nilo can fly and carry a shell.",
-            "Nilo can swim but cannot carry a shell.",
-            "Nilo can climb a tree with a shell."
-          ],
-          "correctAnswer": 0,
-          "explanation": "İlk karede Nilo yüzgeçlerini kullanıp su altında ilerliyor. İkinci karede bir deniz kabuğunu tutarak yüzüyor. Bu iki ipucu ‘can swim’ ve ‘can carry a shell’ becerilerinin ikisini de gösteriyor.",
-          "image": "images/tests/4-sinif-ingilizce-cartoon-characters-zor-test-2-soru-9.svg",
-          "source": "zor-test2-final",
-          "sourceId": "Q_4_sinif_ingilizce_konu3_cartoon_characters_9",
-          "sourceType": "EXISTING_V4B",
-          "imageAlt": "İki çizgi film karesi: 1’de Nilo balığı su altında yüzüyor. 2’de Nilo aynı yönde yüzerken bir yüzgeciyle deniz kabuğu taşıyor."
+        "id": "T2-G4-INGI-FREETI-09",
+        "question": "Look at both cartoons. Which sentence is supported by the two pictures?",
+        "choices": [
+          "Nilo can swim and carry a shell.",
+          "Nilo can fly and carry a shell.",
+          "Nilo can swim but cannot carry a shell.",
+          "Nilo can climb a tree with a shell."
+        ],
+        "correctAnswer": 0,
+        "explanation": "İlk karede Nilo yüzgeçlerini kullanıp su altında ilerliyor. İkinci karede bir deniz kabuğunu tutarak yüzüyor. Bu iki ipucu ‘can swim’ ve ‘can carry a shell’ becerilerinin ikisini de gösteriyor.",
+        "image": "images/tests/4-sinif-ingilizce-cartoon-characters-zor-test-2-soru-9.svg",
+        "source": "zor-test2-final",
+        "sourceId": "Q_4_sinif_ingilizce_konu3_cartoon_characters_9",
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İki çizgi film karesi: 1’de Nilo balığı su altında yüzüyor. 2’de Nilo aynı yönde yüzerken bir yüzgeciyle deniz kabuğu taşıyor."
       },
       {
         "id": "T2-G4-INGI-FREETI-10",
-        "question": "Order the sentence:\n1: lift   2: Hulk   3: cars   4: heavy   5: can",
+        "question": "Order the words to make a sentence. 1. lift / 2. Mira / 3. cars / 4. heavy / 5. can",
         "choices": [
           "2 - 5 - 1 - 4 - 3",
           "5 - 2 - 1 - 3 - 4",
@@ -21772,7 +21772,7 @@
           "4 - 3 - 5 - 1 - 2"
         ],
         "correctAnswer": 0,
-        "explanation": "Düz cümle özne, can, eylem ve nesne sırasını izler: Hulk can lift heavy cars. Sıra 2-5-1-4-3 olur.",
+        "explanation": "Önce özne gelir. Can sözcüğünden sonra fiil, ardından sıfat ve isim gelir. “Mira can lift heavy cars.” sırası 2-5-1-4-3 olur.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_4_sinif_ingilizce_konu3_cartoon_characters_10",

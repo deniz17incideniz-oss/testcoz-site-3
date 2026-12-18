@@ -6,7 +6,7 @@ const sets = {
   "kolay": {
     "0": [
       "g2-place-bridge-falls.svg",
-      "Solda suyun üzerine yapılmış kemerli Taş Köprü; sağda kayalardan suyun aktığı Şelale çizilmiş.",
+      "Solda suyun üstünde kemerli Taş Köprü; sağda kayalardan suyun aktığı Şelale çizilmiş.",
       "Taş Köprü",
       "Köprü taşlardan yapılmış ve suyun üstünden geçmeyi sağlıyor"
     ],

@@ -80,7 +80,7 @@ const sets = {
     ],
     "7": [
       "g3-personal-weather-note.svg",
-      "Trip note. It is cold and windy. Bring a coat..",
+      "Trip note. It is cold and windy. Bring a coat.",
       "A coat.",
       "Notta cold (soğuk) ve windy (rüzgârlı) yazıyor"
     ],
@@ -106,7 +106,7 @@ const sets = {
     ],
     "3": [
       "g3-personal-ask-clothes.svg",
-      "At home. Mia: Have you got any boots?. Can: No, I haven’t.. Mia: Have you got any shoes?. Can: Yes, I have..",
+      "At home. Mia: Have you got any boots?. Can: No, I haven’t.. Mia: Have you got any shoes?. Can: Yes, I have.",
       "Shoes only.",
       "Can önce çizmeler için “No, I haven’t.”, sonra ayakkabılar için “Yes, I have.” diyor"
     ],
@@ -130,7 +130,7 @@ const sets = {
     ],
     "9": [
       "g3-personal-windy-day-note.svg",
-      "Outdoor note. It is warm, but windy. Bring your jacket. Leave your coat at home..",
+      "Outdoor note. It is warm, but windy. Bring your jacket. Leave your coat at home.",
       "A coat.",
       "Notta jacket (ceket) getir ve coat (mont) evde kalsın deniyor"
     ]
@@ -162,7 +162,7 @@ const sets = {
     ],
     "6": [
       "g3-personal-dislike-and-like-zor-test-2.svg",
-      "Choosing clothes. Ece: Do you like skirts?. Ada: No, I don’t.. Ece: Do you like jeans?. Ada: Yes, I do..",
+      "Choosing clothes. Ece: Do you like skirts?. Ada: No, I don’t.. Ece: Do you like jeans?. Ada: Yes, I do.",
       "Jeans, not skirts.",
       "Ada skirts (etekler) sorusuna “No, I don’t.”, jeans (kot pantolon) sorusuna “Yes, I do.” diyor"
     ],

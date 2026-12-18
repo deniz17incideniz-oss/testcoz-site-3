@@ -80,7 +80,7 @@ const sets = {
     ],
     "7": [
       "g3-family-family-dinner.svg",
-      "Dinner plan. Dad: prepare dinner. Mum: wash the dishes. Ada: clean the table..",
+      "Dinner plan. Dad: prepare dinner. Mum: wash the dishes. Ada: clean the table.",
       "Dad.",
       "Duyuruda dad (baba) için prepare dinner (akşam yemeğini hazırlamak) yazıyor"
     ],
@@ -124,7 +124,7 @@ const sets = {
     ],
     "7": [
       "g3-family-help-with-chores.svg",
-      "At home. Dad: Could you help me?. Ada: Of course. What can I do?. Dad: Wash the dishes, please..",
+      "At home. Dad: Could you help me?. Ada: Of course. What can I do?. Dad: Wash the dishes, please.",
       "Wash the dishes.",
       "Dad yardım istiyor ve son cümlede “Wash the dishes, please.” diyor"
     ],

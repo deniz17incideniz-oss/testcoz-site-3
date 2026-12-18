@@ -1,6 +1,7 @@
 import { test, expect } from '@playwright/test';
 import crypto from 'node:crypto';
 import session from '../api/session.js';
+import { resultVersion } from "../js/result-version.js";
 import saveResult from '../api/save-test-result.js';
 import { signSession, verifySession, sessionResumeScope } from '../api/_lib/security.js';
 import { loadTests } from '../api/_lib/test-data.js';
@@ -98,7 +99,7 @@ test('a legacy session remains valid for normal results but has no resume scope'
   expect(sessionResumeScope(token,process.env.JWT_SECRET)).toBeNull();
   const fixture = loadTests().tests[0];
   const before = appends;
-  const saved = await call(saveResult,{method:'POST',cookie:cookie(token),body:{testSlug:fixture.slug,answers:fixture.questions.map(question=>question.correctAnswer)}});
+  const saved = await call(saveResult,{method:'POST',cookie:cookie(token),body:{testSlug:fixture.slug,resultVersion:await resultVersion(fixture.questions),answers:fixture.questions.map(question=>question.correctAnswer)}});
   expect(saved.status).toBe(200);
   expect(saved.body.result.correctCount).toBe(10);
   expect(appends).toBe(before+1);
