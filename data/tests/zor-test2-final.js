@@ -8588,44 +8588,46 @@
     "questions": [
       {
         "id": "T2-G2-INGI-HOMES,-01",
-        "question": "There is a bed and a wardrobe in this room. Where am I?",
+        "question": "Where is the coffee table in the house note?",
         "choices": [
-          "In the bedroom",
-          "In the kitchen",
-          "In the garden"
+          "In the bathroom.",
+          "In the bedroom.",
+          "In the sitting room."
         ],
-        "correctAnswer": 0,
-        "explanation": "Bed yatak, wardrobe gardırop demektir. Bu eşyalar yatak odasını, yani bedroom sözcüğünü işaret eder.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Coffee table sehpa demektir. Tabloda Sitting room (oturma odası) satırında yer alıyor.",
+        "image": "images/tests/g2-home-furniture-location-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "House note. Room, Thing. Bedroom, Bed. Sitting room, Coffee table. Bathroom, Mirror."
       },
       {
         "id": "T2-G2-INGI-HOMES,-02",
-        "question": "What is the correct translation for 'Köpek' in an English story?",
+        "question": "Which pet picture shows an animal with a beak?",
         "choices": [
-          "Dictionary",
-          "Tree",
-          "Dog"
+          "B",
+          "A",
+          "C"
         ],
-        "correctAnswer": 2,
-        "explanation": "“Köpek” sözcüğünün İngilizce karşılığı “Dog”dır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "B’de kuşun gagası çizilmiş. Beak gaga, bird kuş demektir. A tavşan ve C kedi.",
+        "image": "images/tests/g2-home-bird-and-pets-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Pet picture cards. A: a rabbit. B: a bird. C: a cat."
       },
       {
         "id": "T2-G2-INGI-HOMES,-03",
-        "question": "What is the correct translation for 'Öğrenci' in an English story?",
+        "question": "A: Where is my cat? B: It is on the bed. What does “on” mean here?",
         "choices": [
-          "Dictionary",
-          "Pencil",
-          "Student"
+          "İçinde.",
+          "Üstünde.",
+          "Bahçede."
         ],
-        "correctAnswer": 2,
-        "explanation": "“Öğrenci” sözcüğünün İngilizce karşılığı “Student”dır.",
+        "correctAnswer": 1,
+        "explanation": "On the bed yatağın üstünde demektir. In içinde anlamına gelir; garden bahçedir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -8633,44 +8635,46 @@
       },
       {
         "id": "T2-G2-INGI-HOMES,-04",
-        "question": "This room has a toilet, a bath and a sink. Which room is it?",
+        "question": "Which pair matches the pets and rooms on this plan?",
         "choices": [
-          "The bathroom",
-          "The bedroom",
-          "The living room"
+          "Dog – garden; cat – balcony.",
+          "Rabbit – kitchen; bird – bedroom.",
+          "Rabbit – garden; dog – kitchen."
         ],
-        "correctAnswer": 0,
-        "explanation": "Soruda banyo lavabosunda el yıkama anlatılır. Bathroom banyo, bedroom yatak odası, living room oturma odasıdır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Garden (bahçe) kutusunda tavşan, Kitchen (mutfak) kutusunda köpek var. İki yer bilgisi de doğru olmalı.",
+        "image": "images/tests/g2-home-pet-rooms-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Inside and outside. Balcony: a bird. Garden: a rabbit. Kitchen: a dog. Bedroom: a cat."
       },
       {
         "id": "T2-G2-INGI-HOMES,-05",
-        "question": "The sofa is in the living room. Where can I sit?",
+        "question": "Who has a dog and a goldfish on the pet pair cards?",
         "choices": [
-          "Under the sink",
-          "On the sofa",
-          "In the fridge"
+          "Ada.",
+          "Can.",
+          "Ece."
         ],
-        "correctAnswer": 1,
-        "explanation": "Sofa kanepe, on üstünde demektir. Oturulacak yer on the sofa, yani kanepenin üstüdür.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Ada’nın kartında dog (köpek) ve goldfish (japon balığı) birlikte. Ece’nin köpeği var ama diğer hayvanı tavşan.",
+        "image": "images/tests/g2-home-pets-with-two-clues-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Pet pairs. Can: a cat and a bird. Ece: a dog and a rabbit. Ada: a dog and a goldfish."
       },
       {
         "id": "T2-G2-INGI-HOMES,-06",
-        "question": "The milk must stay cold. Where do we put it?",
+        "question": "“I have got a pet rabbit.” Which question asks about the pet?",
         "choices": [
-          "On the bed",
-          "In the bookcase",
-          "In the fridge"
+          "Where is the bathroom?",
+          "Have you got a pet?",
+          "What is your name?"
         ],
-        "correctAnswer": 2,
-        "explanation": "Cold soğuk, fridge buzdolabı demektir. Sütü soğuk tutmak için buzdolabına koyarız.",
+        "correctAnswer": 1,
+        "explanation": "Have you got a pet? evcil hayvanın var mı, diye sorar. “I have got a pet rabbit” bir evcil tavşanım var anlamındadır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -8678,44 +8682,46 @@
       },
       {
         "id": "T2-G2-INGI-HOMES,-07",
-        "question": "We cook dinner here. There is an oven. Which room is this?",
+        "question": "Which letter points to the cat’s paw?",
         "choices": [
-          "The kitchen",
-          "The bathroom",
-          "The bedroom"
+          "A",
+          "B",
+          "D"
         ],
-        "correctAnswer": 0,
-        "explanation": "Cook yemek pişirmek, oven fırın anlamındadır. Bu iki ipucu kitchen, yani mutfağı anlatır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "D oku kedinin patisini gösteriyor: paw. A kulak, B bıyıklar (whiskers).",
+        "image": "images/tests/g2-home-cat-body-parts-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Parts of a cat. A points to an ear; B to the whiskers; C to the tail; D to a paw."
       },
       {
         "id": "T2-G2-INGI-HOMES,-08",
-        "question": "My house has a small garden. Which thing can grow there?",
+        "question": "Which sentence matches both children’s words?",
         "choices": [
-          "A television",
-          "A tree",
-          "A sofa"
+          "Ada’s dog is in the garden; Can’s cat is on the bed.",
+          "Ada’s cat is on the bed; Can’s dog is in the garden.",
+          "Both pets are in the kitchen."
         ],
-        "correctAnswer": 1,
-        "explanation": "Grow büyümek veya yetişmek anlamındadır. Bahçede yetişebilen seçenek tree, yani ağaçtır; diğerleri eşyadır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Ada köpeğinin bahçede, Can kedisinin yatağın üstünde olduğunu söylüyor. Garden bahçe, on the bed yatağın üstünde.",
+        "image": "images/tests/g2-home-two-pet-dialogues-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Pet talk. Ada: My dog is in the garden. Can: My cat is on the bed.."
       },
       {
         "id": "T2-G2-INGI-HOMES,-09",
-        "question": "It is dark in the room. What can I turn on to see?",
+        "question": "The doorbell is next to the front door. What is a doorbell?",
         "choices": [
-          "The chair",
-          "The carpet",
-          "The lamp"
+          "Oyuncak ev.",
+          "Kapı zili.",
+          "Mutfak masası."
         ],
-        "correctAnswer": 2,
-        "explanation": "Dark karanlık, turn on açmak demektir. Işık için lamp, yani lamba açılır; chair sandalye, carpet halıdır.",
+        "correctAnswer": 1,
+        "explanation": "Doorbell kapı zili demektir. Door kapı, bell zil. Front door evin giriş kapısıdır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -8723,18 +8729,19 @@
       },
       {
         "id": "T2-G2-INGI-HOMES,-10",
-        "question": "There are books on the shelf. Which question asks about their place?",
+        "question": "Which sentence is correct for the bedroom in this table?",
         "choices": [
-          "Where are the books?",
-          "What colour is the door?",
-          "How old are you?"
+          "The dog is on the sofa in the bedroom.",
+          "There is a bird in the bedroom.",
+          "There is a bed and a cat in the bedroom."
         ],
-        "correctAnswer": 0,
-        "explanation": "Where nerede demektir ve yer sorar. Where are the books, kitaplar nerede anlamındadır; diğer sorular renk ve yaş sorar.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Bedroom satırında Bed (yatak) ve Cat (kedi) var. Köpek oturma odasında, kuş yemek odasında. İki ipucu doğru olmalı.",
+        "image": "images/tests/g2-home-bedroom-cat-table-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "House check. Room, Furniture, Pet. Bedroom, Bed, Cat. Sitting room, Sofa, Dog. Dining room, Table, Bird."
       }
     ]
   },
