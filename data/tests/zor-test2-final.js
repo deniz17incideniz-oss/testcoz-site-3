@@ -7137,7 +7137,7 @@
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu2_evimizde_hayat_5",
         "sourceType": "EXISTING_V4B",
-        "imageAlt": "Arda: Yalnız minderleri dizebilirim.. Ece: Boş kalırsa örtüyü katlarım.."
+        "imageAlt": "Arda: Yalnız minderleri dizebilirim.. Ece: Boş kalırsa örtüyü katlarım."
       },
       {
         "id": "T2-G2-HAYA-SAĞLIĞ-06",
@@ -7168,7 +7168,7 @@
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu2_evimizde_hayat_7",
         "sourceType": "EXISTING_V4B",
-        "imageAlt": "Kitap: Leyla’nın. Bugün geri istiyor.. Ayraç: Duru’nun.."
+        "imageAlt": "Kitap: Leyla’nın. Bugün geri istiyor.. Ayraç: Duru’nun."
       },
       {
         "id": "T2-G2-HAYA-SAĞLIĞ-08",
@@ -7199,7 +7199,7 @@
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu2_evimizde_hayat_9",
         "sourceType": "EXISTING_V4B",
-        "imageAlt": "Kurallar: Geçiş açık, ses alçak.. A önerisi: Geçiş açık, ses yüksek.. B önerisi: Geçiş kapalı, ses alçak.."
+        "imageAlt": "Kurallar: Geçiş açık, ses alçak.. A önerisi: Geçiş açık, ses yüksek.. B önerisi: Geçiş kapalı, ses alçak."
       },
       {
         "id": "T2-G2-HAYA-SAĞLIĞ-10",
@@ -7215,7 +7215,7 @@
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu2_evimizde_hayat_10",
         "sourceType": "EXISTING_V4B",
-        "imageAlt": "A notu: İki seçeneği anlattık. Seçimi Ege’ye bıraktık.. B notu: Ege’nin yerine biz seçtik.."
+        "imageAlt": "A notu: İki seçeneği anlattık. Seçimi Ege’ye bıraktık.. B notu: Ege’nin yerine biz seçtik."
       }
     ]
   },
@@ -7967,7 +7967,7 @@
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu1_words_colors_4",
         "sourceType": "EXISTING_V4B",
-        "imageAlt": "At school. Lina: What’s your name?. Ada: My name is Ada.. Lina: Nice to meet you.."
+        "imageAlt": "At school. Lina: What’s your name?. Ada: My name is Ada.. Lina: Nice to meet you."
       },
       {
         "id": "T2-G2-INGI-SCHOOL-05",
@@ -13696,7 +13696,7 @@
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu1_greetings_feelings_7",
         "sourceType": "EXISTING_V4B",
-        "imageAlt": "School event. 29 October Republic Day Sports field Bring a flag.."
+        "imageAlt": "School event. 29 October Republic Day Sports field Bring a flag."
       },
       {
         "id": "T2-G3-INGI-SCHOOL-08",
@@ -14036,7 +14036,7 @@
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu3_city_transport_7",
         "sourceType": "EXISTING_V4B",
-        "imageAlt": "Choosing clothes. Ece: Do you like skirts?. Ada: No, I don’t.. Ece: Do you like jeans?. Ada: Yes, I do.."
+        "imageAlt": "Choosing clothes. Ece: Do you like skirts?. Ada: No, I don’t.. Ece: Do you like jeans?. Ada: Yes, I do."
       },
       {
         "id": "T2-G3-INGI-PERSON-08",
@@ -14345,7 +14345,7 @@
         "source": "zor-test2-final",
         "sourceId": null,
         "sourceType": "NEW_GENERATED",
-        "imageAlt": "Farm chat. Can: Is there a barn?. Efe: Yes, there is.. Can: Are there any rabbits?. Efe: No, there aren’t.."
+        "imageAlt": "Farm chat. Can: Is there a barn?. Efe: Yes, there is.. Can: Are there any rabbits?. Efe: No, there aren’t."
       },
       {
         "id": "T2-G3-INGI-HOMES,-06",
@@ -14423,7 +14423,7 @@
         "source": "zor-test2-final",
         "sourceId": null,
         "sourceType": "NEW_GENERATED",
-        "imageAlt": "Our little farm. There is one barn. There are three sheep. There are two goats.."
+        "imageAlt": "Our little farm. There is one barn. There are three sheep. There are two goats."
       }
     ]
   },
@@ -14468,7 +14468,7 @@
         "source": "zor-test2-final",
         "sourceId": null,
         "sourceType": "NEW_GENERATED",
-        "imageAlt": "At breakfast. Can: Have we got any olives?. Ada: No, we haven’t.. Can: Have we got any cheese?. Ada: Yes, we have.."
+        "imageAlt": "At breakfast. Can: Have we got any olives?. Ada: No, we haven’t.. Can: Have we got any cheese?. Ada: Yes, we have."
       },
       {
         "id": "T2-G3-INGI-LIFEIN-03",

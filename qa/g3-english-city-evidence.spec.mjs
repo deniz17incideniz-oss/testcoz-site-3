@@ -100,7 +100,7 @@ const sets = {
     ],
     "1": [
       "g3-city-food-waiter-dialogue.svg",
-      "At the restaurant. Waiter: What do you want to eat?. Lina: Some pasta, please.. Waiter: What do you want to drink?. Lina: Some water, please..",
+      "At the restaurant. Waiter: What do you want to eat?. Lina: Some pasta, please.. Waiter: What do you want to drink?. Lina: Some water, please.",
       "Pasta and water.",
       "Lina önce pasta (makarna), sonra water (su) istiyor"
     ],
@@ -144,7 +144,7 @@ const sets = {
     ],
     "1": [
       "g3-city-food-can-have-olives-zor-test-2.svg",
-      "At breakfast. Can: Have we got any olives?. Ada: No, we haven’t.. Can: Have we got any cheese?. Ada: Yes, we have..",
+      "At breakfast. Can: Have we got any olives?. Ada: No, we haven’t.. Can: Have we got any cheese?. Ada: Yes, we have.",
       "Some cheese, but no olives.",
       "Ada olives (zeytin) için “No, we haven’t.”, cheese (peynir) için “Yes, we have.” diyor"
     ],

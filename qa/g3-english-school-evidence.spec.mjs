@@ -24,7 +24,7 @@ const sets = {
     ],
     "4": [
       "g3-school-library-sign.svg",
-      "Library door. Please be quiet. Read a book..",
+      "Library door. Please be quiet. Read a book.",
       "Be quiet.",
       "Tabeladaki “Please be quiet.”, “Lütfen sessiz ol.” demektir"
     ],
@@ -62,7 +62,7 @@ const sets = {
     ],
     "3": [
       "g3-school-republic-celebration.svg",
-      "School notice. 29 October Republic Day We sing at school..",
+      "School notice. 29 October Republic Day We sing at school.",
       "In October.",
       "Duyuruda 29 October Republic Day yazıyor"
     ],
@@ -162,7 +162,7 @@ const sets = {
     ],
     "6": [
       "g3-school-republic-notice-zor-test-2.svg",
-      "School event. 29 October Republic Day Sports field Bring a flag..",
+      "School event. 29 October Republic Day Sports field Bring a flag.",
       "The Republic Day event is on the sports field.",
       "Duyuru 29 October Republic Day ve Sports field (spor sahası) bilgilerini veriyor"
     ],
