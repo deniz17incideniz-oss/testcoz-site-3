@@ -8248,44 +8248,46 @@
     "questions": [
       {
         "id": "T2-G2-INGI-PERSON-01",
-        "question": "Teacher: \"Sit down, please.\"\nWhat should the student do?",
+        "question": "Which sentence matches Can’s age on the card?",
         "choices": [
-          "Stand up",
-          "Open the window",
-          "Sit on the chair"
+          "I am eight years old.",
+          "I am nine years old.",
+          "I am six years old."
         ],
         "correctAnswer": 2,
-        "explanation": "Sit down oturmak anlamına gelir. Sit on the chair sandalyeye oturmayı anlatır; stand up ayağa kalkmaktır.",
-        "image": null,
+        "explanation": "Can satırında 6 yazıyor. Six altı demektir. I am six years old, altı yaşındayım anlamına gelir.",
+        "image": "images/tests/g2-personal-find-age-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu3_classroom_weather_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Birthday cards. Name, Age. Ada, 8. Can, 6. Ali, 9."
       },
       {
         "id": "T2-G2-INGI-PERSON-02",
-        "question": "I write with a pencil. What is in my hand?",
+        "question": "Which clothes card shows a dress?",
         "choices": [
-          "pencil",
-          "eraser",
-          "bag"
+          "B",
+          "A",
+          "C"
         ],
         "correctAnswer": 0,
-        "explanation": "Pencil kurşun kalem demektir. Sorudaki yazı yazmaya yarayan nesne bu sözcükle adlandırılır.",
-        "image": null,
+        "explanation": "B kartında tek parça elbise (dress) var. A kot pantolon, C mont.",
+        "image": "images/tests/g2-personal-clothes-type-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu3_classroom_weather_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Clothes cards. A: jeans. B: a dress. C: a coat."
       },
       {
         "id": "T2-G2-INGI-PERSON-03",
-        "question": "It is snowing outside. The weather is ________.",
+        "question": "I have brown eyes and black hair. Which feature is black?",
         "choices": [
-          "hot",
-          "cold",
-          "sunny"
+          "My eyes.",
+          "My hair.",
+          "My coat."
         ],
         "correctAnswer": 1,
-        "explanation": "Snowing kar yağıyor demektir. Bu bağlamda cold, yani soğuk hava uygundur; hot sıcak anlamındadır.",
+        "explanation": "Black hair siyah saç demektir. Brown eyes kahverengi gözler; mont hakkında bilgi yok.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu3_classroom_weather_3",
@@ -8293,67 +8295,62 @@
       },
       {
         "id": "T2-G2-INGI-PERSON-04",
-        "question": "When the weather is rainy, you should take your ________.",
+        "question": "Who has a jumper rather than a coat?",
         "choices": [
-          "umbrella",
-          "sunglasses",
-          "hat"
+          "Can.",
+          "Lina.",
+          "Ece."
         ],
-        "correctAnswer": 0,
-        "explanation": "Rainy yağmurlu demektir. Umbrella şemsiyedir ve yağmurdan korunmayı sağlar; sunglasses güneş gözlüğüdür.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Ece’nin kartında jumper (kazak), Can’ın kartında coat (mont) var. Lina etek taşıyor.",
+        "image": "images/tests/g2-personal-get-dressed-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu3_classroom_weather_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Clothes. Lina: a skirt. Ece: a jumper. Can: a coat."
       },
       {
         "id": "T2-G2-INGI-PERSON-05",
-        "question": "\"Open your book!\"\nWhat is \"book\" in Turkish?",
+        "question": "Which day is sunny on the three-day weather list?",
         "choices": [
-          "Defter",
-          "Silgi",
-          "Kitap"
+          "Tuesday.",
+          "Monday.",
+          "Wednesday."
         ],
-        "correctAnswer": 2,
-        "explanation": "Book kitap demektir. Open your book kitabını aç anlamına gelir; defter notebook, silgi eraser olarak söylenir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Tuesday satırında Sunny güneşli yazıyor. Monday yağmurlu ve Wednesday karlı.",
+        "image": "images/tests/g2-personal-weather-by-day-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu3_classroom_weather_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Weather forecast. Day, Weather. Monday, Rainy. Tuesday, Sunny. Wednesday, Snowy."
       },
       {
         "id": "T2-G2-INGI-PERSON-06",
-        "question": "Look at the picture. The wind is blowing the trees. The weather is ________.",
+        "question": "Which card shows wind without rain or sun?",
         "choices": [
-          "sunny",
-          "windy",
-          "snowy"
+          "C",
+          "B",
+          "A"
         ],
         "correctAnswer": 1,
-        "explanation": "Wind rüzgâr demektir. Ağaçları sallayan rüzgâr görüldüğü için windy, yani rüzgârlı hava anlatılır.",
+        "explanation": "B kartındaki kıvrımlı çizgiler rüzgârı gösteriyor: windy. A yağmurlu, C güneşli.",
         "image": "images/tests/2-sinif-ingilizce-personal-life-zor-test-2-soru-6.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu3_classroom_weather_6",
         "sourceType": "EXISTING_V4B",
-        "visual": {
-          "type": "finalDiagram",
-          "title": "Ağaçlar",
-          "data": {
-            "kind": "wind"
-          }
-        },
-        "imageAlt": "Ağaçlar"
+        "imageAlt": "Weather cards. A: rainy. B: windy. C: sunny."
       },
       {
         "id": "T2-G2-INGI-PERSON-07",
-        "question": "You make mistakes when you write. You need an ________.",
+        "question": "A: What are these? B: They are my feet. What does feet mean?",
         "choices": [
-          "desk",
-          "eraser",
-          "apple"
+          "Eller.",
+          "Gözler.",
+          "Ayaklar."
         ],
-        "correctAnswer": 1,
-        "explanation": "Yazıdaki yanlışları silmek için eraser, yani silgi gerekir. Desk sıra, apple elmadır.",
+        "correctAnswer": 2,
+        "explanation": "Feet, foot kelimesinin çoğuludur: ayaklar. Hands eller ve eyes gözler demektir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu3_classroom_weather_7",
@@ -8361,29 +8358,30 @@
       },
       {
         "id": "T2-G2-INGI-PERSON-08",
-        "question": "The teacher writes on the ________ with a pen.",
+        "question": "Whose birthday is on Saturday in the conversation?",
         "choices": [
-          "board",
-          "chair",
-          "window"
+          "Can’s.",
+          "Ece’s.",
+          "Both."
         ],
         "correctAnswer": 0,
-        "explanation": "Board yazı tahtasıdır. Öğretmen tahta kalemiyle tahtaya yazar; chair sandalye, window pencere anlamındadır.",
-        "image": null,
+        "explanation": "Can “Mine is on Saturday” diyor. Mine benimki, Saturday cumartesi. Ece’nin doğum günü Friday (cuma).",
+        "image": "images/tests/g2-personal-birthday-day-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu3_classroom_weather_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Birthday conversation. Ece: My birthday is on Friday. Can: Mine is on Saturday.."
       },
       {
         "id": "T2-G2-INGI-PERSON-09",
-        "question": "In summer, the sun shines brightly. The weather is ________.",
+        "question": "Today is Sunday. Which day comes next?",
         "choices": [
-          "rainy",
-          "snowy",
-          "sunny"
+          "Saturday.",
+          "Monday.",
+          "Friday."
         ],
-        "correctAnswer": 2,
-        "explanation": "Sun shines güneş parlıyor demektir. Bu hava sunny, yani güneşli olarak anlatılır.",
+        "correctAnswer": 1,
+        "explanation": "Sunday pazar, Monday pazartesidir. Pazar gününden sonra pazartesi gelir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu3_classroom_weather_9",
@@ -8391,18 +8389,19 @@
       },
       {
         "id": "T2-G2-INGI-PERSON-10",
-        "question": "\"Close the door, please.\" means ________ in Turkish.",
+        "question": "Which picture has straight dark hair rather than straight light hair?",
         "choices": [
-          "Tahtayı sil, lütfen.",
-          "Kapıyı aç, lütfen.",
-          "Kapıyı kapat, lütfen."
+          "A",
+          "B",
+          "C"
         ],
         "correctAnswer": 2,
-        "explanation": "Close kapatmak, door kapı, please lütfen demektir. Birlikte kapıyı kapat, lütfen anlamını verir.",
-        "image": null,
+        "explanation": "C’de düz koyu saç çizilmiş. A düz ama açık renk, B koyu ama kıvırcık. Straight düz, dark koyu demektir.",
+        "image": "images/tests/g2-personal-hair-type-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu3_classroom_weather_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Picture cards. A: straight light hair. B: curly dark hair. C: straight dark hair."
       }
     ]
   },
