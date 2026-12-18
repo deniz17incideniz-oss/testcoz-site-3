@@ -8078,52 +8078,46 @@
     "questions": [
       {
         "id": "T2-G2-INGI-CLASSR-01",
-        "question": "It has got four legs. It says \"Woof woof\". What is it?",
+        "question": "Which sentence matches the first row of this picture?",
         "choices": [
-          "Cat",
-          "Dog",
-          "Bird"
+          "There are two red notebooks.",
+          "There are three blue pencil cases.",
+          "There are three red notebooks."
         ],
-        "correctAnswer": 1,
-        "explanation": "Woof woof havlama sesidir. Dog köpek anlamına gelir; cat miyavlayan kedi, bird kuştur.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Üst sırada üç kırmızı defter var: three red notebooks. Alt sırada iki mavi kalemlik (blue pencil cases) var.",
+        "image": "images/tests/g2-classroom-count-two-groups-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu2_body_animals_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Classroom objects. Row 1: 3 red notebooks. Row 2: 2 blue pencil cases."
       },
       {
         "id": "T2-G2-INGI-CLASSR-02",
-        "question": "Look at the picture. A monkey likes eating ________.",
+        "question": "Which card shows a blue pencil case?",
         "choices": [
-          "bananas",
-          "fish",
-          "cheese"
+          "B",
+          "A",
+          "C"
         ],
         "correctAnswer": 0,
-        "explanation": "Görselde maymunun elinde muz vardır. Bananas muzlar, fish balık, cheese peynir demektir.",
+        "explanation": "B’de mavi fermuarlı kalemlik çizilmiş. Pencil case kalemlik, pencil kalem, rubber silgi demektir.",
         "image": "images/tests/2-sinif-ingilizce-classroom-life-zor-test-2-soru-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu2_body_animals_2",
         "sourceType": "EXISTING_V4B",
-        "visual": {
-          "type": "finalDiagram",
-          "title": "Ağaçtaki hayvan",
-          "data": {
-            "kind": "monkey"
-          }
-        },
-        "imageAlt": "Ağaçtaki hayvan"
+        "imageAlt": "Classroom object cards. A: pink eraser. B: blue pencil case. C: blue pencil."
       },
       {
         "id": "T2-G2-INGI-CLASSR-03",
-        "question": "I see with my ________.",
+        "question": "A: What colour is your pencil case? B: _____.",
         "choices": [
-          "ears",
-          "nose",
-          "eyes"
+          "It is a rubber.",
+          "It is purple.",
+          "It is a desk."
         ],
-        "correctAnswer": 2,
-        "explanation": "See görmek, eyes gözler demektir. Görme gözlerle gerçekleşir; ears kulaklar, nose burundur.",
+        "correctAnswer": 1,
+        "explanation": "What colour hangi renk demektir. Purple mor anlamında renk bildiren tek yanıt; rubber ve desk nesne adları.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu2_body_animals_3",
@@ -8131,44 +8125,46 @@
       },
       {
         "id": "T2-G2-INGI-CLASSR-04",
-        "question": "Which sentence describes the action in the instruction \"Touch your nose!\"?",
+        "question": "Whose chair is red on the classroom cards?",
         "choices": [
-          "A boy touching his ear.",
-          "A boy touching his mouth.",
-          "A boy touching his nose."
+          "Ada’s.",
+          "Can’s.",
+          "Ece’s."
         ],
         "correctAnswer": 2,
-        "explanation": "Touch dokunmak, nose burun demektir. Buruna dokunan çocuğu anlatan seçenek yönergeye uyar.",
-        "image": null,
+        "explanation": "Ece kartında kırmızı chair (sandalye) var. Whose kimin; Ece’s Ece’nin anlamına gelir.",
+        "image": "images/tests/g2-classroom-chair-choices-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu2_body_animals_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Classroom chairs. Ada: green chair. Can: blue chair. Ece: red chair."
       },
       {
         "id": "T2-G2-INGI-CLASSR-05",
-        "question": "A frog can ________.",
+        "question": "How many green pencils are on the art list?",
         "choices": [
-          "fly",
-          "read",
-          "jump"
+          "Six.",
+          "Two.",
+          "Three."
         ],
-        "correctAnswer": 2,
-        "explanation": "Frog kurbağa, jump zıplamak demektir. Kurbağa zıplayabilir; read okumak, fly uçmaktır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Pencils (kalemler) ve Green (yeşil) ortak satırında 6, yani six yazıyor. Yeşil pastel boya sayısı iki.",
+        "image": "images/tests/g2-classroom-number-and-object-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu2_body_animals_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Art supplies. Object, Colour, Number. Pencils, Green, 6. Pencils, Red, 3. Crayons, Green, 2."
       },
       {
         "id": "T2-G2-INGI-CLASSR-06",
-        "question": "\"Open your mouth!\" says the dentist.\nWhat is \"mouth\" in Turkish?",
+        "question": "Teacher: Stand up, please! Which Turkish meaning matches?",
         "choices": [
-          "Kulak",
-          "Ağız",
-          "El"
+          "Lütfen otur.",
+          "Lütfen ayağa kalk.",
+          "Lütfen kalemi al."
         ],
         "correctAnswer": 1,
-        "explanation": "Dentist diş hekimidir. Open your mouth ağzını aç demektir; mouth ağız anlamındadır.",
+        "explanation": "Stand up ayağa kalkmak, sit down oturmak demektir. Please, lütfen anlamına gelir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu2_body_animals_6",
@@ -8176,44 +8172,46 @@
       },
       {
         "id": "T2-G2-INGI-CLASSR-07",
-        "question": "What animal can fly in the sky?",
+        "question": "Which picture is classroom furniture used for sitting?",
         "choices": [
-          "A bird",
-          "A cow",
-          "A fish"
+          "A",
+          "C",
+          "B"
         ],
-        "correctAnswer": 0,
-        "explanation": "Fly uçmak anlamına gelir. Seçeneklerde uçabilen hayvan bird, yani kuştur; cow inek, fish balıktır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "B kartında sarı sandalye var: chair, oturmak için kullanılır. A tablet, C makas.",
+        "image": "images/tests/g2-classroom-what-furniture-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu2_body_animals_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Classroom cards. A: a tablet. B: a yellow chair. C: scissors."
       },
       {
         "id": "T2-G2-INGI-CLASSR-08",
-        "question": "We have got ten ________ on our hands.",
+        "question": "According to the conversation, what can Ece close?",
         "choices": [
-          "toes",
-          "heads",
-          "fingers"
+          "The window.",
+          "The notebook.",
+          "The door."
         ],
-        "correctAnswer": 2,
-        "explanation": "Hands ellerdir. Ellerimizde bulunan parmaklara fingers denir; toes ayak parmakları, heads başlar demektir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Ece “Can I close the window?” diyor, öğretmen izin veriyor. Close kapatmak, window pencere demektir.",
+        "image": "images/tests/g2-classroom-permission-note-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu2_body_animals_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Classroom talk. Ece: Can I close the window? Teacher: Yes, you can.."
       },
       {
         "id": "T2-G2-INGI-CLASSR-09",
-        "question": "A fish can ________ in the sea.",
+        "question": "A: It’s my turn. B: Good luck! What does B mean?",
         "choices": [
-          "swim",
-          "fly",
-          "run"
+          "Sıra bende.",
+          "İyi şanslar!",
+          "Teşekkür ederim."
         ],
-        "correctAnswer": 0,
-        "explanation": "Fish balık, sea deniz anlamındadır. Balığın sudaki hareketi swim, yani yüzmektir.",
+        "correctAnswer": 1,
+        "explanation": "Good luck iyi şanslar demektir; bir etkinlikte arkadaşımıza başarı dileriz. It’s my turn sıra bende.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu2_body_animals_9",
@@ -8221,18 +8219,19 @@
       },
       {
         "id": "T2-G2-INGI-CLASSR-10",
-        "question": "Which of the following is NOT an animal?",
+        "question": "Who has a red notebook, not a red pencil?",
         "choices": [
-          "Horse",
-          "Book",
-          "Cat"
+          "Lina.",
+          "Ada.",
+          "Ali."
         ],
-        "correctAnswer": 1,
-        "explanation": "NOT sözcüğü olmayanı sorar. Horse at, cat kedi olduğundan hayvandır; book bir kitap, yani eşyadır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Ali’nin Object sütununda Notebook ve Colour sütununda Red yazıyor. Ada’nın defteri mavi, Lina’nın kalemi kırmızı.",
+        "image": "images/tests/g2-classroom-find-pupil-object-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu2_body_animals_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Classroom list. Name, Object, Colour. Ali, Notebook, Red. Ada, Notebook, Blue. Lina, Pencil, Red."
       }
     ]
   },
