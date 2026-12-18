@@ -1,6 +1,22 @@
 import { renderFinalVisual } from "./render-final-visual.mjs";
 // Explicit renderers for source-defined diagrams; never infer answer labels.
 export function renderLearningVisual(type, data, esc, shape) {
+ if(type==='countFrame') {
+  const {count,empty}=data;
+  const rows=Math.ceil(count/5);
+  let art='';
+  for(let row=0;row<rows;row++){
+   const size=Math.min(count-row*5,5);
+   const y=134+row*90, left=270-size*46;
+   art+='<rect x="'+left+'" y="'+(y-40)+'" width="'+(size*92)+'" height="80" rx="18" fill="#eef5ff"/>';
+   for(let index=0;index<size;index++){
+    const x=left+46+index*92;
+    if(empty)art+='<rect x="'+(x-30)+'" y="'+(y-30)+'" width="60" height="60" rx="10" fill="white" stroke="#234b81" stroke-width="4"/>';
+    else art+='<circle cx="'+x+'" cy="'+y+'" r="29" fill="'+(row?'#0c796b':'#2057ad')+'"/><circle cx="'+x+'" cy="'+y+'" r="20" fill="none" stroke="white" stroke-opacity=".65" stroke-width="3"/>';
+   }
+  }
+  return {art,width:540,height:110+rows*90};
+ }
  if(type==='readingBoard') {
   // Each numbered clue is read in the same order in print and with a screen reader.
   const bands=['#ecf4ff','#e3f7f3','#fff3dc','#f2ecff'];

@@ -59,3 +59,24 @@ test('mixed Turkish reading and English dialogue answers follow their clues',()=
     }
   }
 });
+
+test('reading clues are distinct within a test and counting frames match their captions',()=>{
+  for(const t of tests){
+    const seen=new Set();
+    for(const q of t.questions){
+      if(q.visual?.type==='readingBoard'){
+        const signature=JSON.stringify([...q.visual.data.lines].sort());
+        expect(seen.has(signature),q.id).toBe(false);
+        seen.add(signature);
+      }
+      if(q.visual?.type==='countFrame'){
+        const {count,empty}=q.visual.data;
+        const svg=fs.readFileSync(q.image,'utf8');
+        const marks=svg.match(empty ? /<rect [^>]*width="60" height="60"/g : /<circle [^>]* r="29"/g);
+        expect(marks?.length,q.id).toBe(count);
+        expect(q.choices[q.correctAnswer],q.id).toBe(({2:'iki',5:'five',7:'seven',10:'ten'})[count]);
+        expect(q.imageAlt,q.id).toBeTruthy();
+      }
+    }
+  }
+});
