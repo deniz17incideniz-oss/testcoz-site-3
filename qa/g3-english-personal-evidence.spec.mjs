@@ -43,7 +43,7 @@ const sets = {
     "9": [
       "g3-personal-clothing-preferences.svg",
       "Likes and dislikes. Name, Likes, Dislikes. Lina, Jeans, Skirts. Ece, Skirts, Jeans.",
-      "Skirts.",
+      "She likes skirts.",
       "Tabloda Ece’nin Likes sütununda skirts (etekler) yazıyor"
     ]
   },

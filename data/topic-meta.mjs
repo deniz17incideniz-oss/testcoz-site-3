@@ -94,7 +94,54 @@ function completeMeta(meta, topicName, classLevel, difficulty, subject) {
   afterTestTip:`Yanlış veya boş sorularda ${skills[0].toLocaleLowerCase('tr-TR')} adımına dön; ${resolvedDifficulty} düzeyindeki çözümü kapatıp benzer bir örneği kendi sözlerinle yeniden açıkla.`
  };
 }
-export function getTopicMeta({topic,topicName,subject,classLevel,difficulty}, samples=[]) {
+// These activities follow the second set's actual question sequence.
+const practiceNotes = {
+ '1-sinif-ingilizce-animals-zor-test-2': {
+  skills:['Hayvan adları','Hareketleri tanıma','İpuçlarını birleştirme'],
+  description:'Bir tavşanla bir kurbağa zıplama yarışına girmiş. “It hops.” dersen hangisini anlattığını anlayabilir miyiz? İkisi de zıplar. “It has long ears.” ipucunu da duyunca uzun kulaklı tavşanı bulabilirsin.',
+  preparationTip:'Ellerinle yüzme hareketi yap. Şimdi bir yüzgeç göster. Bu iki hareketi gören arkadaşın hangi hayvanın adını İngilizce söyleyebilir?',
+  commonMistakes:['Yalnızca “fly” sözcüğünü duyup hemen kuşu seçmek. Kelebek de uçabilir.','Hayvanın sesini tanıyıp İngilizce adını başka bir hayvanın adıyla karıştırmak.'],
+  learningGoals:['Hayvanı çıkardığı sesten tanır.','Bir hareketi birden çok hayvanla eşleştirir.','İki hayvan arasından seçim yaparken ayırt edici özelliği söyler.'],
+  afterTestTip:'Aklından bir hayvan tut. Önce nasıl hareket ettiğini göster. Arkadaşın tahmin edemezse sesini taklit et.',
+  parentTip:'“A bird can fly.” deyip kollarınızı açın. Çocuğunuzdan uçabilen bir başka canlıyı çizmesini ve adını söylemesini isteyin.'
+ },
+ '1-sinif-ingilizce-colours-zor-test-2': {
+  skills:['Renk adları','Nesne ve renk eşleştirme','Cümleyi tamamlama'],
+  description:'Aynı resimde mavi gökyüzü ve beyaz bir bulut var. “The cloud is white.” cümlesinde hangi parçayı boyarsın? “Cloud” bulutu gösterir. “White” ise onun rengini söyler. Her soruda hangi nesnenin rengini aradığını bul.',
+  preparationTip:'Bir yaprak ve bir elma çiz. İkisini de yeşile boya. “It is green.” deyince iki resim de uyuyor mu? Şimdi elmayı kırmızıya boya ve yeniden dene.',
+  commonMistakes:['Gökyüzü ile bulutun rengini birbirine karıştırmak.','“Orange” sözcüğünün hem bir meyve hem de bir renk adı olabildiğini unutmak.'],
+  learningGoals:['Bir nesnenin rengini İngilizce söyler.','Aynı sahnedeki iki nesnenin renklerini ayırt eder.','Resme uyan renk cümlesini seçer.'],
+  afterTestTip:'Odanda aynı renkte iki eşya bul. Her birini gösterirken “It is…” cümlesini uygun renkle tamamla.',
+  parentTip:'İki renk kalemi yan yana koyun. Birini işaret edip rengini bazen yanlış söyleyin. Çocuğunuzdan doğru kalemi göstermesini isteyin.'
+ },
+
+ '1-sinif-ingilizce-family-zor-test-2': {
+  skills:['Aile üyeleri','Konuşanı belirleme','Akrabalık bağlarını izleme'],
+  description:'Ece bir fotoğrafı gösterip “My father’s mother” diyor. Önce Ece’nin babasını bul. Şimdi onun annesine geç. Ece’nin babaannesine ulaştın. İngilizcede hem babaanne hem de anneanne için “grandmother” diyebilirsin.',
+  preparationTip:'Kâğıda üç sıra çiz. En alta Ece’yi, bir üstüne annesini, en üste de annesinin babasını çiz. Ece en üstteki kişiye İngilizce nasıl seslenebilir?',
+  commonMistakes:['“My mother’s sister” sözünde son kelimeyi duyunca kendi kız kardeşini düşünmek.','Fotoğrafa bakarken kimin konuştuğunu unutmak.'],
+  learningGoals:['Aile üyelerinin İngilizce adlarını tanır.','Bir kişinin kimin kardeşi olduğunu bulur.','İki akrabalık bağını sırayla izler.'],
+  afterTestTip:'Ece’nin çiziminde dedesini göster. “My grandfather” derken Ece’den başlayıp hangi iki kişiye uğradığını anlat.',
+  parentTip:'Oyuncaklardan hayalî bir aile kurun. Konuşan oyuncağı değiştirin ve aynı kişinin kime göre anne, kime göre büyükanne olduğunu birlikte bulun.'
+ },
+ '1-sinif-ingilizce-greetings-zor-test-2': {
+  skills:['Selamlaşma','Kendini tanıtma','Diyalog tamamlama'],
+  description:'Okul kapısında yeni bir arkadaşın sana “Hello!” dedi. Sen de selam verdin. Ardından “What is your name?” diye sordu. Şimdi sıra adını söylemekte. Peki sana nasıl olduğunu sorsaydı ne derdin?',
+  preparationTip:'İki oyuncak seç. Birini konuşturup “My name is Ada.” de. Diğer oyuncak kendi adını söylesin. Sonra oyuncaklar birbirine “How are you?” diye sorsun.',
+  commonMistakes:['Adın sorulduğunda nasıl olduğunu söylemek.','Sabah karşılaşınca söylenen sözle gece yatarken söylenen sözü karıştırmak.'],
+  learningGoals:['Günün saatine uygun selamı seçer.','Tanışırken adını söyler.','Hâl hatır sorusuna uygun bir karşılık verir.'],
+  afterTestTip:'Sabah okula girişini ve ders bitince okuldan çıkışını canlandır. Arkadaşını karşılarken ve uğurlarken hangi sözleri kullandın?',
+  parentTip:'Bir kapıyı okul girişi olarak seçin. İçeri girerken selamlaşın, çıkarken vedalaşın. İkinci turda konuşmayı çocuğunuz başlatsın.'
+ }
+};
+
+export function getTopicMeta(test, samples=[]) {
+ const base = topicMeta(test, samples);
+ const practice = practiceNotes[test.slug];
+ return practice ? {...base, ...practice} : base;
+}
+
+function topicMeta({topic,topicName,subject,classLevel,difficulty}, samples=[]) {
  if(classLevel===4&&subject==='matematik'&&topic==='dogal-sayilar')return {
   description:'Çok basamaklı doğal sayıları okurken sayıyı bölüklerine ayır. Bir rakamın sayı değeri ile bulunduğu basamağın değerini ayrı düşün. Karşılaştırmalarda soldan başla; örüntülerde iki sayı arasındaki değişimi kontrol et.',
   summary:'Basamak ve bölük bilgisi, sayı karşılaştırma ve sayı örüntüleri üzerine çalışma.',

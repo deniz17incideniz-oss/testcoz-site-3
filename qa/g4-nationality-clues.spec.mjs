@@ -3,9 +3,9 @@ import { tests } from '../scripts/load-bank.mjs';
 
 const rows = [
   ["kolay", 2, "badge", "I'm from Italy.", "‘Country’ ülke satırıdır"],
-  ["kolay", 3, "pair", "Japanese", "aynı satırdaki ‘Nationality’ sütununa"],
+  ["kolay",3,"pair","I am Japanese.","Milliyeti anlatmak için Japan satırındaki Japanese sözcüğünü kullanırız"],
   ["kolay", 5, "chat", "I'm from Germany.", "Soru Leo'nun ülkesini istiyor"],
-  ["kolay", 7, "club", "Ana", "aynı satırdaki ada bak"],
+  ["kolay", 7, "club", "Ana is from Spain.", "Panoda Ana ile Spain eşleşmiş"],
   ["orta", 2, "two", "They are from Italy.", "‘they is’ kullanılmaz"],
   ["orta", 4, "swap", "I'm from France.", "ülke ‘France’, milliyet ‘French’"],
   ["orta", 6, "match", "May and Aya", "farklı yaşta olmak"],

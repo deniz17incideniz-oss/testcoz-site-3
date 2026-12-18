@@ -51,7 +51,10 @@ test('mixed Turkish reading and English dialogue answers follow their clues',()=
       const word=q.question.split('“')[1].split('”')[0];
       const n=lines.findIndex(x=>x.endsWith(' → '+word));
       expect(n,q.id).toBeGreaterThanOrEqual(0);
-      expect(correct,q.id).toBe(lines[(n+1)%lines.length].split(' → ')[0]);
+      const current=lines[n].split(' → ')[0];
+      const next=lines[(n+1)%lines.length].split(' → ')[0];
+      const asksForBoth=/ikiliyi|sırayla bul|adlarını okuma/.test(q.question);
+      expect(correct,q.id).toBe(asksForBoth ? current+' ve '+next : next);
     }
     if(title==='Dialogue'){
       expect(lines[2],q.id).toContain('Me too!');

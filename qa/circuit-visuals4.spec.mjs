@@ -22,9 +22,9 @@ const revisions = {
     [0, ["branch-switches", "Üst kolda K anahtarı açık", "Yalnız B", "alt kolun yolunu kesmez"]],
     [2, ["wire-swap-record", "K tekrar takıldığında", "K takıldığında bağlantı tamamlanmıyor olabilir.", "arızanın yeri henüz kesinleşmemiştir"]],
     [3, ["diagnose", "Q pili ve B ampulü", "Q pili bu devre için yeterli enerji veremiyor olabilir.", "yalnızca pil değişiyor"]],
-    [5, ["hidden-break", "bağlantı gevşek ve iki uç değmiyor", "L", "yalnız kendi bulunduğu bölümü"]],
+    [5, ["hidden-break", "bağlantı gevşek ve iki uç değmiyor", "L, çünkü kablo uçları ayrı.", "L’de anahtar kapalı olduğu hâlde devrenin başka bir yerinde boşluk var"]],
     [7, ["fair", "K: Alüminyum, 4 cm, P", "K ve L", "Yalnız malzeme değiştiği için"]],
-    [8, ["paired-circuit-plans", "Ampul değişiyor, pil ve kablo aynı", "A", "farkın ampulden mi pilden mi"]],
+    [8, ["paired-circuit-plans", "Ampul değişiyor, pil ve kablo aynı", "A, çünkü yalnız ampul değişiyor.", "A planında pil ve kablo aynı tutulur"]],
   ]),
   'zor-test-2': new Map([
     [0, ["return-gap-zor-test-2", "kablo arasında boşluk", "Ampulün sağ ucu ile pile dönen kablonun ucu arasındaki boşluk", "pilin öteki ucuna dönen yolu"]],

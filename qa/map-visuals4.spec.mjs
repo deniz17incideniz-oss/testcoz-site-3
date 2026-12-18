@@ -3,8 +3,8 @@ import { tests } from '../scripts/load-bank.mjs';
 
 const revisions = {
   kolay: new Map([
-    [0, ['direction', 'market solunda', 'Market', 'krokinin solu batıdır']],
-    [2, ['legend', 'artı sağlık ocağını', 'B', 'yanındaki harf B']],
+    [0, ['direction', 'market solunda', "Market ve kütüphane", "Kuzey yukarıyı gösteriyor"]],
+    [2, ['legend', 'artı sağlık ocağını', "B harfi ve artı", "İşaretler bölümündeki artı sağlık ocağını gösterir"]],
     [4, ['natural', 'kıvrımlı bir dere', 'Dere', 'beşerî unsurlardır']],
   ]),
   orta: new Map([
