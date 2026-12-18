@@ -14271,44 +14271,46 @@
     "questions": [
       {
         "id": "T2-G3-INGI-HOMES,-01",
-        "question": "The red house is between the school and the shop. What is next to the red house?",
+        "question": "Which pen has three rabbits?",
         "choices": [
-          "The school",
-          "A mountain",
-          "The sea"
+          "Pen C.",
+          "Pen A.",
+          "Pen B."
         ],
-        "correctAnswer": 0,
-        "explanation": "Between iki yerin arasında demektir. Ev okul ve dükkânın arasındaysa okul evin yanındadır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "B’de üç tavşan (rabbits) çizilmiş. A’da iki inek, C’de bir keçi var. Hayvanı tanı ve doğru sayıyı bul.",
+        "image": "images/tests/g3-farm-animal-pens-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Farm map. Pen A: 2 cows. Pen B: 3 rabbits. Pen C: 1 goat. Pen D: 2 hens."
       },
       {
         "id": "T2-G3-INGI-HOMES,-02",
-        "question": "The ball is under the chair. Where must I look for it?",
+        "question": "Which sentence describes what Ece is doing RIGHT NOW?",
         "choices": [
-          "Above the chair",
-          "Below the chair",
-          "On the chair"
+          "She is feeding the goats.",
+          "She collects eggs now.",
+          "She feeds goats every day."
         ],
-        "correctAnswer": 1,
-        "explanation": "Under the chair sandalyenin altında demektir. Below the chair aynı alt konumu anlatır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Right now sütununda Feed the goats (keçileri beslemek) var. Şu an yapılan iş “She is feeding the goats.” biçiminde anlatılır.",
+        "image": "images/tests/g3-farm-routine-vs-now-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Ece’s farm day. Every day, Right now. Collect eggs, Feed the goats."
       },
       {
         "id": "T2-G3-INGI-HOMES,-03",
-        "question": "There are two bedrooms and one kitchen. How many rooms are named?",
+        "question": "A: Is there a tractor on your farm? B: Yes, _____.",
         "choices": [
-          "Two",
-          "Four",
-          "Three"
+          "there are.",
+          "there is.",
+          "I am."
         ],
-        "correctAnswer": 2,
-        "explanation": "Two bedrooms iki yatak odası, one kitchen bir mutfaktır. 2 + 1 = 3 oda adı verilmiştir.",
+        "correctAnswer": 1,
+        "explanation": "Soru tek bir traktörün varlığını soruyor: Is there a tractor? Olumlu kısa yanıt Yes, there is.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -14316,44 +14318,46 @@
       },
       {
         "id": "T2-G3-INGI-HOMES,-04",
-        "question": "The book is on the desk, and the desk is by the window. Where is the book?",
+        "question": "Which animal is found on both farms in the SAME number?",
         "choices": [
-          "On the desk",
-          "Under the window",
-          "In the bag"
+          "Ducks.",
+          "Cows.",
+          "Sheep."
         ],
-        "correctAnswer": 0,
-        "explanation": "On the desk masanın üzerinde demektir. Masanın pencere yanında olması kitabın masanın üzerindeki yerini değiştirmez.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Sheep (koyun) iki çiftlikte de 2. Ördek sayıları 3 ve 1, inek sayıları 1 ve 0. Aynı sayı koşulunu yalnız koyunlar karşılıyor.",
+        "image": "images/tests/g3-farm-compare-two-farms-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Two farms. Animal, Hill Farm, Lake Farm. Ducks, 3, 1. Sheep, 2, 2. Cows, 1, 0."
       },
       {
         "id": "T2-G3-INGI-HOMES,-05",
-        "question": "What is the correct translation for 'Ev' in an English story?",
+        "question": "What is true about Efe’s farm?",
         "choices": [
-          "Okul",
-          "House",
-          "Dictionary"
+          "There is a barn, but no rabbits.",
+          "There are rabbits, but no barn.",
+          "There are neither barns nor rabbits."
         ],
-        "correctAnswer": 1,
-        "explanation": "“Ev” sözcüğünün İngilizce karşılığı “House”dır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Efe ahır için Yes, there is; tavşanlar için No, there aren’t diyor. Ahır var, tavşan yok.",
+        "image": "images/tests/g3-farm-what-is-on-the-farm-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Farm chat. Can: Is there a barn?. Efe: Yes, there is.. Can: Are there any rabbits?. Efe: No, there aren’t.."
       },
       {
         "id": "T2-G3-INGI-HOMES,-06",
-        "question": "What is the correct translation for 'Yıldız' in an English story?",
+        "question": "“I collect eggs every morning, but today I am watering the vegetables.” What is happening today?",
         "choices": [
-          "Dictionary",
-          "Student",
-          "Star"
+          "I collect eggs.",
+          "I am watering the vegetables.",
+          "I plant trees every day."
         ],
-        "correctAnswer": 2,
-        "explanation": "“Yıldız” sözcüğünün İngilizce karşılığı “Star”dır.",
+        "correctAnswer": 1,
+        "explanation": "But iki bilgiyi ayırır. Every morning her sabah yapılan iş; today I am watering the vegetables ise bugün sebzeleri suladığını belirtir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -14361,44 +14365,46 @@
       },
       {
         "id": "T2-G3-INGI-HOMES,-07",
-        "question": "The bathroom is upstairs. I am downstairs. What should I do to reach it?",
+        "question": "Which card shows a horse?",
         "choices": [
-          "Go up the stairs",
-          "Go into the garden",
-          "Stay downstairs"
+          "A",
+          "C",
+          "B"
         ],
-        "correctAnswer": 0,
-        "explanation": "Upstairs üst katta, downstairs alt katta demektir. Üst kattaki banyoya ulaşmak için merdivenden yukarı çıkılır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "B’de uzun bacaklı ve yeleli at (horse) çizilmiş. A boynuzlu keçi (goat), C tavuk (hen).",
+        "image": "images/tests/g3-farm-choose-farm-animal-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Farm pictures. A: a goat. B: a horse. C: a hen."
       },
       {
         "id": "T2-G3-INGI-HOMES,-08",
-        "question": "What is the correct translation for 'Su' in an English story?",
+        "question": "Who is watering plants NOW, not later?",
         "choices": [
-          "Dictionary",
-          "Teacher",
-          "Water"
+          "Ece.",
+          "Can.",
+          "Ada."
         ],
-        "correctAnswer": 2,
-        "explanation": "“Su” sözcüğünün İngilizce karşılığı “Water”dır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Ece’nin Job sütununda Water plants ve Time sütununda Now yazıyor. Can daha sonra yumurta toplayacak; Ada tavuk besliyor.",
+        "image": "images/tests/g3-farm-farm-tasks-check-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Farm jobs. Name, Job, Time. Ada, Feed hens, Now. Ece, Water plants, Now. Can, Collect eggs, Later."
       },
       {
         "id": "T2-G3-INGI-HOMES,-09",
-        "question": "Our neighbour lives in the house next to ours. Who is our neighbour?",
+        "question": "A: Look! There are beautiful flowers on the farm. B: _____.",
         "choices": [
-          "The person on television",
-          "Every person in the world",
-          "The person living next door"
+          "I am a farmer.",
+          "How beautiful!",
+          "There is no barn."
         ],
-        "correctAnswer": 2,
-        "explanation": "Neighbour komşudur; next to ours evimizin yanında demektir. Bu kişi yan evde yaşayandır.",
+        "correctAnswer": 1,
+        "explanation": "“How beautiful!” ne kadar güzel! demektir ve çiçeklere yönelik doğal bir tepkidir. Diğer cümleler beğeni ifade etmez.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -14406,18 +14412,19 @@
       },
       {
         "id": "T2-G3-INGI-HOMES,-10",
-        "question": "The table has four chairs. Three people sit down. How many chairs are empty?",
+        "question": "Which statement exactly matches the farm note?",
         "choices": [
-          "One",
-          "Three",
-          "Four"
+          "There are two sheep and three goats.",
+          "There are three barns and one goat.",
+          "There are three sheep and two goats."
         ],
-        "correctAnswer": 0,
-        "explanation": "Dört sandalyenin üçüne oturulursa 4 − 3 = 1 sandalye boş kalır. One bir demektir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Notta üç koyun (three sheep) ve iki keçi (two goats) yazıyor. Ayrıca bir ahır var; iki hayvanın sayısını karıştırmayalım.",
+        "image": "images/tests/g3-farm-family-farm-note-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Our little farm. There is one barn. There are three sheep. There are two goats.."
       }
     ]
   },
