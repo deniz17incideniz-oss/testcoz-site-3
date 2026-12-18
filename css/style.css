@@ -621,6 +621,13 @@ img {
   .subject-grid { grid-template-columns: repeat(3, 1fr); }
 }
 
+#subjectGrid .subject-card { min-width: 0; }
+#subjectGrid .subject-info :is(h3, p) { white-space: normal; overflow-wrap: anywhere; }
+@media (max-width: 480px) {
+  #subjectGrid .subject-card { display: grid; grid-template-columns: auto minmax(0, 1fr); }
+  #subjectGrid .subject-difficulty { grid-column: 1 / -1; flex-direction: row; flex-wrap: wrap; }
+}
+
 /* --- Subject Card --- */
 .subject-card {
   background: white;
@@ -1599,6 +1606,9 @@ a.difficulty-link:hover {
 }
 
 .footer-bottom-links {
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 100%;
   display: flex;
   gap: 20px;
 }
