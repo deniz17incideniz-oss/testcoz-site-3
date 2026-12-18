@@ -8758,44 +8758,46 @@
     "questions": [
       {
         "id": "T2-G2-INGI-LIFEIN-01",
-        "question": "I want to borrow a storybook. Where should I go?",
+        "question": "Which basket has both a banana and bread?",
         "choices": [
-          "To the library",
-          "To the bakery",
-          "To the playground"
+          "A",
+          "C",
+          "B"
         ],
-        "correctAnswer": 0,
-        "explanation": "Borrow ödünç almak, storybook hikâye kitabı demektir. Kitap ödünç alınan yer library, yani kütüphanedir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "B’de sarı muz ve dilim ekmek var. A’da egg (yumurta), C’de pear (armut) var.",
+        "image": "images/tests/g2-city-food-banana-bread-pair-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Shopping baskets. A: banana, egg. B: banana, bread. C: pear, bread."
       },
       {
         "id": "T2-G2-INGI-LIFEIN-02",
-        "question": "We need bread for breakfast. Which place sells it?",
+        "question": "What food and drink are listed for lunch?",
         "choices": [
-          "A hospital",
-          "A bakery",
-          "A library"
+          "Chicken and ayran.",
+          "Eggs and milk.",
+          "Fish and water."
         ],
-        "correctAnswer": 1,
-        "explanation": "Bread ekmek demektir. Bakery ekmek satılan fırındır; hospital hastane, library kütüphanedir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Lunch öğle yemeğidir. Tabloda Chicken (tavuk) ve Ayran aynı satırda.",
+        "image": "images/tests/g2-city-food-three-meal-choices-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Meal list. Meal, Food, Drink. Breakfast, Eggs, Milk. Lunch, Chicken, Ayran. Dinner, Fish, Water."
       },
       {
         "id": "T2-G2-INGI-LIFEIN-03",
-        "question": "What is the correct translation for 'Armut' in an English story?",
+        "question": "A: Do you like tomatoes? B: No, I don’t. Which statement is true?",
         "choices": [
-          "Dictionary",
-          "Bag",
-          "Pear"
+          "I like tomatoes.",
+          "I don’t like tomatoes.",
+          "I have got tomatoes."
         ],
-        "correctAnswer": 2,
-        "explanation": "“Armut” sözcüğünün İngilizce karşılığı “Pear”dır.",
+        "correctAnswer": 1,
+        "explanation": "Do you like tomatoes? Domates sever misin? No, I don’t olumsuz cevap. Domates sevmediğini söyler.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -8803,44 +8805,46 @@
       },
       {
         "id": "T2-G2-INGI-LIFEIN-04",
-        "question": "A doctor works here and helps sick people. Which place is it?",
+        "question": "Which food card shows a carrot rather than a fruit?",
         "choices": [
-          "A hospital",
-          "A toy shop",
-          "A park"
+          "B",
+          "C",
+          "A"
         ],
-        "correctAnswer": 0,
-        "explanation": "Doctor doktor, sick people hasta insanlar demektir. Doktorların hastalara yardım ettiği yer hospital, yani hastanedir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "A’da havuç (carrot) var. B armut ve C portakal. İngilizce sözcüğü resimle eşleştiriyoruz.",
+        "image": "images/tests/g2-city-food-vegetable-card-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Food cards. A: a carrot. B: a pear. C: an orange."
       },
       {
         "id": "T2-G2-INGI-LIFEIN-05",
-        "question": "Children play on swings here. Where are they?",
+        "question": "Who likes beans but not carrots on the preference chart?",
         "choices": [
-          "In the kitchen",
-          "In the playground",
-          "In the bank"
+          "Ece.",
+          "Ada.",
+          "Can."
         ],
-        "correctAnswer": 1,
-        "explanation": "Swings salıncaklar demektir. Çocukların salıncakta oynadığı yer playground, yani oyun alanıdır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Ece satırında Beans Yes, Carrots No. Ada her ikisini de seviyor, Can ikisini de sevmiyor.",
+        "image": "images/tests/g2-city-food-no-carrots-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Food preferences. Name, Carrots, Beans. Ece, No, Yes. Ada, Yes, Yes. Can, No, No."
       },
       {
         "id": "T2-G2-INGI-LIFEIN-06",
-        "question": "I wait here to get on a bus. Where am I?",
+        "question": "A: Can I have some water, please? B: _____.",
         "choices": [
-          "In the bedroom",
-          "At the zoo",
-          "At the bus stop"
+          "Yes, I do.",
+          "Yes, you can.",
+          "Yes, there are."
         ],
-        "correctAnswer": 2,
-        "explanation": "Get on a bus otobüse binmek demektir. Otobüsü beklediğimiz yer bus stop, yani otobüs durağıdır.",
+        "correctAnswer": 1,
+        "explanation": "Can I have…? nazikçe bir şey isteyebilmeyi sorar. Yes, you can (evet, alabilirsin) doğru kısa cevap.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -8848,44 +8852,46 @@
       },
       {
         "id": "T2-G2-INGI-LIFEIN-07",
-        "question": "We want to see lions and zebras. Which place can we visit?",
+        "question": "Which sentence is correct for the kitchen list?",
         "choices": [
-          "The zoo",
-          "The bakery",
-          "The post office"
+          "There are no eggs.",
+          "There are some bananas.",
+          "There are two apples."
         ],
-        "correctAnswer": 0,
-        "explanation": "Lions aslanlar, zebras zebralar demektir. Bu hayvanları görmek için zoo, yani hayvanat bahçesi ziyaret edilebilir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Apples satırında 2, Bananas satırında 0, Eggs satırında 6 yazıyor. Two apples iki elma demektir.",
+        "image": "images/tests/g2-city-food-kitchen-counts-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Kitchen list. Food, Number. Apples, 2. Bananas, 0. Eggs, 6."
       },
       {
         "id": "T2-G2-INGI-LIFEIN-08",
-        "question": "I want to send a letter. Which place can help me?",
+        "question": "Which pair matches the lunch talk?",
         "choices": [
-          "The bedroom",
-          "The post office",
-          "The swimming pool"
+          "Can: bread; Ece: water.",
+          "Can: water; Ece: bread.",
+          "Both: bread."
         ],
-        "correctAnswer": 1,
-        "explanation": "Send a letter mektup göndermek demektir. Bunun için post office, yani postane kullanılır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Can “I’ve got some bread” diyor. Ece “I’ve got some water” diyor. Bread ekmek, water su.",
+        "image": "images/tests/g2-city-food-food-and-drink-talk-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "At lunch. Can: I’ve got some bread. Ece: I’ve got some water.."
       },
       {
         "id": "T2-G2-INGI-LIFEIN-09",
-        "question": "What is the correct translation for 'Kapı' in an English story?",
+        "question": "A: Time for lunch! B: _____.",
         "choices": [
-          "Dictionary",
-          "House",
-          "Door"
+          "It is bedtime.",
+          "Enjoy your meal!",
+          "Good morning, teacher!"
         ],
-        "correctAnswer": 2,
-        "explanation": "“Kapı” sözcüğünün İngilizce karşılığı “Door”dır.",
+        "correctAnswer": 1,
+        "explanation": "Time for lunch, öğle yemeği vakti demektir. Enjoy your meal, afiyet olsun, yemek için uygun dilektir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -8893,18 +8899,19 @@
       },
       {
         "id": "T2-G2-INGI-LIFEIN-10",
-        "question": "What is the correct translation for 'Öğretmen' in an English story?",
+        "question": "Which basket contains bread and a carrot?",
         "choices": [
-          "Teacher",
-          "Buz",
-          "Dictionary"
+          "A",
+          "C",
+          "B"
         ],
-        "correctAnswer": 0,
-        "explanation": "“Öğretmen” sözcüğünün İngilizce karşılığı “Teacher”dır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "B’de bread (ekmek) ile carrot (havuç) çizilmiş. A elma ve yumurta, C armut ve muz.",
+        "image": "images/tests/g2-city-food-two-foods-not-fruit-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Food baskets. A: apple, egg. B: bread, carrot. C: pear, banana."
       }
     ]
   },
