@@ -14434,44 +14434,46 @@
     "questions": [
       {
         "id": "T2-G3-INGI-LIFEIN-01",
-        "question": "I need bread and medicine. First I visit the bakery. Where should I go next?",
+        "question": "You want soup, but you want water, not tea. Which lunch choice matches?",
         "choices": [
-          "To the pharmacy.",
-          "To the bakery again.",
-          "To the playground."
+          "Meal A.",
+          "Meal B.",
+          "Meal C."
         ],
-        "correctAnswer": 0,
-        "explanation": "Bread ekmek, medicine ilaçtır. Ekmek fırından alındıktan sonra ilaç için pharmacy yani eczaneye gidilir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "C satırında soup (çorba) ve water (su) birlikte bulunuyor. A’da çorba var fakat içecek çay, B’de su var fakat yemek makarna.",
+        "image": "images/tests/g3-city-food-two-clues-menu-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Lunch choices. Meal, Food, Drink. A, Soup, Tea. B, Pasta, Water. C, Soup, Water."
       },
       {
         "id": "T2-G3-INGI-LIFEIN-02",
-        "question": "The museum opens at nine. We arrive at ten. Is it after opening time?",
+        "question": "What have Can and Ada got for breakfast?",
         "choices": [
-          "It is eight oclock.",
-          "Yes, it is.",
-          "No, it is before nine."
+          "Some cheese, but no olives.",
+          "Some olives, but no cheese.",
+          "Both cheese and olives."
         ],
-        "correctAnswer": 1,
-        "explanation": "Müze 9'da açılır; 10, 9'dan sonradır. Bu nedenle ‘Yes, it is’ uygun yanıttır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Ada olives (zeytin) için “No, we haven’t.”, cheese (peynir) için “Yes, we have.” diyor. Peynir var, zeytin yok.",
+        "image": "images/tests/g3-city-food-can-have-olives-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "At breakfast. Can: Have we got any olives?. Ada: No, we haven’t.. Can: Have we got any cheese?. Ada: Yes, we have.."
       },
       {
         "id": "T2-G3-INGI-LIFEIN-03",
-        "question": "The bus goes to the library. The train goes to the airport. I want to borrow books. Which vehicle should I take?",
+        "question": "A: Dinner is ready! B: Great! What’s for dinner? A: _____.",
         "choices": [
-          "The train.",
-          "Either vehicle.",
-          "The bus."
+          "I am nine years old.",
+          "We have got some pasta.",
+          "It is in March."
         ],
-        "correctAnswer": 2,
-        "explanation": "Borrow books kitap ödünç almak demektir. Bu amaç için library gerekir; kütüphaneye giden araç otobüstür.",
+        "correctAnswer": 1,
+        "explanation": "“What’s for dinner?” akşam yemeğinde ne var diye sorar. “We have got some pasta.” makarnamız var demektir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -14479,44 +14481,46 @@
       },
       {
         "id": "T2-G3-INGI-LIFEIN-04",
-        "question": "I buy fruit at the market and then walk home. What do I buy?",
+        "question": "Which item is NOT available in the restaurant menu?",
         "choices": [
-          "Fruit",
-          "Tickets",
-          "Medicine"
+          "Soup.",
+          "Pasta.",
+          "Salad."
         ],
-        "correctAnswer": 0,
-        "explanation": "Market alışverişinde alınan ürün fruit, yani meyvedir. Tickets bilet, medicine ilaçtır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Salad (salata) için Sold out, yani tükenmiş yazıyor. Pasta ve soup için Available (mevcut) var.",
+        "image": "images/tests/g3-city-food-restaurant-sold-out-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Restaurant menu. Salad: Sold out. Pasta: Available. Soup: Available."
       },
       {
         "id": "T2-G3-INGI-LIFEIN-05",
-        "question": "The park is opposite the library. I am at the library. Where can I see the park?",
+        "question": "Who wants pasta and fruit juice?",
         "choices": [
-          "Under the library",
-          "Across from me",
-          "Inside the library"
+          "Ada.",
+          "Can.",
+          "Ece."
         ],
-        "correctAnswer": 1,
-        "explanation": "Opposite karşısında demektir. Kütüphanenin karşısındaki parkı across from me yönünde görürüz.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Ada’nın siparişinde pasta (makarna) ve juice (meyve suyu) birlikte yazıyor. Can makarna ve çay, Ece çorba ve su istiyor.",
+        "image": "images/tests/g3-city-food-order-check-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Table order. Name, Food, Drink. Can, Pasta, Tea. Ece, Soup, Water. Ada, Pasta, Juice."
       },
       {
         "id": "T2-G3-INGI-LIFEIN-06",
-        "question": "We want to see old objects and learn about the past. Which city place fits our plan?",
+        "question": "Customer: I want some soup, please. Waiter: Here you are. What does the customer ask for?",
         "choices": [
-          "A supermarket.",
-          "A bus stop.",
-          "A museum."
+          "A sandwich.",
+          "Some soup.",
+          "Some tea."
         ],
-        "correctAnswer": 2,
-        "explanation": "Old objects eski nesneler, the past geçmiş demektir. Bunları inceleyip geçmişi öğrenebileceğimiz yer museum yani müzedir.",
+        "correctAnswer": 1,
+        "explanation": "Customer müşteri demektir. “I want some soup, please.” biraz çorba istiyorum, lütfen demektir. Garson “Here you are.” diyerek sunar.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -14524,44 +14528,46 @@
       },
       {
         "id": "T2-G3-INGI-LIFEIN-07",
-        "question": "A visitor asks, \"Where is the station?\" Which answer gives a place instead of a time?",
+        "question": "Which picture shows a drink rather than a food?",
         "choices": [
-          "Next to the hospital.",
-          "At eight o’clock.",
-          "On Monday morning."
+          "A",
+          "C",
+          "B"
         ],
-        "correctAnswer": 0,
-        "explanation": "Where yer sorar. Next to the hospital hastanenin yanında demektir; diğer iki cevap zaman bildirir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "B kartında meyve suyu (fruit juice) var, bu bir drink (içecek). A makarna, C sandviç; ikisi yiyecektir.",
+        "image": "images/tests/g3-city-food-drink-food-choice-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Food and drink cards. A: pasta. B: fruit juice. C: a sandwich."
       },
       {
         "id": "T2-G3-INGI-LIFEIN-08",
-        "question": "We must keep the city clean. Which action helps?",
+        "question": "According to this menu, which meal has rice and salad?",
         "choices": [
-          "Leaving bottles in the park",
-          "Putting litter in a bin",
-          "Dropping litter on the road"
+          "Lunch.",
+          "Breakfast.",
+          "Dinner."
         ],
-        "correctAnswer": 1,
-        "explanation": "Litter çöp, bin çöp kutusudur. Çöpü kutuya koymak sokağı temiz tutar; yola bırakmak kirletir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Daily menu listesinde Lunch için rice (pilav) ve salad (salata) yazıyor. Lunch öğle yemeği, breakfast kahvaltı, dinner akşam yemeğidir.",
+        "image": "images/tests/g3-city-food-breakfast-lunch-dinner-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Daily menu. Breakfast: bread and cheese Lunch: rice and salad Dinner: soup and pasta."
       },
       {
         "id": "T2-G3-INGI-LIFEIN-09",
-        "question": "A bus carries many passengers. Which place is suitable for waiting for it?",
+        "question": "Waiter: What do you want to drink? You decide to have tea. What do you say?",
         "choices": [
-          "A bathroom",
-          "A rooftop",
-          "A bus stop"
+          "I have got some salad.",
+          "I’ll take some tea, please.",
+          "I want rice."
         ],
-        "correctAnswer": 2,
-        "explanation": "Bus stop otobüs durağıdır. Yolcular otobüsü durakta bekler; çatı veya banyo uygun yer değildir.",
+        "correctAnswer": 1,
+        "explanation": "“I’ll take some tea, please.” biraz çay alayım, lütfen demektir. Drink sorusu içecek ister; salata ve pilav yiyecek.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -14569,18 +14575,19 @@
       },
       {
         "id": "T2-G3-INGI-LIFEIN-10",
-        "question": "The school is closed on Sunday. Today is Sunday. Can we attend our usual class today?",
+        "question": "What does the customer ask for after the meal?",
         "choices": [
-          "No, the school is closed.",
-          "Yes, it is Monday.",
-          "Yes, it is a school day."
+          "More food.",
+          "A glass of milk.",
+          "The bill."
         ],
-        "correctAnswer": 0,
-        "explanation": "Bugün pazar ve okulun kapalı olduğu söyleniyor. Olağan sınıf dersine bugün katılınamaz.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Son cümlede “Can I have the bill, please?” diyor. Bill hesabı ifade eder; müşteri yemek sonrası hesabı istiyor.",
+        "image": "images/tests/g3-city-food-bill-dialogue-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "After dinner. Customer: I am full. Thank you.. Waiter: You’re welcome.. Customer: Can I have the bill, please?."
       }
     ]
   },
