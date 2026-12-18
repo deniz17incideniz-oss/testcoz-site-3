@@ -20,7 +20,7 @@ const sets = {
     6: ['g2-geo2-repair-fold.svg', /sağ kare iki nokta uzakta/, 'Sağdaki kareyi çizgiye bir nokta yaklaştırmak', 'iki uzaklık eşit olur'],
     7: [original('orta',8), /A yolu 2 aşağı/, 'B yolu', '8 adım ve altı dönüş'],
     8: ['g2-geo2-fold-location.svg', /L üst sıranın ikinci/, 'L', 'Orası L'],
-    9: [original('orta',10), /P aynı sırada B’nin iki sağında/, 'P', 'bir aralık yukarı, sonra iki aralık sağa'],
+    9: [original('orta',10), /P aynı sırada B’nin iki sağında/, "Yukarı bir, sağa iki gidip P’ye ulaşırım.", "Son hareket aşağı olduğundan önce bir aralık yukarı döneriz"],
   },
   zor: {
     0: ['g2-geo2-required-stop.svg', /K üst sırada/, 'B yolunu', 'K’den geçer'],

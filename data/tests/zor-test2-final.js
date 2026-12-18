@@ -7525,14 +7525,14 @@
       },
       {
         "id": "T2-G2-HAYA-YAŞADI-09",
-        "question": "İki sergi notunda biri işitilen sesi, biri yalnız bir düşünceyi bildiriyor. Hangisi sesin gerçekten duyulduğunu belirten nottur?",
+        "question": "Perde açılırken yazılan iki nottan hangisi bir gözlem, hangisi bir olasılık bildiriyor?",
         "choices": [
-          "A notu",
-          "B notu",
-          "İki not da duyulduğunu belirtiyor."
+          "A gözlem, B olasılık.",
+          "A olasılık, B gözlem.",
+          "İkisi de gözlem."
         ],
         "correctAnswer": 0,
-        "explanation": "A yazarı bir zil sesi duyduğunu belirtmiş. B yazarı yalnızca zil sesi olabileceğini düşünüyor. Bir ihtimalden söz etmek, sesi duymuş olmak değildir.",
+        "explanation": "A yazarı bir zil sesi duyduğunu belirtmiş. B’deki “çalabilir” sözü ise bir olasılık bildiriyor. Bir sesin çıkabileceğini düşünmek onu duymakla aynı şey değildir.",
         "image": "images/tests/g2-culture-sound-evidence-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_hayatbilgisi_konu4_guvenli_hayat_9",

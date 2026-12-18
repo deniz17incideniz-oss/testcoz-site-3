@@ -19,7 +19,7 @@ const sets = {
     3: ['g2-nature-verify-source.svg', /AFAD eğitim kılavuzu.*yazarı ve tarihi bilinmiyor/, 'A, çünkü yayımlayan kurum ve tarih belli.', 'güncel olduğunu kontrol etmek'],
     4: [original('orta',5), /perşembe Kayıt yok/, 'Perşembenin havası bu defterden anlaşılamaz.', 'yalnızca bilgi yazılmamış'],
     6: ['g2-nature-empty-room.svg', /A’nın lambaları açık.*B’nin lambaları kapalı/, 'Yalnız A', 'gereksiz tüketimi önler'],
-    7: [original('orta',8), /Güneş’i ve Fidanlık çizimin solunda/, 'Fidanlık', 'doğu tarafına en yakın yer fidanlık'],
+    7: [original('orta',8), /Güneş’i ve Fidanlık çizimin solunda/, "Soldaki fidanlıktan", "Sabah Güneş’i çizimin solunda"],
     9: [original('orta',10), /beş damla.*üç damla/, '2', '5 − 3 = 2'],
   },
   "zor": {

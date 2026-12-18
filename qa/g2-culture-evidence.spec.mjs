@@ -151,7 +151,7 @@ const sets = {
     "8": [
       "g2-culture-sound-evidence-zor-test-2.svg",
       "A notu: Perde açılırken zil sesi duydum. B notu: Perde açılırken zil çalabilir.",
-      "A notu",
+      "A gözlem, B olasılık.",
       "A yazarı bir zil sesi duyduğunu belirtmiş"
     ],
     "9": [

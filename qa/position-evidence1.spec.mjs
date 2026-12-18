@@ -6,7 +6,7 @@ const sets = {
   kolay: {
     0: ['g1-position-shelf-above.svg', /bardak, kitap, silgi/, 'Kitap', 'Bir göz yukarı çık'],
     2: ['g1-position-arrow-one-step.svg', /Başlangıç oku sağa bakıyor/, 'B', 'Başlangıca bitişik sağdaki kare B'],
-    8: ['g1-position-near-by-tiles.svg', /A durağı, boş, Başla/, 'A durağı', 'A’ya 2 karo, B’ye 3 karo'],
+    8: ['g1-position-near-by-tiles.svg', /A durağı, boş, Başla/, "A’ya iki adım", "Başlangıç karesini saymayız"],
   },
   orta: {
     0: ['g1-position-seat-facing-board.svg', /tahta, Can, Duru, Ece ve Ada/, 'Ece', 'tahtanın ters yönüne'],

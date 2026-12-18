@@ -37,8 +37,8 @@ const sets = {
     "7": [
       "g3-farm-farm-sign.svg",
       "Welcome to Green Farm. There is a barn. There are four ducks.",
-      "A barn.",
-      "Çiftlik tabelasında “There is a barn.” yazıyor"
+      "A barn and four ducks.",
+      "İlk cümlede bir ahır, ikinci cümlede dört ördek anlatılıyor"
     ],
     "9": [
       "g3-farm-farm-count.svg",

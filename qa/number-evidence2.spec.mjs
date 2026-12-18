@@ -11,7 +11,7 @@ const sets = {
     6: ['g2-num1-estimate-tray.svg', /kesikli çizgiyle ayrılmış iki boncuk grubu/, '20', '10 + 10'],
     7: [original('kolay',8), /16, 14, soru işareti ve 10/, '12', '14’ten 2 çıkarınca 12'],
     8: ['g2-num1-same-tens.svg', /dokuz ayrı birlik küp/, 'Onlar basamağı', 'sayılar 54 ve 59'],
-    9: [original('kolay',10), /15 etiketli dört kart/, '14', '14 üçüncü'],
+    9: [original('kolay',10), /15 etiketli dört kart/, "4 birlik", "Soldan sağa ilk üç kart 12, 13 ve 14’tür"],
   },
   orta: {
     0: ['g2-num1-compare-tens.svg', /L’de onluk 6 ve birlik 1/, 'L', '61 en büyük'],
