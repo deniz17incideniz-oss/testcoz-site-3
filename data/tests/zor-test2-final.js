@@ -13931,44 +13931,46 @@
     "questions": [
       {
         "id": "T2-G3-INGI-PERSON-01",
-        "question": "I want to buy some bread and cookies. Where should I go?",
+        "question": "Which sentence matches group B in the picture?",
         "choices": [
-          "Bakery",
-          "Hospital",
-          "Library"
+          "There are three teeth.",
+          "There is one tooth.",
+          "There are three feet."
         ],
         "correctAnswer": 0,
-        "explanation": "Bread ekmek, cookies kurabiye demektir. Bu ürünler bakery, yani fırından alınır.",
-        "image": null,
+        "explanation": "B’de üç diş var. Tooth bir diş, teeth birden çok diş demektir. Feet ise ayaklar anlamındadır.",
+        "image": "images/tests/g3-personal-teeth-groups-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu3_city_transport_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Picture groups. A: one tooth. B: three teeth."
       },
       {
         "id": "T2-G3-INGI-PERSON-02",
-        "question": "A: \"Where is the ________?\"\nB: \"It is over there. You can read many books.\"",
+        "question": "Who has got straight black hair?",
         "choices": [
-          "Park",
-          "Bank",
-          "Library"
+          "Ada.",
+          "Lina.",
+          "Can."
         ],
         "correctAnswer": 2,
-        "explanation": "Kitapların okunabildiği yer library, yani kütüphanedir. Park açık alan, bank banka anlamındadır.",
-        "image": null,
+        "explanation": "Can’ın saçı hem siyah hem düz. Ada siyah saçlı ama kıvırcık; Lina kahverengi kıvırcık saçlıdır. İki özelliğe birlikte bakılır.",
+        "image": "images/tests/g3-personal-two-hair-details-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu3_city_transport_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Picture cards. Ada: curly black hair. Efe: straight brown hair. Lina: curly brown hair. Can: straight black hair."
       },
       {
         "id": "T2-G3-INGI-PERSON-03",
-        "question": "If you are sick, you go to the ________ to see a doctor.",
+        "question": "A: I’m so excited! It is my birthday today. B: _____.",
         "choices": [
-          "School",
-          "Hospital",
-          "Supermarket"
+          "Happy birthday!",
+          "It is windy.",
+          "I have got a coat."
         ],
-        "correctAnswer": 1,
-        "explanation": "Sick hasta, doctor doktor demektir. Doktoru görmek için gidilen sağlık kurumu hospital, yani hastanedir.",
+        "correctAnswer": 0,
+        "explanation": "A doğum gününün bugün olduğunu söylüyor. “Happy birthday!” iyi ki doğdun, doğum günün kutlu olsun anlamında uygun bir dilektir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu3_city_transport_3",
@@ -13976,44 +13978,46 @@
       },
       {
         "id": "T2-G3-INGI-PERSON-04",
-        "question": "Look at the traffic sign. It is RED. What does it mean?",
+        "question": "Who is wearing a jumper AND jeans?",
         "choices": [
-          "Go!",
-          "Stop!",
-          "Turn left!"
+          "Ece.",
+          "Can.",
+          "Ali."
         ],
         "correctAnswer": 1,
-        "explanation": "Kırmızı trafik ışığı stop, yani dur, anlamına gelir. Go ilerle komutudur.",
-        "image": null,
+        "explanation": "Can’ın üst giysisi jumper (kazak), alt giysisi jeans (kot pantolon). Ece’nin kazağı var ama etek giyiyor, Ali ceket giyiyor.",
+        "image": "images/tests/g3-personal-party-outfit-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu3_city_transport_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Party clothes. Name, Top, Bottom. Ece, Jumper, Skirt. Ali, Jacket, Jeans. Can, Jumper, Jeans."
       },
       {
         "id": "T2-G3-INGI-PERSON-05",
-        "question": "\"It is a big vehicle. It flies in the sky. It has wings.\"\nWhat is it?",
+        "question": "Which picture shows the back of a person?",
         "choices": [
-          "A plane",
-          "A ship",
-          "A train"
+          "A",
+          "B",
+          "Both A and B"
         ],
-        "correctAnswer": 0,
-        "explanation": "Gökyüzünde uçan kanatlı taşıt plane, yani uçaktır. Ship gemi, train trendir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "B’de kişinin arkası, A’da yüzü ve ön tarafı çizilmiş. Back sırt veya arka taraf demektir.",
+        "image": "images/tests/g3-personal-person-back-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu3_city_transport_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Front and back. A shows the front of a person; B shows the back of a person."
       },
       {
         "id": "T2-G3-INGI-PERSON-06",
-        "question": "How do you go to school every morning?\n\"I go to school by ________.\"",
+        "question": "“I have got some socks, but I haven’t got any boots.” Which sentence is true?",
         "choices": [
-          "plane",
-          "school bus",
-          "ship"
+          "I have got boots and socks.",
+          "I haven’t got socks.",
+          "I have got socks, not boots."
         ],
-        "correctAnswer": 1,
-        "explanation": "School bus okul servisi demektir ve öğrencileri okula taşır. Plane ve ship bu günlük yolculuğun olağan aracı değildir.",
+        "correctAnswer": 2,
+        "explanation": "İlk bölüm çoraplarının olduğunu, ikinci bölüm çizmesinin olmadığını söylüyor. “Some socks” çoraplar, “not any boots” hiç çizme yok anlamındadır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu3_city_transport_6",
@@ -14021,44 +14025,46 @@
       },
       {
         "id": "T2-G3-INGI-PERSON-07",
-        "question": "A ________ travels on the sea.",
+        "question": "What does Ada like?",
         "choices": [
-          "train",
-          "car",
-          "ship"
+          "Jeans, not skirts.",
+          "Skirts, not jeans.",
+          "Both skirts and jeans."
         ],
-        "correctAnswer": 2,
-        "explanation": "Sea denizdir; denizde ilerleyen taşıt ship, yani gemidir. Tren rayda, araba karada gider.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Ada skirts (etekler) sorusuna “No, I don’t.”, jeans (kot pantolon) sorusuna “Yes, I do.” diyor. Kot pantolonu seviyor.",
+        "image": "images/tests/g3-personal-dislike-and-like-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu3_city_transport_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Choosing clothes. Ece: Do you like skirts?. Ada: No, I don’t.. Ece: Do you like jeans?. Ada: Yes, I do.."
       },
       {
         "id": "T2-G3-INGI-PERSON-08",
-        "question": "A: \"Excuse me, how can I go to the museum?\"\nB: \"Go straight ahead and ________.\"",
+        "question": "On which day does the plan say to wear boots?",
         "choices": [
-          "turn right",
-          "jump up",
-          "fly away"
+          "Friday.",
+          "Tuesday.",
+          "Monday."
         ],
-        "correctAnswer": 0,
-        "explanation": "Go straight ahead düz git, turn right sağa dön demektir. Jump up ve fly away yol tarifi değildir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Tuesday (Salı) satırında rainy (yağmurlu) ve boots (çizmeler) yazıyor. Bu planda Salı günü çizme giyiliyor.",
+        "image": "images/tests/g3-personal-weather-pairs-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu3_city_transport_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Holiday plan. Day, Weather, Wear. Monday, Cold, Coat. Tuesday, Rainy, Boots. Friday, Sunny, Sunglasses."
       },
       {
         "id": "T2-G3-INGI-PERSON-09",
-        "question": "Where is the train?",
+        "question": "“She has got curly hair.” Which question asks for this information?",
         "choices": [
-          "It is in the sky.",
-          "It is on the sea.",
-          "It is on the railways."
+          "Whose bag is it?",
+          "What is she wearing?",
+          "What’s her hair like?"
         ],
         "correctAnswer": 2,
-        "explanation": "Railways demiryollarıdır. Tren raylar üzerinde ilerlediği için on the railways yanıtı uygundur.",
+        "explanation": "“What’s her hair like?” saçı nasıl diye sorar. Curly hair kıvırcık saç demektir. Giysi ve sahiplik soruları başka bilgi ister.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu3_city_transport_9",
@@ -14066,18 +14072,19 @@
       },
       {
         "id": "T2-G3-INGI-PERSON-10",
-        "question": "You can see many animals like monkeys, lions, and bears here. Where is it?",
+        "question": "The owner of the boots is Can. Who owns the sunglasses?",
         "choices": [
-          "Bakery",
-          "Museum",
-          "Zoo"
+          "Lina.",
+          "Ada.",
+          "Ece."
         ],
-        "correctAnswer": 2,
-        "explanation": "Maymun, aslan ve ayı gibi hayvanların görülebildiği yer zoo, yani hayvanat bahçesidir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Görselde sunglasses (güneş gözlüğü) Lina’nın etiketinde. Can boots, Ada bag ve Ece skirt sahibidir.",
+        "image": "images/tests/g3-personal-who-owns-the-clothes-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_3_sinif_ingilizce_konu3_city_transport_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Suitcase labels. Lina: sunglasses. Can: boots. Ece: a skirt. Ada: a bag."
       }
     ]
   },
