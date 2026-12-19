@@ -3447,44 +3447,46 @@
     "questions": [
       {
         "id": "T2-G1-HAYA-BILIM,-01",
-        "question": "Aşağıdakilerden hangisi bir \"canlı\" varlıktır? (Büyüyen, beslenen, çoğalan)",
+        "question": "Her iki günde görülen bir canlı ve bir cansız varlık hangileridir?",
         "choices": [
-          "Ağaç",
-          "Araba",
-          "Taş"
+          "Arı ve taş.",
+          "Kelebek ve kuş.",
+          "Kelebek ve taş."
         ],
-        "correctAnswer": 0,
-        "explanation": "Ağaç büyüyen ve yaşamsal gereksinimleri olan bir bitkidir. Araba ve taş canlı değildir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Kelebek canlı, taş cansız. İkisi de Salı ve Çarşamba kayıtlarında bulunuyor.",
+        "image": "images/tests/g1-nature-common-observation-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu6_dogada_hayat_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İki günün notları. Gün, Görülenler. Salı, Kelebek, taş, arı. Çarşamba, Kelebek, kuş, taş."
       },
       {
         "id": "T2-G1-HAYA-BILIM,-02",
-        "question": "Bir fidanın (bitkinin) büyüyüp gelişebilmesi için aşağıdakilerden hangisine ihtiyacı **yoktur**?",
+        "question": "Kendi ışığını yaymayan ve tabloda büyüklüğü ortada olan gök cismi hangisi?",
         "choices": [
-          "Su",
-          "Çikolata",
-          "Güneş ışığı"
+          "Dünya",
+          "Ay",
+          "Güneş"
         ],
-        "correctAnswer": 1,
-        "explanation": "Bitkinin suya ve ışığa gereksinimi vardır. Çikolata bitki için gerekli bir kaynak değildir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Dünya’nın satırında Ortada ve Hayır yazıyor. Ay da ışık yaymaz fakat en küçüktür.",
+        "image": "images/tests/g1-nature-size-and-light-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu6_dogada_hayat_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Modelden bilgi. Cisim, Büyüklük, Işık yayar mı?. Güneş, En büyük, Evet. Dünya, Ortada, Hayır. Ay, En küçük, Hayır."
       },
       {
         "id": "T2-G1-HAYA-BILIM,-03",
-        "question": "Kış mevsiminde kar yağdığında sokak hayvanları yiyecek bulmakta zorlanabilir. Bu durumda ne yapmalıyız?",
+        "question": "Defne gözlem yapmadan “Bu parkta hiç kuş yok” dedi. Bunu sınamak için ne yapabilir?",
         "choices": [
-          "Onları kovalayıp uzaklaştırmalıyız.",
-          "Hiçbir şey yapmamalıyız.",
-          "Evimizin önüne bir kap su ve biraz yiyecek (mama) bırakmalıyız."
+          "Kararını değiştirmeden evine gider.",
+          "Parkı farklı zamanlarda gözleyip not tutar.",
+          "Görmediği kuşları listeye ekler."
         ],
-        "correctAnswer": 2,
-        "explanation": "Soğuk günlerde uygun bir yerde su ve hayvanlara uygun yiyecek bulundurmak sokak hayvanlarına yardımcı olabilir.",
+        "correctAnswer": 1,
+        "explanation": "Farklı zamanlarda gözlem yapmak daha çok bilgi verir. Görülmeyen şey gözlenmiş gibi yazılmaz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu6_dogada_hayat_3",
@@ -3492,44 +3494,46 @@
       },
       {
         "id": "T2-G1-HAYA-BILIM,-04",
-        "question": "Doğayı korumak için çöplerimizi ne yapmalıyız?",
+        "question": "Hangi iki kayıtta önce deprem, sonra heyelan anlatılıyor?",
         "choices": [
-          "Denize veya nehre atmalıyız.",
-          "Ormanda piknik yaptıktan sonra orada bırakmalıyız.",
-          "Uygun çöp ve geri dönüşüm kutularına atmalıyız."
+          "K ve L.",
+          "M ve K.",
+          "L ve M."
         ],
         "correctAnswer": 2,
-        "explanation": "Çöpü uygun kutuya atmak çevreyi temiz tutar. Geri dönüştürülebilen maddeleri ayrı toplamak yeniden kullanılmalarına yardım eder.",
-        "image": null,
+        "explanation": "L’de yer sarsılıyor: deprem. M’de toprak yamaçtan kayıyor: heyelan.",
+        "image": "images/tests/g1-nature-flood-not-quake-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu6_dogada_hayat_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Haber kartları. Kart, Olay. K, Dere taşıp yolu kapladı. L, Yer kısa süre sarsıldı. M, Yamaçtan toprak kaydı."
       },
       {
         "id": "T2-G1-HAYA-BILIM,-05",
-        "question": "Dünya’yı gündüz aydınlatan gök cismi hangisidir?",
+        "question": "Sadece temiz karton ve boş metal kutu kaldı. Hangi kutular kullanılmalı?",
         "choices": [
-          "Ay",
-          "Güneş",
-          "Bulut"
+          "C ve A.",
+          "B ve C.",
+          "A ve B."
         ],
-        "correctAnswer": 1,
-        "explanation": "Güneş, gündüz Dünya’ya ışık ve ısı sağlayan gök cismidir. Ay Güneş’ten aldığı ışığı yansıtır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Karton temiz kâğıtlarla C’ye, metal kutu A’ya gider. B plastik şişeler içindir.",
+        "image": "images/tests/g1-nature-which-bin-remains-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu6_dogada_hayat_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Toplama planı. Kutu, Alınacaklar. A, Metal kutular. B, Plastik şişeler. C, Temiz kâğıtlar."
       },
       {
         "id": "T2-G1-HAYA-BILIM,-06",
-        "question": "Aşağıdakilerden hangisi ilkbahar mevsiminde doğada görülen değişikliklerden biridir?",
+        "question": "Bir dereden taşan su yolu kaplamış. Suyla ilgili hangi çıkarım bu gözleme uyar?",
         "choices": [
-          "Her yerin karla kaplanması",
-          "Ağaçların çiçek açması ve havaların ısınması",
-          "Ağaçların tüm yapraklarını dökmesi"
+          "Yolun altındaki toprak mutlaka kaymıştır.",
+          "Su yatağının dışına çıkmıştır.",
+          "Yerin sallandığı görülmüştür."
         ],
         "correctAnswer": 1,
-        "explanation": "İlkbaharda havalar genellikle ısınır ve birçok ağaç çiçek açar. Kar örtüsü ve yaprak dökümü diğer mevsimlerle ilişkilidir.",
+        "explanation": "Dere taştığına göre su yatağın dışına çıkmıştır. Bu kayıtta yerin sarsıldığı veya toprağın kaydığı söylenmiyor.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu6_dogada_hayat_6",
@@ -3537,44 +3541,46 @@
       },
       {
         "id": "T2-G1-HAYA-BILIM,-07",
-        "question": "Sarsıntı sırasında, güvenli bir iç mekânda kendimizi korumak için hangi hareketi yapmalıyız?",
+        "question": "Çocuklar yalnız canlıları kaydedecek. Çizimlerden hangisi kayıt dışında kalır?",
         "choices": [
-          "Ağla - Saklan",
-          "Koş - Zıpla - Bağır",
-          "Çök - Kapan - Tutun"
+          "Serçe",
+          "Fidan",
+          "Taş"
         ],
         "correctAnswer": 2,
-        "explanation": "Deprem sırasında çök, kapan, tutun hareketi başı ve gövdeyi korumak için uygulanır; sarsıntı bitince güvenli çıkış yönergeleri izlenir.",
-        "image": null,
+        "explanation": "Taş cansızdır; serçe ve fidan canlıdır. Bu yüzden gözlem listesine serçe ve fidan alınır.",
+        "image": "images/tests/g1-nature-two-living-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu6_dogada_hayat_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bahçe çizimleri. Soldan sağa üç çizim: Serçe, Taş, Fidan."
       },
       {
         "id": "T2-G1-HAYA-BILIM,-08",
-        "question": "Aşağıdaki nesnelerden hangisini \"Kağıt Geri Dönüşüm Kutusu\"na atmalıyız?",
+        "question": "Mavi ve gri toplar birlikte hangi iki gök cismini gösteriyor?",
         "choices": [
-          "Eski defter ve gazeteler",
-          "Cam şişe",
-          "Plastik su şişesi"
+          "Dünya ve Ay.",
+          "Güneş ve Dünya.",
+          "Ay ve Güneş."
         ],
         "correctAnswer": 0,
-        "explanation": "Kâğıt yapımı için kullanılan eski defter ve gazeteler uygun kâğıt geri dönüşüm kutusuna ayrılır. Cam ve plastik farklı kutulara gider.",
-        "image": null,
+        "explanation": "Kılavuzda mavi Dünya, gri Ay. Turuncu top Güneş’i gösteriyor. Renkler bu modelin işaretleridir.",
+        "image": "images/tests/g1-nature-compare-fairly-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu6_dogada_hayat_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Model kılavuzu. Turuncu top: Güneş Mavi top: Dünya Gri top: Ay."
       },
       {
         "id": "T2-G1-HAYA-BILIM,-09",
-        "question": "Gökyüzünün tamamen gri bulutlarla kaplandığı ve yeryüzüne su damlalarının düştüğü hava durumu nasıldır?",
+        "question": "Gök cismi maketinde Dünya ile Ay aynı büyüklükte yapılmış. Neyi düzeltmek gerekir?",
         "choices": [
-          "Güneşli",
-          "Karlı",
-          "Yağmurlu"
+          "Dünya küçültülüp Ay’dan küçük yapılmalı.",
+          "Ay, Dünya’dan daha küçük gösterilmeli.",
+          "İki top da Güneş’ten büyük yapılmalı."
         ],
-        "correctAnswer": 2,
-        "explanation": "Buluttan yere su damlaları düşmesi yağmuru gösterir. Karlı hava için kar taneleri görülmesi gerekir.",
+        "correctAnswer": 1,
+        "explanation": "Gerçekte Ay, Dünya’dan küçüktür. Tam ölçüler kullanılmasa bile model bu büyüklük sırasını göstermelidir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu6_dogada_hayat_9",
@@ -3582,18 +3588,19 @@
       },
       {
         "id": "T2-G1-HAYA-BILIM,-10",
-        "question": "Doğal çevremizi korumak için suyu tasarruflu (dikkatli) kullanmalıyız. Hangisi suyu boşa harcamak demektir?",
+        "question": "Hangi iki atık aynı malzeme grubundadır?",
         "choices": [
-          "Dişlerimizi fırçalarken musluğu sürekli açık bırakmak",
-          "Bulaşıkları bulaşık makinesinde yıkamak",
-          "Damlayan muslukları tamir ettirmek"
+          "Kavanoz ve gazete.",
+          "Karton kutu ve kavanoz.",
+          "Gazete ve karton kutu."
         ],
-        "correctAnswer": 0,
-        "explanation": "Musluk açık kaldığında kullanılmayan su akıp gider. Fırçalama sırasında kapatmak israfı azaltır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Gazete ve karton kutu kâğıt grubunda. Kavanoz cam olduğu için ayrı sınıflanır.",
+        "image": "images/tests/g1-nature-clean-materials-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu6_dogada_hayat_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Malzeme kayıtları. Atık, Malzeme. Gazete, Kâğıt. Kavanoz, Cam. Karton kutu, Kâğıt."
       }
     ]
   },
