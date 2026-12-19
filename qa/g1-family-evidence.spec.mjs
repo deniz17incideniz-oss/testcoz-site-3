@@ -87,7 +87,7 @@ const sets = {
     "9": [
       "g1-family-two-tasks.svg",
       "Evde iş bölümü. Kişi, İş 1, İş 2. Ada, Kitap, Minder. Can, Minder, Peçete. Ece, Kitap, Peçete.",
-      "Ece",
+      "Ece’ye minder verilmemiş.",
       "Ece satırında Kitap ve Peçete birlikte yazılı"
     ]
   },
@@ -119,7 +119,7 @@ const sets = {
     "6": [
       "g1-family-family-relation-pair.svg",
       "Ada’nın aile albümü. Can: Baba. Ece: Hala. Ali: Kardeş. Mert: Dede.",
-      "Ece",
+      "Can ve Ece",
       "Babanın kız kardeşine hala denir"
     ],
     "7": [

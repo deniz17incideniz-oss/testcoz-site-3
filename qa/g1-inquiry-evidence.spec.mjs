@@ -31,7 +31,7 @@ const sets = {
     "6": [
       "g1-inquiry-questions-about-bus.svg",
       "Soru kutusu. Ada: Otobüste dur düğmesi ne yapar? Mert: Kelebekler ne yer?.",
-      "Ada",
+      "Önce Ada, sonra Mert",
       "Ada otobüsteki düğmenin ne işe yaradığını soruyor"
     ],
     "7": [

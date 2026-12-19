@@ -88,8 +88,8 @@ Görsel içeren her sınıf/ders grubundan iki soru seçildi. Responsive SVG'ler
 
 | Sınıf | Ders | Zorluk | Soru | Sonuç | Bayt |
 |---:|---|---|---|---|---:|
-| 1 | Hayat Bilgisi | kolay | 1-sinif-hayat-bilgisi-yasadigim-yer-ve-ulkem-kolay-test-1-soru-10 | PASS | 1835 |
-| 1 | Hayat Bilgisi | orta | 1-sinif-hayat-bilgisi-ailem-ve-toplum-orta-test-1-soru-10 | PASS | 1774 |
+| 1 | Hayat Bilgisi | kolay | 1-sinif-hayat-bilgisi-yasadigim-yer-ve-ulkem-kolay-test-1-soru-10 | PASS | 626 |
+| 1 | Hayat Bilgisi | orta | 1-sinif-hayat-bilgisi-ailem-ve-toplum-orta-test-1-soru-10 | PASS | 2456 |
 | 1 | İngilizce | zor | T2-G1-INGI-NUMBER-01 | PASS | 2595 |
 | 1 | İngilizce | zor | T2-G1-INGI-GREETI-06 | PASS | 3155 |
 | 1 | Matematik | zor | 1-sinif-matematik-paralarimiz-zor-test-1-soru-5 | PASS | 1294 |
@@ -98,8 +98,8 @@ Görsel içeren her sınıf/ders grubundan iki soru seçildi. Responsive SVG'ler
 | 1 | Türkçe | zor | 1-sinif-turkce-mustafa-kemalden-ataturke-zor-test-1-soru-10 | PASS | 1507 |
 | 2 | Hayat Bilgisi | zor | 2-sinif-hayat-bilgisi-doga-ve-cevre-zor-test-1-soru-8 | PASS | 1132 |
 | 2 | Hayat Bilgisi | kolay | 2-sinif-hayat-bilgisi-yasadigim-yer-ve-ulkem-kolay-test-1-soru-8 | PASS | 1158 |
-| 2 | İngilizce | kolay | 2-sinif-ingilizce-family-life-kolay-test-1-soru-8 | PASS | 1952 |
-| 2 | İngilizce | kolay | 2-sinif-ingilizce-homes-houses-and-neighbourhoods-kolay-test-1-soru-5 | PASS | 1646 |
+| 2 | İngilizce | kolay | 2-sinif-ingilizce-family-life-kolay-test-1-soru-8 | PASS | 1128 |
+| 2 | İngilizce | zor | T2-G2-INGI-FAMILY-08 | PASS | 624 |
 | 2 | Matematik | orta | 2-sinif-matematik-nesnelerin-geometrisi-2-orta-test-1-soru-10 | PASS | 1714 |
 | 2 | Matematik | zor | 2-sinif-matematik-sayilar-ve-nicelikler-2-zor-test-1-soru-4 | PASS | 2101 |
 | 2 | Türkçe | zor | 2-sinif-turkce-yeteneklerimizi-taniyoruz-zor-test-1-soru-2 | PASS | 1820 |
