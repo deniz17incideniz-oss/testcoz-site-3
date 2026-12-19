@@ -2604,44 +2604,46 @@
     "questions": [
       {
         "id": "T2-G1-HAYA-BENVEO-01",
-        "question": "Okula ilk başladığımızda arkadaşlarımızla ve öğretmenimizle karşılaşınca ne yapmalıyız?",
+        "question": "Elif konuşmasını bitirdi. Listede sıra kimde?",
         "choices": [
-          "Nazikçe selamlaşıp tanışmalıyız.",
-          "Onlarla hiç konuşmamalıyız.",
-          "Sınıftan dışarı kaçmalıyız."
+          "Ada",
+          "Elif",
+          "Can"
         ],
-        "correctAnswer": 0,
-        "explanation": "Selam vermek ve adını söylemek tanışmayı başlatır. Arkadaşından kaçmak veya onu görmezden gelmek iletişim kurmayı engeller.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Elif birinci, Can ikinci. Söz sırası Can’a geçer, Ada da kendi sırasını bekler.",
+        "image": "images/tests/g1-school-class-turn-list-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu1_okul_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Konuşma sırası. Sıra, Ad. 1, Elif. 2, Can. 3, Ada."
       },
       {
         "id": "T2-G1-HAYA-BENVEO-02",
-        "question": "Derste bir şey söylemek veya soru sormak istediğimizde uymamız gereken sınıf kuralı nedir?",
+        "question": "Can konuşmada nasıl hissettiğini söylüyor?",
         "choices": [
-          "Yüksek sesle bağırmak",
-          "Masaya vurarak ses çıkarmak",
-          "Parmak kaldırıp söz hakkı istemek"
+          "Heyecanlı",
+          "Üzgün",
+          "Kızgın"
         ],
-        "correctAnswer": 2,
-        "explanation": "El kaldırmak öğretmene söz istediğini gösterir. Bağırmak diğer öğrencilerin dinlemesini zorlaştırır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Can “Bugün çok heyecanlıyım” diyor. Ece de duygusunu anlattığı için onu dinlemeye hazır.",
+        "image": "images/tests/g1-school-express-feeling-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu1_okul_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Arkadaş konuşması. Can: Bugün çok heyecanlıyım. Ece: Nedenini anlatmak ister misin?."
       },
       {
         "id": "T2-G1-HAYA-BENVEO-03",
-        "question": "Sınıfımızın veya okulumuzun eşyalarını (sıraları, panoları) nasıl kullanmalıyız?",
+        "question": "Sınıfın ortak kitabını alırken arkadaşın da almak istedi. Nasıl çözersin?",
         "choices": [
-          "Üzerlerini kalemle çizip karalamalıyız.",
-          "Dikkatli ve özenli kullanmalıyız, onlara zarar vermemeliyiz.",
-          "Kırıldığında yenisini istemeliyiz."
+          "Kitabı saklarım.",
+          "Sırayla kullanmayı öneririm.",
+          "Kitabı yere bırakırım."
         ],
         "correctAnswer": 1,
-        "explanation": "Sıra ve pano bütün sınıfın kullandığı eşyalardır. Onları dikkatli kullanmak herkesin yararlanmasını sağlar.",
+        "explanation": "Sırayla kullanmak ikinize de fırsat verir. Kitabın ortak olduğunu unutmayız.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu1_okul_3",
@@ -2649,44 +2651,46 @@
       },
       {
         "id": "T2-G1-HAYA-BENVEO-04",
-        "question": "Sınıfı temiz tutmak için hangisini yapmalıyız?",
+        "question": "Öğle yemeğine gidecek öğrenci hangi kapıyı bulmalı?",
         "choices": [
-          "Çöpleri kutuya atmalıyız.",
-          "Çöpleri sıranın altına saklamalıyız.",
-          "Çöpleri arkadaşımızın masasına bırakmalıyız."
+          "Sarı kapı",
+          "Mor kapı",
+          "Yeşil kapı"
         ],
-        "correctAnswer": 0,
-        "explanation": "Sınıfın temizliği ortak sorumluluktur. Çöpü kutuya atmak sınıfı temiz tutar; yere bırakmak arkadaşların çalışma alanını kirletir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Yeşil kapıda Yemekhane yazıyor. Sarı kapı kütüphaneye, mor kapı 1-A sınıfına ait.",
+        "image": "images/tests/g1-school-meal-room-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu1_okul_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Okul kapıları. 1-B kapısı mavi. Yemekhane kapısı yeşil. Kütüphane kapısı sarı. 1-A kapısı mor."
       },
       {
         "id": "T2-G1-HAYA-BENVEO-05",
-        "question": "Okul çantamızı hazırlarken nelere dikkat etmeliyiz?",
+        "question": "Bir öğrenci kitabını okuyup bir şey not almak istiyor. Hangi kartta kitap ve kalem var?",
         "choices": [
-          "O günkü ders programına göre sadece gerekli kitap ve defterleri koymalıyız.",
-          "Evdeki bütün oyuncaklarımızı çantaya koymalıyız.",
-          "Çantamızı her zaman annemiz hazırlamalıdır."
+          "C",
+          "A",
+          "B"
         ],
         "correctAnswer": 0,
-        "explanation": "Ders programındaki kitap ve defterleri seçmek gerekli malzemeleri taşımayı sağlar. Her oyuncağı çantaya koymak bu amaca hizmet etmez.",
-        "image": null,
+        "explanation": "C kartında hem kitap hem kalem çizilmiş. Kitap okumak, kalem de not almak için kullanılabilir.",
+        "image": "images/tests/g1-school-ready-to-draw-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu1_okul_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Araç kartları. A: kitap ve çanta. B: top ve cetvel. C: kalem ve kitap."
       },
       {
         "id": "T2-G1-HAYA-BENVEO-06",
-        "question": "Tuvaleti kullandıktan sonra ellerimizi nasıl yıkamalıyız?",
+        "question": "Arkadaşımız kendini tanıtırken ne yapmalıyız?",
         "choices": [
-          "Sadece suyla hemen yıkayıp çıkmalıyız.",
-          "Ellerimizi yıkamamıza gerek yoktur.",
-          "Bol sabun ve suyla güzelce yıkayıp suyu boşuna akıtmamalıyız."
+          "Araya girip kendi adımızı bağırmalıyız.",
+          "Onu dikkatle dinlemeliyiz.",
+          "Arkamızı dönüp gitmeliyiz."
         ],
-        "correctAnswer": 2,
-        "explanation": "Sabun ve su ellerdeki kiri uzaklaştırmaya yardım eder. Tuvaletten sonra elleri yıkamak ortak alanların temiz kullanılmasının bir parçasıdır.",
+        "correctAnswer": 1,
+        "explanation": "Tanışma karşılıklı bir konuşmadır. Arkadaşımızı dinlediğimizde adını ve söylediklerini öğreniriz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu1_okul_6",
@@ -2694,44 +2698,46 @@
       },
       {
         "id": "T2-G1-HAYA-BENVEO-07",
-        "question": "Teneffüse çıktığımızda okul bahçesinde oynarken hangi davranış doğrudur?",
+        "question": "Sınıf etkinliği bitti. Kitap ve makas nereye konulmalı?",
         "choices": [
-          "Arkadaşlarımızı iterek tehlikeli oyunlar oynamak.",
-          "Çöplerimizi bahçeye atmak.",
-          "Kavga etmeden, kurallara uyarak oynamak."
+          "Kitap kutuya, makas rafa.",
+          "İkisi sıra üstüne.",
+          "Kitap rafa, makas kutuya."
         ],
         "correctAnswer": 2,
-        "explanation": "Teneffüste sıraya ve oyun kurallarına uymak arkadaşların güvenle oynamasını sağlar. İtmek yaralanmaya neden olabilir.",
-        "image": null,
+        "explanation": "Çizelgede kitap için Raf, makas için Kutu yazıyor. İkisini de belirlenen yere koymak düzeni korur.",
+        "image": "images/tests/g1-school-return-class-tools-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu1_okul_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Araçların yeri. Araç, Yeri. Kitap, Raf. Makas, Kutu. Kalem, Kalemlik."
       },
       {
         "id": "T2-G1-HAYA-BENVEO-08",
-        "question": "Bayrak törenlerinde (İstiklal Marşı okunurken) nasıl durmalıyız?",
+        "question": "Konuşmadaki Can, Elif’i tanımak için ne yapıyor?",
         "choices": [
-          "Kendi aramızda sohbet etmeliyiz.",
-          "Hazır ol duruşuna geçip saygıyla marşımızı okumalıyız.",
-          "Koşup oyun oynamaya devam etmeliyiz."
+          "Adını soruyor.",
+          "Çantasını istiyor.",
+          "Oyun kuralı söylüyor."
         ],
-        "correctAnswer": 1,
-        "explanation": "Törende oyun ve sohbet bırakılır; marş dinlenir veya birlikte okunur. Böylece herkes törene saygıyla katılır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Can önce adını söylüyor, sonra Elif’e “Senin adın ne?” diye soruyor. Karşılıklı tanışmayı sürdürüyor.",
+        "image": "images/tests/g1-school-respectful-introduction-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu1_okul_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Yeni öğrenci. Elif: Merhaba, adın ne? Can: Ben Can. Senin adın ne?."
       },
       {
         "id": "T2-G1-HAYA-BENVEO-09",
-        "question": "Aşağıdaki eşyalardan hangisi kişisel okul eşyalarımızdandır? (Sadece bize aittir).",
+        "question": "Bir arkadaşının boyu senden kısa. Oyuna katılmak istiyor. Nasıl davranmalısın?",
         "choices": [
-          "Sınıf tahtası",
-          "Kalemkutu ve defter",
-          "Okul koridoru"
+          "Boyuyla alay etmeliyim.",
+          "Ona da oyunda yer vermeliyim.",
+          "Boyu uzayana kadar beklemeli."
         ],
         "correctAnswer": 1,
-        "explanation": "Kalem kutusu ve defter öğrenciye ait kişisel eşyalardır. Tahta ve koridor herkesin kullandığı okul alanlarıdır.",
+        "explanation": "Boy gibi fiziksel özelliklerimiz farklı olabilir. Her arkadaşımıza saygı duyar ve birlikte oyuna katılmasına fırsat veririz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu1_okul_9",
@@ -2739,18 +2745,19 @@
       },
       {
         "id": "T2-G1-HAYA-BENVEO-10",
-        "question": "Yanlışlıkla bir arkadaşımıza çarptığımızda veya onu üzdüğümüzde kullanmamız gereken sihirli kelime hangisidir?",
+        "question": "Can müzik etkinliğine birlikte katılacak bir arkadaş arıyor. Listede kim aynı seçimi yaptı?",
         "choices": [
-          "Teşekkür ederim",
-          "Günaydın",
-          "Özür dilerim"
+          "Ada",
+          "Can",
+          "Ece"
         ],
         "correctAnswer": 2,
-        "explanation": "Yanlışlıkla çarptığında özür dilemek davranışını fark ettiğini ve arkadaşının duygusunu önemsediğini gösterir.",
-        "image": null,
+        "explanation": "Can ve Ece Müzik seçmiş. Ada resim seçmiş. Ortak ilgimizle birlikte etkinliğe katılabiliriz.",
+        "image": "images/tests/g1-school-club-interest-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu1_okul_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Etkinlik seçimi. Öğrenci, Seçim. Ada, Resim. Can, Müzik. Ece, Müzik."
       }
     ]
   },
