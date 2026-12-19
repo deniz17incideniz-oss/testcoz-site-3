@@ -523,59 +523,62 @@
     "questions": [
       {
         "id": "T2-G1-TÜRK-YOLARK-01",
-        "question": "Deniz kitabını okurken anlamını bilmediği “patika” sözcüğünü gördü. Hemen öncesinde “Ormandaki dar yoldan yürüdük.” yazıyordu. Patika ne olabilir?",
+        "question": "1-B’den biri kayıp kitabı almak isterse hangi rafa gitmeli?",
         "choices": [
-          "Dar bir yol",
-          "Bir kuş türü",
-          "Büyük bir deniz"
+          "Üst rafa.",
+          "Alt rafa.",
+          "Raf belirtilmemiş."
         ],
-        "correctAnswer": 0,
-        "explanation": "Cümlede ormanda yürüdükleri dar yol anlatılır. Patika bu bağlamda küçük ve dar yoldur.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Notta sınıf 1-B, kitap Mavi Çatı olarak verilmiş. Alt raf bilgisi doğrudan Raf satırında.",
+        "image": "images/tests/g1-books-lost-book-tag-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Bulunan kitap için not. Kitap: Mavi Çatı Sınıf: 1-B Raf: Alt raf."
       },
       {
         "id": "T2-G1-TÜRK-YOLARK-02",
-        "question": "Öyküde “Elif şemsiyesini açtı. Sokakta herkes ıslanmıştı.” yazıyor. Elif neden şemsiyesini açmış olabilir?",
+        "question": "Hangi kartta, ilk harf değil son harf yumuşak g (ğ) olarak yazılmış?",
         "choices": [
-          "Şemsiyesini kaybettiği için",
-          "Yağmur yağdığı için",
-          "Güneş çok sıcak olduğu için"
+          "A kartında.",
+          "C kartında.",
+          "B kartında."
         ],
-        "correctAnswer": 1,
-        "explanation": "İnsanların ıslanması yağmura işaret eder. Elif şemsiyesini yağmurdan korunmak için açmıştır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "B’de yağ yazıyor; son harf ğ. Göl ve gül ise ğ ile değil, g ile başlıyor.",
+        "image": "images/tests/g1-books-hard-g-soft-g-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Harfleri karşılaştır. Kartlar soldan sağa: A: göl, B: yağ, C: gül."
       },
       {
         "id": "T2-G1-TÜRK-YOLARK-03",
-        "question": "Bir kitabın kapağında “Kayıp Uçurtma” yazıyor. İçindeki öyküyü okumadan önce bu yazı bize ne hakkında ipucu verir?",
+        "question": "Bu iki kapaktan hangi soruya cevap veremeyiz?",
         "choices": [
-          "Sayfaların tam sayısıyla ilgili",
-          "Yazarın ev adresiyle ilgili",
-          "Kitabın konusuyla ilgili"
+          "Ela anahtarı nerede buluyor?",
+          "Kitabın yazarı kim?",
+          "Ela neyi arıyor?"
         ],
-        "correctAnswer": 2,
-        "explanation": "Başlık, öyküde neler olabileceğini düşündürür; sayfa sayısını veya adresi bildirmez.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Ön kapakta yazar yazıyor, arkada Ela’nın neyi aradığı söyleniyor. Anahtarı bulup bulmadığı ya da nerede bulduğu verilmemiş.",
+        "image": "images/tests/g1-books-what-cover-cannot-tell-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Bir kitabın iki yüzü. 1: Ön kapak: Kaybolan Anahtar Yazan: Pınar Demir 2: Arka kapak: Küçük bir özet Ela anahtarını aramaya başlar."
       },
       {
         "id": "T2-G1-TÜRK-YOLARK-04",
-        "question": "Ada kitabın ilk sayfasını okudu: “Mert sabah erkenden bahçeye çıktı. Toprağı kazdı ve bir fidan dikti.” Mert ilk olarak ne yaptı?",
+        "question": "Bir büyüğün okusun: “Can bir masalı yarıda bıraktı. Akşam kardeşi sonunu sorunca ‘Bilmiyorum, daha okumadım’ dedi.” Can niçin sonunu söyleyemedi?",
         "choices": [
-          "Bahçeye çıktı.",
-          "Fidanı dikti.",
-          "Toprağı kazdı."
+          "Masalı tamamen unuttuğu için.",
+          "Kardeşi sözünü kestiği için.",
+          "Son bölümü henüz okumadığı için."
         ],
-        "correctAnswer": 0,
-        "explanation": "Metindeki sıra bahçeye çıkma, toprağı kazma ve fidan dikmedir. İlk olay bahçeye çıkmasıdır.",
+        "correctAnswer": 2,
+        "explanation": "Can masalı yarıda bırakmış. “Daha okumadım” sözü son bölüme henüz gelmediğini gösteriyor.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -583,44 +586,46 @@
       },
       {
         "id": "T2-G1-TÜRK-YOLARK-05",
-        "question": "“Kedi kapının yanında uyuyordu. Ece içeri girince yavaşça miyavladı.” Bu metinde miyavlayan kimdir?",
+        "question": "Dizelerde iki çocuğun sırayla okuduğunu hangi söz en açık biçimde gösteriyor?",
         "choices": [
-          "Kapı",
-          "Kedi",
-          "Ece"
+          "“Kaldığım yeri buldum.”",
+          "“Sen bir dize okudun, ben bir dize söyledim.”",
+          "“Ben bir dize söyledim.”"
         ],
         "correctAnswer": 1,
-        "explanation": "Miyavlamak kediye ait bir davranıştır. Metindeki özne kedi olduğundan yanıt kedidir.",
-        "image": null,
+        "explanation": "İkinci söz önce bir çocuğun, sonra diğerinin bir dize okuduğunu birlikte anlatıyor. Yalnız “ben söyledim” demek sıra hakkında yeterli bilgi vermez.",
+        "image": "images/tests/g1-books-reading-aloud-poem-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Okuma şiiri. 1: Sen bir dize okudun, Ben bir dize söyledim. 2: Sıra bana gelince Kaldığım yeri buldum."
       },
       {
         "id": "T2-G1-TÜRK-YOLARK-06",
-        "question": "Bir sayfada resimde bisiklet, metinde ise “Arda pedalları çevirdi.” yazıyor. Resim ile cümle nasıl ilişkilidir?",
+        "question": "İlk kartı ç ile değiştir. Oluşan sözcük hangisi?",
         "choices": [
-          "Resim yüzmeyi anlatır.",
-          "Cümle yemek yapmayı anlatır.",
-          "İkisi de bisiklet sürmeyi anlatır."
+          "çan",
+          "can",
+          "çam"
         ],
-        "correctAnswer": 2,
-        "explanation": "Pedal bisikletin parçasıdır. Görseldeki araç ve cümledeki eylem aynı etkinliği gösterir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Başta c-a-n var. Yalnız c kartı ç ile değişince ç-a-n olur. Son harf n olarak kalır.",
+        "image": "images/tests/g1-books-change-c-to-cedilla-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Üç harf taşı. Kartlar soldan sağa: 1: c, 2: a, 3: n."
       },
       {
         "id": "T2-G1-TÜRK-YOLARK-07",
-        "question": "“Zeynep kitabı bitirince onu kitaplıktaki yerine koydu.” Zeynep kitabı ne zaman yerine koymuştur?",
+        "question": "Bir büyüğün okusun: “Pınar arkadaşına bir kitap önerdi. ‘Resimlerine bakınca kahramanın nerede olduğunu anlarsın’ dedi.” Pınar’ın önerdiği yol hangisi?",
         "choices": [
-          "Okumayı bitirdikten sonra",
-          "Okumaya başlamadan önce",
-          "Kitabı ödünç almadan önce"
+          "Sadece kitabın adına bakmak.",
+          "Resimlerden yerle ilgili ipucu toplamak.",
+          "Yalnızca sayfaların sayısını öğrenmek."
         ],
-        "correctAnswer": 0,
-        "explanation": "“Bitirince” sözü bir işin tamamlanmasının ardından gelen davranışı gösterir. Önce okuma biter, sonra kitap yerine konur.",
+        "correctAnswer": 1,
+        "explanation": "Pınar, kahramanın yerini anlamak için resimlere bakmayı öneriyor. Resimler olayın nerede geçtiğini gösterebilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -628,29 +633,30 @@
       },
       {
         "id": "T2-G1-TÜRK-YOLARK-08",
-        "question": "Bir kitapta “Kuş yuvasına döndü çünkü hava karardı.” cümlesi var. Kuşun dönmesinin nedeni hangisidir?",
+        "question": "Kitapları aynı haftada, geri verme günlerine göre götürecek çocuk hangisini önce götürmeli?",
         "choices": [
-          "Kitabın kapağının kalın olması",
-          "Havanın kararması",
-          "Yuvanın mavi olması"
+          "Martının Sesi’ni, çünkü B kartında.",
+          "İkisini de, çünkü aynı gün yazıyor.",
+          "Minik Bahçe’yi, çünkü salı cumadan önce."
         ],
-        "correctAnswer": 1,
-        "explanation": "“Çünkü” sözcüğünden sonra verilen neden havanın kararmasıdır. Diğer iki bilgi cümlede bulunmaz.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Fişlerde Minik Bahçe için salı, Martının Sesi için cuma yazıyor. Aynı haftada salı daha erken olduğu için Minik Bahçe önce gider.",
+        "image": "images/tests/g1-books-earlier-due-date-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "İki ödünç fişi. A: Minik Bahçe — Salı geri ver B: Martının Sesi — Cuma geri ver."
       },
       {
         "id": "T2-G1-TÜRK-YOLARK-09",
-        "question": "Öyküde “Can üşüdü, montunu giydi.” yazıyor. Can’ın mont giymesi hangi soruya cevap verir?",
+        "question": "“Jale bugün şiir okudu.” cümlesindeki kişi adı nasıl yazılır?",
         "choices": [
-          "Montu kim dikti?",
-          "Montun rengi neydi?",
-          "Üşüyünce ne yaptı?"
+          "Jale",
+          "jaLe",
+          "jale"
         ],
-        "correctAnswer": 2,
-        "explanation": "Metin Can’ın üşüdüğünü ve ardından mont giydiğini anlatır. Dikiş veya renk bilgisi vermez.",
+        "correctAnswer": 0,
+        "explanation": "Jale kişi adıdır, ilk harfi büyük J ile başlar. Diğer harfleri küçük yazılır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -658,18 +664,19 @@
       },
       {
         "id": "T2-G1-TÜRK-YOLARK-10",
-        "question": "“Ayşe arkadaşına kitabı uzattı. Arkadaşı da teşekkür etti.” Ayşe’nin davranışıyla ilgili hangi sonuç metinden çıkarılır?",
+        "question": "Cem doğru kaldığı yeri nasıl fark etti?",
         "choices": [
-          "Kitabı arkadaşıyla paylaşmıştır.",
-          "Kitabı çöpe atmıştır.",
-          "Kitabın bütün sayfalarını yırtmıştır."
+          "Mavi ayracın sayfası daha renkliydi.",
+          "Kırmızı ayraçta daha önce okuduğu son dizeyi gördü.",
+          "İki ayraç aynı sayfadaydı."
         ],
-        "correctAnswer": 0,
-        "explanation": "Kitabı bir başkasına uzatması paylaşmayı gösterir. Metinde çöpe atma veya yırtma yoktur.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Mavi ayracın gösterdiği yer tanıdık değildi. Kırmızı ayraçta daha önce okuduğu dizeyi görünce kaldığı yeri buldu.",
+        "image": "images/tests/g1-books-wrong-bookmark-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Karışan ayraçlar. 1: Cem mavi ayracı açtı. En son okuduğu yer değildi. 2: Kırmızı ayracı açınca okuduğu son dizeyi gördü."
       }
     ]
   },
