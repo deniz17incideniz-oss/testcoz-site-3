@@ -183,59 +183,62 @@
     "questions": [
       {
         "id": "T2-G1-TÜRK-MUSTAF-01",
-        "question": "\"Ali, sabah uyanınca önce elini yüzünü yıkadı, sonra kahvaltısını yaptı ve en son çantasını alıp okula gitti.\"\nMetne göre Ali kahvaltıdan **önce** ne yapmıştır?",
+        "question": "Bahçeye gitmek üzere olan bir çocuk, bu iki duyurudan hangisini izlemeli?",
         "choices": [
-          "Elini yüzünü yıkamıştır.",
-          "Okula gitmiştir.",
-          "Çantasını almıştır."
+          "İlk duyuruyu, çünkü önce yazılmış.",
+          "Yeni duyuruyu, çünkü yer değişmiş.",
+          "İlk duyuruyu, çünkü şiir dışarıda."
         ],
-        "correctAnswer": 0,
-        "explanation": "Metindeki sıra yıkanma, kahvaltı ve okula gitmedir. Kahvaltıdan önce yapılan iş elini yüzünü yıkamaktır.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Önce bahçe denmiş ama yağmurdan sonra yeni duyuru salona çağırıyor. Geçerli yer son duyuruda yazan salon.",
+        "image": "images/tests/g1-ataturk-rainy-program-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu2_cumle_anlam_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Program değişti. 1: İlk duyuru: Bahçede buluşun. Sonra yağmur başladı. 2: Yeni duyuru: Salona gelin. Şiir orada okunacak."
       },
       {
         "id": "T2-G1-TÜRK-MUSTAF-02",
-        "question": "Hangi söz grubunda yapılan iş söylenmediği için anlatım yarım kalmıştır?",
+        "question": "Orta kartı o ile değiştir. Harfleri sırayla okuyunca hangi sözcük olur?",
         "choices": [
-          "Ayşe ip atladı.",
-          "Annem bana yeni masal kitabı",
-          "Yarın hava çok soğuk olacakmış."
+          "kol",
+          "kal",
+          "kul"
         ],
-        "correctAnswer": 1,
-        "explanation": "Annem bana yeni masal kitabı sözlerinden sonra ne yaptığını bekleriz. “Aldı” eklenirse cümle tamamlanır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "K, a, l dizisinde yalnız a değişiyor. K, o, l yan yana gelince kol okunur.",
+        "image": "images/tests/g1-ataturk-second-letter-change-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu2_cumle_anlam_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bir harf değişiyor. Kartlar soldan sağa: 1: k, 2: a, 3: l."
       },
       {
         "id": "T2-G1-TÜRK-MUSTAF-03",
-        "question": "(1) Ali topu kaleden içeri attı.\n(2) Arkadaşlarıyla futbol oynamak için sahaya indiler.\n(3) Maçı Ali'nin takımı kazandı.\nOlayların doğru sıralaması nasıl olmalıdır?",
+        "question": "Bu günlükten Ali’nin defterine tam olarak hangi yılı yazdığını öğrenebilir miyiz?",
         "choices": [
-          "1 - 2 - 3",
-          "2 - 1 - 3",
-          "3 - 2 - 1"
+          "Evet, çünkü Ali fotoğrafı gördü.",
+          "Evet, çünkü fotoğraf panodaydı.",
+          "Hayır, çünkü yılın sayısı yazılmamış."
         ],
-        "correctAnswer": 1,
-        "explanation": "Olayların oluş sırası (kronolojik veya mantıksal akış) takip edildiğinde doğru dizilim '2 - 1 - 3' şeklindedir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Not Ali’nin tarihi yazdığını söylüyor ama tarihin ne olduğunu vermiyor. Bunun için fotoğrafın altındaki yazıyı okumalıyız.",
+        "image": "images/tests/g1-ataturk-class-log-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu2_cumle_anlam_3",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Sınıfın günlüğü. 1: Ali fotoğrafı panoda gördü. Altında bir tarih vardı. 2: Tarihi defterine yazdı. Fotoğrafı yerinden almadı."
       },
       {
         "id": "T2-G1-TÜRK-MUSTAF-04",
-        "question": "\"Kedimiz Pamuk, karnı acıktığı için miyavlayarak mutfağa koştu.\"\nPamuk **neden** mutfağa koşmuştur?",
+        "question": "Dinle: “Ece daveti sakladı. Arkadaşı yeri unutunca daveti açıp yerini gösterdi.” Ece’nin daveti saklaması ne işe yaradı?",
         "choices": [
-          "Karnı acıktığı için",
-          "Oyun oynamak istediği için",
-          "Uykusu geldiği için"
+          "Davet sayesinde şiir seçildi.",
+          "Arkadaşı gösteri yerini yeniden öğrendi.",
+          "Gösteri daha önce başladı."
         ],
-        "correctAnswer": 0,
-        "explanation": "Cümledeki ‘karnı acıktığı için’ ifadesi koşmanın nedenini bildirir. Oyun veya uyku isteğinden söz edilmez.",
+        "correctAnswer": 1,
+        "explanation": "Arkadaşı yeri unutunca Ece daveti açıyor. Davetteki yer bilgisi arkadaşına yol gösteriyor.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu2_cumle_anlam_4",
@@ -243,44 +246,46 @@
       },
       {
         "id": "T2-G1-TÜRK-MUSTAF-05",
-        "question": "\"bahçede - çocuklar - neşeyle - oynuyor - top\"\nBu kelimelerden anlamlı bir cümle yaparsak, en başta hangi kelime olur?",
+        "question": "Sergiyi gezen çocuk bir fotoğraf hakkında soru sormak istiyor. Yazıya uygun karar hangisi?",
         "choices": [
-          "Top",
-          "Oynuyor",
-          "Çocuklar"
+          "Çıkışta görevliye sormak.",
+          "Fotoğrafın üzerine soru yazmak.",
+          "Fotoğrafı sınıfa götürmek."
         ],
-        "correctAnswer": 2,
-        "explanation": "\"Çocuklar bahçede neşeyle top oynuyor.\"",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Girişteki yazı, soruların çıkışta görevliye sorulacağını belirtiyor. Fotoğrafı götürmek ya da üzerine yazmak gerekmiyor.",
+        "image": "images/tests/g1-ataturk-museum-sign-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu2_cumle_anlam_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Sergi girişindeki yazı. Fotoğraflara bakabilirsiniz. Sorunuzu çıkışta görevliye sorun.."
       },
       {
         "id": "T2-G1-TÜRK-MUSTAF-06",
-        "question": "Hangi cümle tamamen \"hayal ürünüdür\" (gerçekte olması imkansızdır)?",
+        "question": "İlk harfi büyük, diğer harfleri küçük olan kişi adı hangi kartta?",
         "choices": [
-          "Babam dün arabamızı yıkadı.",
-          "Rüzgar çıkınca ağacın dalları kırıldı.",
-          "Kuşlar bize günaydın diyerek şarkı söylediler."
+          "A kartında.",
+          "B kartında.",
+          "C kartında."
         ],
         "correctAnswer": 2,
-        "explanation": "Kuşlara insan gibi günaydın deme özelliği verilmiştir. Bu hayal ürünüdür; araba yıkamak ve dalların kırılması gerçek olabilir.",
-        "image": null,
+        "explanation": "C’de Ali yazıyor: A büyük, l ve i küçük. A’da başlangıç küçük; B’de L de büyük.",
+        "image": "images/tests/g1-ataturk-matching-name-cards-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu2_cumle_anlam_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Üç başlık kartı. Kartlar soldan sağa: A: ali, B: ALi, C: Ali."
       },
       {
         "id": "T2-G1-TÜRK-MUSTAF-07",
-        "question": "\"Ayşe dün akşam evde resim çizdi.\"\nBu cümlede \"Kim resim çizdi?\" sorusunun cevabı nedir?",
+        "question": "Bir büyüğün okusun: “Kapıdaki yazıda ‘Gösteri birazdan başlayacak’ deniyordu. Ada bu yazıyı okuyunca arkadaşına haber verdi.” Ada arkadaşına ne söylemiş olabilir?",
         "choices": [
-          "Ayşe",
-          "Dün akşam",
-          "Evde"
+          "Gösteri bitmiş.",
+          "Gösteri yakında başlayacak.",
+          "Gösterinin günü değişmiş."
         ],
-        "correctAnswer": 0,
-        "explanation": "Bu cümlede \"Kim resim çizdi?\" sorusunun cevabı 'Ayşe' olarak bilinir.",
+        "correctAnswer": 1,
+        "explanation": "“Birazdan” sözü çok geçmeden anlamına gelir. Yazı, gösterinin henüz başlamadığını ama yakında başlayacağını bildiriyor.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu2_cumle_anlam_7",
@@ -288,29 +293,30 @@
       },
       {
         "id": "T2-G1-TÜRK-MUSTAF-08",
-        "question": "Okuduğumuz bir masalda \"iyilik yapanın her zaman iyilik bulacağı\" anlatılıyorsa, bu masalın bize vermek istediği öğüt (ana fikir) nedir?",
+        "question": "Şiirden serginin nasıl hazırlandığına ilişkin hangi sonucu çıkarırız?",
         "choices": [
-          "Sadece kendimizi düşünmeliyiz.",
-          "İyilik yapanlar hep zarar görür.",
-          "İyilik yapmak güzel bir davranıştır ve bize mutluluk getirir."
+          "Birçok kişi bir iş yaptı.",
+          "Bütün işi tek çocuk yaptı.",
+          "Sergiyi yalnızca bir şiir oluşturdu."
         ],
-        "correctAnswer": 2,
-        "explanation": "Okuduğumuz bir masalda \"iyilik yapanın her zaman iyilik bulacağı\" anlatılıyorsa, bu masalın bize vermek istediği öğüt (ana fikir) 'İyilik yapmak güzel bir davranıştır ve bize mutluluk getirir.' olarak bilinir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "“Herkes emek verdi” dizesi, sergiye birden fazla kişinin katkıda bulunduğunu gösteriyor. Resim asmak ve şiir okumak farklı katkılar.",
+        "image": "images/tests/g1-ataturk-shared-stage-meaning-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu2_cumle_anlam_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Kısa bir şiir. 1: Birlikte astık resmi, Birlikte okuduk şiiri. 2: Herkes emek verdi, Böyle hazırlandı sergi."
       },
       {
         "id": "T2-G1-TÜRK-MUSTAF-09",
-        "question": "\"Köpek kemiği görünce...\" cümlesi aşağıdakilerden hangisiyle tamamlanırsa mantıklı olur?",
+        "question": "Panoya bir arkadaşının adını yazacaksın. “ilke” adını nasıl yazarsın?",
         "choices": [
-          "ağaca çıkıp uçtu.",
-          "kuyruğunu sallayarak koştu.",
-          "kitap okumaya başladı."
+          "ilke",
+          "İlke",
+          "İlKe"
         ],
         "correctAnswer": 1,
-        "explanation": "Köpeğin kemiğe doğru kuyruğunu sallayarak koşması doğal bir davranıştır. Köpek uçamaz veya kitap okuyamaz.",
+        "explanation": "Kişi adının ilk harfi büyük yazılır. İlke adında başta noktalı İ, sonra küçük l, k ve e gelir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu2_cumle_anlam_9",
@@ -318,18 +324,19 @@
       },
       {
         "id": "T2-G1-TÜRK-MUSTAF-10",
-        "question": "Hangi cümlede \"korku\" duygusu anlatılmaktadır?",
+        "question": "İlk sayfadaki not bize başlığa ek olarak hangi bilgiyi veriyor?",
         "choices": [
-          "Babamın aldığı hediyeyi görünce havalara uçtum.",
-          "Sınavda kalemim kırılınca ne yapacağımı bilemedim.",
-          "Gök gürleyince titreyerek yorganın altına saklandım."
+          "Kitapçıkta iki resim olduğunu.",
+          "Toplantıya kaç kişi geldiğini.",
+          "Toplantının hangi kentte yapıldığını."
         ],
         "correctAnswer": 2,
-        "explanation": "Gök gürültüsünde titremek ve saklanmak korkuya işaret eder. Hediye görünce sevinmek aynı duygu değildir.",
-        "image": null,
+        "explanation": "Kapakta kitapçığın konusu var. İlk sayfanın bilgi notu toplantının Ankara’da yapıldığını söyleyerek yeri ekliyor.",
+        "image": "images/tests/g1-ataturk-booklet-evidence-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu2_cumle_anlam_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Kitapçığın sayfaları. 1: Kapak: Meclisin İlk Günü İçinde iki resim var. 2: İlk sayfada bir bilgi notu: Toplantı Ankara’da yapıldı."
       }
     ]
   },
