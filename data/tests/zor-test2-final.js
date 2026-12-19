@@ -13,59 +13,62 @@
     "questions": [
       {
         "id": "T2-G1-TÜRK-GÜZELD-01",
-        "question": "Alfabemizde 29 harf vardır. \"BİLGİSAYAR\" kelimesinde toplam kaç harf ve kaç hece bulunmaktadır?",
+        "question": "Ela burada okuyor. Arkadaşına bir soru sorması gerekirse yazıya uyan davranış hangisi?",
         "choices": [
-          "9 harf, 4 hece",
-          "10 harf, 4 hece",
-          "10 harf, 3 hece"
+          "Yavaş sesle sormak.",
+          "Yüksek sesle sormak.",
+          "Kitabı kapının önüne bırakmak."
         ],
-        "correctAnswer": 1,
-        "explanation": "B-İ-L-G-İ-S-A-Y-A-R (10 harf). Bil-gi-sa-yar (4 hece).",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Yazının ikinci satırı, soru sorarken yavaş konuşmayı istiyor. Böylece okuyanları daha az rahatsız ederiz.",
+        "image": "images/tests/g1-kind-quiet-space-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu1_harf_hece_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Sessiz okuma köşesi. Kitabını burada oku. Bir şey soracaksan yavaş konuş.."
       },
       {
         "id": "T2-G1-TÜRK-GÜZELD-02",
-        "question": "Aşağıdaki kelimelerden hangisi ağzımızın tek hareketiyle (bir hecede) söylenir?",
+        "question": "İki kartın adını söyle. Hangi sözcükte hem t sesi hem de n sesi vardır?",
         "choices": [
-          "Çilek",
-          "Kurt",
-          "Araba"
+          "Top.",
+          "Fincan.",
+          "İkisinde de yok."
         ],
-        "correctAnswer": 1,
-        "explanation": "Kurt tek ünlü içerir ve tek hecedir. Çi-lek iki, a-ra-ba üç heceye ayrılır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Top sözcüğünde t var ama n yok. Fincan sözcüğünde n var ama t yok. Hiçbirinde ikisi birden bulunmuyor.",
+        "image": "images/tests/g1-kind-paired-object-sounds-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu1_harf_hece_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İki çizim kartı. İki örnek yan yana: A: Top. B: Fincan."
       },
       {
         "id": "T2-G1-TÜRK-GÜZELD-03",
-        "question": "\"Kırmızı\" kelimesinin eş anlamlısı aşağıdakilerden hangisidir?",
+        "question": "“Anne” yazmak için hangi taşları sırayla seçmelisin?",
         "choices": [
-          "Al",
-          "Kara",
-          "Ak"
+          "1, sonra 2.",
+          "2, sonra 3.",
+          "3, sonra 1."
         ],
-        "correctAnswer": 0,
-        "explanation": "Sözcüğün aynı anlama gelen eş anlamlısı (anlamdaşı) 'Al' olarak kabul edilir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "İkinci taş an, üçüncü taş ne. An ile ne yan yana gelince anne olur.",
+        "image": "images/tests/g1-kind-combine-three-tiles-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu1_harf_hece_3",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Hece taşları. Soldan sağa kartlar: 1: na, 2: an, 3: ne."
       },
       {
         "id": "T2-G1-TÜRK-GÜZELD-04",
-        "question": "Hangi ikili zıt anlamlı sözcüklerden **oluşmaz**?",
+        "question": "Hangi kart çifti birleşince anlamlı bir sözcük **oluşmaz**?",
         "choices": [
-          "Genç - Çocuk",
-          "Uzun - Kısa",
-          "Büyük - Küçük"
+          "ta + ne",
+          "an + ne",
+          "at + ne"
         ],
-        "correctAnswer": 0,
-        "explanation": "Uzun ile kısa, büyük ile küçük karşıttır. Genç sözcüğünün karşıtı ise yaşlıdır.",
+        "correctAnswer": 2,
+        "explanation": "Ta ile ne birleşince tane, an ile ne birleşince anne olur. At ile ne yan yana gelince atne çıkar; bu bir Türkçe sözcük değildir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu1_harf_hece_4",
@@ -73,44 +76,46 @@
       },
       {
         "id": "T2-G1-TÜRK-GÜZELD-05",
-        "question": "“Göz” sözcüğüne hangi eki eklersek görmeye yardımcı olan eşyanın adını buluruz?",
+        "question": "Ela’nın gülümsemesine yol açan en güçlü ipucu nedir?",
         "choices": [
-          "-cü",
-          "-lükçü",
-          "-lük"
+          "Ata ona yeni kâğıt uzattı.",
+          "Ata ona resmi yırttığını söyledi.",
+          "Ela resmini duvara astı."
         ],
-        "correctAnswer": 2,
-        "explanation": "Göz sözcüğüne -lük eklenince gözlük olur. Gözcü ise çevreyi izleyen kişidir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "İlk kartta Ela’nın yeni kâğıt aradığını görüyoruz. İkinci kartta Ata tam da ihtiyaç duyduğu kâğıdı uzatıyor.",
+        "image": "images/tests/g1-kind-thankful-inference-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu1_harf_hece_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Sergi hazırlığı. 1: Ela’nın resmi yırtıldı. Ela yeni kâğıt aradı. 2: Ata bir kâğıt uzattı. Ela gülümsedi."
       },
       {
         "id": "T2-G1-TÜRK-GÜZELD-06",
-        "question": "Hangi dizide hayvan adlarının ilk harfleri alfabe sırasındadır?",
+        "question": "Sadece bir eşyanın yerini öğrenmek isteyen çocuk hangi yazıya bakmalı?",
         "choices": [
-          "Leylek - Ayı - Kedi",
-          "Kedi - Ayı - Leylek",
-          "Ayı - Kedi - Leylek"
+          "A, çünkü bir buluşma yeri söylüyor.",
+          "B, çünkü silginin nerede olduğunu söylüyor.",
+          "İkisine de, çünkü ikisi de silgiden söz ediyor."
         ],
-        "correctAnswer": 2,
-        "explanation": "Önce A, sonra K, ardından L gelir. Bu yüzden sıralama ayı, kedi, leylek olur.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "B yazısında eşya silgi, bulunduğu yer masanın altı. A yazısı bir davet.",
+        "image": "images/tests/g1-kind-invitation-and-note-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu1_harf_hece_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İki kısa yazı. A: Seni çizim masasına bekliyoruz. B: Silgin masanın altında.."
       },
       {
         "id": "T2-G1-TÜRK-GÜZELD-07",
-        "question": "\"K, L, E, M, A\" harfleri karışıktır. Bu harfleri doğru sıraya dizersek yazı yazdığımız hangi eşyanın adı ortaya çıkar?",
+        "question": "“Ece Ata’ya bir not yazdı: ‘Resmime yardım ettiğin için sağ ol.’” Bu not için hangi başlık uygun?",
         "choices": [
-          "KEMAL",
-          "KALEM",
-          "EMLAK"
+          "Yeni Oyuna Davet.",
+          "Kayıp Resim Aranıyor.",
+          "Ata’ya Teşekkür."
         ],
-        "correctAnswer": 1,
-        "explanation": "K-A-L-E-M sırası kalem sözcüğünü oluşturur. Kalem yazı yazmaya yarar; Kemal kişi adı, emlak taşınmaz malların adıdır.",
+        "correctAnswer": 2,
+        "explanation": "“Sağ ol” sözü ve yardımın anlatılması, Ece’nin Ata’ya teşekkür ettiğini gösteriyor.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu1_harf_hece_7",
@@ -118,29 +123,30 @@
       },
       {
         "id": "T2-G1-TÜRK-GÜZELD-08",
-        "question": "Aşağıdaki hayvan adlarından hangisinin ünlü (sesli) harf sayısı diğerlerinden fazladır?",
+        "question": "Çizelgede iki çocuğun da sözü var. Bu sözlerden hangi sırayı çıkarırız?",
         "choices": [
-          "Kaplumbağa",
-          "Aslan",
-          "Fil"
+          "Önce Ela, sonra Ata.",
+          "Önce Ata, sonra Ela.",
+          "İkisi aynı anda."
         ],
         "correctAnswer": 0,
-        "explanation": "Kaplumbağa'da a, u, a, a (4 ünlü) var.",
-        "image": null,
+        "explanation": "Ela önce kendisinin okuduğunu söylüyor. Ata da Ela’dan sonra okuduğunu söylüyor; iki söz aynı sırayı gösteriyor.",
+        "image": "images/tests/g1-kind-two-child-claims-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu1_harf_hece_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İki çocuğun sözü. Kim?, Sözü. Ela, Önce ben okudum.. Ata, Ela’dan sonra okudum.."
       },
       {
         "id": "T2-G1-TÜRK-GÜZELD-09",
-        "question": "“Yaşlı adam yoruldu.” cümlesinde yaşlı yerine hangi sözcük gelirse anlam değişmez?",
+        "question": "Bir büyüğün okusun: “Ece konuşuyordu. Ata bir şey söylemek istedi. Ece susunca el kaldırdı.” Ata niçin bekledi?",
         "choices": [
-          "Genç",
-          "Hasta",
-          "İhtiyar"
+          "Söyleyeceğini unuttuğu için.",
+          "Ece’nin sözünü kesmemek için.",
+          "Ece’yi duymadığı için."
         ],
-        "correctAnswer": 2,
-        "explanation": "İhtiyar ve yaşlı aynı anlama gelir. Genç ise yaşlı sözcüğünün karşıtıdır.",
+        "correctAnswer": 1,
+        "explanation": "Ata konuşmak istiyor ama Ece konuşurken araya girmiyor. Ece susunca söz istemesi, onun sözünü kesmemek istediğini gösteriyor.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu1_harf_hece_9",
@@ -148,26 +154,19 @@
       },
       {
         "id": "T2-G1-TÜRK-GÜZELD-10",
-        "question": "Karda zıplayan çocuğun yüzüne bak. Hangi cümle resimdeki duyguyu anlatır?",
+        "question": "Ata eldivenini Ece’ye niçin vermiş olabilir?",
         "choices": [
-          "Soğuktan çok üşümüş ve üzgündür.",
-          "Arkadaşlarına kızgın olduğu için kar topu atmaktadır.",
-          "Kar yağdığı için sevinçli ve mutludur."
+          "Ece’nin eldivenini saklamak için.",
+          "Ece evine gitsin diye.",
+          "Ece’nin eli üşümesin diye."
         ],
         "correctAnswer": 2,
-        "explanation": "Çocuğun gülümsemesi ve zıplaması oyundan keyif aldığını gösterir.",
+        "explanation": "İlk kartta Ece’nin eli üşüyor ve eldiveni evde kalmış. Ata yedek eldivenini vererek Ece’nin elini sıcak tutmasına yardım ediyor.",
         "image": "images/tests/1-sinif-turkce-guzel-davranislarimiz-zor-test-2-soru-10.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu1_harf_hece_10",
         "sourceType": "EXISTING_V4B",
-        "visual": {
-          "type": "finalDiagram",
-          "title": "Kış günü",
-          "data": {
-            "kind": "snow"
-          }
-        },
-        "imageAlt": "Gülümseyen bir çocuk karda kollarını kaldırmış."
+        "imageAlt": "Karlı bir gün. 1: Ece’nin eli üşüdü. Eldiveni evde kaldı. 2: Ata yedek eldivenini verdi. Beraber karda oynadılar."
       }
     ]
   },
