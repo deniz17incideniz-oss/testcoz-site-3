@@ -3277,44 +3277,46 @@
     "questions": [
       {
         "id": "T2-G1-HAYA-DOĞAVE-01",
-        "question": "Türkiye Cumhuriyeti’nin kurucusu kimdir?",
+        "question": "Tablodaki iki olaydan önce olanı ve tarihini birlikte veren seçenek hangisi?",
         "choices": [
-          "Mehmet Akif Ersoy",
-          "Fatih Sultan Mehmet",
-          "Mustafa Kemal Atatürk"
+          "Cumhuriyetin ilanı, 23 Nisan 1920.",
+          "TBMM’nin açılışı, 29 Ekim 1923.",
+          "TBMM’nin açılışı, 23 Nisan 1920."
         ],
         "correctAnswer": 2,
-        "explanation": "Türkiye Cumhuriyeti’nin kuruluşunda Mustafa Kemal Atatürk öncü olmuştur. Diğer iki seçenek farklı tarihî kişilerdir.",
-        "image": null,
+        "explanation": "1920 yılı 1923’ten önce gelir. 23 Nisan 1920 satırında TBMM’nin açılışı yazıyor.",
+        "image": "images/tests/g1-country-history-two-dates-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu5_ulkemizde_hayat_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İki tarih, iki olay. Tarih, Olay. 23 Nisan 1920, TBMM açıldı. 29 Ekim 1923, Cumhuriyet ilan edildi."
       },
       {
         "id": "T2-G1-HAYA-DOĞAVE-02",
-        "question": "Bağımsızlığımızın sembolü olan bayrağımız hangi renklerden oluşur ve üzerinde ne vardır?",
+        "question": "Gezi panosunda Ege Denizi ile ülkemizin batısını aynı kartta bulmak isteyen öğrenci hangisini almalı?",
         "choices": [
-          "Kırmızı zemin üzerinde beyaz ay ve yıldız",
-          "Beyaz zemin üzerinde kırmızı güneş",
-          "Mavi zemin üzerinde beyaz ay"
+          "B kartı.",
+          "A kartı.",
+          "C kartı."
         ],
         "correctAnswer": 0,
-        "explanation": "Türk bayrağında kırmızı zemin üzerinde beyaz ay ve yıldız bulunur. Diğer seçenekler bu renk ve şekilleri birlikte göstermez.",
-        "image": null,
+        "explanation": "B kartında hem Ege Denizi hem Batı yazıyor. A güneyi, C kuzeyi gösteriyor.",
+        "image": "images/tests/g1-country-coast-trip-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu5_ulkemizde_hayat_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Gezi kartları. Kart, Deniz, Yön. A, Akdeniz, Güney. B, Ege Denizi, Batı. C, Karadeniz, Kuzey."
       },
       {
         "id": "T2-G1-HAYA-DOĞAVE-03",
-        "question": "Mustafa Kemal Atatürk nerede doğmuştur?",
+        "question": "Bir öğrenci iki dinî bayramın adını yazacak. Hangi ikili doğru?",
         "choices": [
-          "Ankara'da",
-          "İstanbul'da",
-          "Selanik'te"
+          "Zafer ve Kurban.",
+          "Ramazan ve Kurban.",
+          "Ramazan ve Cumhuriyet."
         ],
-        "correctAnswer": 2,
-        "explanation": "Atatürk 1881 yılında Selanik’te doğmuştur. Ankara, Anıtkabir’in bulunduğu kenttir.",
+        "correctAnswer": 1,
+        "explanation": "Ramazan Bayramı ve Kurban Bayramı dinî bayramlardır. Zafer ve Cumhuriyet bayramları millî bayramdır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu5_ulkemizde_hayat_3",
@@ -3322,44 +3324,46 @@
       },
       {
         "id": "T2-G1-HAYA-DOĞAVE-04",
-        "question": "Atatürk'ün mezarının (kabrinin) bulunduğu, Ankara'da yer alan anıtın adı nedir?",
+        "question": "Hangi öğrenci doğrudan İstiklâl Marşı’na saygısını gösteren bir davranış anlatmış?",
         "choices": [
-          "Anıtkabir",
-          "Topkapı Sarayı",
-          "Dolmabahçe Sarayı"
+          "Yalnız Efe.",
+          "İkisi de.",
+          "Yalnız Eda."
         ],
-        "correctAnswer": 0,
-        "explanation": "Ankara’daki Anıtkabir, Atatürk’ün kabrinin bulunduğu anıttır. Diğer yerler İstanbul’daki saraylardır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Eda marşı dikkatle dinlediğini söylüyor. Efe arkadaşını dinlemiş; bu da saygıdır ama marşla ilgili değildir.",
+        "image": "images/tests/g1-country-ceremony-note-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu5_ulkemizde_hayat_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Tören notları. Eda: Marşı dikkatle dinledim. Efe: Beklerken arkadaşımı dinledim.."
       },
       {
         "id": "T2-G1-HAYA-DOĞAVE-05",
-        "question": "Okullarda saygı duruşunda bulunarak ve coşkuyla okuduğumuz milli marşımızın adı nedir?",
+        "question": "Pano kartlarına göre doğru iki bilgi hangi seçenekte birlikte verilmiş?",
         "choices": [
-          "İstiklal Marşı",
-          "Onuncu Yıl Marşı",
-          "Gençlik Marşı"
+          "Bayrakta beyaz ay ve yıldız vardır; marşımızın şairi Mehmet Âkif Ersoy’dur.",
+          "Bayrakta iki yıldız vardır; marşımızın şairi Mehmet Âkif Ersoy’dur.",
+          "Bayrakta beyaz ay ve yıldız vardır; marşımızın şairi Ali Rıza Efendi’dir."
         ],
         "correctAnswer": 0,
-        "explanation": "İstiklal Marşı Türkiye’nin millî marşıdır. Diğer marşların adları millî marşın adı değildir.",
-        "image": null,
+        "explanation": "Bayrak satırında beyaz ay ve yıldız, marş satırında Mehmet Âkif Ersoy yazıyor. Her iki bilgi de uyuşmalı.",
+        "image": "images/tests/g1-country-two-symbols-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu5_ulkemizde_hayat_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Sınıfın panosu. Sembol, Tanıtım. Bayrak, Beyaz ay ve yıldız. Marş, Şairi Mehmet Âkif Ersoy."
       },
       {
         "id": "T2-G1-HAYA-DOĞAVE-06",
-        "question": "Ülkemizin başkenti (yönetildiği merkez şehir) aşağıdakilerden hangisidir?",
+        "question": "Okulda 10 Kasım’da Atatürk’ü anmak için hangi etkinlik uygun olur?",
         "choices": [
-          "İzmir",
-          "Ankara",
-          "Antalya"
+          "Yalnız bayram oyunları hazırlamak.",
+          "Atatürk’ün yaşamından öğrendiklerimizi paylaşmak.",
+          "Okul eşyalarını saymak."
         ],
         "correctAnswer": 1,
-        "explanation": "Türkiye’nin başkenti Ankara’dır. İzmir ve Antalya Türkiye’de şehirlerdir ama başkent değildir.",
+        "explanation": "10 Kasım Atatürk’ü anma günüdür. Onun yaşamından doğru bilgiler paylaşmak günün amacına uygundur.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu5_ulkemizde_hayat_6",
@@ -3367,44 +3371,46 @@
       },
       {
         "id": "T2-G1-HAYA-DOĞAVE-07",
-        "question": "Mustafa Kemal Atatürk'ün dünyadaki tüm çocuklara armağan ettiği milli bayramımız hangisidir?",
+        "question": "Tabloda aynı türde olan iki bayramın kartları hangileri?",
         "choices": [
-          "Ramazan Bayramı",
-          "29 Ekim Cumhuriyet Bayramı",
-          "23 Nisan Ulusal Egemenlik ve Çocuk Bayramı"
+          "A ve B.",
+          "A ve C.",
+          "B ve C."
         ],
         "correctAnswer": 2,
-        "explanation": "23 Nisan Ulusal Egemenlik ve Çocuk Bayramı çocuklarla birlikte kutlanan millî bayramdır. Ramazan Bayramı dinî bayramdır.",
-        "image": null,
+        "explanation": "B kartındaki Zafer ve C kartındaki Cumhuriyet millî bayramdır. A kartındaki Kurban dinî bayramdır.",
+        "image": "images/tests/g1-country-two-holidays-and-day-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu5_ulkemizde_hayat_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bayram panosu. Kart, Adı, Türü. A, Kurban, Dinî bayram. B, Zafer, Millî bayram. C, Cumhuriyet, Millî bayram."
       },
       {
         "id": "T2-G1-HAYA-DOĞAVE-08",
-        "question": "Ülkemizde yaşayan, farklı ülkelerden gelmiş insanlara (göçmenlere, turistlere) nasıl davranmalıyız?",
+        "question": "Müze koleksiyonundaki kitaplar, Atatürk’ün hangi ilgisini anlatmak için kullanılabilir?",
         "choices": [
-          "Onlarla dalga geçmeliyiz.",
-          "Onları ülkemizden kovmalıyız.",
-          "Onlara saygılı ve hoşgörülü davranmalıyız."
+          "Kitap okumaya ilgisini.",
+          "Spor yarışmalarına ilgisini.",
+          "Deniz gezilerine ilgisini."
         ],
-        "correctAnswer": 2,
-        "explanation": "Başka ülkeden gelen insanlar da saygılı davranılmayı hak eder. Kökeni nedeniyle biriyle alay etmek doğru değildir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Kart, Atatürk’ün kitaplarını gösteriyor. Bu koleksiyon okuma ilgisini tanıtan bir pano için uygun kanıttır.",
+        "image": "images/tests/g1-country-library-collection-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu5_ulkemizde_hayat_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Kitaplık kartı. Yer: Anıtkabir’deki müze Koleksiyon: Atatürk’ün kitapları."
       },
       {
         "id": "T2-G1-HAYA-DOĞAVE-09",
-        "question": "Aşağıdakilerden hangisi bizim \"Dini\" bayramlarımızdan biridir?",
+        "question": "Ankara’yı tanıtan bir kartta önce şehrin görevi, sonra bir yeri yazılacak. Hangisi iki bilgiye de uygun?",
         "choices": [
-          "Zafer Bayramı",
-          "Ramazan Bayramı",
-          "Spor Bayramı"
+          "Para birimi; Anıtkabir.",
+          "Başkent; Anıtkabir.",
+          "Başkent; Pamukkale."
         ],
         "correctAnswer": 1,
-        "explanation": "Ramazan Bayramı dinî bayramdır. Zafer Bayramı millî bayramdır; Spor Bayramı bu seçeneklerde dinî bayram değildir.",
+        "explanation": "Ankara Türkiye’nin başkentidir ve Anıtkabir Ankara’dadır. Pamukkale Ankara’da değildir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu5_ulkemizde_hayat_9",
@@ -3412,18 +3418,19 @@
       },
       {
         "id": "T2-G1-HAYA-DOĞAVE-10",
-        "question": "Bayrağımıza ve İstiklal Marşımıza duyduğumuz saygıyı nasıl gösteririz?",
+        "question": "Elif önce doğal alanı, sonra tarihî çeşmeyi görecek. Tablodan hangi sırayı seçmeli?",
         "choices": [
-          "Tören sırasında yerimizde durmayıp koşarak",
-          "Hazır ol duruşunda dik durarak ve marşımızı gür sesle söyleyerek",
-          "Kendi aramızda fısıldaşarak"
+          "Kale, orman.",
+          "Çeşme, orman.",
+          "Orman, çeşme."
         ],
-        "correctAnswer": 1,
-        "explanation": "Törende marşı dinlemek veya söylemek ve başkalarını rahatsız etmemek ortak simgelere saygıyı gösterir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Ormanın karşısında Doğal alan yazıyor. Ardından Çeşme seçilir; kale de tarihî ama Elif çeşmeyi görmek istiyor.",
+        "image": "images/tests/g1-country-visit-places-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu5_ulkemizde_hayat_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Çevremizi tanıyoruz. Yer, Özellik. Çeşme, Tarihî yapı. Orman, Doğal alan. Kale, Tarihî yapı."
       }
     ]
   },
