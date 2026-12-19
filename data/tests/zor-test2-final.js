@@ -2604,44 +2604,46 @@
     "questions": [
       {
         "id": "T2-G1-HAYA-BENVEO-01",
-        "question": "Okula ilk başladığımızda arkadaşlarımızla ve öğretmenimizle karşılaşınca ne yapmalıyız?",
+        "question": "Elif konuşmasını bitirdi. Listede sıra kimde?",
         "choices": [
-          "Nazikçe selamlaşıp tanışmalıyız.",
-          "Onlarla hiç konuşmamalıyız.",
-          "Sınıftan dışarı kaçmalıyız."
+          "Ada",
+          "Elif",
+          "Can"
         ],
-        "correctAnswer": 0,
-        "explanation": "Selam vermek ve adını söylemek tanışmayı başlatır. Arkadaşından kaçmak veya onu görmezden gelmek iletişim kurmayı engeller.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Elif birinci, Can ikinci. Söz sırası Can’a geçer, Ada da kendi sırasını bekler.",
+        "image": "images/tests/g1-school-class-turn-list-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu1_okul_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Konuşma sırası. Sıra, Ad. 1, Elif. 2, Can. 3, Ada."
       },
       {
         "id": "T2-G1-HAYA-BENVEO-02",
-        "question": "Derste bir şey söylemek veya soru sormak istediğimizde uymamız gereken sınıf kuralı nedir?",
+        "question": "Can konuşmada nasıl hissettiğini söylüyor?",
         "choices": [
-          "Yüksek sesle bağırmak",
-          "Masaya vurarak ses çıkarmak",
-          "Parmak kaldırıp söz hakkı istemek"
+          "Heyecanlı",
+          "Üzgün",
+          "Kızgın"
         ],
-        "correctAnswer": 2,
-        "explanation": "El kaldırmak öğretmene söz istediğini gösterir. Bağırmak diğer öğrencilerin dinlemesini zorlaştırır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Can “Bugün çok heyecanlıyım” diyor. Ece de duygusunu anlattığı için onu dinlemeye hazır.",
+        "image": "images/tests/g1-school-express-feeling-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu1_okul_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Arkadaş konuşması. Can: Bugün çok heyecanlıyım. Ece: Nedenini anlatmak ister misin?."
       },
       {
         "id": "T2-G1-HAYA-BENVEO-03",
-        "question": "Sınıfımızın veya okulumuzun eşyalarını (sıraları, panoları) nasıl kullanmalıyız?",
+        "question": "Sınıfın ortak kitabını alırken arkadaşın da almak istedi. Nasıl çözersin?",
         "choices": [
-          "Üzerlerini kalemle çizip karalamalıyız.",
-          "Dikkatli ve özenli kullanmalıyız, onlara zarar vermemeliyiz.",
-          "Kırıldığında yenisini istemeliyiz."
+          "Kitabı saklarım.",
+          "Sırayla kullanmayı öneririm.",
+          "Kitabı yere bırakırım."
         ],
         "correctAnswer": 1,
-        "explanation": "Sıra ve pano bütün sınıfın kullandığı eşyalardır. Onları dikkatli kullanmak herkesin yararlanmasını sağlar.",
+        "explanation": "Sırayla kullanmak ikinize de fırsat verir. Kitabın ortak olduğunu unutmayız.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu1_okul_3",
@@ -2649,44 +2651,46 @@
       },
       {
         "id": "T2-G1-HAYA-BENVEO-04",
-        "question": "Sınıfı temiz tutmak için hangisini yapmalıyız?",
+        "question": "Öğle yemeğine gidecek öğrenci hangi kapıyı bulmalı?",
         "choices": [
-          "Çöpleri kutuya atmalıyız.",
-          "Çöpleri sıranın altına saklamalıyız.",
-          "Çöpleri arkadaşımızın masasına bırakmalıyız."
+          "Sarı kapı",
+          "Mor kapı",
+          "Yeşil kapı"
         ],
-        "correctAnswer": 0,
-        "explanation": "Sınıfın temizliği ortak sorumluluktur. Çöpü kutuya atmak sınıfı temiz tutar; yere bırakmak arkadaşların çalışma alanını kirletir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Yeşil kapıda Yemekhane yazıyor. Sarı kapı kütüphaneye, mor kapı 1-A sınıfına ait.",
+        "image": "images/tests/g1-school-meal-room-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu1_okul_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Okul kapıları. 1-B kapısı mavi. Yemekhane kapısı yeşil. Kütüphane kapısı sarı. 1-A kapısı mor."
       },
       {
         "id": "T2-G1-HAYA-BENVEO-05",
-        "question": "Okul çantamızı hazırlarken nelere dikkat etmeliyiz?",
+        "question": "Bir öğrenci kitabını okuyup bir şey not almak istiyor. Hangi kartta kitap ve kalem var?",
         "choices": [
-          "O günkü ders programına göre sadece gerekli kitap ve defterleri koymalıyız.",
-          "Evdeki bütün oyuncaklarımızı çantaya koymalıyız.",
-          "Çantamızı her zaman annemiz hazırlamalıdır."
+          "C",
+          "A",
+          "B"
         ],
         "correctAnswer": 0,
-        "explanation": "Ders programındaki kitap ve defterleri seçmek gerekli malzemeleri taşımayı sağlar. Her oyuncağı çantaya koymak bu amaca hizmet etmez.",
-        "image": null,
+        "explanation": "C kartında hem kitap hem kalem çizilmiş. Kitap okumak, kalem de not almak için kullanılabilir.",
+        "image": "images/tests/g1-school-ready-to-draw-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu1_okul_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Araç kartları. A: kitap ve çanta. B: top ve cetvel. C: kalem ve kitap."
       },
       {
         "id": "T2-G1-HAYA-BENVEO-06",
-        "question": "Tuvaleti kullandıktan sonra ellerimizi nasıl yıkamalıyız?",
+        "question": "Arkadaşımız kendini tanıtırken ne yapmalıyız?",
         "choices": [
-          "Sadece suyla hemen yıkayıp çıkmalıyız.",
-          "Ellerimizi yıkamamıza gerek yoktur.",
-          "Bol sabun ve suyla güzelce yıkayıp suyu boşuna akıtmamalıyız."
+          "Araya girip kendi adımızı bağırmalıyız.",
+          "Onu dikkatle dinlemeliyiz.",
+          "Arkamızı dönüp gitmeliyiz."
         ],
-        "correctAnswer": 2,
-        "explanation": "Sabun ve su ellerdeki kiri uzaklaştırmaya yardım eder. Tuvaletten sonra elleri yıkamak ortak alanların temiz kullanılmasının bir parçasıdır.",
+        "correctAnswer": 1,
+        "explanation": "Tanışma karşılıklı bir konuşmadır. Arkadaşımızı dinlediğimizde adını ve söylediklerini öğreniriz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu1_okul_6",
@@ -2694,44 +2698,46 @@
       },
       {
         "id": "T2-G1-HAYA-BENVEO-07",
-        "question": "Teneffüse çıktığımızda okul bahçesinde oynarken hangi davranış doğrudur?",
+        "question": "Sınıf etkinliği bitti. Kitap ve makas nereye konulmalı?",
         "choices": [
-          "Arkadaşlarımızı iterek tehlikeli oyunlar oynamak.",
-          "Çöplerimizi bahçeye atmak.",
-          "Kavga etmeden, kurallara uyarak oynamak."
+          "Kitap kutuya, makas rafa.",
+          "İkisi sıra üstüne.",
+          "Kitap rafa, makas kutuya."
         ],
         "correctAnswer": 2,
-        "explanation": "Teneffüste sıraya ve oyun kurallarına uymak arkadaşların güvenle oynamasını sağlar. İtmek yaralanmaya neden olabilir.",
-        "image": null,
+        "explanation": "Çizelgede kitap için Raf, makas için Kutu yazıyor. İkisini de belirlenen yere koymak düzeni korur.",
+        "image": "images/tests/g1-school-return-class-tools-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu1_okul_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Araçların yeri. Araç, Yeri. Kitap, Raf. Makas, Kutu. Kalem, Kalemlik."
       },
       {
         "id": "T2-G1-HAYA-BENVEO-08",
-        "question": "Bayrak törenlerinde (İstiklal Marşı okunurken) nasıl durmalıyız?",
+        "question": "Konuşmadaki Can, Elif’i tanımak için ne yapıyor?",
         "choices": [
-          "Kendi aramızda sohbet etmeliyiz.",
-          "Hazır ol duruşuna geçip saygıyla marşımızı okumalıyız.",
-          "Koşup oyun oynamaya devam etmeliyiz."
+          "Adını soruyor.",
+          "Çantasını istiyor.",
+          "Oyun kuralı söylüyor."
         ],
-        "correctAnswer": 1,
-        "explanation": "Törende oyun ve sohbet bırakılır; marş dinlenir veya birlikte okunur. Böylece herkes törene saygıyla katılır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Can önce adını söylüyor, sonra Elif’e “Senin adın ne?” diye soruyor. Karşılıklı tanışmayı sürdürüyor.",
+        "image": "images/tests/g1-school-respectful-introduction-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu1_okul_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Yeni öğrenci. Elif: Merhaba, adın ne? Can: Ben Can. Senin adın ne?."
       },
       {
         "id": "T2-G1-HAYA-BENVEO-09",
-        "question": "Aşağıdaki eşyalardan hangisi kişisel okul eşyalarımızdandır? (Sadece bize aittir).",
+        "question": "Bir arkadaşının boyu senden kısa. Oyuna katılmak istiyor. Nasıl davranmalısın?",
         "choices": [
-          "Sınıf tahtası",
-          "Kalemkutu ve defter",
-          "Okul koridoru"
+          "Boyuyla alay etmeliyim.",
+          "Ona da oyunda yer vermeliyim.",
+          "Boyu uzayana kadar beklemeli."
         ],
         "correctAnswer": 1,
-        "explanation": "Kalem kutusu ve defter öğrenciye ait kişisel eşyalardır. Tahta ve koridor herkesin kullandığı okul alanlarıdır.",
+        "explanation": "Boy gibi fiziksel özelliklerimiz farklı olabilir. Her arkadaşımıza saygı duyar ve birlikte oyuna katılmasına fırsat veririz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu1_okul_9",
@@ -2739,18 +2745,19 @@
       },
       {
         "id": "T2-G1-HAYA-BENVEO-10",
-        "question": "Yanlışlıkla bir arkadaşımıza çarptığımızda veya onu üzdüğümüzde kullanmamız gereken sihirli kelime hangisidir?",
+        "question": "Can müzik etkinliğine birlikte katılacak bir arkadaş arıyor. Listede kim aynı seçimi yaptı?",
         "choices": [
-          "Teşekkür ederim",
-          "Günaydın",
-          "Özür dilerim"
+          "Ada",
+          "Can",
+          "Ece"
         ],
         "correctAnswer": 2,
-        "explanation": "Yanlışlıkla çarptığında özür dilemek davranışını fark ettiğini ve arkadaşının duygusunu önemsediğini gösterir.",
-        "image": null,
+        "explanation": "Can ve Ece Müzik seçmiş. Ada resim seçmiş. Ortak ilgimizle birlikte etkinliğe katılabiliriz.",
+        "image": "images/tests/g1-school-club-interest-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu1_okul_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Etkinlik seçimi. Öğrenci, Seçim. Ada, Resim. Can, Müzik. Ece, Müzik."
       }
     ]
   },
@@ -2767,44 +2774,46 @@
     "questions": [
       {
         "id": "T2-G1-HAYA-SAĞLIĞ-01",
-        "question": "Aşağıdakilerden hangisi çekirdek (küçük) aileyi oluşturan bireylerden biridir?",
+        "question": "Aile ağacında Ece, Can’ın nesidir?",
         "choices": [
-          "Teyze",
-          "Kardeş",
-          "Dayı"
+          "Kardeşi.",
+          "Annesi.",
+          "Büyükannesi."
         ],
-        "correctAnswer": 1,
-        "explanation": "Kardeş aynı ailede büyüyen yakın aile bireyidir. Teyze ve dayı daha geniş akrabalık çevresindedir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Ece’nin çocuğu Nisa, Nisa’nın çocuğu Can. Ece, Can’ın anneannesidir; yani büyükannesidir.",
+        "image": "images/tests/g1-family-family-mother-parent-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu2_ev_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Aile ağacı. Ece (büyükanne) adlı kişinin çocuğu Nisa (anne); Nisa (anne) adlı kişinin çocuğu Can."
       },
       {
         "id": "T2-G1-HAYA-SAĞLIĞ-02",
-        "question": "Evimizde bize düşen görevlerden biri aşağıdakilerden hangisi olabilir?",
+        "question": "Ada kendi görevini tamamlamak için hangi işi yapmalı?",
         "choices": [
-          "Yemek yapmak ve ocağı kullanmak",
-          "Odamızı ve oyuncaklarımızı toplamak",
-          "İşe gidip para kazanmak"
+          "Kitapları dizmeli.",
+          "Masayı silmeli.",
+          "Oyuncakları toplamalı."
         ],
-        "correctAnswer": 1,
-        "explanation": "Oyuncakları toplamak yaşına uygun bir ev sorumluluğudur. Ocak kullanmak yetişkin desteği gerektirir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Ada satırında Kitapları diz yazıyor. Can oyuncakları toplayacak, Ece masayı silecek.",
+        "image": "images/tests/g1-family-shared-home-plan-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu2_ev_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Ev işleri. Kişi, Görevi. Ada, Kitapları diz. Can, Oyuncakları topla. Ece, Masayı sil."
       },
       {
         "id": "T2-G1-HAYA-SAĞLIĞ-03",
-        "question": "Akşamları ailece bir araya geldiğimizde, evimizle ilgili kararlar alınırken ne yapılmalıdır?",
+        "question": "Bir aile üyesine yanlışlıkla sözünü kestiğinde ne söylemek uygun olur?",
         "choices": [
-          "Sadece babanın dediği olmalıdır.",
-          "Çocukların da fikri sorulup ortak karar alınmalıdır.",
-          "Hiç kimse konuşmamalıdır."
+          "Beni dinleme.",
+          "Özür dilerim, devam edebilirsin.",
+          "Sana ne."
         ],
         "correctAnswer": 1,
-        "explanation": "Aileyle ilgili bir kararda çocukların da düşüncesinin dinlenmesi ortak yaşamı kolaylaştırır. Tek kişinin konuşması diğerlerini dışarıda bırakır.",
+        "explanation": "Özür dilemek hatamızı fark ettiğimizi gösterir. Arkadaşımızın veya aile üyemizin konuşmasını sürdürmesine fırsat veririz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu2_ev_3",
@@ -2812,44 +2821,46 @@
       },
       {
         "id": "T2-G1-HAYA-SAĞLIĞ-04",
-        "question": "Ailece oyun seçerken herkesin fikrini dinlemek neden önemlidir?",
+        "question": "Ada, Ali’nin yaptığı işe nasıl karşılık veriyor?",
         "choices": [
-          "Birlikte karar verebilmek için",
-          "Oyunu hiç oynamamak için",
-          "Yalnız bir kişi konuşsun diye"
+          "Ona kızıyor.",
+          "İşini yok sayıyor.",
+          "Teşekkür ediyor."
         ],
-        "correctAnswer": 0,
-        "explanation": "Ailece oyun için herkesin sevdiği bir oyunu konuşup sırayla seçmek adil bir karardır. Bir kişinin fikrini her zaman dayatmak değildir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Ada “Yardımın için teşekkürler” diyor. Böylece Ali’nin katkısına değer verdiğini belirtiyor.",
+        "image": "images/tests/g1-family-home-thanks-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu2_ev_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Yardımlaşma. Ali: Minderleri dizdim. Ada: Yardımın için teşekkürler.."
       },
       {
         "id": "T2-G1-HAYA-SAĞLIĞ-05",
-        "question": "Akşam evde sofrayı hazırlarken hangi davranış yardımlaşmaya örnektir?",
+        "question": "Ali’nin albümünde babasının erkek kardeşi kimdir?",
         "choices": [
-          "Yapabileceğimiz bir görevi üstlenmek",
-          "Bütün işleri bir kişiye bırakmak",
-          "Eşyaları bilerek dağıtmak"
+          "Can",
+          "Ece",
+          "Nisa"
         ],
         "correctAnswer": 0,
-        "explanation": "Evde bir işi paylaşırken herkes yapabileceği bir görev üstlenebilir. Sofrayı birlikte hazırlamak yardımlaşmaya örnektir.",
-        "image": null,
+        "explanation": "Babanın erkek kardeşine amca denir. Can kartında Amca yazıyor.",
+        "image": "images/tests/g1-family-family-members-three-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu2_ev_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Ali’nin aile albümü. Ece: Anne. Can: Amca. Nisa: Büyükanne."
       },
       {
         "id": "T2-G1-HAYA-SAĞLIĞ-06",
-        "question": "Bir aile üyesi ev işlerinden yorulduğunu söylüyor. Ona nasıl destek olabiliriz?",
+        "question": "Aile bireylerinin görevleri paylaşması neden yararlıdır?",
         "choices": [
-          "Yapabileceğimiz bir işte yardım teklif ederek",
-          "Onu dinlemeden oyun oynayarak",
-          "Tüm işleri yine ona bırakarak"
+          "Bütün işler bir kişinin üzerine kalır.",
+          "Herkes yapabileceği işe katkı sağlar.",
+          "Kimse sorumluluk almaz."
         ],
-        "correctAnswer": 0,
-        "explanation": "Bir aile üyesi yorgun olduğunda yardım teklif etmek onun emeğine saygı gösterir. Bütün işleri ona bırakmak yükünü artırır.",
+        "correctAnswer": 1,
+        "explanation": "İşleri gücümüze ve yaşımıza uygun biçimde paylaşınca birlikte sorumluluk alırız.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu2_ev_6",
@@ -2857,44 +2868,46 @@
       },
       {
         "id": "T2-G1-HAYA-SAĞLIĞ-07",
-        "question": "\"Babamın babasına ........... denir.\" Boşluğa ne gelmelidir?",
+        "question": "Çizelgede hem minder hem peçete işi olan kim?",
         "choices": [
-          "Amca",
-          "Dayı",
-          "Dede"
+          "Ali",
+          "Ada",
+          "Can"
         ],
         "correctAnswer": 2,
-        "explanation": "Babanın babasına dede denir. Amca babanın erkek kardeşi, dayı annenin erkek kardeşidir.",
-        "image": null,
+        "explanation": "Can için Minder ve Peçete yazıyor. Ali kitap ve minder; Ada peçete ve kitap görevlerini almış.",
+        "image": "images/tests/g1-family-two-shared-duties-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu2_ev_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Görev tablosu. Kişi, İş 1, İş 2. Ali, Kitap, Minder. Ada, Peçete, Kitap. Can, Minder, Peçete."
       },
       {
         "id": "T2-G1-HAYA-SAĞLIĞ-08",
-        "question": "Aile üyelerimizle birbirimize karşı nasıl davranmalıyız?",
+        "question": "Nisa dinlenmek istiyor. Can’ın önerisi hangi davranışa örnektir?",
         "choices": [
-          "Sevgi, saygı ve yardımlaşma içinde",
-          "Sürekli tartışarak",
-          "Birbirimizle hiç konuşmayarak"
+          "Dinlenmek isteyen kişiye saygı göstermeye.",
+          "Nisa’nın sözünü kesmeye.",
+          "Oyunla onu rahatsız etmeye."
         ],
         "correctAnswer": 0,
-        "explanation": "Birbirini dinlemek ve yardımlaşmak aile içindeki anlaşmazlıkları konuşarak çözmeye yardımcı olur.",
-        "image": null,
+        "explanation": "Can sessiz oynamayı öneriyor. Böylece Nisa’nın dinlenme isteğini dikkate alıyor.",
+        "image": "images/tests/g1-family-respect-rest-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu2_ev_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Evde konuşma. Nisa: Biraz dinlenmek istiyorum. Can: Tamam, sessiz oynayalım.."
       },
       {
         "id": "T2-G1-HAYA-SAĞLIĞ-09",
-        "question": "Evde hepimizin kullandığı masaya nasıl davranmalıyız?",
+        "question": "Farklı ailelerin ev içi görevleri farklı olabilir. Doğru yaklaşım hangisidir?",
         "choices": [
-          "Özenli ve temiz kullanmalıyız.",
-          "Üzerini bilerek çizmeliyiz.",
-          "Yalnız kendi eşyalarımızı önemsemeliyiz."
+          "Herkes aynı işleri yapmalıdır.",
+          "Farklı görev paylaşımına saygı duyarız.",
+          "Farklı olanlarla alay ederiz."
         ],
-        "correctAnswer": 0,
-        "explanation": "Birlikte yaşayan kişiler aynı evi paylaştıkları için ortak alanları özenle kullanmalıdır. Bu, başkalarının da rahat etmesini sağlar.",
+        "correctAnswer": 1,
+        "explanation": "Aileler işlerini ihtiyaçlarına ve üyelerinin yapabileceklerine göre paylaşabilir. Birbirine saygı duymak önemlidir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu2_ev_9",
@@ -2902,18 +2915,19 @@
       },
       {
         "id": "T2-G1-HAYA-SAĞLIĞ-10",
-        "question": "Bir aile üyemiz bize düşüncesini anlatırken ne yapmalıyız?",
+        "question": "Görev listesine göre hangi iş için hâlâ yardım gerekiyor?",
         "choices": [
-          "Sözünü bitirince kendi düşüncemizi söylemeliyiz.",
-          "Sürekli sözünü kesmeliyiz.",
-          "Onu hiç dinlememeliyiz."
+          "Peçeteleri koymak.",
+          "Minderleri dizmek.",
+          "Kitapları toplamak."
         ],
-        "correctAnswer": 0,
-        "explanation": "Evde biri konuşurken sözünü bitirmesini beklemek dinlediğimizi gösterir. Sözü kesmek düşüncesini anlatmasını zorlaştırır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Kitapları topla satırında Hayır yazıyor. Diğer iki görev bitmiş; kitapları birlikte toplayabiliriz.",
+        "image": "images/tests/g1-family-who-still-needs-help-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu2_ev_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İş kontrolü. İş, Bitti mi?. Minderleri diz, Evet. Kitapları topla, Hayır. Peçeteleri koy, Evet."
       }
     ]
   },
@@ -2930,44 +2944,46 @@
     "questions": [
       {
         "id": "T2-G1-HAYA-AILEMV-01",
-        "question": "Sabah uyanınca güne enerjik başlamak için yapmamız gereken en önemli öğün hangisidir?",
+        "question": "Yetişkinle yaya geçidindesin. Görseldeki araç geçide yaklaşıyor. Ne yapmalısın?",
         "choices": [
-          "Akşam yemeği",
-          "Öğle yemeği",
-          "Kahvaltı"
+          "Kaldırımda güvenli geçişi beklemeliyim.",
+          "Hemen karşıya koşmalıyım.",
+          "Aracın önüne yürümeliyim."
         ],
-        "correctAnswer": 2,
-        "explanation": "Kahvaltı sabah yapılan ilk ana öğündür. Güne başlarken düzenli ve çeşitli beslenmeye yardım eder.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Araç geçide doğru yaklaşıyor. Yetişkinle kaldırımda bekler, trafik durumu güvenli olduğunda karşıya geçeriz.",
+        "image": "images/tests/g1-safety-approaching-car-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu3_saglik_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Yaya geçidi. Yaya geçidinin solunda sağa doğru yaklaşan araç var. İki yanda kaldırım, ortada beyaz yaya geçidi."
       },
       {
         "id": "T2-G1-HAYA-AILEMV-02",
-        "question": "Aşağıdaki yiyeceklerden hangisini sürekli yemek sağlığımızı **bozabilir**?",
+        "question": "Can sarılmak istemediğini söyledi. Ali ne yapmalı?",
         "choices": [
-          "Taze meyveler",
-          "Süt ve yoğurt",
-          "Cips ve şekerli içecekler"
+          "Can’ı sarılmaya zorlamalı.",
+          "Can’ın kararına saygı duymalı.",
+          "Can’a kızmalı."
         ],
-        "correctAnswer": 2,
-        "explanation": "Cips ve şekerli içecekleri sürekli seçmek dengeli beslenmenin yerini alamaz. Taze meyve, süt ve yoğurt daha çeşitli beslenmenin parçalarıdır.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Can “Hayır, istemiyorum” diyor. Bir arkadaşımız hayır dediğinde kararına ve kişisel alanına saygı gösteririz.",
+        "image": "images/tests/g1-safety-respect-the-answer-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu3_saglik_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Kişisel alan. Ali: Sarılabilir miyim? Can: Hayır, istemiyorum.."
       },
       {
         "id": "T2-G1-HAYA-AILEMV-03",
-        "question": "Vücudumuzu temiz tutmak için hangi davranış uygundur?",
+        "question": "Bir tanıdığın, seni rahatsız eden bir davranışı sır tutmanı istiyor. Ne yapabilirsin?",
         "choices": [
-          "Banyo yapmalıyız",
-          "Sadece ellerimizi yıkamalıyız",
-          "Dişlerimizi fırçalamalıyız"
+          "Bunu herkesten saklamalıyım.",
+          "Rahatsız olsam da kabul etmeliyim.",
+          "Güvendiğim bir yetişkine anlatabilirim."
         ],
-        "correctAnswer": 0,
-        "explanation": "Banyo yapmak vücudun temizliğine yardım eder. Ne zaman yıkanacağı kişiye, etkinliğe ve gereksinime göre değişir; sabit bir haftalık sayı gerekmez.",
+        "correctAnswer": 2,
+        "explanation": "Rahatsız olduğumuz bir davranışı sır tutmak zorunda değiliz. Güvendiğimiz bir yetişkine anlatıp yardım isteyebiliriz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu3_saglik_3",
@@ -2975,44 +2991,46 @@
       },
       {
         "id": "T2-G1-HAYA-AILEMV-04",
-        "question": "Dışarıda oyun oynadıktan veya tuvaleti kullandıktan sonra ilk olarak ne yapmalıyız?",
+        "question": "Ellerini sabunla yıkayan öğrenci çizelgede sırada ne yapmalı?",
         "choices": [
-          "Hemen yemeğe oturmalıyız.",
-          "Ellerimizi su ve sabunla güzelce yıkamalıyız.",
-          "Kıyafetlerimizi değiştirmeliyiz."
+          "Suyla durulamalı.",
+          "Yeniden ilk adıma dönmeli.",
+          "Kirli bir yüzeye dokunmalı."
         ],
-        "correctAnswer": 1,
-        "explanation": "Oyun ve tuvalet sonrasında eller kirlenebilir. Su ve sabunla yıkamak elleri temizlemek için uygun adımdır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Listede sabunla yıkamak ikinci, durulamak üçüncü adım. Suyla durulayıp sonra ellerimizi kurularız.",
+        "image": "images/tests/g1-safety-personal-cleaning-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu3_saglik_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bakım sırası. Sıra, Yapılacak iş. 1, Ellerini ıslat. 2, Sabunla yıka. 3, Durula. 4, Kurula."
       },
       {
         "id": "T2-G1-HAYA-AILEMV-05",
-        "question": "Aşağıdaki eşyalardan hangisi **kişisel** bakım eşyasıdır ve başkalarıyla paylaşılmamalıdır?",
+        "question": "Gerçek bir acil durumda güvenli bir yerden yetişkinle yardım isteyeceğiz. Karttaki numara kaçtır?",
         "choices": [
-          "Hikaye kitabı",
-          "Oyuncak bebek",
-          "Diş fırçası"
+          "110",
+          "112",
+          "123"
         ],
-        "correctAnswer": 2,
-        "explanation": "Diş fırçası ağızla temas eden kişisel bakım eşyasıdır. Başkalarıyla ortak kullanılmaz.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Kartta 112 yazıyor. Türkiye’de acil yardım için 112 aranır. Bu numarayı oyun veya şaka için aramayız.",
+        "image": "images/tests/g1-safety-emergency-number-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu3_saglik_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Yardım kartı. Kartta 112 Acil çağrı ve Gerçek acil durumlar için yazıyor."
       },
       {
         "id": "T2-G1-HAYA-AILEMV-06",
-        "question": "Hasta olduğumuzda bizi kim muayene eder ve bize ilaç yazar?",
+        "question": "Araca binen çocuk yolculuk başlamadan önce ne yapmalı?",
         "choices": [
-          "Doktor",
-          "Polis",
-          "Öğretmen"
+          "Koltukta ayağa kalkmalı.",
+          "Camdan dışarı sarkmalı.",
+          "Bir yetişkinle uygun çocuk koltuğu ve kemerini kullanmalı."
         ],
-        "correctAnswer": 0,
-        "explanation": "Hastalıkta doktor muayene eder. İlaç gerektiğinde uygun tedaviyi sağlık çalışanı belirler.",
+        "correctAnswer": 2,
+        "explanation": "Yolculuktan önce yetişkin, yaşa ve bedene uygun çocuk koltuğu veya güvenlik sistemini kontrol eder. Kemerimizi takarız.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu3_saglik_6",
@@ -3020,44 +3038,46 @@
       },
       {
         "id": "T2-G1-HAYA-AILEMV-07",
-        "question": "Meyve ve sebzeleri yemeden önce neden bol su ile yıkamalıyız?",
+        "question": "Çocuğun yalnız kendi kullanması gereken diş bakım eşyası hangi kartta?",
         "choices": [
-          "Daha parlak görünmeleri için",
-          "Üzerlerindeki toz ve mikroplardan temizlemek için",
-          "Daha yumuşak olmaları için"
+          "B",
+          "A",
+          "C"
         ],
-        "correctAnswer": 1,
-        "explanation": "Meyve ve sebzeyi akan su altında yıkamak yüzeydeki kir ve kalıntıları uzaklaştırmaya yardım eder.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "B kartında diş fırçası var. Herkes kendi diş fırçasını kullanır; başkasının fırçasını paylaşmayız.",
+        "image": "images/tests/g1-safety-personal-care-pictures-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu3_saglik_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Kişisel bakım. A: kitap. B: diş fırçası. C: top."
       },
       {
         "id": "T2-G1-HAYA-AILEMV-08",
-        "question": "Soğuk havada dışarı çıkarken ısınmamıza yardımcı olacak giysi seçimi hangisidir?",
+        "question": "Tabloya göre hem düzenli uyuyan hem hareket eden öğrenci kimdir?",
         "choices": [
-          "İnce tişört ve şortla",
-          "Kalın mont, atkı ve bereyle",
-          "Sadece bir kazakla"
+          "Can",
+          "Ada",
+          "Ece"
         ],
         "correctAnswer": 1,
-        "explanation": "Soğuk havaya uygun katmanlı giysiler vücut ısısını korumaya yardımcı olur. Giysi seçimi tek başına hastalığı kesin olarak önlemez.",
-        "image": null,
+        "explanation": "Ada’nın Uyku sütununda Düzenli, Hareket sütununda Var yazıyor. Ece’nin uykusu düzensiz, Can’ın hareketi yok.",
+        "image": "images/tests/g1-safety-daily-routines-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu3_saglik_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Günlük alışkanlık. Öğrenci, Uyku, Hareket. Ada, Düzenli, Var. Ece, Düzensiz, Var. Can, Düzenli, Yok."
       },
       {
         "id": "T2-G1-HAYA-AILEMV-09",
-        "question": "Günlük yaşamımızda dinlenmek için hangi uyku alışkanlığı uygundur?",
+        "question": "Bir arkadaşın düştüğünde canının çok acıdığını söylüyor. Ne yapman uygun olur?",
         "choices": [
-          "Düzenli ve erken uyuyarak uykumuzu almalıyız.",
-          "Gece çok geç yatıp az uyumalıyız.",
-          "Sadece gündüzleri uyumalıyız."
+          "Onu hemen ayağa çekmek.",
+          "Onunla alay etmek.",
+          "Yakındaki öğretmenden yardım istemek."
         ],
-        "correctAnswer": 0,
-        "explanation": "Düzenli uyku ve yeterli dinlenme günlük yaşamı destekler. Soru kesin bir saat sayısı vermediği için düzenli uyku alışkanlığı seçilir.",
+        "correctAnswer": 2,
+        "explanation": "Arkadaşımızın canı acıyorsa öğretmene haber veririz. Onu zorla hareket ettirmeden uygun yardım gelmesini sağlarız.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu3_saglik_9",
@@ -3065,18 +3085,19 @@
       },
       {
         "id": "T2-G1-HAYA-AILEMV-10",
-        "question": "Kalsiyum içeren içeceklerden hangisi seçeneklerde yer alır?",
+        "question": "Konuşmaya göre Can hangi davranışı öneriyor?",
         "choices": [
-          "Çay",
-          "Gazoz",
-          "Süt"
+          "Kırık cama yaklaşmadan öğretmene haber vermeyi.",
+          "Kırık camı elleriyle toplamayı.",
+          "Camla oyun oynamayı."
         ],
-        "correctAnswer": 2,
-        "explanation": "Süt, kalsiyum içeren içeceklerden biridir. Çay ve gazoz bu seçenekler arasında aynı nedenle seçilmez; dengeli beslenmede tek bir içeceği aşırı tüketmek gerekmez.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Can yaklaşmadan öğretmene söylemeyi öneriyor. Kırık cama dokunmadan yetişkinlerden yardım istemek güvenli bir davranıştır.",
+        "image": "images/tests/g1-safety-safe-help-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu3_saglik_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Güvenli yardım. Ada: Yerde kırık cam var. Can: Yaklaşmadan öğretmene söyleyelim.."
       }
     ]
   },
@@ -3093,44 +3114,46 @@
     "questions": [
       {
         "id": "T2-G1-HAYA-YAŞADI-01",
-        "question": "Bir öğrenci resim yaparken çizdiği ağacın yapraklarını yeşil, gövdesini kahverengi boyuyor. Hangi araç boyama için kullanılır?",
+        "question": "Yalnız suyun etkisine bakmak için hangi iki kabı karşılaştırmalıyız?",
         "choices": [
-          "Boya kalemi",
-          "Termometre",
-          "Cetvel"
+          "B ve C.",
+          "A ve C.",
+          "A ve B."
         ],
-        "correctAnswer": 0,
-        "explanation": "Boya kalemi çizimi renklendirir; termometre sıcaklık, cetvel uzunluk ölçer.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "A ve B’de tohum türü aynı: fasulye. Yalnız su durumu değişiyor. C’de tohum türü de değişir.",
+        "image": "images/tests/g1-inquiry-germination-plan-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu4_guvenli_hayat_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Tohum denemesi. Kap, Tohum, Su. A, Fasulye, Var. B, Fasulye, Yok. C, Mercimek, Var."
       },
       {
         "id": "T2-G1-HAYA-YAŞADI-02",
-        "question": "Bir arkadaşımız yaptığı resmi sınıfta gösterirken nasıl davranmalıyız?",
+        "question": "Uzaktan konuşmayı sağlayan aracın işleyişi hakkında hangi soru uygun?",
         "choices": [
-          "Arkadaşımızı konuşturmamalıyız.",
-          "Resmini dikkatle inceleyip olumlu bir yorum söylemeliyiz.",
-          "Resmi izinsiz karalamalıyız."
+          "Telefon sesi uzaktaki kişiye nasıl ulaştırıyor?",
+          "Daktilo kâğıda harfleri nasıl yazıyor?",
+          "Radyonun düğmesi ne işe yarıyor?"
         ],
-        "correctAnswer": 1,
-        "explanation": "Başkasının çalışmasına özen göstermek, onu dinlemek ve izin almadan değiştirmemek saygılı davranıştır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Tabloda uzaktan konuşmak telefonun amacı. Diğer sorular başka araçlarla ilgili.",
+        "image": "images/tests/g1-inquiry-school-communication-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu4_guvenli_hayat_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İletişim araçları. Araç, Amacı. Daktilo, Yazı yazmak. Telefon, Uzaktan konuşmak. Radyo, Yayın dinlemek."
       },
       {
         "id": "T2-G1-HAYA-YAŞADI-03",
-        "question": "Öğretmen bitkinin bir hafta içindeki büyümesini gözlemlememizi istiyor. Değişimi görmek için ne yapmalıyız?",
+        "question": "Bir şiirin nasıl okunduğunu incelemek istiyoruz. Hangi soru sanatla ilgili?",
         "choices": [
-          "Sadece ilk gün bakmalıyız.",
-          "Bitkiyi hiç görmeden boyunu tahmin etmeliyiz.",
-          "Aynı bitkiye farklı günlerde bakıp gördüklerimizi kaydetmeliyiz."
+          "Okulun çatısı ne renk?",
+          "Okuyan kişi hangi sözcüklerde sesini yükseltiyor?",
+          "Şiir kitabı hangi dolapta?"
         ],
-        "correctAnswer": 2,
-        "explanation": "Aynı bitkiyi zaman içinde gözlemleyip kayıt tutmak ilk ve son durumu karşılaştırmayı sağlar.",
+        "correctAnswer": 1,
+        "explanation": "Sesin nerede yükseldiğini dinleyerek şiirin okunuş biçimini inceleyebiliriz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu4_guvenli_hayat_3",
@@ -3138,44 +3161,46 @@
       },
       {
         "id": "T2-G1-HAYA-YAŞADI-04",
-        "question": "Bir çocuk yağmur sesini dinleyip bu sesi ritimle taklit ediyor. Hangi sanat çalışmasını yapıyor?",
+        "question": "Desenin kâğıda geçmesinden önceki işi anlamak için hangi soru sorulabilir?",
         "choices": [
-          "Müzik",
-          "Heykel",
-          "Fotoğraf"
+          "Kâğıt hangi çantadaydı?",
+          "Kalıbın sahibi kim?",
+          "Kalıp kâğıda nasıl bastırıldı?"
         ],
-        "correctAnswer": 0,
-        "explanation": "Sesleri ritimle düzenlemek müzik etkinliğidir; heykel ve fotoğraf seslerle yapılmaz.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "İkinci adımda kalıp kâğıda bastırılmış. Desen ancak sonraki adımda kâğıtta görülmüş.",
+        "image": "images/tests/g1-inquiry-stamp-process-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu4_guvenli_hayat_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Baskı çalışması. Adım, Yapılan. 1, Kalba boya sürüldü. 2, Kalıp kâğıda bastırıldı. 3, Desen kâğıtta görüldü."
       },
       {
         "id": "T2-G1-HAYA-YAŞADI-05",
-        "question": "Sınıfta bir tabletle çekilen çiçek fotoğrafına bakıyoruz. Fotoğrafla ilgili hangi ifade doğrudur?",
+        "question": "İki modelin aynı yükte nasıl durduğunu öğrenmek için hangi kayıt eksik?",
         "choices": [
-          "Fotoğraf çekmek çiçeği büyütür.",
-          "Tablet görüntüyü kaydetmeye yarayan bir teknoloji aracıdır.",
-          "Tablet çiçeğin yaşaması için gereken sudur."
+          "A’nın yük konduğunda nasıl durduğu.",
+          "B’nin yük konduğunda nasıl durduğu.",
+          "A’nın boşken nasıl durduğu."
         ],
-        "correctAnswer": 1,
-        "explanation": "Tablet fotoğraf çekip kaydedebilir. Çiçeğin büyümesi için gerekli suyun yerini tutmaz.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "A yalnız boşken, B yükle denenmiş. İkisini aynı yükle gözlemeden karşılaştıramayız.",
+        "image": "images/tests/g1-inquiry-balance-bridge-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu4_guvenli_hayat_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İki model denemesi. Model, Gözlenen. A, Boşken dik durdu. B, Yükle dik durdu."
       },
       {
         "id": "T2-G1-HAYA-YAŞADI-06",
-        "question": "Bir kalemle kâğıda aynı şekli üç kez çizerek küçük bir örüntü yapıyoruz. Hangisi örüntüyü anlatır?",
+        "question": "Bir uygulama senden okulunu ve tam adresini yayımlamanı istiyor. İlk ne yapmalısın?",
         "choices": [
-          "Şeklin tamamen silinmesi",
-          "Kâğıdın hiç kullanılmaması",
-          "Şeklin belirli bir sırayla tekrarlanması"
+          "İstenen her şeyi hemen yazmalıyım.",
+          "Yayımlamadan güvendiğim bir yetişkine danışmalıyım.",
+          "Bir arkadaşımın bilgilerini yazmalıyım."
         ],
-        "correctAnswer": 2,
-        "explanation": "Aynı biçimin sıralı olarak yeniden çizilmesi örüntüdür. Şekli silmek tekrar oluşturmaz.",
+        "correctAnswer": 1,
+        "explanation": "Okul ve adres gibi kişisel ayrıntıları yayımlamadan önce bir yetişkine danışırız. Paylaşılan bilgiler başkalarına da ulaşabilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu4_guvenli_hayat_6",
@@ -3183,44 +3208,46 @@
       },
       {
         "id": "T2-G1-HAYA-YAŞADI-07",
-        "question": "Bir öğrenci gördüğü taşın rengini ve büyüklüğünü defterine yazıyor. Hangi beceriyi kullanıyor?",
+        "question": "Lastiklerin sesini karşılaştıran hangi soru tabloyla cevaplanabilir?",
         "choices": [
-          "Gözlem yapma",
-          "Tahminini gerçek sanma",
-          "Defterini saklama"
+          "Lastikler hangi renk?",
+          "Lastikleri kim seçti?",
+          "Hangi lastikten daha ince ses duyuldu?"
         ],
-        "correctAnswer": 0,
-        "explanation": "Renk ve büyüklük taşta görülen özelliklerdir. Bunları yazmak gözlem sonucunu kaydetmektir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "A için Daha ince, B için Daha kalın yazıyor. Renkler ve lastikleri kimin seçtiği kaydedilmemiş.",
+        "image": "images/tests/g1-inquiry-sound-strings-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu4_guvenli_hayat_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Ses etkinliği. Lastik, Duyulan ses. A, Daha ince. B, Daha kalın."
       },
       {
         "id": "T2-G1-HAYA-YAŞADI-08",
-        "question": "Sınıf gösterisinde arkadaşımız şarkı söylerken hangi davranış uygundur?",
+        "question": "Konuşmacının sesini alan araçla ilgili hangi soru doğru aracı inceler?",
         "choices": [
-          "Onu duymamak için bağırmak",
-          "Şarkısını dinleyip bitince alkışlamak",
-          "Sözünü kesip sahneye koşmak"
+          "Mikrofon konuşmacının sesini nasıl alıyor?",
+          "Sahne lambası ışığı nereye veriyor?",
+          "Sahne lambasının rengi ne?"
         ],
-        "correctAnswer": 1,
-        "explanation": "Dinlemek ve gösteri sonunda alkışlamak emeğe saygıdır; bağırmak gösteriyi bozar.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Tabloda mikrofonun görevi sesi almak. Sahne lambasının görevi ışık vermektir.",
+        "image": "images/tests/g1-inquiry-stage-tools-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu4_guvenli_hayat_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Sahne araçları. Araç, Görevi. Mikrofon, Sesi alır. Sahne lambası, Işık verir."
       },
       {
         "id": "T2-G1-HAYA-YAŞADI-09",
-        "question": "Bir robot oyuncağın hareket etmesi için pili takılıyor. Pilin görevi nedir?",
+        "question": "Merak ettiğin bir soruyu denemeyle araştırdın. Cevabını nasıl açıklamak daha uygun?",
         "choices": [
-          "Oyuncağın rengini değiştirmek",
-          "Oyuncağı kâğıda çevirmek",
-          "Oyuncağa çalışması için enerji sağlamak"
+          "Sadece tahminimi yazıp kesin doğru derim.",
+          "Gördüğüm sonucu yazıp soruyla bağlantısını anlatırım.",
+          "Görmediğim sonucu arkadaşımın adına yazarım."
         ],
-        "correctAnswer": 2,
-        "explanation": "Pil elektrik enerjisi sağlar. Oyuncağın hareket etmesine yardım eder; rengini veya maddesini değiştirmez.",
+        "correctAnswer": 1,
+        "explanation": "Gördüğümüz sonucu yazınca cevabımızın hangi gözleme dayandığı anlaşılır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu4_guvenli_hayat_9",
@@ -3228,18 +3255,19 @@
       },
       {
         "id": "T2-G1-HAYA-YAŞADI-10",
-        "question": "Bir öğrenci kendi çizdiği resmi panoya asmak istiyor. Önce hangisini yapmalıdır?",
+        "question": "Bir teknoloji sorusu ve bir sanat sorusu hazırlamak için hangi iki kart uygundur?",
         "choices": [
-          "Öğretmeninden izin alıp uygun yere asmalıdır.",
-          "Başkasının resmini sökmelidir.",
-          "Resmi arkadaşının defterine yapıştırmalıdır."
+          "A ve B.",
+          "A ve C.",
+          "B ve C."
         ],
-        "correctAnswer": 0,
-        "explanation": "Ortak panoyu kullanırken izin istemek ve uygun yer seçmek hem çalışmasını hem başkalarının işlerini korur.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Asansör düğmesi teknolojik bir aracın özelliği; heykel yapımı bir sanat çalışması. Yağmur damlaları bilim konusudur.",
+        "image": "images/tests/g1-inquiry-sort-inquiries-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu4_guvenli_hayat_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Soru başlıkları. Kart, Merak konusu. A, Yağmur damlaları. B, Asansör düğmesi. C, Heykel yapımı."
       }
     ]
   },
@@ -3256,44 +3284,46 @@
     "questions": [
       {
         "id": "T2-G1-HAYA-DOĞAVE-01",
-        "question": "Türkiye Cumhuriyeti’nin kurucusu kimdir?",
+        "question": "Tablodaki iki olaydan önce olanı ve tarihini birlikte veren seçenek hangisi?",
         "choices": [
-          "Mehmet Akif Ersoy",
-          "Fatih Sultan Mehmet",
-          "Mustafa Kemal Atatürk"
+          "Cumhuriyetin ilanı, 23 Nisan 1920.",
+          "TBMM’nin açılışı, 29 Ekim 1923.",
+          "TBMM’nin açılışı, 23 Nisan 1920."
         ],
         "correctAnswer": 2,
-        "explanation": "Türkiye Cumhuriyeti’nin kuruluşunda Mustafa Kemal Atatürk öncü olmuştur. Diğer iki seçenek farklı tarihî kişilerdir.",
-        "image": null,
+        "explanation": "1920 yılı 1923’ten önce gelir. 23 Nisan 1920 satırında TBMM’nin açılışı yazıyor.",
+        "image": "images/tests/g1-country-history-two-dates-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu5_ulkemizde_hayat_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İki tarih, iki olay. Tarih, Olay. 23 Nisan 1920, TBMM açıldı. 29 Ekim 1923, Cumhuriyet ilan edildi."
       },
       {
         "id": "T2-G1-HAYA-DOĞAVE-02",
-        "question": "Bağımsızlığımızın sembolü olan bayrağımız hangi renklerden oluşur ve üzerinde ne vardır?",
+        "question": "Gezi panosunda Ege Denizi ile ülkemizin batısını aynı kartta bulmak isteyen öğrenci hangisini almalı?",
         "choices": [
-          "Kırmızı zemin üzerinde beyaz ay ve yıldız",
-          "Beyaz zemin üzerinde kırmızı güneş",
-          "Mavi zemin üzerinde beyaz ay"
+          "B kartı.",
+          "A kartı.",
+          "C kartı."
         ],
         "correctAnswer": 0,
-        "explanation": "Türk bayrağında kırmızı zemin üzerinde beyaz ay ve yıldız bulunur. Diğer seçenekler bu renk ve şekilleri birlikte göstermez.",
-        "image": null,
+        "explanation": "B kartında hem Ege Denizi hem Batı yazıyor. A güneyi, C kuzeyi gösteriyor.",
+        "image": "images/tests/g1-country-coast-trip-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu5_ulkemizde_hayat_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Gezi kartları. Kart, Deniz, Yön. A, Akdeniz, Güney. B, Ege Denizi, Batı. C, Karadeniz, Kuzey."
       },
       {
         "id": "T2-G1-HAYA-DOĞAVE-03",
-        "question": "Mustafa Kemal Atatürk nerede doğmuştur?",
+        "question": "Bir öğrenci iki dinî bayramın adını yazacak. Hangi ikili doğru?",
         "choices": [
-          "Ankara'da",
-          "İstanbul'da",
-          "Selanik'te"
+          "Zafer ve Kurban.",
+          "Ramazan ve Kurban.",
+          "Ramazan ve Cumhuriyet."
         ],
-        "correctAnswer": 2,
-        "explanation": "Atatürk 1881 yılında Selanik’te doğmuştur. Ankara, Anıtkabir’in bulunduğu kenttir.",
+        "correctAnswer": 1,
+        "explanation": "Ramazan Bayramı ve Kurban Bayramı dinî bayramlardır. Zafer ve Cumhuriyet bayramları millî bayramdır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu5_ulkemizde_hayat_3",
@@ -3301,44 +3331,46 @@
       },
       {
         "id": "T2-G1-HAYA-DOĞAVE-04",
-        "question": "Atatürk'ün mezarının (kabrinin) bulunduğu, Ankara'da yer alan anıtın adı nedir?",
+        "question": "Hangi öğrenci doğrudan İstiklâl Marşı’na saygısını gösteren bir davranış anlatmış?",
         "choices": [
-          "Anıtkabir",
-          "Topkapı Sarayı",
-          "Dolmabahçe Sarayı"
+          "Yalnız Efe.",
+          "İkisi de.",
+          "Yalnız Eda."
         ],
-        "correctAnswer": 0,
-        "explanation": "Ankara’daki Anıtkabir, Atatürk’ün kabrinin bulunduğu anıttır. Diğer yerler İstanbul’daki saraylardır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Eda marşı dikkatle dinlediğini söylüyor. Efe arkadaşını dinlemiş; bu da saygıdır ama marşla ilgili değildir.",
+        "image": "images/tests/g1-country-ceremony-note-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu5_ulkemizde_hayat_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Tören notları. Eda: Marşı dikkatle dinledim. Efe: Beklerken arkadaşımı dinledim.."
       },
       {
         "id": "T2-G1-HAYA-DOĞAVE-05",
-        "question": "Okullarda saygı duruşunda bulunarak ve coşkuyla okuduğumuz milli marşımızın adı nedir?",
+        "question": "Pano kartlarına göre doğru iki bilgi hangi seçenekte birlikte verilmiş?",
         "choices": [
-          "İstiklal Marşı",
-          "Onuncu Yıl Marşı",
-          "Gençlik Marşı"
+          "Bayrakta beyaz ay ve yıldız vardır; marşımızın şairi Mehmet Âkif Ersoy’dur.",
+          "Bayrakta iki yıldız vardır; marşımızın şairi Mehmet Âkif Ersoy’dur.",
+          "Bayrakta beyaz ay ve yıldız vardır; marşımızın şairi Ali Rıza Efendi’dir."
         ],
         "correctAnswer": 0,
-        "explanation": "İstiklal Marşı Türkiye’nin millî marşıdır. Diğer marşların adları millî marşın adı değildir.",
-        "image": null,
+        "explanation": "Bayrak satırında beyaz ay ve yıldız, marş satırında Mehmet Âkif Ersoy yazıyor. Her iki bilgi de uyuşmalı.",
+        "image": "images/tests/g1-country-two-symbols-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu5_ulkemizde_hayat_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Sınıfın panosu. Sembol, Tanıtım. Bayrak, Beyaz ay ve yıldız. Marş, Şairi Mehmet Âkif Ersoy."
       },
       {
         "id": "T2-G1-HAYA-DOĞAVE-06",
-        "question": "Ülkemizin başkenti (yönetildiği merkez şehir) aşağıdakilerden hangisidir?",
+        "question": "Okulda 10 Kasım’da Atatürk’ü anmak için hangi etkinlik uygun olur?",
         "choices": [
-          "İzmir",
-          "Ankara",
-          "Antalya"
+          "Yalnız bayram oyunları hazırlamak.",
+          "Atatürk’ün yaşamından öğrendiklerimizi paylaşmak.",
+          "Okul eşyalarını saymak."
         ],
         "correctAnswer": 1,
-        "explanation": "Türkiye’nin başkenti Ankara’dır. İzmir ve Antalya Türkiye’de şehirlerdir ama başkent değildir.",
+        "explanation": "10 Kasım Atatürk’ü anma günüdür. Onun yaşamından doğru bilgiler paylaşmak günün amacına uygundur.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu5_ulkemizde_hayat_6",
@@ -3346,44 +3378,46 @@
       },
       {
         "id": "T2-G1-HAYA-DOĞAVE-07",
-        "question": "Mustafa Kemal Atatürk'ün dünyadaki tüm çocuklara armağan ettiği milli bayramımız hangisidir?",
+        "question": "Tabloda aynı türde olan iki bayramın kartları hangileri?",
         "choices": [
-          "Ramazan Bayramı",
-          "29 Ekim Cumhuriyet Bayramı",
-          "23 Nisan Ulusal Egemenlik ve Çocuk Bayramı"
+          "A ve B.",
+          "A ve C.",
+          "B ve C."
         ],
         "correctAnswer": 2,
-        "explanation": "23 Nisan Ulusal Egemenlik ve Çocuk Bayramı çocuklarla birlikte kutlanan millî bayramdır. Ramazan Bayramı dinî bayramdır.",
-        "image": null,
+        "explanation": "B kartındaki Zafer ve C kartındaki Cumhuriyet millî bayramdır. A kartındaki Kurban dinî bayramdır.",
+        "image": "images/tests/g1-country-two-holidays-and-day-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu5_ulkemizde_hayat_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bayram panosu. Kart, Adı, Türü. A, Kurban, Dinî bayram. B, Zafer, Millî bayram. C, Cumhuriyet, Millî bayram."
       },
       {
         "id": "T2-G1-HAYA-DOĞAVE-08",
-        "question": "Ülkemizde yaşayan, farklı ülkelerden gelmiş insanlara (göçmenlere, turistlere) nasıl davranmalıyız?",
+        "question": "Müze koleksiyonundaki kitaplar, Atatürk’ün hangi ilgisini anlatmak için kullanılabilir?",
         "choices": [
-          "Onlarla dalga geçmeliyiz.",
-          "Onları ülkemizden kovmalıyız.",
-          "Onlara saygılı ve hoşgörülü davranmalıyız."
+          "Kitap okumaya ilgisini.",
+          "Spor yarışmalarına ilgisini.",
+          "Deniz gezilerine ilgisini."
         ],
-        "correctAnswer": 2,
-        "explanation": "Başka ülkeden gelen insanlar da saygılı davranılmayı hak eder. Kökeni nedeniyle biriyle alay etmek doğru değildir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Kart, Atatürk’ün kitaplarını gösteriyor. Bu koleksiyon okuma ilgisini tanıtan bir pano için uygun kanıttır.",
+        "image": "images/tests/g1-country-library-collection-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu5_ulkemizde_hayat_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Kitaplık kartı. Yer: Anıtkabir’deki müze Koleksiyon: Atatürk’ün kitapları."
       },
       {
         "id": "T2-G1-HAYA-DOĞAVE-09",
-        "question": "Aşağıdakilerden hangisi bizim \"Dini\" bayramlarımızdan biridir?",
+        "question": "Ankara’yı tanıtan bir kartta önce şehrin görevi, sonra bir yeri yazılacak. Hangisi iki bilgiye de uygun?",
         "choices": [
-          "Zafer Bayramı",
-          "Ramazan Bayramı",
-          "Spor Bayramı"
+          "Para birimi; Anıtkabir.",
+          "Başkent; Anıtkabir.",
+          "Başkent; Pamukkale."
         ],
         "correctAnswer": 1,
-        "explanation": "Ramazan Bayramı dinî bayramdır. Zafer Bayramı millî bayramdır; Spor Bayramı bu seçeneklerde dinî bayram değildir.",
+        "explanation": "Ankara Türkiye’nin başkentidir ve Anıtkabir Ankara’dadır. Pamukkale Ankara’da değildir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu5_ulkemizde_hayat_9",
@@ -3391,18 +3425,19 @@
       },
       {
         "id": "T2-G1-HAYA-DOĞAVE-10",
-        "question": "Bayrağımıza ve İstiklal Marşımıza duyduğumuz saygıyı nasıl gösteririz?",
+        "question": "Elif önce doğal alanı, sonra tarihî çeşmeyi görecek. Tablodan hangi sırayı seçmeli?",
         "choices": [
-          "Tören sırasında yerimizde durmayıp koşarak",
-          "Hazır ol duruşunda dik durarak ve marşımızı gür sesle söyleyerek",
-          "Kendi aramızda fısıldaşarak"
+          "Kale, orman.",
+          "Çeşme, orman.",
+          "Orman, çeşme."
         ],
-        "correctAnswer": 1,
-        "explanation": "Törende marşı dinlemek veya söylemek ve başkalarını rahatsız etmemek ortak simgelere saygıyı gösterir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Ormanın karşısında Doğal alan yazıyor. Ardından Çeşme seçilir; kale de tarihî ama Elif çeşmeyi görmek istiyor.",
+        "image": "images/tests/g1-country-visit-places-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu5_ulkemizde_hayat_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Çevremizi tanıyoruz. Yer, Özellik. Çeşme, Tarihî yapı. Orman, Doğal alan. Kale, Tarihî yapı."
       }
     ]
   },
@@ -3419,44 +3454,46 @@
     "questions": [
       {
         "id": "T2-G1-HAYA-BILIM,-01",
-        "question": "Aşağıdakilerden hangisi bir \"canlı\" varlıktır? (Büyüyen, beslenen, çoğalan)",
+        "question": "Her iki günde görülen bir canlı ve bir cansız varlık hangileridir?",
         "choices": [
-          "Ağaç",
-          "Araba",
-          "Taş"
+          "Arı ve taş.",
+          "Kelebek ve kuş.",
+          "Kelebek ve taş."
         ],
-        "correctAnswer": 0,
-        "explanation": "Ağaç büyüyen ve yaşamsal gereksinimleri olan bir bitkidir. Araba ve taş canlı değildir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Kelebek canlı, taş cansız. İkisi de Salı ve Çarşamba kayıtlarında bulunuyor.",
+        "image": "images/tests/g1-nature-common-observation-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu6_dogada_hayat_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İki günün notları. Gün, Görülenler. Salı, Kelebek, taş, arı. Çarşamba, Kelebek, kuş, taş."
       },
       {
         "id": "T2-G1-HAYA-BILIM,-02",
-        "question": "Bir fidanın (bitkinin) büyüyüp gelişebilmesi için aşağıdakilerden hangisine ihtiyacı **yoktur**?",
+        "question": "Kendi ışığını yaymayan ve tabloda büyüklüğü ortada olan gök cismi hangisi?",
         "choices": [
-          "Su",
-          "Çikolata",
-          "Güneş ışığı"
+          "Dünya",
+          "Ay",
+          "Güneş"
         ],
-        "correctAnswer": 1,
-        "explanation": "Bitkinin suya ve ışığa gereksinimi vardır. Çikolata bitki için gerekli bir kaynak değildir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Dünya’nın satırında Ortada ve Hayır yazıyor. Ay da ışık yaymaz fakat en küçüktür.",
+        "image": "images/tests/g1-nature-size-and-light-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu6_dogada_hayat_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Modelden bilgi. Cisim, Büyüklük, Işık yayar mı?. Güneş, En büyük, Evet. Dünya, Ortada, Hayır. Ay, En küçük, Hayır."
       },
       {
         "id": "T2-G1-HAYA-BILIM,-03",
-        "question": "Kış mevsiminde kar yağdığında sokak hayvanları yiyecek bulmakta zorlanabilir. Bu durumda ne yapmalıyız?",
+        "question": "Defne gözlem yapmadan “Bu parkta hiç kuş yok” dedi. Bunu sınamak için ne yapabilir?",
         "choices": [
-          "Onları kovalayıp uzaklaştırmalıyız.",
-          "Hiçbir şey yapmamalıyız.",
-          "Evimizin önüne bir kap su ve biraz yiyecek (mama) bırakmalıyız."
+          "Kararını değiştirmeden evine gider.",
+          "Parkı farklı zamanlarda gözleyip not tutar.",
+          "Görmediği kuşları listeye ekler."
         ],
-        "correctAnswer": 2,
-        "explanation": "Soğuk günlerde uygun bir yerde su ve hayvanlara uygun yiyecek bulundurmak sokak hayvanlarına yardımcı olabilir.",
+        "correctAnswer": 1,
+        "explanation": "Farklı zamanlarda gözlem yapmak daha çok bilgi verir. Görülmeyen şey gözlenmiş gibi yazılmaz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu6_dogada_hayat_3",
@@ -3464,44 +3501,46 @@
       },
       {
         "id": "T2-G1-HAYA-BILIM,-04",
-        "question": "Doğayı korumak için çöplerimizi ne yapmalıyız?",
+        "question": "Hangi iki kayıtta önce deprem, sonra heyelan anlatılıyor?",
         "choices": [
-          "Denize veya nehre atmalıyız.",
-          "Ormanda piknik yaptıktan sonra orada bırakmalıyız.",
-          "Uygun çöp ve geri dönüşüm kutularına atmalıyız."
+          "K ve L.",
+          "M ve K.",
+          "L ve M."
         ],
         "correctAnswer": 2,
-        "explanation": "Çöpü uygun kutuya atmak çevreyi temiz tutar. Geri dönüştürülebilen maddeleri ayrı toplamak yeniden kullanılmalarına yardım eder.",
-        "image": null,
+        "explanation": "L’de yer sarsılıyor: deprem. M’de toprak yamaçtan kayıyor: heyelan.",
+        "image": "images/tests/g1-nature-flood-not-quake-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu6_dogada_hayat_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Haber kartları. Kart, Olay. K, Dere taşıp yolu kapladı. L, Yer kısa süre sarsıldı. M, Yamaçtan toprak kaydı."
       },
       {
         "id": "T2-G1-HAYA-BILIM,-05",
-        "question": "Dünya’yı gündüz aydınlatan gök cismi hangisidir?",
+        "question": "Sadece temiz karton ve boş metal kutu kaldı. Hangi kutular kullanılmalı?",
         "choices": [
-          "Ay",
-          "Güneş",
-          "Bulut"
+          "C ve A.",
+          "B ve C.",
+          "A ve B."
         ],
-        "correctAnswer": 1,
-        "explanation": "Güneş, gündüz Dünya’ya ışık ve ısı sağlayan gök cismidir. Ay Güneş’ten aldığı ışığı yansıtır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Karton temiz kâğıtlarla C’ye, metal kutu A’ya gider. B plastik şişeler içindir.",
+        "image": "images/tests/g1-nature-which-bin-remains-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu6_dogada_hayat_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Toplama planı. Kutu, Alınacaklar. A, Metal kutular. B, Plastik şişeler. C, Temiz kâğıtlar."
       },
       {
         "id": "T2-G1-HAYA-BILIM,-06",
-        "question": "Aşağıdakilerden hangisi ilkbahar mevsiminde doğada görülen değişikliklerden biridir?",
+        "question": "Bir dereden taşan su yolu kaplamış. Suyla ilgili hangi çıkarım bu gözleme uyar?",
         "choices": [
-          "Her yerin karla kaplanması",
-          "Ağaçların çiçek açması ve havaların ısınması",
-          "Ağaçların tüm yapraklarını dökmesi"
+          "Yolun altındaki toprak mutlaka kaymıştır.",
+          "Su yatağının dışına çıkmıştır.",
+          "Yerin sallandığı görülmüştür."
         ],
         "correctAnswer": 1,
-        "explanation": "İlkbaharda havalar genellikle ısınır ve birçok ağaç çiçek açar. Kar örtüsü ve yaprak dökümü diğer mevsimlerle ilişkilidir.",
+        "explanation": "Dere taştığına göre su yatağın dışına çıkmıştır. Bu kayıtta yerin sarsıldığı veya toprağın kaydığı söylenmiyor.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu6_dogada_hayat_6",
@@ -3509,44 +3548,46 @@
       },
       {
         "id": "T2-G1-HAYA-BILIM,-07",
-        "question": "Sarsıntı sırasında, güvenli bir iç mekânda kendimizi korumak için hangi hareketi yapmalıyız?",
+        "question": "Çocuklar yalnız canlıları kaydedecek. Çizimlerden hangisi kayıt dışında kalır?",
         "choices": [
-          "Ağla - Saklan",
-          "Koş - Zıpla - Bağır",
-          "Çök - Kapan - Tutun"
+          "Serçe",
+          "Fidan",
+          "Taş"
         ],
         "correctAnswer": 2,
-        "explanation": "Deprem sırasında çök, kapan, tutun hareketi başı ve gövdeyi korumak için uygulanır; sarsıntı bitince güvenli çıkış yönergeleri izlenir.",
-        "image": null,
+        "explanation": "Taş cansızdır; serçe ve fidan canlıdır. Bu yüzden gözlem listesine serçe ve fidan alınır.",
+        "image": "images/tests/g1-nature-two-living-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu6_dogada_hayat_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bahçe çizimleri. Soldan sağa üç çizim: Serçe, Taş, Fidan."
       },
       {
         "id": "T2-G1-HAYA-BILIM,-08",
-        "question": "Aşağıdaki nesnelerden hangisini \"Kağıt Geri Dönüşüm Kutusu\"na atmalıyız?",
+        "question": "Mavi ve gri toplar birlikte hangi iki gök cismini gösteriyor?",
         "choices": [
-          "Eski defter ve gazeteler",
-          "Cam şişe",
-          "Plastik su şişesi"
+          "Dünya ve Ay.",
+          "Güneş ve Dünya.",
+          "Ay ve Güneş."
         ],
         "correctAnswer": 0,
-        "explanation": "Kâğıt yapımı için kullanılan eski defter ve gazeteler uygun kâğıt geri dönüşüm kutusuna ayrılır. Cam ve plastik farklı kutulara gider.",
-        "image": null,
+        "explanation": "Kılavuzda mavi Dünya, gri Ay. Turuncu top Güneş’i gösteriyor. Renkler bu modelin işaretleridir.",
+        "image": "images/tests/g1-nature-compare-fairly-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu6_dogada_hayat_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Model kılavuzu. Turuncu top: Güneş Mavi top: Dünya Gri top: Ay."
       },
       {
         "id": "T2-G1-HAYA-BILIM,-09",
-        "question": "Gökyüzünün tamamen gri bulutlarla kaplandığı ve yeryüzüne su damlalarının düştüğü hava durumu nasıldır?",
+        "question": "Gök cismi maketinde Dünya ile Ay aynı büyüklükte yapılmış. Neyi düzeltmek gerekir?",
         "choices": [
-          "Güneşli",
-          "Karlı",
-          "Yağmurlu"
+          "Dünya küçültülüp Ay’dan küçük yapılmalı.",
+          "Ay, Dünya’dan daha küçük gösterilmeli.",
+          "İki top da Güneş’ten büyük yapılmalı."
         ],
-        "correctAnswer": 2,
-        "explanation": "Buluttan yere su damlaları düşmesi yağmuru gösterir. Karlı hava için kar taneleri görülmesi gerekir.",
+        "correctAnswer": 1,
+        "explanation": "Gerçekte Ay, Dünya’dan küçüktür. Tam ölçüler kullanılmasa bile model bu büyüklük sırasını göstermelidir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu6_dogada_hayat_9",
@@ -3554,18 +3595,19 @@
       },
       {
         "id": "T2-G1-HAYA-BILIM,-10",
-        "question": "Doğal çevremizi korumak için suyu tasarruflu (dikkatli) kullanmalıyız. Hangisi suyu boşa harcamak demektir?",
+        "question": "Hangi iki atık aynı malzeme grubundadır?",
         "choices": [
-          "Dişlerimizi fırçalarken musluğu sürekli açık bırakmak",
-          "Bulaşıkları bulaşık makinesinde yıkamak",
-          "Damlayan muslukları tamir ettirmek"
+          "Kavanoz ve gazete.",
+          "Karton kutu ve kavanoz.",
+          "Gazete ve karton kutu."
         ],
-        "correctAnswer": 0,
-        "explanation": "Musluk açık kaldığında kullanılmayan su akıp gider. Fırçalama sırasında kapatmak israfı azaltır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Gazete ve karton kutu kâğıt grubunda. Kavanoz cam olduğu için ayrı sınıflanır.",
+        "image": "images/tests/g1-nature-clean-materials-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu6_dogada_hayat_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Malzeme kayıtları. Atık, Malzeme. Gazete, Kâğıt. Kavanoz, Cam. Karton kutu, Kâğıt."
       }
     ]
   },
@@ -8248,44 +8290,46 @@
     "questions": [
       {
         "id": "T2-G2-INGI-PERSON-01",
-        "question": "Teacher: \"Sit down, please.\"\nWhat should the student do?",
+        "question": "Which sentence matches Can’s age on the card?",
         "choices": [
-          "Stand up",
-          "Open the window",
-          "Sit on the chair"
+          "I am eight years old.",
+          "I am nine years old.",
+          "I am six years old."
         ],
         "correctAnswer": 2,
-        "explanation": "Sit down oturmak anlamına gelir. Sit on the chair sandalyeye oturmayı anlatır; stand up ayağa kalkmaktır.",
-        "image": null,
+        "explanation": "Can satırında 6 yazıyor. Six altı demektir. I am six years old, altı yaşındayım anlamına gelir.",
+        "image": "images/tests/g2-personal-find-age-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu3_classroom_weather_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Birthday cards. Name, Age. Ada, 8. Can, 6. Ali, 9."
       },
       {
         "id": "T2-G2-INGI-PERSON-02",
-        "question": "I write with a pencil. What is in my hand?",
+        "question": "Which clothes card shows a dress?",
         "choices": [
-          "pencil",
-          "eraser",
-          "bag"
+          "B",
+          "A",
+          "C"
         ],
         "correctAnswer": 0,
-        "explanation": "Pencil kurşun kalem demektir. Sorudaki yazı yazmaya yarayan nesne bu sözcükle adlandırılır.",
-        "image": null,
+        "explanation": "B kartında tek parça elbise (dress) var. A kot pantolon, C mont.",
+        "image": "images/tests/g2-personal-clothes-type-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu3_classroom_weather_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Clothes cards. A: jeans. B: a dress. C: a coat."
       },
       {
         "id": "T2-G2-INGI-PERSON-03",
-        "question": "It is snowing outside. The weather is ________.",
+        "question": "I have brown eyes and black hair. Which feature is black?",
         "choices": [
-          "hot",
-          "cold",
-          "sunny"
+          "My eyes.",
+          "My hair.",
+          "My coat."
         ],
         "correctAnswer": 1,
-        "explanation": "Snowing kar yağıyor demektir. Bu bağlamda cold, yani soğuk hava uygundur; hot sıcak anlamındadır.",
+        "explanation": "Black hair siyah saç demektir. Brown eyes kahverengi gözler; mont hakkında bilgi yok.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu3_classroom_weather_3",
@@ -8293,67 +8337,62 @@
       },
       {
         "id": "T2-G2-INGI-PERSON-04",
-        "question": "When the weather is rainy, you should take your ________.",
+        "question": "Who has a jumper rather than a coat?",
         "choices": [
-          "umbrella",
-          "sunglasses",
-          "hat"
+          "Can.",
+          "Lina.",
+          "Ece."
         ],
-        "correctAnswer": 0,
-        "explanation": "Rainy yağmurlu demektir. Umbrella şemsiyedir ve yağmurdan korunmayı sağlar; sunglasses güneş gözlüğüdür.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Ece’nin kartında jumper (kazak), Can’ın kartında coat (mont) var. Lina etek taşıyor.",
+        "image": "images/tests/g2-personal-get-dressed-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu3_classroom_weather_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Clothes. Lina: a skirt. Ece: a jumper. Can: a coat."
       },
       {
         "id": "T2-G2-INGI-PERSON-05",
-        "question": "\"Open your book!\"\nWhat is \"book\" in Turkish?",
+        "question": "Which day is sunny on the three-day weather list?",
         "choices": [
-          "Defter",
-          "Silgi",
-          "Kitap"
+          "Tuesday.",
+          "Monday.",
+          "Wednesday."
         ],
-        "correctAnswer": 2,
-        "explanation": "Book kitap demektir. Open your book kitabını aç anlamına gelir; defter notebook, silgi eraser olarak söylenir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Tuesday satırında Sunny güneşli yazıyor. Monday yağmurlu ve Wednesday karlı.",
+        "image": "images/tests/g2-personal-weather-by-day-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu3_classroom_weather_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Weather forecast. Day, Weather. Monday, Rainy. Tuesday, Sunny. Wednesday, Snowy."
       },
       {
         "id": "T2-G2-INGI-PERSON-06",
-        "question": "Look at the picture. The wind is blowing the trees. The weather is ________.",
+        "question": "Which card shows wind without rain or sun?",
         "choices": [
-          "sunny",
-          "windy",
-          "snowy"
+          "C",
+          "B",
+          "A"
         ],
         "correctAnswer": 1,
-        "explanation": "Wind rüzgâr demektir. Ağaçları sallayan rüzgâr görüldüğü için windy, yani rüzgârlı hava anlatılır.",
+        "explanation": "B kartındaki kıvrımlı çizgiler rüzgârı gösteriyor: windy. A yağmurlu, C güneşli.",
         "image": "images/tests/2-sinif-ingilizce-personal-life-zor-test-2-soru-6.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu3_classroom_weather_6",
         "sourceType": "EXISTING_V4B",
-        "visual": {
-          "type": "finalDiagram",
-          "title": "Ağaçlar",
-          "data": {
-            "kind": "wind"
-          }
-        },
-        "imageAlt": "Ağaçlar"
+        "imageAlt": "Weather cards. A: rainy. B: windy. C: sunny."
       },
       {
         "id": "T2-G2-INGI-PERSON-07",
-        "question": "You make mistakes when you write. You need an ________.",
+        "question": "A: What are these? B: They are my feet. What does feet mean?",
         "choices": [
-          "desk",
-          "eraser",
-          "apple"
+          "Eller.",
+          "Gözler.",
+          "Ayaklar."
         ],
-        "correctAnswer": 1,
-        "explanation": "Yazıdaki yanlışları silmek için eraser, yani silgi gerekir. Desk sıra, apple elmadır.",
+        "correctAnswer": 2,
+        "explanation": "Feet, foot kelimesinin çoğuludur: ayaklar. Hands eller ve eyes gözler demektir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu3_classroom_weather_7",
@@ -8361,29 +8400,30 @@
       },
       {
         "id": "T2-G2-INGI-PERSON-08",
-        "question": "The teacher writes on the ________ with a pen.",
+        "question": "Whose birthday is on Saturday in the conversation?",
         "choices": [
-          "board",
-          "chair",
-          "window"
+          "Can’s.",
+          "Ece’s.",
+          "Both."
         ],
         "correctAnswer": 0,
-        "explanation": "Board yazı tahtasıdır. Öğretmen tahta kalemiyle tahtaya yazar; chair sandalye, window pencere anlamındadır.",
-        "image": null,
+        "explanation": "Can “Mine is on Saturday” diyor. Mine benimki, Saturday cumartesi. Ece’nin doğum günü Friday (cuma).",
+        "image": "images/tests/g2-personal-birthday-day-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu3_classroom_weather_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Birthday conversation. Ece: My birthday is on Friday. Can: Mine is on Saturday.."
       },
       {
         "id": "T2-G2-INGI-PERSON-09",
-        "question": "In summer, the sun shines brightly. The weather is ________.",
+        "question": "Today is Sunday. Which day comes next?",
         "choices": [
-          "rainy",
-          "snowy",
-          "sunny"
+          "Saturday.",
+          "Monday.",
+          "Friday."
         ],
-        "correctAnswer": 2,
-        "explanation": "Sun shines güneş parlıyor demektir. Bu hava sunny, yani güneşli olarak anlatılır.",
+        "correctAnswer": 1,
+        "explanation": "Sunday pazar, Monday pazartesidir. Pazar gününden sonra pazartesi gelir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu3_classroom_weather_9",
@@ -8391,18 +8431,19 @@
       },
       {
         "id": "T2-G2-INGI-PERSON-10",
-        "question": "\"Close the door, please.\" means ________ in Turkish.",
+        "question": "Which picture has straight dark hair rather than straight light hair?",
         "choices": [
-          "Tahtayı sil, lütfen.",
-          "Kapıyı aç, lütfen.",
-          "Kapıyı kapat, lütfen."
+          "A",
+          "B",
+          "C"
         ],
         "correctAnswer": 2,
-        "explanation": "Close kapatmak, door kapı, please lütfen demektir. Birlikte kapıyı kapat, lütfen anlamını verir.",
-        "image": null,
+        "explanation": "C’de düz koyu saç çizilmiş. A düz ama açık renk, B koyu ama kıvırcık. Straight düz, dark koyu demektir.",
+        "image": "images/tests/g2-personal-hair-type-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu3_classroom_weather_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Picture cards. A: straight light hair. B: curly dark hair. C: straight dark hair."
       }
     ]
   },
@@ -8419,44 +8460,46 @@
     "questions": [
       {
         "id": "T2-G2-INGI-FAMILY-01",
-        "question": "We sleep in this room. There is a bed here. What room is it?",
+        "question": "Who is the grandfather on Ece’s family list?",
         "choices": [
-          "Bedroom",
-          "Bathroom",
-          "Kitchen"
+          "Nisa.",
+          "Ada.",
+          "Mert."
         ],
-        "correctAnswer": 0,
-        "explanation": "Sleep uyumak, bed yatak demektir. Yatak bulunan ve uyunan oda bedroom, yani yatak odasıdır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Mert satırında Grandfather (büyükbaba) yazıyor. Nisa anne, Ada kız kardeş.",
+        "image": "images/tests/g2-family-family-roles-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu4_house_vehicles_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Ece’s family. Name, Relation. Ada, Sister. Mert, Grandfather. Nisa, Mother."
       },
       {
         "id": "T2-G2-INGI-FAMILY-02",
-        "question": "My mother is cooking food in the ________.",
+        "question": "Which sentence correctly describes Ali’s mother in the cards?",
         "choices": [
-          "garden",
-          "living room",
-          "kitchen"
+          "She has blond hair.",
+          "She has black hair.",
+          "She has curly brown hair."
         ],
-        "correctAnswer": 2,
-        "explanation": "Cooking food yemek pişirmek demektir. Bunun için kullanılan oda kitchen, yani mutfaktır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Lina’nın kartında Mother yazıyor ve sarı saçlı. Blond hair sarı saç demektir; Ada siyah saçlı kız kardeş.",
+        "image": "images/tests/g2-family-mother-hair-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu4_house_vehicles_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Ali’s family. Lina: Mother, blond hair. Can: Brother, curly brown hair. Ada: Sister, black hair."
       },
       {
         "id": "T2-G2-INGI-FAMILY-03",
-        "question": "Which of the following is a fruit?",
+        "question": "A: Is Can your father? B: Yes, he is. Which statement is correct?",
         "choices": [
-          "Banana",
-          "Table",
-          "Car"
+          "Can is my brother.",
+          "Can is my father.",
+          "Can is my grandfather."
         ],
-        "correctAnswer": 0,
-        "explanation": "Fruit meyve demektir. Banana muz olduğu için meyvedir; table masa, car arabadır.",
+        "correctAnswer": 1,
+        "explanation": "Yes, he is olumlu cevap. Is Can your father? Can baban mı? Bu durumda Can is my father doğru.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu4_house_vehicles_3",
@@ -8464,44 +8507,46 @@
       },
       {
         "id": "T2-G2-INGI-FAMILY-04",
-        "question": "There is a sofa in our living room. Where is the sofa?",
+        "question": "Whose grandmother is Nisa in the family tree?",
         "choices": [
-          "bathroom",
-          "living room",
-          "bedroom"
+          "Only Can’s.",
+          "Only Ece’s.",
+          "Ali’s and Ada’s."
         ],
-        "correctAnswer": 1,
-        "explanation": "Soruda kanepenin oturma odasında olduğu belirtilir. Living room oturma odasıdır; bathroom banyo, bedroom yatak odasıdır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Nisa’nın çocukları Can ve Ece; onların çocukları Ali ve Ada. Nisa hem Ali’nin hem Ada’nın büyükannesi.",
+        "image": "images/tests/g2-family-grandma-of-two-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu4_house_vehicles_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Family tree. Grandma Nisa has two children: Can and Ece. Can is the parent of Ali, and Ece is the parent of Ada."
       },
       {
         "id": "T2-G2-INGI-FAMILY-05",
-        "question": "It is a big vehicle. It goes on the sea. What is it?",
+        "question": "What colour is Ada’s grandfather’s hair on the chart?",
         "choices": [
-          "A plane",
-          "A ship",
-          "A car"
+          "Grey.",
+          "Black.",
+          "Blond."
         ],
-        "correctAnswer": 1,
-        "explanation": "Sea deniz demektir. Ship gemidir ve denizde yol alır; plane uçak, car arabadır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Grandfather satırında Grey yazıyor. Grey gri; black siyah, blond sarı saç demektir.",
+        "image": "images/tests/g2-family-describe-grandpa-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu4_house_vehicles_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Ada’s family. Relation, Hair. Grandfather, Grey. Father, Black. Brother, Blond."
       },
       {
         "id": "T2-G2-INGI-FAMILY-06",
-        "question": "How do you say \"Elma\" in English?",
+        "question": "“She is my mother’s mother.” Who is she?",
         "choices": [
-          "Orange",
-          "Lemon",
-          "Apple"
+          "My sister.",
+          "My grandmother.",
+          "My daughter."
         ],
-        "correctAnswer": 2,
-        "explanation": "Apple elma demektir. Orange portakal, lemon limon anlamına gelir.",
+        "correctAnswer": 1,
+        "explanation": "Annenin annesi anneannedir. Grandmother hem anneanne hem babaanne için kullanılır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu4_house_vehicles_6",
@@ -8509,44 +8554,46 @@
       },
       {
         "id": "T2-G2-INGI-FAMILY-07",
-        "question": "It travels in the sky very fast. You can go to other countries with it.",
+        "question": "Who is shorter (daha kısa boylu) than Nisa and Can in the chart?",
         "choices": [
-          "Plane",
-          "Train",
-          "Bus"
+          "Nisa.",
+          "Can.",
+          "Ali."
         ],
-        "correctAnswer": 0,
-        "explanation": "Sky gökyüzüdür. Plane uçak anlamındadır ve gökyüzünde yol alır; train tren, bus otobüstür.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Ali’nin çubuğu Nisa ve Can’ın çubuklarından kısa. Shorter daha kısa boylu demektir.",
+        "image": "images/tests/g2-family-compare-family-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu4_house_vehicles_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Family height chart. Same baseline. Ali: 95 units high. Nisa: 138 units high. Can: 150 units high."
       },
       {
         "id": "T2-G2-INGI-FAMILY-08",
-        "question": "What color is a lemon?",
+        "question": "Which pair matches the family talk?",
         "choices": [
-          "Red",
-          "Blue",
-          "Yellow"
+          "Efe: Can’s son; Ada: Nisa’s daughter.",
+          "Efe: Nisa’s son; Ada: Can’s daughter.",
+          "Efe: Can’s brother; Ada: Nisa’s sister."
         ],
-        "correctAnswer": 2,
-        "explanation": "Lemon limon, yellow sarı demektir. Red kırmızı, blue mavi anlamındadır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Can Efe’yi son (erkek evlat), Nisa Ada’yı daughter (kız evlat) diye tanıtıyor. Her iki aile bağı da doğru olmalı.",
+        "image": "images/tests/g2-family-daughter-son-talk-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu4_house_vehicles_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Family talk. Can: This is my son, Efe. Nisa: And this is my daughter, Ada.."
       },
       {
         "id": "T2-G2-INGI-FAMILY-09",
-        "question": "This room has a bath and a sink. We wash our face here. What room is it?",
+        "question": "“I am Ada’s brother.” How is Ada related to the speaker?",
         "choices": [
-          "garden",
-          "kitchen",
-          "bathroom"
+          "She is his mother.",
+          "She is his sister.",
+          "She is his grandmother."
         ],
-        "correctAnswer": 2,
-        "explanation": "Bathroom banyo demektir. Bu soru kişisel temizlik için kullanılan banyo lavabosunu anlatır.",
+        "correctAnswer": 1,
+        "explanation": "Konuşan kişi Ada’nın erkek kardeşidir. Ada da onun kız kardeşidir: sister.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu4_house_vehicles_9",
@@ -8554,18 +8601,19 @@
       },
       {
         "id": "T2-G2-INGI-FAMILY-10",
-        "question": "Choo-choo! It goes on railways. What vehicle is this?",
+        "question": "Which sentence matches Ada’s card in Ece’s family?",
         "choices": [
-          "Bike",
-          "Train",
-          "Car"
+          "She is Ece’s mother.",
+          "She has black hair.",
+          "She is Ece’s sister and has blond hair."
         ],
-        "correctAnswer": 1,
-        "explanation": "Railways demiryolları anlamına gelir. Train tren demektir ve raylarda ilerler; bike bisiklet, car arabadır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Ada’nın kartında Sister yazıyor ve saçları sarı. Nisa Mother, Ali Brother; Ada hem aile bağı hem saç rengi ipucuna uyuyor.",
+        "image": "images/tests/g2-family-sister-role-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu4_house_vehicles_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Ece’s family. Ali: Brother, blond hair. Ada: Sister, blond hair. Nisa: Mother, black hair."
       }
     ]
   },
@@ -8582,44 +8630,46 @@
     "questions": [
       {
         "id": "T2-G2-INGI-HOMES,-01",
-        "question": "There is a bed and a wardrobe in this room. Where am I?",
+        "question": "Where is the coffee table in the house note?",
         "choices": [
-          "In the bedroom",
-          "In the kitchen",
-          "In the garden"
+          "In the bathroom.",
+          "In the bedroom.",
+          "In the sitting room."
         ],
-        "correctAnswer": 0,
-        "explanation": "Bed yatak, wardrobe gardırop demektir. Bu eşyalar yatak odasını, yani bedroom sözcüğünü işaret eder.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Coffee table sehpa demektir. Tabloda Sitting room (oturma odası) satırında yer alıyor.",
+        "image": "images/tests/g2-home-furniture-location-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "House note. Room, Thing. Bedroom, Bed. Sitting room, Coffee table. Bathroom, Mirror."
       },
       {
         "id": "T2-G2-INGI-HOMES,-02",
-        "question": "What is the correct translation for 'Köpek' in an English story?",
+        "question": "Which pet picture shows an animal with a beak?",
         "choices": [
-          "Dictionary",
-          "Tree",
-          "Dog"
+          "B",
+          "A",
+          "C"
         ],
-        "correctAnswer": 2,
-        "explanation": "“Köpek” sözcüğünün İngilizce karşılığı “Dog”dır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "B’de kuşun gagası çizilmiş. Beak gaga, bird kuş demektir. A tavşan ve C kedi.",
+        "image": "images/tests/g2-home-bird-and-pets-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Pet picture cards. A: a rabbit. B: a bird. C: a cat."
       },
       {
         "id": "T2-G2-INGI-HOMES,-03",
-        "question": "What is the correct translation for 'Öğrenci' in an English story?",
+        "question": "A: Where is my cat? B: It is on the bed. What does “on” mean here?",
         "choices": [
-          "Dictionary",
-          "Pencil",
-          "Student"
+          "İçinde.",
+          "Üstünde.",
+          "Bahçede."
         ],
-        "correctAnswer": 2,
-        "explanation": "“Öğrenci” sözcüğünün İngilizce karşılığı “Student”dır.",
+        "correctAnswer": 1,
+        "explanation": "On the bed yatağın üstünde demektir. In içinde anlamına gelir; garden bahçedir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -8627,44 +8677,46 @@
       },
       {
         "id": "T2-G2-INGI-HOMES,-04",
-        "question": "This room has a toilet, a bath and a sink. Which room is it?",
+        "question": "Which pair matches the pets and rooms on this plan?",
         "choices": [
-          "The bathroom",
-          "The bedroom",
-          "The living room"
+          "Dog – garden; cat – balcony.",
+          "Rabbit – kitchen; bird – bedroom.",
+          "Rabbit – garden; dog – kitchen."
         ],
-        "correctAnswer": 0,
-        "explanation": "Soruda banyo lavabosunda el yıkama anlatılır. Bathroom banyo, bedroom yatak odası, living room oturma odasıdır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Garden (bahçe) kutusunda tavşan, Kitchen (mutfak) kutusunda köpek var. İki yer bilgisi de doğru olmalı.",
+        "image": "images/tests/g2-home-pet-rooms-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Inside and outside. Balcony: a bird. Garden: a rabbit. Kitchen: a dog. Bedroom: a cat."
       },
       {
         "id": "T2-G2-INGI-HOMES,-05",
-        "question": "The sofa is in the living room. Where can I sit?",
+        "question": "Who has a dog and a goldfish on the pet pair cards?",
         "choices": [
-          "Under the sink",
-          "On the sofa",
-          "In the fridge"
+          "Ada.",
+          "Can.",
+          "Ece."
         ],
-        "correctAnswer": 1,
-        "explanation": "Sofa kanepe, on üstünde demektir. Oturulacak yer on the sofa, yani kanepenin üstüdür.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Ada’nın kartında dog (köpek) ve goldfish (japon balığı) birlikte. Ece’nin köpeği var ama diğer hayvanı tavşan.",
+        "image": "images/tests/g2-home-pets-with-two-clues-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Pet pairs. Can: a cat and a bird. Ece: a dog and a rabbit. Ada: a dog and a goldfish."
       },
       {
         "id": "T2-G2-INGI-HOMES,-06",
-        "question": "The milk must stay cold. Where do we put it?",
+        "question": "“I have got a pet rabbit.” Which question asks about the pet?",
         "choices": [
-          "On the bed",
-          "In the bookcase",
-          "In the fridge"
+          "Where is the bathroom?",
+          "Have you got a pet?",
+          "What is your name?"
         ],
-        "correctAnswer": 2,
-        "explanation": "Cold soğuk, fridge buzdolabı demektir. Sütü soğuk tutmak için buzdolabına koyarız.",
+        "correctAnswer": 1,
+        "explanation": "Have you got a pet? evcil hayvanın var mı, diye sorar. “I have got a pet rabbit” bir evcil tavşanım var anlamındadır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -8672,44 +8724,46 @@
       },
       {
         "id": "T2-G2-INGI-HOMES,-07",
-        "question": "We cook dinner here. There is an oven. Which room is this?",
+        "question": "Which letter points to the cat’s paw?",
         "choices": [
-          "The kitchen",
-          "The bathroom",
-          "The bedroom"
+          "A",
+          "B",
+          "D"
         ],
-        "correctAnswer": 0,
-        "explanation": "Cook yemek pişirmek, oven fırın anlamındadır. Bu iki ipucu kitchen, yani mutfağı anlatır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "D oku kedinin patisini gösteriyor: paw. A kulak, B bıyıklar (whiskers).",
+        "image": "images/tests/g2-home-cat-body-parts-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Parts of a cat. A points to an ear; B to the whiskers; C to the tail; D to a paw."
       },
       {
         "id": "T2-G2-INGI-HOMES,-08",
-        "question": "My house has a small garden. Which thing can grow there?",
+        "question": "Which sentence matches both children’s words?",
         "choices": [
-          "A television",
-          "A tree",
-          "A sofa"
+          "Ada’s dog is in the garden; Can’s cat is on the bed.",
+          "Ada’s cat is on the bed; Can’s dog is in the garden.",
+          "Both pets are in the kitchen."
         ],
-        "correctAnswer": 1,
-        "explanation": "Grow büyümek veya yetişmek anlamındadır. Bahçede yetişebilen seçenek tree, yani ağaçtır; diğerleri eşyadır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Ada köpeğinin bahçede, Can kedisinin yatağın üstünde olduğunu söylüyor. Garden bahçe, on the bed yatağın üstünde.",
+        "image": "images/tests/g2-home-two-pet-dialogues-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Pet talk. Ada: My dog is in the garden. Can: My cat is on the bed.."
       },
       {
         "id": "T2-G2-INGI-HOMES,-09",
-        "question": "It is dark in the room. What can I turn on to see?",
+        "question": "The doorbell is next to the front door. What is a doorbell?",
         "choices": [
-          "The chair",
-          "The carpet",
-          "The lamp"
+          "Oyuncak ev.",
+          "Kapı zili.",
+          "Mutfak masası."
         ],
-        "correctAnswer": 2,
-        "explanation": "Dark karanlık, turn on açmak demektir. Işık için lamp, yani lamba açılır; chair sandalye, carpet halıdır.",
+        "correctAnswer": 1,
+        "explanation": "Doorbell kapı zili demektir. Door kapı, bell zil. Front door evin giriş kapısıdır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -8717,18 +8771,19 @@
       },
       {
         "id": "T2-G2-INGI-HOMES,-10",
-        "question": "There are books on the shelf. Which question asks about their place?",
+        "question": "Which sentence is correct for the bedroom in this table?",
         "choices": [
-          "Where are the books?",
-          "What colour is the door?",
-          "How old are you?"
+          "The dog is on the sofa in the bedroom.",
+          "There is a bird in the bedroom.",
+          "There is a bed and a cat in the bedroom."
         ],
-        "correctAnswer": 0,
-        "explanation": "Where nerede demektir ve yer sorar. Where are the books, kitaplar nerede anlamındadır; diğer sorular renk ve yaş sorar.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Bedroom satırında Bed (yatak) ve Cat (kedi) var. Köpek oturma odasında, kuş yemek odasında. İki ipucu doğru olmalı.",
+        "image": "images/tests/g2-home-bedroom-cat-table-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "House check. Room, Furniture, Pet. Bedroom, Bed, Cat. Sitting room, Sofa, Dog. Dining room, Table, Bird."
       }
     ]
   },
@@ -8745,44 +8800,46 @@
     "questions": [
       {
         "id": "T2-G2-INGI-LIFEIN-01",
-        "question": "I want to borrow a storybook. Where should I go?",
+        "question": "Which basket has both a banana and bread?",
         "choices": [
-          "To the library",
-          "To the bakery",
-          "To the playground"
+          "A",
+          "C",
+          "B"
         ],
-        "correctAnswer": 0,
-        "explanation": "Borrow ödünç almak, storybook hikâye kitabı demektir. Kitap ödünç alınan yer library, yani kütüphanedir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "B’de sarı muz ve dilim ekmek var. A’da egg (yumurta), C’de pear (armut) var.",
+        "image": "images/tests/g2-city-food-banana-bread-pair-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Shopping baskets. A: banana, egg. B: banana, bread. C: pear, bread."
       },
       {
         "id": "T2-G2-INGI-LIFEIN-02",
-        "question": "We need bread for breakfast. Which place sells it?",
+        "question": "What food and drink are listed for lunch?",
         "choices": [
-          "A hospital",
-          "A bakery",
-          "A library"
+          "Chicken and ayran.",
+          "Eggs and milk.",
+          "Fish and water."
         ],
-        "correctAnswer": 1,
-        "explanation": "Bread ekmek demektir. Bakery ekmek satılan fırındır; hospital hastane, library kütüphanedir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Lunch öğle yemeğidir. Tabloda Chicken (tavuk) ve Ayran aynı satırda.",
+        "image": "images/tests/g2-city-food-three-meal-choices-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Meal list. Meal, Food, Drink. Breakfast, Eggs, Milk. Lunch, Chicken, Ayran. Dinner, Fish, Water."
       },
       {
         "id": "T2-G2-INGI-LIFEIN-03",
-        "question": "What is the correct translation for 'Armut' in an English story?",
+        "question": "A: Do you like tomatoes? B: No, I don’t. Which statement is true?",
         "choices": [
-          "Dictionary",
-          "Bag",
-          "Pear"
+          "I like tomatoes.",
+          "I don’t like tomatoes.",
+          "I have got tomatoes."
         ],
-        "correctAnswer": 2,
-        "explanation": "“Armut” sözcüğünün İngilizce karşılığı “Pear”dır.",
+        "correctAnswer": 1,
+        "explanation": "Do you like tomatoes? Domates sever misin? No, I don’t olumsuz cevap. Domates sevmediğini söyler.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -8790,44 +8847,46 @@
       },
       {
         "id": "T2-G2-INGI-LIFEIN-04",
-        "question": "A doctor works here and helps sick people. Which place is it?",
+        "question": "Which food card shows a carrot rather than a fruit?",
         "choices": [
-          "A hospital",
-          "A toy shop",
-          "A park"
+          "B",
+          "C",
+          "A"
         ],
-        "correctAnswer": 0,
-        "explanation": "Doctor doktor, sick people hasta insanlar demektir. Doktorların hastalara yardım ettiği yer hospital, yani hastanedir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "A’da havuç (carrot) var. B armut ve C portakal. İngilizce sözcüğü resimle eşleştiriyoruz.",
+        "image": "images/tests/g2-city-food-vegetable-card-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Food cards. A: a carrot. B: a pear. C: an orange."
       },
       {
         "id": "T2-G2-INGI-LIFEIN-05",
-        "question": "Children play on swings here. Where are they?",
+        "question": "Who likes beans but not carrots on the preference chart?",
         "choices": [
-          "In the kitchen",
-          "In the playground",
-          "In the bank"
+          "Ece.",
+          "Ada.",
+          "Can."
         ],
-        "correctAnswer": 1,
-        "explanation": "Swings salıncaklar demektir. Çocukların salıncakta oynadığı yer playground, yani oyun alanıdır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Ece satırında Beans Yes, Carrots No. Ada her ikisini de seviyor, Can ikisini de sevmiyor.",
+        "image": "images/tests/g2-city-food-no-carrots-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Food preferences. Name, Carrots, Beans. Ece, No, Yes. Ada, Yes, Yes. Can, No, No."
       },
       {
         "id": "T2-G2-INGI-LIFEIN-06",
-        "question": "I wait here to get on a bus. Where am I?",
+        "question": "A: Can I have some water, please? B: _____.",
         "choices": [
-          "In the bedroom",
-          "At the zoo",
-          "At the bus stop"
+          "Yes, I do.",
+          "Yes, you can.",
+          "Yes, there are."
         ],
-        "correctAnswer": 2,
-        "explanation": "Get on a bus otobüse binmek demektir. Otobüsü beklediğimiz yer bus stop, yani otobüs durağıdır.",
+        "correctAnswer": 1,
+        "explanation": "Can I have…? nazikçe bir şey isteyebilmeyi sorar. Yes, you can (evet, alabilirsin) doğru kısa cevap.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -8835,44 +8894,46 @@
       },
       {
         "id": "T2-G2-INGI-LIFEIN-07",
-        "question": "We want to see lions and zebras. Which place can we visit?",
+        "question": "Which sentence is correct for the kitchen list?",
         "choices": [
-          "The zoo",
-          "The bakery",
-          "The post office"
+          "There are no eggs.",
+          "There are some bananas.",
+          "There are two apples."
         ],
-        "correctAnswer": 0,
-        "explanation": "Lions aslanlar, zebras zebralar demektir. Bu hayvanları görmek için zoo, yani hayvanat bahçesi ziyaret edilebilir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Apples satırında 2, Bananas satırında 0, Eggs satırında 6 yazıyor. Two apples iki elma demektir.",
+        "image": "images/tests/g2-city-food-kitchen-counts-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Kitchen list. Food, Number. Apples, 2. Bananas, 0. Eggs, 6."
       },
       {
         "id": "T2-G2-INGI-LIFEIN-08",
-        "question": "I want to send a letter. Which place can help me?",
+        "question": "Which pair matches the lunch talk?",
         "choices": [
-          "The bedroom",
-          "The post office",
-          "The swimming pool"
+          "Can: bread; Ece: water.",
+          "Can: water; Ece: bread.",
+          "Both: bread."
         ],
-        "correctAnswer": 1,
-        "explanation": "Send a letter mektup göndermek demektir. Bunun için post office, yani postane kullanılır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Can “I’ve got some bread” diyor. Ece “I’ve got some water” diyor. Bread ekmek, water su.",
+        "image": "images/tests/g2-city-food-food-and-drink-talk-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "At lunch. Can: I’ve got some bread. Ece: I’ve got some water.."
       },
       {
         "id": "T2-G2-INGI-LIFEIN-09",
-        "question": "What is the correct translation for 'Kapı' in an English story?",
+        "question": "A: Time for lunch! B: _____.",
         "choices": [
-          "Dictionary",
-          "House",
-          "Door"
+          "It is bedtime.",
+          "Enjoy your meal!",
+          "Good morning, teacher!"
         ],
-        "correctAnswer": 2,
-        "explanation": "“Kapı” sözcüğünün İngilizce karşılığı “Door”dır.",
+        "correctAnswer": 1,
+        "explanation": "Time for lunch, öğle yemeği vakti demektir. Enjoy your meal, afiyet olsun, yemek için uygun dilektir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -8880,18 +8941,19 @@
       },
       {
         "id": "T2-G2-INGI-LIFEIN-10",
-        "question": "What is the correct translation for 'Öğretmen' in an English story?",
+        "question": "Which basket contains bread and a carrot?",
         "choices": [
-          "Teacher",
-          "Buz",
-          "Dictionary"
+          "A",
+          "C",
+          "B"
         ],
-        "correctAnswer": 0,
-        "explanation": "“Öğretmen” sözcüğünün İngilizce karşılığı “Teacher”dır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "B’de bread (ekmek) ile carrot (havuç) çizilmiş. A elma ve yumurta, C armut ve muz.",
+        "image": "images/tests/g2-city-food-two-foods-not-fruit-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Food baskets. A: apple, egg. B: bread, carrot. C: pear, banana."
       }
     ]
   },
