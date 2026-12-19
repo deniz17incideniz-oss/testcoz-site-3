@@ -2774,44 +2774,46 @@
     "questions": [
       {
         "id": "T2-G1-HAYA-SAĞLIĞ-01",
-        "question": "Aşağıdakilerden hangisi çekirdek (küçük) aileyi oluşturan bireylerden biridir?",
+        "question": "Aile ağacında Ece, Can’ın nesidir?",
         "choices": [
-          "Teyze",
-          "Kardeş",
-          "Dayı"
+          "Kardeşi.",
+          "Annesi.",
+          "Büyükannesi."
         ],
-        "correctAnswer": 1,
-        "explanation": "Kardeş aynı ailede büyüyen yakın aile bireyidir. Teyze ve dayı daha geniş akrabalık çevresindedir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Ece’nin çocuğu Nisa, Nisa’nın çocuğu Can. Ece, Can’ın anneannesidir; yani büyükannesidir.",
+        "image": "images/tests/g1-family-family-mother-parent-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu2_ev_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Aile ağacı. Ece (büyükanne) adlı kişinin çocuğu Nisa (anne); Nisa (anne) adlı kişinin çocuğu Can."
       },
       {
         "id": "T2-G1-HAYA-SAĞLIĞ-02",
-        "question": "Evimizde bize düşen görevlerden biri aşağıdakilerden hangisi olabilir?",
+        "question": "Ada kendi görevini tamamlamak için hangi işi yapmalı?",
         "choices": [
-          "Yemek yapmak ve ocağı kullanmak",
-          "Odamızı ve oyuncaklarımızı toplamak",
-          "İşe gidip para kazanmak"
+          "Kitapları dizmeli.",
+          "Masayı silmeli.",
+          "Oyuncakları toplamalı."
         ],
-        "correctAnswer": 1,
-        "explanation": "Oyuncakları toplamak yaşına uygun bir ev sorumluluğudur. Ocak kullanmak yetişkin desteği gerektirir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Ada satırında Kitapları diz yazıyor. Can oyuncakları toplayacak, Ece masayı silecek.",
+        "image": "images/tests/g1-family-shared-home-plan-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu2_ev_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Ev işleri. Kişi, Görevi. Ada, Kitapları diz. Can, Oyuncakları topla. Ece, Masayı sil."
       },
       {
         "id": "T2-G1-HAYA-SAĞLIĞ-03",
-        "question": "Akşamları ailece bir araya geldiğimizde, evimizle ilgili kararlar alınırken ne yapılmalıdır?",
+        "question": "Bir aile üyesine yanlışlıkla sözünü kestiğinde ne söylemek uygun olur?",
         "choices": [
-          "Sadece babanın dediği olmalıdır.",
-          "Çocukların da fikri sorulup ortak karar alınmalıdır.",
-          "Hiç kimse konuşmamalıdır."
+          "Beni dinleme.",
+          "Özür dilerim, devam edebilirsin.",
+          "Sana ne."
         ],
         "correctAnswer": 1,
-        "explanation": "Aileyle ilgili bir kararda çocukların da düşüncesinin dinlenmesi ortak yaşamı kolaylaştırır. Tek kişinin konuşması diğerlerini dışarıda bırakır.",
+        "explanation": "Özür dilemek hatamızı fark ettiğimizi gösterir. Arkadaşımızın veya aile üyemizin konuşmasını sürdürmesine fırsat veririz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu2_ev_3",
@@ -2819,44 +2821,46 @@
       },
       {
         "id": "T2-G1-HAYA-SAĞLIĞ-04",
-        "question": "Ailece oyun seçerken herkesin fikrini dinlemek neden önemlidir?",
+        "question": "Ada, Ali’nin yaptığı işe nasıl karşılık veriyor?",
         "choices": [
-          "Birlikte karar verebilmek için",
-          "Oyunu hiç oynamamak için",
-          "Yalnız bir kişi konuşsun diye"
+          "Ona kızıyor.",
+          "İşini yok sayıyor.",
+          "Teşekkür ediyor."
         ],
-        "correctAnswer": 0,
-        "explanation": "Ailece oyun için herkesin sevdiği bir oyunu konuşup sırayla seçmek adil bir karardır. Bir kişinin fikrini her zaman dayatmak değildir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Ada “Yardımın için teşekkürler” diyor. Böylece Ali’nin katkısına değer verdiğini belirtiyor.",
+        "image": "images/tests/g1-family-home-thanks-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu2_ev_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Yardımlaşma. Ali: Minderleri dizdim. Ada: Yardımın için teşekkürler.."
       },
       {
         "id": "T2-G1-HAYA-SAĞLIĞ-05",
-        "question": "Akşam evde sofrayı hazırlarken hangi davranış yardımlaşmaya örnektir?",
+        "question": "Ali’nin albümünde babasının erkek kardeşi kimdir?",
         "choices": [
-          "Yapabileceğimiz bir görevi üstlenmek",
-          "Bütün işleri bir kişiye bırakmak",
-          "Eşyaları bilerek dağıtmak"
+          "Can",
+          "Ece",
+          "Nisa"
         ],
         "correctAnswer": 0,
-        "explanation": "Evde bir işi paylaşırken herkes yapabileceği bir görev üstlenebilir. Sofrayı birlikte hazırlamak yardımlaşmaya örnektir.",
-        "image": null,
+        "explanation": "Babanın erkek kardeşine amca denir. Can kartında Amca yazıyor.",
+        "image": "images/tests/g1-family-family-members-three-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu2_ev_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Ali’nin aile albümü. Ece: Anne. Can: Amca. Nisa: Büyükanne."
       },
       {
         "id": "T2-G1-HAYA-SAĞLIĞ-06",
-        "question": "Bir aile üyesi ev işlerinden yorulduğunu söylüyor. Ona nasıl destek olabiliriz?",
+        "question": "Aile bireylerinin görevleri paylaşması neden yararlıdır?",
         "choices": [
-          "Yapabileceğimiz bir işte yardım teklif ederek",
-          "Onu dinlemeden oyun oynayarak",
-          "Tüm işleri yine ona bırakarak"
+          "Bütün işler bir kişinin üzerine kalır.",
+          "Herkes yapabileceği işe katkı sağlar.",
+          "Kimse sorumluluk almaz."
         ],
-        "correctAnswer": 0,
-        "explanation": "Bir aile üyesi yorgun olduğunda yardım teklif etmek onun emeğine saygı gösterir. Bütün işleri ona bırakmak yükünü artırır.",
+        "correctAnswer": 1,
+        "explanation": "İşleri gücümüze ve yaşımıza uygun biçimde paylaşınca birlikte sorumluluk alırız.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu2_ev_6",
@@ -2864,44 +2868,46 @@
       },
       {
         "id": "T2-G1-HAYA-SAĞLIĞ-07",
-        "question": "\"Babamın babasına ........... denir.\" Boşluğa ne gelmelidir?",
+        "question": "Çizelgede hem minder hem peçete işi olan kim?",
         "choices": [
-          "Amca",
-          "Dayı",
-          "Dede"
+          "Ali",
+          "Ada",
+          "Can"
         ],
         "correctAnswer": 2,
-        "explanation": "Babanın babasına dede denir. Amca babanın erkek kardeşi, dayı annenin erkek kardeşidir.",
-        "image": null,
+        "explanation": "Can için Minder ve Peçete yazıyor. Ali kitap ve minder; Ada peçete ve kitap görevlerini almış.",
+        "image": "images/tests/g1-family-two-shared-duties-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu2_ev_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Görev tablosu. Kişi, İş 1, İş 2. Ali, Kitap, Minder. Ada, Peçete, Kitap. Can, Minder, Peçete."
       },
       {
         "id": "T2-G1-HAYA-SAĞLIĞ-08",
-        "question": "Aile üyelerimizle birbirimize karşı nasıl davranmalıyız?",
+        "question": "Nisa dinlenmek istiyor. Can’ın önerisi hangi davranışa örnektir?",
         "choices": [
-          "Sevgi, saygı ve yardımlaşma içinde",
-          "Sürekli tartışarak",
-          "Birbirimizle hiç konuşmayarak"
+          "Dinlenmek isteyen kişiye saygı göstermeye.",
+          "Nisa’nın sözünü kesmeye.",
+          "Oyunla onu rahatsız etmeye."
         ],
         "correctAnswer": 0,
-        "explanation": "Birbirini dinlemek ve yardımlaşmak aile içindeki anlaşmazlıkları konuşarak çözmeye yardımcı olur.",
-        "image": null,
+        "explanation": "Can sessiz oynamayı öneriyor. Böylece Nisa’nın dinlenme isteğini dikkate alıyor.",
+        "image": "images/tests/g1-family-respect-rest-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu2_ev_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Evde konuşma. Nisa: Biraz dinlenmek istiyorum. Can: Tamam, sessiz oynayalım.."
       },
       {
         "id": "T2-G1-HAYA-SAĞLIĞ-09",
-        "question": "Evde hepimizin kullandığı masaya nasıl davranmalıyız?",
+        "question": "Farklı ailelerin ev içi görevleri farklı olabilir. Doğru yaklaşım hangisidir?",
         "choices": [
-          "Özenli ve temiz kullanmalıyız.",
-          "Üzerini bilerek çizmeliyiz.",
-          "Yalnız kendi eşyalarımızı önemsemeliyiz."
+          "Herkes aynı işleri yapmalıdır.",
+          "Farklı görev paylaşımına saygı duyarız.",
+          "Farklı olanlarla alay ederiz."
         ],
-        "correctAnswer": 0,
-        "explanation": "Birlikte yaşayan kişiler aynı evi paylaştıkları için ortak alanları özenle kullanmalıdır. Bu, başkalarının da rahat etmesini sağlar.",
+        "correctAnswer": 1,
+        "explanation": "Aileler işlerini ihtiyaçlarına ve üyelerinin yapabileceklerine göre paylaşabilir. Birbirine saygı duymak önemlidir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu2_ev_9",
@@ -2909,18 +2915,19 @@
       },
       {
         "id": "T2-G1-HAYA-SAĞLIĞ-10",
-        "question": "Bir aile üyemiz bize düşüncesini anlatırken ne yapmalıyız?",
+        "question": "Görev listesine göre hangi iş için hâlâ yardım gerekiyor?",
         "choices": [
-          "Sözünü bitirince kendi düşüncemizi söylemeliyiz.",
-          "Sürekli sözünü kesmeliyiz.",
-          "Onu hiç dinlememeliyiz."
+          "Peçeteleri koymak.",
+          "Minderleri dizmek.",
+          "Kitapları toplamak."
         ],
-        "correctAnswer": 0,
-        "explanation": "Evde biri konuşurken sözünü bitirmesini beklemek dinlediğimizi gösterir. Sözü kesmek düşüncesini anlatmasını zorlaştırır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Kitapları topla satırında Hayır yazıyor. Diğer iki görev bitmiş; kitapları birlikte toplayabiliriz.",
+        "image": "images/tests/g1-family-who-still-needs-help-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu2_ev_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İş kontrolü. İş, Bitti mi?. Minderleri diz, Evet. Kitapları topla, Hayır. Peçeteleri koy, Evet."
       }
     ]
   },
