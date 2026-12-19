@@ -863,44 +863,46 @@
     "questions": [
       {
         "id": "T2-G1-TÜRK-MINIKK-01",
-        "question": "Mert pencereden baktı: Yapraklar sallanıyor, yerdeki küçük kâğıt uçuyor. Hava hakkında hangi sonucu çıkarabilir?",
+        "question": "Başlık ile kapak çizimine birlikte bak. Okumadan önce hangi tahmin bu iki ipucuna uyar?",
         "choices": [
-          "Rüzgâr esiyor.",
-          "Kar yağıyor.",
-          "Gece olmuş."
+          "Yazıda kuşların nerede uyuduğu anlatılabilir.",
+          "Yazıda biri kutudan gelen sesi araştırabilir.",
+          "Yazı kesinlikle kutunun içindeki bir çanı anlatıyor."
         ],
-        "correctAnswer": 0,
-        "explanation": "Sallanan yapraklar ve uçan kâğıt havanın hareket ettiğini gösterir. Kar ve gece için ipucu yoktur.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Başlık sesin kutudan geldiğini söylüyor; resim de bir kutu gösteriyor. İçinde çan olup olmadığı henüz bilinmiyor.",
+        "image": "images/tests/g1-explorer-sound-box-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Kutudan Gelen Ses. Kapağı kapalı bir kutu çizimi."
       },
       {
         "id": "T2-G1-TÜRK-MINIKK-02",
-        "question": "İki yaprağı inceliyoruz. Biri uzun ve ince, diğeri kısa ve geniş. Hangi soru ikisini karşılaştırmamıza yardım eder?",
+        "question": "Notlarda hangi nesneler aynı gruba girer?",
         "choices": [
-          "Kalem kutusu nerede?",
-          "Yaprakların biçimleri nasıl farklı?",
-          "Okul kaçta açılıyor?"
+          "Taş ve kaşık, çünkü ikisi de sert olarak kaydedilmiş.",
+          "Sünger ve taş, çünkü ikisi de yumuşak.",
+          "Kaşık ve sünger, çünkü ikisi de yumuşak."
         ],
-        "correctAnswer": 1,
-        "explanation": "Yaprakların uzunluk ve genişlikleri gözlenen farklardır. Karşılaştırma bu özellikler üzerinden yapılır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Tabloda taş ile kaşık sert olarak kaydedilmiş. Sünger farklı bir gruba girer.",
+        "image": "images/tests/g1-explorer-object-properties-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Dokunma notları. 1: Taş Sert. 2: Sünger Yumuşak. 3: Metal kaşık Sert."
       },
       {
         "id": "T2-G1-TÜRK-MINIKK-03",
-        "question": "“Bardağın dışı ıslaktı. Masanın üstünde küçük su damlaları vardı.” Çocuk hangi özelliği görerek gözlem yapmıştır?",
+        "question": "Bir büyüğün okusun: “Çocuklar dışarıdaki yaprakları toplamadı. Herkes bir yaprağın biçimini defterine çizdi. Sonra çizimlerde ortak bir özellik aradılar.” Dinlediğin metnin konusu nedir?",
         "choices": [
-          "Yarınki havayı",
-          "Bardağın kimin olduğunu",
-          "Su damlalarını"
+          "Defterlerin nasıl satıldığı.",
+          "Yaprakların biçimlerini gözleyip karşılaştırmak.",
+          "Yaprakları bir torbada toplamak."
         ],
-        "correctAnswer": 2,
-        "explanation": "Damla görülebilen bir ayrıntıdır. Gelecekteki hava ve bardağın sahibi bu gözlemde verilmemiştir.",
+        "correctAnswer": 1,
+        "explanation": "Çocuklar yaprakları toplamak yerine biçimlerini çiziyor, sonra benzerlik arıyorlar. Konu yaprakları gözlemek ve karşılaştırmak.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -908,44 +910,46 @@
       },
       {
         "id": "T2-G1-TÜRK-MINIKK-04",
-        "question": "Öğrenciler oyuncak arabanın düz zeminde, sonra halının üzerinde ne kadar ilerlediğini ölçtü. Hangi iki şeyi karşılaştırıyorlar?",
+        "question": "Karttaki yönergelere uyunca dikdörtgenin altında ve içinde neler olur?",
         "choices": [
-          "Arabanın iki zemindeki hareketini",
-          "Oyuncağın rengini ve fiyatını",
-          "Sınıftaki sıra sayısını"
+          "İçinde çizgi, altında nokta.",
+          "Üstünde bir nokta olan daire, yanında dikdörtgen.",
+          "Altında çizgi, içinde nokta."
         ],
-        "correctAnswer": 0,
-        "explanation": "Aynı arabanın iki farklı yüzeydeki hareketi ölçülmüştür. Bu bilgi renk veya fiyatla ilgili değildir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Yönerge dikdörtgenin altına çizgi, içine nokta koymayı istiyor. “Altına” ile “içine” farklı yerler bildiriyor.",
+        "image": "images/tests/g1-explorer-rectangle-instructions-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Çizim yönergesi. Bir dikdörtgen çiz. Altına bir çizgi çiz. İçine bir nokta koy.."
       },
       {
         "id": "T2-G1-TÜRK-MINIKK-05",
-        "question": "Elif bir tohumun her gün çizimini yapıyor. İlk çizimde filiz yok, son çizimde küçük filiz var. Ne değişmiştir?",
+        "question": "Bu iki gözlem notunda kesin olarak yer almayan bilgi hangisi?",
         "choices": [
-          "Elif çizim yapmayı bırakmıştır.",
-          "Tohumdan filiz çıkmıştır.",
-          "Tohum bir taşa dönüşmüştür."
+          "İkinci gözlemde küçük tepe alçalmış.",
+          "İlk gözlemde kum kuruymuş.",
+          "Kum, birisi bastığı için değişmiş."
         ],
-        "correctAnswer": 1,
-        "explanation": "İki çizim arasındaki gözlenen fark filizin ortaya çıkmasıdır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Notlar kuru kumu ve tepenin alçaldığını bildiriyor. Tepeye birinin bastığını söylemiyor.",
+        "image": "images/tests/g1-explorer-sand-notes-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Kum tepesinin iki notu. 1: Kum kuruydu. Küçük bir tepe vardı. 2: Tepe alçalmıştı. Kum etrafa yayılmıştı."
       },
       {
         "id": "T2-G1-TÜRK-MINIKK-06",
-        "question": "Sınıfta kapalı bir kutu sallanınca içinden ses geldi. Kutunun içini görmeden “Kesin kalem var.” demek neden doğru değildir?",
+        "question": "“Ela, su izini cetvelle ölçtü.” cümlesinde Ela’nın kullandığı aracı hangi söz gösterir?",
         "choices": [
-          "Kutuda ses olması imkânsızdır.",
-          "Kalemler hiç ses çıkarmaz.",
-          "Ses tek başına içindeki nesneyi kesin göstermez."
+          "Su izini.",
+          "Cetvelle.",
+          "Ölçtü."
         ],
-        "correctAnswer": 2,
-        "explanation": "Birden fazla nesne sallanınca ses çıkarabilir. İçini görmeden yalnız sesten kesin bir nesne seçilemez.",
+        "correctAnswer": 1,
+        "explanation": "Cetvelle, Ela’nın ölçme işini ne kullanarak yaptığını söylüyor.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -953,44 +957,46 @@
       },
       {
         "id": "T2-G1-TÜRK-MINIKK-07",
-        "question": "Bir çocuk üç taşı sırayla hafifçe suya bırakıp hangisinin battığını not ediyor. Ne yapmıştır?",
+        "question": "Kâşif bu çizimi raporuna koyacak. Hangi resim altı yazısı yalnızca görünen ayrıntıyı söylüyor?",
         "choices": [
-          "Gözlemini kaydetmiştir.",
-          "Taşların adını değiştirmiştir.",
-          "Suyun rengini seçmiştir."
+          "Yaprakta iki küçük delik var.",
+          "Yaprağı kesin bir böcek delmiş.",
+          "Bu yaprak dün dalından düşmüş."
         ],
         "correctAnswer": 0,
-        "explanation": "Battığını not etmek gördüğü sonucu kaydetmektir. Taşların adı veya suyun rengi değişmez.",
-        "image": null,
+        "explanation": "Çizimde iki delik görülüyor. Deliğin nasıl açıldığı veya yaprağın ne zaman düştüğü çizimde yok.",
+        "image": "images/tests/g1-explorer-holes-in-leaf-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Yaprak çizimi. Bir yaprağın üzerinde iki delik görünüyor."
       },
       {
         "id": "T2-G1-TÜRK-MINIKK-08",
-        "question": "“Bu sabah gökyüzü kapalı ve griydi.” cümlesi hangisini anlatır?",
+        "question": "Karttaki yazıyı kurallı bir cümle olarak nasıl yazarsın?",
         "choices": [
-          "Bir kitabın yazarı adını",
-          "Gözlenen hava durumunu",
-          "Gelecek haftanın kesin havasını"
+          "suyun izine baktım.",
+          "Suyunizine baktım.",
+          "Suyun izine baktım."
         ],
-        "correctAnswer": 1,
-        "explanation": "Cümle o sabah görülen gökyüzünü betimler. Gelecek hafta için kesin bilgi vermez.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Cümle büyük harfle başlar. Suyun, izine ve baktım ayrı sözcüklerdir; sonunda nokta olur.",
+        "image": "images/tests/g1-explorer-sentence-before-edit-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Defterden bir yazı. Kartta aynen şöyle yazıyor: “suyun izine baktım”."
       },
       {
         "id": "T2-G1-TÜRK-MINIKK-09",
-        "question": "İki aynı kapta eşit su var. Birine bir taş koyunca su seviyesi yükseliyor. Hangi değişim doğrudan görülür?",
+        "question": "Bir büyüğün okusun: “Bahar, elindeki mıknatısı masaya koydu. Önce mandalı yaklaştırdı. Sonra mandalı kenara çekip bir ataş denedi.” Çocuk bu metni anlatırken neyi en son söylemelidir?",
         "choices": [
-          "Suyun tadı değişmiştir.",
-          "Kap kendiliğinden büyümüştür.",
-          "Su yüzeyi daha yukarıya gelmiştir."
+          "Mandalı yaklaştırdığını.",
+          "Ataşı denediğini.",
+          "Mıknatısı masaya koyduğunu."
         ],
-        "correctAnswer": 2,
-        "explanation": "Taş suyun içinde yer kaplayınca görülen seviye yükselir. Tat veya kabın boyu hakkında veri yoktur.",
+        "correctAnswer": 1,
+        "explanation": "Metindeki “sonra” sözcüğü ataş denemesinin en sonda yapıldığını gösteriyor.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -998,18 +1004,19 @@
       },
       {
         "id": "T2-G1-TÜRK-MINIKK-10",
-        "question": "Ada sınıf bahçesindeki bir ağacı üç gün gözledi. Sonuçları karşılaştırmak için nasıl kayıt tutmalıdır?",
+        "question": "Büyütecin nerede bulunduğunu ve kimin bıraktığını öğrenmek isteyen çocuk için hangi bilgi eksik?",
         "choices": [
-          "Her gün gördüklerini tarihleriyle yazmalıdır.",
-          "Sadece ilk günün tarihini saklamalıdır.",
-          "Görmediği değişiklikleri uydurmalıdır."
+          "Büyütecin bulunduğu yer.",
+          "Bulunan eşyanın adı.",
+          "Büyüteci kimin bıraktığı."
         ],
-        "correctAnswer": 0,
-        "explanation": "Tarihli gözlem kayıtları farklı günlerde gördüklerini karşılaştırmasına yardım eder.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Kartta büyüteç ve bulunduğu yer yazıyor. Onu kimin bıraktığı belirtilmemiş.",
+        "image": "images/tests/g1-explorer-lost-magnifier-note-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Bulunan eşya. Eşya: Büyüteç Yer: Sınıfın pencere önü."
       }
     ]
   },
