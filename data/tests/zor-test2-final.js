@@ -3114,44 +3114,46 @@
     "questions": [
       {
         "id": "T2-G1-HAYA-YAŞADI-01",
-        "question": "Bir öğrenci resim yaparken çizdiği ağacın yapraklarını yeşil, gövdesini kahverengi boyuyor. Hangi araç boyama için kullanılır?",
+        "question": "Yalnız suyun etkisine bakmak için hangi iki kabı karşılaştırmalıyız?",
         "choices": [
-          "Boya kalemi",
-          "Termometre",
-          "Cetvel"
+          "B ve C.",
+          "A ve C.",
+          "A ve B."
         ],
-        "correctAnswer": 0,
-        "explanation": "Boya kalemi çizimi renklendirir; termometre sıcaklık, cetvel uzunluk ölçer.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "A ve B’de tohum türü aynı: fasulye. Yalnız su durumu değişiyor. C’de tohum türü de değişir.",
+        "image": "images/tests/g1-inquiry-germination-plan-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu4_guvenli_hayat_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Tohum denemesi. Kap, Tohum, Su. A, Fasulye, Var. B, Fasulye, Yok. C, Mercimek, Var."
       },
       {
         "id": "T2-G1-HAYA-YAŞADI-02",
-        "question": "Bir arkadaşımız yaptığı resmi sınıfta gösterirken nasıl davranmalıyız?",
+        "question": "Uzaktan konuşmayı sağlayan aracın işleyişi hakkında hangi soru uygun?",
         "choices": [
-          "Arkadaşımızı konuşturmamalıyız.",
-          "Resmini dikkatle inceleyip olumlu bir yorum söylemeliyiz.",
-          "Resmi izinsiz karalamalıyız."
+          "Telefon sesi uzaktaki kişiye nasıl ulaştırıyor?",
+          "Daktilo kâğıda harfleri nasıl yazıyor?",
+          "Radyonun düğmesi ne işe yarıyor?"
         ],
-        "correctAnswer": 1,
-        "explanation": "Başkasının çalışmasına özen göstermek, onu dinlemek ve izin almadan değiştirmemek saygılı davranıştır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Tabloda uzaktan konuşmak telefonun amacı. Diğer sorular başka araçlarla ilgili.",
+        "image": "images/tests/g1-inquiry-school-communication-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu4_guvenli_hayat_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İletişim araçları. Araç, Amacı. Daktilo, Yazı yazmak. Telefon, Uzaktan konuşmak. Radyo, Yayın dinlemek."
       },
       {
         "id": "T2-G1-HAYA-YAŞADI-03",
-        "question": "Öğretmen bitkinin bir hafta içindeki büyümesini gözlemlememizi istiyor. Değişimi görmek için ne yapmalıyız?",
+        "question": "Bir şiirin nasıl okunduğunu incelemek istiyoruz. Hangi soru sanatla ilgili?",
         "choices": [
-          "Sadece ilk gün bakmalıyız.",
-          "Bitkiyi hiç görmeden boyunu tahmin etmeliyiz.",
-          "Aynı bitkiye farklı günlerde bakıp gördüklerimizi kaydetmeliyiz."
+          "Okulun çatısı ne renk?",
+          "Okuyan kişi hangi sözcüklerde sesini yükseltiyor?",
+          "Şiir kitabı hangi dolapta?"
         ],
-        "correctAnswer": 2,
-        "explanation": "Aynı bitkiyi zaman içinde gözlemleyip kayıt tutmak ilk ve son durumu karşılaştırmayı sağlar.",
+        "correctAnswer": 1,
+        "explanation": "Sesin nerede yükseldiğini dinleyerek şiirin okunuş biçimini inceleyebiliriz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu4_guvenli_hayat_3",
@@ -3159,44 +3161,46 @@
       },
       {
         "id": "T2-G1-HAYA-YAŞADI-04",
-        "question": "Bir çocuk yağmur sesini dinleyip bu sesi ritimle taklit ediyor. Hangi sanat çalışmasını yapıyor?",
+        "question": "Desenin kâğıda geçmesinden önceki işi anlamak için hangi soru sorulabilir?",
         "choices": [
-          "Müzik",
-          "Heykel",
-          "Fotoğraf"
+          "Kâğıt hangi çantadaydı?",
+          "Kalıbın sahibi kim?",
+          "Kalıp kâğıda nasıl bastırıldı?"
         ],
-        "correctAnswer": 0,
-        "explanation": "Sesleri ritimle düzenlemek müzik etkinliğidir; heykel ve fotoğraf seslerle yapılmaz.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "İkinci adımda kalıp kâğıda bastırılmış. Desen ancak sonraki adımda kâğıtta görülmüş.",
+        "image": "images/tests/g1-inquiry-stamp-process-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu4_guvenli_hayat_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Baskı çalışması. Adım, Yapılan. 1, Kalba boya sürüldü. 2, Kalıp kâğıda bastırıldı. 3, Desen kâğıtta görüldü."
       },
       {
         "id": "T2-G1-HAYA-YAŞADI-05",
-        "question": "Sınıfta bir tabletle çekilen çiçek fotoğrafına bakıyoruz. Fotoğrafla ilgili hangi ifade doğrudur?",
+        "question": "İki modelin aynı yükte nasıl durduğunu öğrenmek için hangi kayıt eksik?",
         "choices": [
-          "Fotoğraf çekmek çiçeği büyütür.",
-          "Tablet görüntüyü kaydetmeye yarayan bir teknoloji aracıdır.",
-          "Tablet çiçeğin yaşaması için gereken sudur."
+          "A’nın yük konduğunda nasıl durduğu.",
+          "B’nin yük konduğunda nasıl durduğu.",
+          "A’nın boşken nasıl durduğu."
         ],
-        "correctAnswer": 1,
-        "explanation": "Tablet fotoğraf çekip kaydedebilir. Çiçeğin büyümesi için gerekli suyun yerini tutmaz.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "A yalnız boşken, B yükle denenmiş. İkisini aynı yükle gözlemeden karşılaştıramayız.",
+        "image": "images/tests/g1-inquiry-balance-bridge-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu4_guvenli_hayat_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İki model denemesi. Model, Gözlenen. A, Boşken dik durdu. B, Yükle dik durdu."
       },
       {
         "id": "T2-G1-HAYA-YAŞADI-06",
-        "question": "Bir kalemle kâğıda aynı şekli üç kez çizerek küçük bir örüntü yapıyoruz. Hangisi örüntüyü anlatır?",
+        "question": "Bir uygulama senden okulunu ve tam adresini yayımlamanı istiyor. İlk ne yapmalısın?",
         "choices": [
-          "Şeklin tamamen silinmesi",
-          "Kâğıdın hiç kullanılmaması",
-          "Şeklin belirli bir sırayla tekrarlanması"
+          "İstenen her şeyi hemen yazmalıyım.",
+          "Yayımlamadan güvendiğim bir yetişkine danışmalıyım.",
+          "Bir arkadaşımın bilgilerini yazmalıyım."
         ],
-        "correctAnswer": 2,
-        "explanation": "Aynı biçimin sıralı olarak yeniden çizilmesi örüntüdür. Şekli silmek tekrar oluşturmaz.",
+        "correctAnswer": 1,
+        "explanation": "Okul ve adres gibi kişisel ayrıntıları yayımlamadan önce bir yetişkine danışırız. Paylaşılan bilgiler başkalarına da ulaşabilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu4_guvenli_hayat_6",
@@ -3204,44 +3208,46 @@
       },
       {
         "id": "T2-G1-HAYA-YAŞADI-07",
-        "question": "Bir öğrenci gördüğü taşın rengini ve büyüklüğünü defterine yazıyor. Hangi beceriyi kullanıyor?",
+        "question": "Lastiklerin sesini karşılaştıran hangi soru tabloyla cevaplanabilir?",
         "choices": [
-          "Gözlem yapma",
-          "Tahminini gerçek sanma",
-          "Defterini saklama"
+          "Lastikler hangi renk?",
+          "Lastikleri kim seçti?",
+          "Hangi lastikten daha ince ses duyuldu?"
         ],
-        "correctAnswer": 0,
-        "explanation": "Renk ve büyüklük taşta görülen özelliklerdir. Bunları yazmak gözlem sonucunu kaydetmektir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "A için Daha ince, B için Daha kalın yazıyor. Renkler ve lastikleri kimin seçtiği kaydedilmemiş.",
+        "image": "images/tests/g1-inquiry-sound-strings-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu4_guvenli_hayat_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Ses etkinliği. Lastik, Duyulan ses. A, Daha ince. B, Daha kalın."
       },
       {
         "id": "T2-G1-HAYA-YAŞADI-08",
-        "question": "Sınıf gösterisinde arkadaşımız şarkı söylerken hangi davranış uygundur?",
+        "question": "Konuşmacının sesini alan araçla ilgili hangi soru doğru aracı inceler?",
         "choices": [
-          "Onu duymamak için bağırmak",
-          "Şarkısını dinleyip bitince alkışlamak",
-          "Sözünü kesip sahneye koşmak"
+          "Mikrofon konuşmacının sesini nasıl alıyor?",
+          "Sahne lambası ışığı nereye veriyor?",
+          "Sahne lambasının rengi ne?"
         ],
-        "correctAnswer": 1,
-        "explanation": "Dinlemek ve gösteri sonunda alkışlamak emeğe saygıdır; bağırmak gösteriyi bozar.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Tabloda mikrofonun görevi sesi almak. Sahne lambasının görevi ışık vermektir.",
+        "image": "images/tests/g1-inquiry-stage-tools-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu4_guvenli_hayat_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Sahne araçları. Araç, Görevi. Mikrofon, Sesi alır. Sahne lambası, Işık verir."
       },
       {
         "id": "T2-G1-HAYA-YAŞADI-09",
-        "question": "Bir robot oyuncağın hareket etmesi için pili takılıyor. Pilin görevi nedir?",
+        "question": "Merak ettiğin bir soruyu denemeyle araştırdın. Cevabını nasıl açıklamak daha uygun?",
         "choices": [
-          "Oyuncağın rengini değiştirmek",
-          "Oyuncağı kâğıda çevirmek",
-          "Oyuncağa çalışması için enerji sağlamak"
+          "Sadece tahminimi yazıp kesin doğru derim.",
+          "Gördüğüm sonucu yazıp soruyla bağlantısını anlatırım.",
+          "Görmediğim sonucu arkadaşımın adına yazarım."
         ],
-        "correctAnswer": 2,
-        "explanation": "Pil elektrik enerjisi sağlar. Oyuncağın hareket etmesine yardım eder; rengini veya maddesini değiştirmez.",
+        "correctAnswer": 1,
+        "explanation": "Gördüğümüz sonucu yazınca cevabımızın hangi gözleme dayandığı anlaşılır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu4_guvenli_hayat_9",
@@ -3249,18 +3255,19 @@
       },
       {
         "id": "T2-G1-HAYA-YAŞADI-10",
-        "question": "Bir öğrenci kendi çizdiği resmi panoya asmak istiyor. Önce hangisini yapmalıdır?",
+        "question": "Bir teknoloji sorusu ve bir sanat sorusu hazırlamak için hangi iki kart uygundur?",
         "choices": [
-          "Öğretmeninden izin alıp uygun yere asmalıdır.",
-          "Başkasının resmini sökmelidir.",
-          "Resmi arkadaşının defterine yapıştırmalıdır."
+          "A ve B.",
+          "A ve C.",
+          "B ve C."
         ],
-        "correctAnswer": 0,
-        "explanation": "Ortak panoyu kullanırken izin istemek ve uygun yer seçmek hem çalışmasını hem başkalarının işlerini korur.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Asansör düğmesi teknolojik bir aracın özelliği; heykel yapımı bir sanat çalışması. Yağmur damlaları bilim konusudur.",
+        "image": "images/tests/g1-inquiry-sort-inquiries-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayatbilgisi_konu4_guvenli_hayat_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Soru başlıkları. Kart, Merak konusu. A, Yağmur damlaları. B, Asansör düğmesi. C, Heykel yapımı."
       }
     ]
   },
