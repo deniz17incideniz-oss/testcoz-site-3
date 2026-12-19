@@ -353,59 +353,62 @@
     "questions": [
       {
         "id": "T2-G1-TÜRK-ÇEVREM-01",
-        "question": "Cümlelerin sonuna hangi noktalama işareti konur?",
+        "question": "Bugün parkı gezmek isteyen çocuk yazılardan hangi kararı çıkarabilir?",
         "choices": [
-          "Virgül (,)",
-          "Soru İşareti (?)",
-          "Nokta (.)"
+          "Bugün hemen içeri girebilir.",
+          "Bugün giremez; giriş kapalı.",
+          "Yarın artık hiç açılmayacak."
         ],
-        "correctAnswer": 2,
-        "explanation": "Cümledeki vurgu, duraklama ve anlam özelliklerine göre uygun noktalama işaretleri Nokta (.) olmalıdır.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "A yazısı bugün bakım olduğunu ve kapının kapalı olduğunu söylüyor. B yazısı bakımın yarın biteceğini ekliyor.",
+        "image": "images/tests/g1-world-park-closed-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu3_yazim_noktalama_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Park girişindeki iki yazı. A: Bugün bakım var, giriş kapalı. B: Bakım yarın bitecek.."
       },
       {
         "id": "T2-G1-TÜRK-ÇEVREM-02",
-        "question": "Özel isimlere (insan, şehir, hayvan isimleri) gelen ekler hangi işaretle ayrılır?",
+        "question": "Hangi iki sözcüğün ortasındaki ü sesi aynıdır?",
         "choices": [
-          "Soru İşareti (?)",
-          "Kısa Çizgi (-)",
-          "Kesme İşareti (')"
+          "B ve C.",
+          "A ve C.",
+          "A ve B."
         ],
-        "correctAnswer": 2,
-        "explanation": "Zeynep'e veya Ankara'da örneklerinde olduğu gibi özel adlara gelen durum ekleri kesmeyle ayrılır. Soru işareti soru cümlesini bitirir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Süt ve düz sözcüklerinin ortasında ü var. Söz sözcüğünde ortadaki ses ö’dür.",
+        "image": "images/tests/g1-world-sound-middle-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu3_yazim_noktalama_3",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Sözcük dizisi. Kartlar soldan sağa: A: söz, B: süt, C: düz."
       },
       {
         "id": "T2-G1-TÜRK-ÇEVREM-03",
-        "question": "Hangi seçenekteki kelime özel isimdir ve her zaman büyük harfle başlamalıdır?",
+        "question": "Salı günü yeni kâğıt kullanmadan nasıl yazı yazıldı?",
         "choices": [
-          "Silgi",
-          "Kedi",
-          "Ankara"
+          "Kâğıdın yazılı yüzü silindi.",
+          "Pazartesi çiziminden vazgeçildi.",
+          "Aynı kâğıdın boş yüzü kullanıldı."
         ],
         "correctAnswer": 2,
-        "explanation": "Ankara belirli bir şehrin özel adıdır ve büyük harfle başlar. Silgi ve kedi ise tür adlarıdır.",
-        "image": null,
+        "explanation": "Pazartesi ön yüze çizilmiş, arka yüz boş bırakılmış. Salı günü kâğıt çevrilerek boş yüzüne yazılmış.",
+        "image": "images/tests/g1-world-paper-plan-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu3_yazim_noktalama_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Defterin iki günü. 1: Pazartesi: Ön yüze çizdim. Arka yüzü boş kaldı. 2: Salı: Kâğıdı çevirdim. Boş yüze bir not yazdım."
       },
       {
         "id": "T2-G1-TÜRK-ÇEVREM-04",
-        "question": "\"Bugün okula gidecek misin( )\" cümlesinin sonuna hangi noktalama işareti gelmelidir?",
+        "question": "Bir büyüğün okusun: “Pelin sokakta bir su birikintisi gördü. Arkadaşına ‘Bu yoldan değil, kuru kaldırımdan gidelim’ dedi.” Pelin önerisiyle neyi amaçlamış olabilir?",
         "choices": [
-          "Soru işareti (?)",
-          "Nokta (.)",
-          "Ünlem (!)"
+          "Daha çok suya basmayı.",
+          "Islanmadan yürümeyi.",
+          "Yeni bir birikinti yapmayı."
         ],
-        "correctAnswer": 0,
-        "explanation": "Cümledeki vurgu, duraklama ve anlam özelliklerine göre uygun noktalama işaretleri Soru işareti (?) olmalıdır.",
+        "correctAnswer": 1,
+        "explanation": "Pelin su olan yolu değil kuru kaldırımı seçiyor. Bu öneri, birikintiye basmadan yürümelerini sağlar.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu3_yazim_noktalama_5",
@@ -413,44 +416,46 @@
       },
       {
         "id": "T2-G1-TÜRK-ÇEVREM-05",
-        "question": "\"Eyvah, bardak kırıldı( )\" cümlesinin sonuna, korku ve heyecan bildirdiği için hangi işaret konmalıdır?",
+        "question": "Şiirdeki hışırtının kaynağını hangi dize açıklıyor?",
         "choices": [
-          "Virgül (,)",
-          "Nokta (.)",
-          "Ünlem (!)"
+          "“Yaprak yaprağa değdi.”",
+          "“Durdum sessizce çitin yanında.”",
+          "“Bir hışırtı duydum dallarda.”"
         ],
-        "correctAnswer": 2,
-        "explanation": "Eyvah sözü korku ve telaş bildirir. Güçlü duyguyu vurgulayan cümlenin sonunda ünlem kullanılır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Hışırtıyı duymak tek başına sesin nereden geldiğini söylemez. “Yaprak yaprağa değdi” dizesi sesin ipucunu veriyor.",
+        "image": "images/tests/g1-world-garden-listen-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu3_yazim_noktalama_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bir doğa şiiri. 1: Durdum sessizce çitin yanında, Bir hışırtı duydum dallarda. 2: Yaprak yaprağa değdi, Rüzgâr geçip gitti."
       },
       {
         "id": "T2-G1-TÜRK-ÇEVREM-06",
-        "question": "Satır sonuna sığmayan kelimeleri bölerken hecelerin arasına hangi işareti koyarız?",
+        "question": "Son kartı a ile değiştir. Harfleri sırayla okuyunca hangi sözcük olur?",
         "choices": [
-          "Kısa çizgi (-)",
-          "Kesme işareti (')",
-          "Nokta (.)"
+          "arı",
+          "arıa",
+          "ara"
         ],
-        "correctAnswer": 0,
-        "explanation": "Satır sonunda kelime hecesinden bölünür ve kalan bölümün sonraki satırda olduğunu kısa çizgi gösterir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Kartlarda a, r, ı var. Yalnız son kartı a yapınca a-r-a, yani ara olur.",
+        "image": "images/tests/g1-world-letter-difference-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu3_yazim_noktalama_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Son harfi bul. Kartlar soldan sağa: 1: a, 2: r, 3: ı."
       },
       {
         "id": "T2-G1-TÜRK-ÇEVREM-07",
-        "question": "\"Manavdan elma, armut ve çilek aldım.\"\nYukarıdaki cümlede meyvelerin isimlerini birbirinden ayırmak için hangi işaret kullanılmıştır?",
+        "question": "Bir büyüğün okusun: “Rüzgâr esince pencerenin yanındaki kâğıtlar uçtu. Deniz pencereyi kapatıp kâğıtları topladı.” Deniz pencereyi neden kapatmış olabilir?",
         "choices": [
-          "Nokta (.)",
-          "Virgül (,)",
-          "Soru İşareti (?)"
+          "Kâğıtları daha uzağa göndermek için.",
+          "Kâğıtların yeniden uçmasını önlemek için.",
+          "Dışarıda daha çok rüzgâr olması için."
         ],
         "correctAnswer": 1,
-        "explanation": "Elma ve armut arasındaki virgül, art arda sıralanan meyve adlarını ayırır. Sondaki nokta cümleyi bitirir.",
+        "explanation": "Açık pencereye yakın kâğıtlar rüzgârla uçuyor. Deniz, yeniden uçmalarını önlemek için pencereyi kapatmış olabilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu3_yazim_noktalama_8",
@@ -458,29 +463,30 @@
       },
       {
         "id": "T2-G1-TÜRK-ÇEVREM-08",
-        "question": "Aşağıdakilerden hangisinde kesme işaretinin kullanımı doğrudur?",
+        "question": "Günlükteki bilgilerden hangisini **çıkaramayız**?",
         "choices": [
-          "Zeyne'pin kalemi",
-          "Zeynep'in kalemi",
-          "Zeynepi'n kalemi"
+          "İzleri hangi hayvanın bıraktığını.",
+          "Yol kenarında su bulunduğunu.",
+          "Çamurda küçük izler görüldüğünü."
         ],
-        "correctAnswer": 1,
-        "explanation": "Özel adın tamamı Zeynep, ek ise -in'dir. Kesme bu ikisinin arasına konur: Zeynep'in.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Notta izler ve su görülmüş ama gözlemci hayvan görmemiş. İzlerin hangi hayvana ait olduğu yazmıyor.",
+        "image": "images/tests/g1-world-track-evidence-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu3_yazim_noktalama_9",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Yol günlüğü. 1: Çamurda küçük izler vardı. Yol kenarında da su vardı. 2: İzleri defterime çizdim. Hayvan görmedim."
       },
       {
         "id": "T2-G1-TÜRK-ÇEVREM-09",
-        "question": "Hangi cümlede noktalama işaretleri **yanlış** kullanılmıştır?",
+        "question": "“Ördek” ve “rüzgâr” sözcüklerini söyle. Hangi ses ikisinde de var?",
         "choices": [
-          "Kediler çok tatlı hayvanlardır?",
-          "Ali, topu bana atar mısın?",
-          "İmdat, düşüyorum!"
+          "ö",
+          "r",
+          "ü"
         ],
-        "correctAnswer": 0,
-        "explanation": "Soru cümlesi olmadığı için nokta konmalıydı.",
+        "correctAnswer": 1,
+        "explanation": "Ördek sözcüğünde ö’den sonra r gelir, rüzgâr sözcüğü r ile başlar. Ü yalnız rüzgârda, ö yalnız ördekte duyulur.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_turkce_konu3_yazim_noktalama_10",
@@ -488,18 +494,19 @@
       },
       {
         "id": "T2-G1-TÜRK-ÇEVREM-10",
-        "question": "“Ece, göldeki ördekleri gördü.” cümlesinde ördekler nerededir?",
+        "question": "Yolun kenarında bir salyangoz var. Çocuk iki kurala da uymak için ne yapmalı?",
         "choices": [
-          "Gölde",
-          "Evde",
-          "Okulda"
+          "Yoldan çıkıp salyangozu yanına almalı.",
+          "Yolun dışında salyangozun yanına gitmeli.",
+          "Yürüyüş yolunda durup salyangozu uzaktan izlemeli."
         ],
-        "correctAnswer": 0,
-        "explanation": "“Göldeki” sözü ördeklerin bulunduğu yeri belirtir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "A kuralı yolda kalmayı, B kuralı canlıyı uzaktan izlemeyi söylüyor. Doğru seçenek iki koşulu da karşılıyor.",
+        "image": "images/tests/g1-world-garden-two-rules-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Bahçe panosunda iki kural. A: Yürüyüş yolunda kal. B: Gördüğün canlıları uzaktan izle.."
       }
     ]
   },
