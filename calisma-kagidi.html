@@ -7,7 +7,7 @@
   <link rel="stylesheet" href="css/worksheet.css">
 </head>
 <body class="paper-app"><a class="skip-link" href="#sheet">İçeriğe geç</a>
-  <div class="paper-top"><a href="/index.html" class="brand">TestÇöz</a><a href="/ogren/index.html">Öğrenme Atölyesi</a><a href="/arama.html">Test ara</a></div><div class="paper-intro"><div><h1>Kendi çalışma kâğıdını hazırla!</h1><p>Konunu seç, önizle ve istediğin yerde çöz.</p></div><img alt="" width="160" height="112" src="/images/studio/paper.svg"></div><div class="paper-grid"><header class="toolbar">
+  <div class="paper-top"><a href="/index.html" class="brand">TestÇöz</a><a href="/ogren/index.html">Öğrenme Atölyesi</a><a href="/arama.html">Test ara</a></div><div class="paper-intro"><div><strong class="paper-kicker">Çalışma kâğıtları</strong><h1>Kendi çalışma kâğıdını hazırla!</h1><p>Farklı konuları birleştir. Kendi kâğıdını yazdır veya PDF olarak kaydet.</p></div><img alt="" width="160" height="112" src="/images/studio/paper.svg"></div><div class="paper-grid"><header class="toolbar">
     <div class="toolbar-inner">
 
 
@@ -30,7 +30,18 @@
 
 
     </div>
-  </header><div class="paper-preview" id="preview"><div class="preview-tools"><strong>A4 önizleme</strong><button type="button" id="printButton" disabled="">Yazdır / PDF olarak kaydet</button></div><p id="status" role="status" aria-live="polite"></p><div id="blank"><img alt="" width="160" height="112" src="/images/studio/paper.svg"><h2>Önce bir test seç</h2><p>“Testi göster” düğmesiyle soruları ve görselleri burada inceleyebilirsin.</p></div><main id="sheet" class="sheet" hidden="">
+  </header><div class="paper-preview" id="preview" tabindex="-1"><div class="preview-tools"><strong>A4 önizleme</strong><button type="button" id="printButton" disabled="">Yazdır / PDF olarak kaydet</button></div><div id="selectionSummary" aria-live="polite"></div><p id="status" role="status" aria-live="polite"></p><div id="blank">
+  <div class="demo-page" aria-label="Örnek çalışma kâğıdı">
+    <div><b>TestÇöz</b> <span>ÖRNEK</span></div>
+    <strong>Matematik · Kesirler</strong>
+    <p>Adım ........................... &nbsp; Tarih .............</p>
+    <hr>
+    <b>1. Şeridin kaçta kaçı boyalı?</b>
+    <div class="demo-strip" role="img" aria-label="Dört eş parçadan üçü boyalı"><i></i><i></i><i></i><i></i></div>
+    <p>A) 1/4   B) 2/4   C) 3/4</p>
+    <b>2. Şeridin yarısını boya.</b>
+    <div class="demo-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  </div><div class="demo-prompt"><h2>Önce bir test seç</h2><p>“Testi göster” düğmesiyle soruları ve görselleri burada inceleyebilirsin.</p></div></div><main id="sheet" class="sheet" hidden="">
     <header class="sheet-header">
       <p class="sheet-brand"><img src="/images/studio/paper.svg" width="40" height="28" alt="">TestÇöz · Çalışma kâğıdı</p>
       <h2 id="testTitle">Test yükleniyor</h2>

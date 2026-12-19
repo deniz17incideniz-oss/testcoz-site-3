@@ -108,6 +108,30 @@
   });
 
   questionLimit.oninput = () => extraTopics.querySelectorAll('input[type=number]').forEach(el => {el.placeholder = questionLimit.value;});
+  const form = document.getElementById('selector');
+  const summary = document.getElementById('selectionSummary');
+  function summarize() {
+    const base = questionLimit.value;
+    const entries = [[topicSelect.selectedOptions[0]?.text, base]];
+    for (const checkbox of extraTopics.querySelectorAll('input:checked')) {
+      entries.push([checkbox.parentElement.textContent, checkbox.closest('div').querySelector('input[type=number]').value || base]);
+    }
+    summary.replaceChildren();
+    const title = document.createElement('strong');
+    const valid = entries.every(([name,n]) => name && /^(?:[1-9]|10)$/.test(n));
+    title.textContent = valid
+      ? entries.length + ' konu · ' + entries.reduce((sum, [,n]) => sum + Number(n), 0) + ' soru'
+      : 'Soru sayısını kontrol et';
+    summary.append(title);
+    if (valid) for (const [name,n] of entries) {
+      const tag = document.createElement('span');
+      tag.textContent = name + ' × ' + n;
+      summary.append(tag);
+    }
+  }
+  form.addEventListener('input', summarize);
+  form.addEventListener('change', summarize);
+  summarize();
   const print = document.getElementById('printButton');
   document.getElementById('selector').addEventListener('input', event => {
     if (event.target.closest('.print-controls')) return;

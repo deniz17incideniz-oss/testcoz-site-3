@@ -43,7 +43,7 @@ const sets = {
     "9": [
       "g1-country-holiday-visit.svg",
       "Bayram ziyareti. Ada: Bayramınız kutlu olsun! Nisa: Teşekkür ederim..",
-      "Bayramınız kutlu olsun!",
+      "Bayram gelmiş, Nisa teşekkür etmiş.",
       "Ada bayram kutlaması yapıyor"
     ]
   },

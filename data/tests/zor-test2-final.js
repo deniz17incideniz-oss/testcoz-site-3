@@ -8522,14 +8522,14 @@
       },
       {
         "id": "T2-G2-INGI-FAMILY-05",
-        "question": "What colour is Ada’s grandfather’s hair on the chart?",
+        "question": "Look at Ada’s chart. Which sentence is true about her grandfather?",
         "choices": [
-          "Grey.",
-          "Black.",
-          "Blond."
+          "He has grey hair.",
+          "He has black hair.",
+          "He has blond hair."
         ],
         "correctAnswer": 0,
-        "explanation": "Grandfather satırında Grey yazıyor. Grey gri; black siyah, blond sarı saç demektir.",
+        "explanation": "Grandfather satırında Grey yazıyor. Grey gri; black siyah, blond sarı saç demektir. Bu yüzden dedesini “He has grey hair.” cümlesi anlatır.",
         "image": "images/tests/g2-family-describe-grandpa-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_ingilizce_konu4_house_vehicles_5",

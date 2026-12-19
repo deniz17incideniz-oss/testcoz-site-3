@@ -157,7 +157,7 @@ const sets = {
     "4": [
       "g2-family-describe-grandpa-zor-test-2.svg",
       "Ada’s family. Relation, Hair. Grandfather, Grey. Father, Black. Brother, Blond.",
-      "Grey.",
+      "He has grey hair.",
       "Grandfather satırında Grey yazıyor"
     ],
     "6": [

@@ -345,6 +345,7 @@
   }
 
   function initialize() {
+    document.getElementById("testPending")?.remove();
     renderBreadcrumb();
     if (!test || !grade || !subject || !topic || test.questions.length !== 10) {
       showUnavailable();

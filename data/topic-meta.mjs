@@ -96,6 +96,30 @@ function completeMeta(meta, topicName, classLevel, difficulty, subject) {
 }
 // These activities follow the second set's actual question sequence.
 const practiceNotes = {
+ '1-sinif-hayat-bilgisi-ailem-ve-toplum-zor-test-2': {
+  description:'Ece ile Can sofrayı kuruyor. Can bardakları dizmiş. Ece’nin işi peçeteleri koymak. Masada bardakları görünce iki iş de bitti sanabilir misin? Önce görevleri, sonra yapılanları tek tek karşılaştır.',
+  preparationTip:'Bir kâğıdı ortadan katla. Bir tarafa iki kişinin adını, diğer tarafa işlerini çiz. Bitmiş olan işin yanına bir yıldız koy.',
+  commonMistakes:['Görev listesinde bir işi görünce o işin yapıldığını düşünmek.','Aile ağacında iki adı doğru bulup sorunun kimden başladığını karıştırmak.'],
+  parentTip:'Bugün yapacağınız bir işi iki parçaya ayırın. Birini siz yapın. Çocuğunuz kalan işi nasıl fark ettiğini anlatsın.'
+ },
+ '1-sinif-hayat-bilgisi-ben-ve-okulum-zor-test-2': {
+  description:'Sınıfta tek bir kitap var. İki arkadaş aynı anda okumak istiyor. Biri “Önce sen oku, sonra ben alayım.” diyor. Bu öneri ikisine de nasıl yardımcı olur? Konuşma sırasıyla eşya paylaşımı arasındaki benzerliği düşün.',
+  preparationTip:'İki kalemi konuştur. Birinci kalem bir isteğini söylesin. İkinci kalem önce dinlesin, sonra ikisine de uygun bir çözüm önersin.',
+  commonMistakes:['Konuşmasını bitiren çocukla sıradaki çocuğu karıştırmak.','Arkadaşının ne hissettiğini dinlemeden onun yerine karar vermek.'],
+  parentTip:'Sırayla birer cümle söyleyerek kısa bir hikâye kurun. Her turda bir önceki konuşanın sözünü bitirmesini bekleyin.'
+ },
+ '2-sinif-ingilizce-family-life-zor-test-2': {
+  description:'Mina, “This is my dad. He has black hair.” diyor. Bir fotoğrafta Mina’nın babasını bulmak için önce “dad” kelimesine, sonra saç rengine bak. Aynı saç rengine sahip başka biri de olabilir.',
+  preparationTip:'Hayalî bir aile için üç kişi çiz. Her birinin saçını farklı renge boya. “Who is he?” sorusuna bir aile adıyla cevap ver.',
+  commonMistakes:['Kişinin saç rengini söyleyip ailede kim olduğunu atlamak.','“He” ve “she” sözcüklerini okurken kimin tanıtıldığını unutmak.'],
+  parentTip:'Bir resimdeki kişiyi gösterip “Is this your brother?” diye sorun. Çocuğunuzdan resme göre “Yes, he is.” veya “No, he isn’t.” demesini isteyin.'
+ },
+ '2-sinif-ingilizce-life-in-the-city-and-the-world-zor-test-2': {
+  description:'Bir sepette elma ile ekmek, diğerinde elma ile süt var. “An apple and milk” yazan alışveriş listesi hangi sepete uyuyor? Her iki sepette de elma bulunduğu için karar verirken ikinci ürüne bak.',
+  preparationTip:'Kahvaltı için bir yiyecek ve bir içecek çiz. İsimlerini İngilizce söyle ve araya “and” koyarak birleştir.',
+  commonMistakes:['Sepette tek bir ürünü bulunca listedeki diğerini kontrol etmemek.','“I don’t like” diyen kişinin yiyeceği sevdiğini sanmak.'],
+  parentTip:'Bir menüye iki yiyecek çizin. Çocuğunuz biri için “I like”, diğeri için “I don’t like” ile başlayan birer cümle kursun.'
+ },
  '1-sinif-ingilizce-animals-zor-test-2': {
   skills:['Hayvan adları','Hareketleri tanıma','İpuçlarını birleştirme'],
   description:'Bir tavşanla bir kurbağa zıplama yarışına girmiş. “It hops.” dersen hangisini anlattığını anlayabilir miyiz? İkisi de zıplar. “It has long ears.” ipucunu da duyunca uzun kulaklı tavşanı bulabilirsin.',
