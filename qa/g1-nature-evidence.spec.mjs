@@ -63,7 +63,7 @@ const sets = {
     "3": [
       "g1-nature-sorting-check.svg",
       "Atık kutuları. Kutu, Etiket, İçindekiler. A, Kâğıt, Defter. B, Metal, Kutu. C, Plastik, Cam şişe.",
-      "C",
+      "C’den cam şişeyi",
       "C kutusuna cam şişe konmuş ama etiketi Plastik"
     ],
     "4": [
@@ -87,7 +87,7 @@ const sets = {
     "9": [
       "g1-nature-after-rain.svg",
       "Yağmurdan sonra. Gözlem, Nerede?. Salyangoz, Taş yanında. Serçe, Ağaç dalında. Su birikintisi, Yol kenarında.",
-      "Serçe, ağaç dalında.",
+      "Kuş dalda, salyangoz taşın yanında.",
       "Serçe canlıdır ve ağaç dalında görülmüştür"
     ]
   },

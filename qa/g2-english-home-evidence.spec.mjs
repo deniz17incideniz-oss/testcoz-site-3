@@ -31,7 +31,7 @@ const sets = {
     "6": [
       "g2-home-bird-beak.svg",
       "The bird. A points to the beak; B to the wing; C to a foot; D to the body.",
-      "A",
+      "A then B",
       "A oku kuşun gagasını gösteriyor"
     ],
     "7": [
