@@ -693,44 +693,46 @@
     "questions": [
       {
         "id": "T2-G1-TÜRK-YETENE-01",
-        "question": "Efe resim çizmeyi seviyor, Duru şarkı söylemeyi seviyor. İkisi sınıfta birlikte bir gösteri hazırlayacak. Hangisi ikisinin de ilgisini kullanır?",
+        "question": "Defterde üç günün kaydını oku. Hangi gün prova sırasında arkadaşının önerisini uyguladı?",
         "choices": [
-          "Efe afiş çizer, Duru şarkı söyler.",
-          "İkisi de yalnız afiş çizer.",
-          "İkisi de yalnız şarkı söyler."
+          "Pazartesi.",
+          "Salı.",
+          "Çarşamba."
         ],
-        "correctAnswer": 0,
-        "explanation": "Efe’nin çizimi afişte, Duru’nun sesi şarkıda yer alır. Böylece ikisinin güçlü olduğu iş kullanılır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Salı günü öneriyi duydu. Çarşamba günü yazan “daha yavaş okudum” sözü öneriyi o gün uyguladığını gösterir.",
+        "image": "images/tests/g1-talent-practice-journal-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Üç prova günü. 1: Pazartesi: Şiiri okudum. Sözleri hızlı söyledim. 2: Salı: Ece “Yavaş oku” dedi. Öneriyi not ettim. 3: Çarşamba: Şiiri daha yavaş okudum."
       },
       {
         "id": "T2-G1-TÜRK-YETENE-02",
-        "question": "“İlk denemede düğmemi ilikleyemedim. Birkaç kez çalışınca başardım.” Bu sözleri söyleyen çocuk nasıl ilerlemiştir?",
+        "question": "Kukla oyununu izlemek isteyen öğrenci yalnız bahçedeki duyuruya bakarsa hangi bilgiyi öğrenemez?",
         "choices": [
-          "Başkasının düğmesini saklayarak",
-          "Deneyip çalışarak",
-          "Hiç denemeyerek"
+          "Kukla oyununun adını.",
+          "Kukla oyununun nerede olduğunu.",
+          "Şenliğin gününü."
         ],
         "correctAnswer": 1,
-        "explanation": "Çocuk tekrar denediğini ve sonra başardığını söylüyor. İlerlemeyi sağlayan çalışma ve denemedir.",
-        "image": null,
+        "explanation": "Bahçedeki duyuru oyunu ve günü söylüyor ama yer boş. Salon kartı bu eksik yeri tamamlıyor.",
+        "image": "images/tests/g1-talent-two-event-notices-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Aynı oyunun duyuruları. 1: Bahçede: Cuma Minik Kuklalar Oyunu 2: Salonda: Cuma Minik Kuklalar · Salon"
       },
       {
         "id": "T2-G1-TÜRK-YETENE-03",
-        "question": "Ela hızlı koşuyor ama yeni başladığı için henüz iyi ıslık çalamıyor. Ela hakkında hangisi doğrudur?",
+        "question": "“Suna ilk çizimini defterine koydu. Yeni çizimine onu açıp bakarak başladı.” Suna neden ilk çizimini açmış olabilir?",
         "choices": [
-          "Islık çalamadığı için koşamaz.",
-          "Herkes aynı şeyleri aynı hızla öğrenir.",
-          "Farklı becerilerde farklı düzeyde olabilir."
+          "İlk çizimden yararlanmak için.",
+          "Defterini kaybetmek için.",
+          "Yeni çizimini saklamak için."
         ],
-        "correctAnswer": 2,
-        "explanation": "Koşma ve ıslık ayrı becerilerdir. Birinde iyi olmak diğerini hemen yapabilmeyi gerektirmez.",
+        "correctAnswer": 0,
+        "explanation": "Yeni çizime başlarken eski çizimi açıyor. Önceden yaptığını hatırlayıp denemesine oradan devam etmiş olabilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -738,44 +740,46 @@
       },
       {
         "id": "T2-G1-TÜRK-YETENE-04",
-        "question": "Bir arkadaşımız “Ben de şiir yazmayı öğrenmek istiyorum.” diyor. Ona hangisini söylemek destekleyici olur?",
+        "question": "Çizim A ve B’de görünen değişikliği en doğru anlatan cümle hangisi?",
         "choices": [
-          "“Birlikte kısa bir şiir deneyelim.”",
-          "“Sen asla yazamazsın.”",
-          "“Kalemini saklamalısın.”"
+          "İkinci çizimde vapur kaldırılmış.",
+          "İkinci çizimde vapurun yanına bir kuş eklenmiş.",
+          "Her iki çizimde de iki vapur var."
         ],
-        "correctAnswer": 0,
-        "explanation": "Birlikte denemeyi önermek arkadaşın öğrenme isteğini destekler. Onu küçümsemek veya malzemesini saklamak yardımcı olmaz.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Vapur iki kartta da görünür. Kuş yalnız B’de vapurun yanında çizilmiştir.",
+        "image": "images/tests/g1-talent-vapur-added-bird-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Vapur çiziminin iki hâli. A: yalnız vapur. B: vapur ve sağında uçan kuş."
       },
       {
         "id": "T2-G1-TÜRK-YETENE-05",
-        "question": "Defne kâğıttan gemi yapmayı öğrendi. Arkadaşı adımları karıştırıyor. Defne yardım ederken ne yapabilir?",
+        "question": "İki kısa metinden hangisi bir işin nasıl yapıldığını adım adım anlatıyor?",
         "choices": [
-          "“Bunu bilmeliydin.” diyebilir.",
-          "Katlama adımlarını sırayla gösterebilir.",
-          "Arkadaşının kâğıdını yırtabilir."
+          "A, çünkü önce ve sonra yapılacakları söylüyor.",
+          "B, çünkü serginin yerini söylüyor.",
+          "İkisi de yer bildiriyor."
         ],
-        "correctAnswer": 1,
-        "explanation": "Bir işi öğrenirken sırayı görmek yararlıdır. Adımları gösteren yardım, arkadaşının yeniden denemesini sağlar.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "A’da kâğıdı önce katlama, sonra kenarını boyama var. B yalnız serginin yerini bildiriyor.",
+        "image": "images/tests/g1-talent-fold-or-location-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "İki atölye yazısı. A: Önce kâğıdı katla. Sonra kenarını boya. B: Atölye işleri salonda sergilenecek."
       },
       {
         "id": "T2-G1-TÜRK-YETENE-06",
-        "question": "“Kendim için küçük bir hedef koydum: Bu hafta bir sayfa okumak.” Burada hedef nedir?",
+        "question": "“Yapamadım” yerine “Henüz yapamadım” diyen çocuk sözlerine ne katıyor?",
         "choices": [
-          "Kitabı kaybetmek",
-          "Okuma saatini gizlemek",
-          "Bir sayfa okumak"
+          "Artık bir daha denemeyeceğini.",
+          "Başkasının yaptığını.",
+          "Bir daha deneyip öğrenebileceğini."
         ],
         "correctAnswer": 2,
-        "explanation": "Hedef cümlede açıkça bir sayfa okumaktır. Diğer davranışlar belirtilen amaçla ilgili değildir.",
+        "explanation": "Henüz, şu ana kadar anlamındadır. Bir daha denediğinde öğrenme ihtimalini açık bırakır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -783,44 +787,46 @@
       },
       {
         "id": "T2-G1-TÜRK-YETENE-07",
-        "question": "Arda top sürmeyi seviyor. Bugün topu istediği yere götüremedi. Hangi cümle gelişmesine yardım eder?",
+        "question": "Duyurulara göre hem ip kullanılan hem kâğıda yapıştırma yapılan etkinlik hangisi?",
         "choices": [
-          "“Daha sonra yeniden deneyebilirim.”",
-          "“Asla öğrenemem.”",
-          "“Topu başkasına atıp kaçayım.”"
+          "Desen Boyama.",
+          "İpli Kart.",
+          "Ritim Saati."
         ],
-        "correctAnswer": 0,
-        "explanation": "Tek başarısız deneme geleceği belirlemez. Yeniden denemek ve çalışmak beceriyi geliştirebilir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "İpli Kart satırında ip ve kâğıt birlikte yazıyor; ipin kâğıda yapıştırılacağı da belirtilmiş.",
+        "image": "images/tests/g1-talent-workshop-material-evidence-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Etkinlik kartları. 1: Desen Boyama Kâğıdı boya. 2: İpli Kart İpi kâğıda yapıştır. 3: Ritim Saati Tahta çubukla ritim tut."
       },
       {
         "id": "T2-G1-TÜRK-YETENE-08",
-        "question": "Sınıfta herkes yaptığı resmi gösteriyor. İpek’in resmi arkadaşının resminden farklı. Hangisi saygılı bir yorumdur?",
+        "question": "İlk karede ve son karede görülenlere bak. Araya hangi kare gelirse sıra anlamlı olur?",
         "choices": [
-          "“Resmini saklamalısın.”",
-          "“İkimiz farklı şeyler düşünmüşüz.”",
-          "“Benimki farklı, seninki kötü.”"
+          "Ece boyalı kâğıdı suya bırakıyor.",
+          "Ece deseni duvara asıp sonra baskı kalıbını boyuyor.",
+          "Ece boyalı kalıbı boş kâğıda bastırıyor."
         ],
-        "correctAnswer": 1,
-        "explanation": "Farklılık bir resmin kötü olduğunu göstermez. İki ayrı fikri kabul etmek arkadaşın emeğine saygıdır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Başta kalıp boyalı, kâğıt boş. Sonda kâğıtta desen var. Araya boyalı kalıbın kâğıda bastırıldığı adım uyar.",
+        "image": "images/tests/g1-talent-print-missing-step-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Baskıdaki boş adım. 1: Kalıpta boya var. Kâğıt boş. 2: Aradaki adım ? 3: Kâğıtta desen görünüyor."
       },
       {
         "id": "T2-G1-TÜRK-YETENE-09",
-        "question": "Bir çocuk “Önce şarkıyı dinledim, sonra ritmi ellerimle denedim.” diyor. Şarkıdan sonra ne yapmıştır?",
+        "question": "“Yel değdi, döndü çarkım. Renkler bir bir karıştı.” Bu iki dize için hangi başlık daha uygun?",
         "choices": [
-          "Kitabını okumuştur.",
-          "Şarkıyı hiç dinlememiştir.",
-          "Ritmi elleriyle denemiştir."
+          "Rüzgârla Dönen Çark.",
+          "Kayıp Boya Kutusu.",
+          "Duran Saat."
         ],
-        "correctAnswer": 2,
-        "explanation": "“Sonra” sözcüğü ikinci olayı gösterir. Dinlemenin ardından ritim denemesi gelir.",
+        "correctAnswer": 0,
+        "explanation": "Dizelerde yelin çarka değdiği ve çarkın döndüğü söyleniyor. Başlık bu iki ipucunu birleştiriyor.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -828,18 +834,19 @@
       },
       {
         "id": "T2-G1-TÜRK-YETENE-10",
-        "question": "Mina, yeni öğrendiği bir oyunun kurallarını küçük kardeşine anlatıyor. Kardeşi anlamayınca ne yapması uygundur?",
+        "question": "Sergi girişindeki iki kurala da uyan çocuk hangisi?",
         "choices": [
-          "Kuralları daha kısa cümlelerle yeniden açıklamak",
-          "Kardeşini dinlemeyi bırakmak",
-          "Oyunun bütün eşyalarını saklamak"
+          "Çizimlere dokunmadan bakıp sessizce dinleyen.",
+          "Çizime dokunup sessizce duran.",
+          "Yüksek sesle konuşup çizimlere dokunmayan."
         ],
         "correctAnswer": 0,
-        "explanation": "Kısa ve açık yönergeler, anlamadığı bölümü yeniden denemesine yardımcı olur.",
-        "image": null,
+        "explanation": "Tabelada çizimlere dokunmadan bakın ve anlatanı sessizce dinleyin yazıyor. Yalnız ilk çocuk iki kurala da uyuyor.",
+        "image": "images/tests/g1-talent-exhibit-guidelines-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Sergi girişinde. Çizimlere dokunmadan bakın. Anlatanı sessizce dinleyin.."
       }
     ]
   },
