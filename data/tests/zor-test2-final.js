@@ -2937,44 +2937,46 @@
     "questions": [
       {
         "id": "T2-G1-HAYA-AILEMV-01",
-        "question": "Sabah uyanınca güne enerjik başlamak için yapmamız gereken en önemli öğün hangisidir?",
+        "question": "Yetişkinle yaya geçidindesin. Görseldeki araç geçide yaklaşıyor. Ne yapmalısın?",
         "choices": [
-          "Akşam yemeği",
-          "Öğle yemeği",
-          "Kahvaltı"
+          "Kaldırımda güvenli geçişi beklemeliyim.",
+          "Hemen karşıya koşmalıyım.",
+          "Aracın önüne yürümeliyim."
         ],
-        "correctAnswer": 2,
-        "explanation": "Kahvaltı sabah yapılan ilk ana öğündür. Güne başlarken düzenli ve çeşitli beslenmeye yardım eder.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Araç geçide doğru yaklaşıyor. Yetişkinle kaldırımda bekler, trafik durumu güvenli olduğunda karşıya geçeriz.",
+        "image": "images/tests/g1-safety-approaching-car-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu3_saglik_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Yaya geçidi. Yaya geçidinin solunda sağa doğru yaklaşan araç var. İki yanda kaldırım, ortada beyaz yaya geçidi."
       },
       {
         "id": "T2-G1-HAYA-AILEMV-02",
-        "question": "Aşağıdaki yiyeceklerden hangisini sürekli yemek sağlığımızı **bozabilir**?",
+        "question": "Can sarılmak istemediğini söyledi. Ali ne yapmalı?",
         "choices": [
-          "Taze meyveler",
-          "Süt ve yoğurt",
-          "Cips ve şekerli içecekler"
+          "Can’ı sarılmaya zorlamalı.",
+          "Can’ın kararına saygı duymalı.",
+          "Can’a kızmalı."
         ],
-        "correctAnswer": 2,
-        "explanation": "Cips ve şekerli içecekleri sürekli seçmek dengeli beslenmenin yerini alamaz. Taze meyve, süt ve yoğurt daha çeşitli beslenmenin parçalarıdır.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Can “Hayır, istemiyorum” diyor. Bir arkadaşımız hayır dediğinde kararına ve kişisel alanına saygı gösteririz.",
+        "image": "images/tests/g1-safety-respect-the-answer-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu3_saglik_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Kişisel alan. Ali: Sarılabilir miyim? Can: Hayır, istemiyorum.."
       },
       {
         "id": "T2-G1-HAYA-AILEMV-03",
-        "question": "Vücudumuzu temiz tutmak için hangi davranış uygundur?",
+        "question": "Bir tanıdığın, seni rahatsız eden bir davranışı sır tutmanı istiyor. Ne yapabilirsin?",
         "choices": [
-          "Banyo yapmalıyız",
-          "Sadece ellerimizi yıkamalıyız",
-          "Dişlerimizi fırçalamalıyız"
+          "Bunu herkesten saklamalıyım.",
+          "Rahatsız olsam da kabul etmeliyim.",
+          "Güvendiğim bir yetişkine anlatabilirim."
         ],
-        "correctAnswer": 0,
-        "explanation": "Banyo yapmak vücudun temizliğine yardım eder. Ne zaman yıkanacağı kişiye, etkinliğe ve gereksinime göre değişir; sabit bir haftalık sayı gerekmez.",
+        "correctAnswer": 2,
+        "explanation": "Rahatsız olduğumuz bir davranışı sır tutmak zorunda değiliz. Güvendiğimiz bir yetişkine anlatıp yardım isteyebiliriz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu3_saglik_3",
@@ -2982,44 +2984,46 @@
       },
       {
         "id": "T2-G1-HAYA-AILEMV-04",
-        "question": "Dışarıda oyun oynadıktan veya tuvaleti kullandıktan sonra ilk olarak ne yapmalıyız?",
+        "question": "Ellerini sabunla yıkayan öğrenci çizelgede sırada ne yapmalı?",
         "choices": [
-          "Hemen yemeğe oturmalıyız.",
-          "Ellerimizi su ve sabunla güzelce yıkamalıyız.",
-          "Kıyafetlerimizi değiştirmeliyiz."
+          "Suyla durulamalı.",
+          "Yeniden ilk adıma dönmeli.",
+          "Kirli bir yüzeye dokunmalı."
         ],
-        "correctAnswer": 1,
-        "explanation": "Oyun ve tuvalet sonrasında eller kirlenebilir. Su ve sabunla yıkamak elleri temizlemek için uygun adımdır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Listede sabunla yıkamak ikinci, durulamak üçüncü adım. Suyla durulayıp sonra ellerimizi kurularız.",
+        "image": "images/tests/g1-safety-personal-cleaning-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu3_saglik_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bakım sırası. Sıra, Yapılacak iş. 1, Ellerini ıslat. 2, Sabunla yıka. 3, Durula. 4, Kurula."
       },
       {
         "id": "T2-G1-HAYA-AILEMV-05",
-        "question": "Aşağıdaki eşyalardan hangisi **kişisel** bakım eşyasıdır ve başkalarıyla paylaşılmamalıdır?",
+        "question": "Gerçek bir acil durumda güvenli bir yerden yetişkinle yardım isteyeceğiz. Karttaki numara kaçtır?",
         "choices": [
-          "Hikaye kitabı",
-          "Oyuncak bebek",
-          "Diş fırçası"
+          "110",
+          "112",
+          "123"
         ],
-        "correctAnswer": 2,
-        "explanation": "Diş fırçası ağızla temas eden kişisel bakım eşyasıdır. Başkalarıyla ortak kullanılmaz.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Kartta 112 yazıyor. Türkiye’de acil yardım için 112 aranır. Bu numarayı oyun veya şaka için aramayız.",
+        "image": "images/tests/g1-safety-emergency-number-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu3_saglik_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Yardım kartı. Kartta 112 Acil çağrı ve Gerçek acil durumlar için yazıyor."
       },
       {
         "id": "T2-G1-HAYA-AILEMV-06",
-        "question": "Hasta olduğumuzda bizi kim muayene eder ve bize ilaç yazar?",
+        "question": "Araca binen çocuk yolculuk başlamadan önce ne yapmalı?",
         "choices": [
-          "Doktor",
-          "Polis",
-          "Öğretmen"
+          "Koltukta ayağa kalkmalı.",
+          "Camdan dışarı sarkmalı.",
+          "Bir yetişkinle uygun çocuk koltuğu ve kemerini kullanmalı."
         ],
-        "correctAnswer": 0,
-        "explanation": "Hastalıkta doktor muayene eder. İlaç gerektiğinde uygun tedaviyi sağlık çalışanı belirler.",
+        "correctAnswer": 2,
+        "explanation": "Yolculuktan önce yetişkin, yaşa ve bedene uygun çocuk koltuğu veya güvenlik sistemini kontrol eder. Kemerimizi takarız.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu3_saglik_6",
@@ -3027,44 +3031,46 @@
       },
       {
         "id": "T2-G1-HAYA-AILEMV-07",
-        "question": "Meyve ve sebzeleri yemeden önce neden bol su ile yıkamalıyız?",
+        "question": "Çocuğun yalnız kendi kullanması gereken diş bakım eşyası hangi kartta?",
         "choices": [
-          "Daha parlak görünmeleri için",
-          "Üzerlerindeki toz ve mikroplardan temizlemek için",
-          "Daha yumuşak olmaları için"
+          "B",
+          "A",
+          "C"
         ],
-        "correctAnswer": 1,
-        "explanation": "Meyve ve sebzeyi akan su altında yıkamak yüzeydeki kir ve kalıntıları uzaklaştırmaya yardım eder.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "B kartında diş fırçası var. Herkes kendi diş fırçasını kullanır; başkasının fırçasını paylaşmayız.",
+        "image": "images/tests/g1-safety-personal-care-pictures-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu3_saglik_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Kişisel bakım. A: kitap. B: diş fırçası. C: top."
       },
       {
         "id": "T2-G1-HAYA-AILEMV-08",
-        "question": "Soğuk havada dışarı çıkarken ısınmamıza yardımcı olacak giysi seçimi hangisidir?",
+        "question": "Tabloya göre hem düzenli uyuyan hem hareket eden öğrenci kimdir?",
         "choices": [
-          "İnce tişört ve şortla",
-          "Kalın mont, atkı ve bereyle",
-          "Sadece bir kazakla"
+          "Can",
+          "Ada",
+          "Ece"
         ],
         "correctAnswer": 1,
-        "explanation": "Soğuk havaya uygun katmanlı giysiler vücut ısısını korumaya yardımcı olur. Giysi seçimi tek başına hastalığı kesin olarak önlemez.",
-        "image": null,
+        "explanation": "Ada’nın Uyku sütununda Düzenli, Hareket sütununda Var yazıyor. Ece’nin uykusu düzensiz, Can’ın hareketi yok.",
+        "image": "images/tests/g1-safety-daily-routines-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu3_saglik_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Günlük alışkanlık. Öğrenci, Uyku, Hareket. Ada, Düzenli, Var. Ece, Düzensiz, Var. Can, Düzenli, Yok."
       },
       {
         "id": "T2-G1-HAYA-AILEMV-09",
-        "question": "Günlük yaşamımızda dinlenmek için hangi uyku alışkanlığı uygundur?",
+        "question": "Bir arkadaşın düştüğünde canının çok acıdığını söylüyor. Ne yapman uygun olur?",
         "choices": [
-          "Düzenli ve erken uyuyarak uykumuzu almalıyız.",
-          "Gece çok geç yatıp az uyumalıyız.",
-          "Sadece gündüzleri uyumalıyız."
+          "Onu hemen ayağa çekmek.",
+          "Onunla alay etmek.",
+          "Yakındaki öğretmenden yardım istemek."
         ],
-        "correctAnswer": 0,
-        "explanation": "Düzenli uyku ve yeterli dinlenme günlük yaşamı destekler. Soru kesin bir saat sayısı vermediği için düzenli uyku alışkanlığı seçilir.",
+        "correctAnswer": 2,
+        "explanation": "Arkadaşımızın canı acıyorsa öğretmene haber veririz. Onu zorla hareket ettirmeden uygun yardım gelmesini sağlarız.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu3_saglik_9",
@@ -3072,18 +3078,19 @@
       },
       {
         "id": "T2-G1-HAYA-AILEMV-10",
-        "question": "Kalsiyum içeren içeceklerden hangisi seçeneklerde yer alır?",
+        "question": "Konuşmaya göre Can hangi davranışı öneriyor?",
         "choices": [
-          "Çay",
-          "Gazoz",
-          "Süt"
+          "Kırık cama yaklaşmadan öğretmene haber vermeyi.",
+          "Kırık camı elleriyle toplamayı.",
+          "Camla oyun oynamayı."
         ],
-        "correctAnswer": 2,
-        "explanation": "Süt, kalsiyum içeren içeceklerden biridir. Çay ve gazoz bu seçenekler arasında aynı nedenle seçilmez; dengeli beslenmede tek bir içeceği aşırı tüketmek gerekmez.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Can yaklaşmadan öğretmene söylemeyi öneriyor. Kırık cama dokunmadan yetişkinlerden yardım istemek güvenli bir davranıştır.",
+        "image": "images/tests/g1-safety-safe-help-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_1_sinif_hayat_konu3_saglik_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Güvenli yardım. Ada: Yerde kırık cam var. Can: Yaklaşmadan öğretmene söyleyelim.."
       }
     ]
   },
