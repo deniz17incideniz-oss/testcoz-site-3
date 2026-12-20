@@ -5007,44 +5007,46 @@
     "questions": [
       {
         "id": "T2-G2-TÜRK-DOĞADA-01",
-        "question": "( ) Yaşasın, yarın tatil başlıyor ( )\nYukarıdaki cümlede yay ayraçla gösterilen yerlere sırasıyla hangi noktalama işaretleri gelmelidir?",
+        "question": "Görev çizelgesinde bir gün önce resim çizildi, ertesi gün yapraklar gruplandı. Bu iki işe dayanarak sıradaki gün ne yapılmalı?",
         "choices": [
-          "(,) (,) (.)",
-          "(.) (,) (!)",
-          "(,) (;) (.)"
+          "Görevi bırakıp yeni yapraklar çizilmeli.",
+          "Ayrılan yapraklarla ilgili sonuç bir cümleyle yazılmalı.",
+          "Yapraklar bu kez renklerine göre yeniden ayrılmalı."
         ],
-        "correctAnswer": 0,
-        "explanation": "Eş görevli kelimeler arasına virgül, cümle sonuna nokta konur.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "İlk iki görev Pazartesi ve Salı gününe ait. Çarşamba satırında gözlem sonucunu bir cümleyle yazmak isteniyor.",
+        "image": "images/tests/g2-nature-drop-spot-example-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_turkce_konu3_yazim_noktalama_3",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bahçe görev çizelgesi. 1: Pazartesi: Yaprakları resimle göster. 2: Salı: Yaprakları biçimine göre ayır. 3: Çarşamba: Sonucunu bir cümleyle yaz."
       },
       {
         "id": "T2-G2-TÜRK-DOĞADA-02",
-        "question": "Aşağıdaki cümlelerin hangisinin sonuna **soru işareti (?)** konulmalıdır?",
+        "question": "Gölet çizimlerine hangi ortak açıklama bir neden uydurmadan değişimi anlatır?",
         "choices": [
-          "Kalemimi sen mi aldın",
-          "Yarın okulda hangi derslerin olduğunu unuttum",
-          "O kadar yoruldum ki hemen uyuyacağım"
+          "Çocuklar yem attığı için iki ördek daha geldi.",
+          "Ördeklerin hepsi göletten ayrıldı.",
+          "Sonraki çizimde gölet kenarında daha çok ördek görülüyor."
         ],
-        "correctAnswer": 0,
-        "explanation": "‘Sen mi aldın’ doğrudan soru sorar ve yanıt bekler. ‘Unuttum’ ile biten cümle ise bir durumu bildirir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Önceki çizimde bir, sonrakinde üç ördek var. Çizim sayıdaki değişimi gösteriyor, değişimin nedenini söylemiyor.",
+        "image": "images/tests/g2-nature-pond-two-moments-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_turkce_konu3_yazim_noktalama_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Gölet kenarında iki görüntü. Önce gölet kenarında bir ördek, sonra aynı yerde üç ördek görülüyor."
       },
       {
         "id": "T2-G2-TÜRK-DOĞADA-03",
-        "question": "Özel isimlere getirilen ekler kesme işareti (') ile ayrılır. Ancak bazı ekler ayrılmaz. Buna göre hangi cümlede kesme işaretinin kullanımı **doğrudur**?",
+        "question": "“Nehir evinin kapısı önünde küçük bir dal vardı. Tam geçecekken durup dalı yolun kenarına aldı. Ardından ‘Artık kimsenin ayağı takılmaz,’ dedi.” Nehir’in davranışını en iyi açıklayan seçenek hangisi?",
         "choices": [
-          "Ahmet'ler akşam bize yemeğe gelecek.",
-          "Ankaralı'lar bu yemeği çok sever.",
-          "Türkiye'nin en büyük gölü Van Gölü'dür."
+          "Geçenlerin dala takılmasını önlemek istedi.",
+          "Dalın üzerine basıp ses çıkarmak istedi.",
+          "Dalın rüzgârla nereye gideceğini izlemek istedi."
         ],
-        "correctAnswer": 2,
-        "explanation": "\"-ler, -lar, -lı\" gibi yapım ve çoğul ekleri ayrılmaz.",
+        "correctAnswer": 0,
+        "explanation": "Nehir dalı yolun dışına aldı. Son sözleri, dalı taşımasının geçişi daha güvenli yapmak için olduğunu gösteriyor.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_turkce_konu3_yazim_noktalama_5",
@@ -5052,44 +5054,46 @@
       },
       {
         "id": "T2-G2-TÜRK-DOĞADA-04",
-        "question": "Satır sonuna sığmayan kelimeler hecelenerek ayrılır. Hangi kelime satır sonunda **yanlış** ayrılmıştır?",
+        "question": "İki rüzgâr notunda önceki durumu koruyup sonraki değişimi de belirten cümle hangisi?",
         "choices": [
-          "ilko-",
-          "ar-",
-          "t-"
+          "Şerit rüzgâr başlamadan önce de yana uzanıyordu.",
+          "Önce şerit aşağı sarkıyordu, rüzgâr başlayınca yana uzandı.",
+          "Rüzgâr durunca şerit yana uzandı."
         ],
-        "correctAnswer": 2,
-        "explanation": "Tren kelimesi tek hecelidir ve satır sonunda ayrılamaz.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "A ilk durumu aşağı sarkma olarak veriyor. B’de yana uzanma rüzgâr başladığında gerçekleşiyor. Doğru cümle her iki aşamayı koruyor.",
+        "image": "images/tests/g2-nature-relay-wind-notes-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_turkce_konu3_yazim_noktalama_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Rüzgâr için iki not. A: Şerit önce aşağı doğru sarkıyordu. B: Rüzgâr başlayınca şerit yana uzandı."
       },
       {
         "id": "T2-G2-TÜRK-DOĞADA-05",
-        "question": "\"Eyvah, yemeği ocakta yaktım\" cümlesinin sonuna hangi noktalama işareti gelmelidir?",
+        "question": "Göletle ilgili soru hangi notta hem soru eki ayrı yazılmış hem de cümle doğru işaretle bitirilmiş?",
         "choices": [
-          "Soru işareti (?)",
-          "Nokta (.)",
-          "Ünlem işareti (!)"
+          "A notunda.",
+          "B notunda.",
+          "C notunda."
         ],
-        "correctAnswer": 2,
-        "explanation": "Cümledeki vurgu, duraklama ve anlam özelliklerine göre uygun noktalama işaretleri Ünlem işareti (!) olmalıdır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "A’da “mı” önceki sözcükten ayrı yazılmış ve cümlenin sonuna soru işareti konmuş. B’de “mı” bitişik, C’de sonda nokta var.",
+        "image": "images/tests/g2-nature-question-particle-sign-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_turkce_konu3_yazim_noktalama_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Gezide üç soru notu. A: Gölette su var mı?  B: Gölette su varmı?  C: Gölette su var mı. "
       },
       {
         "id": "T2-G2-TÜRK-DOĞADA-06",
-        "question": "Ayların ve günlerin isimleri sadece belirli bir tarih bildiriyorsa büyük harfle başlar. Hangi cümlede bu kurala **uyulmamıştır**?",
+        "question": "“Ağaçların arasındaki yol bir şerit gibi uzanıyordu. Toprak yolun iki yanında da kısa otlar vardı.” İlk cümle yola ilişkin hangi görüntüyü kuruyor?",
         "choices": [
-          "Okullar 15 Eylül'de açılacak.",
-          "Her yıl Nisan ayında köye gideriz.",
-          "Kardeşim 2015 yılının mayıs ayında doğdu."
+          "Yolun her noktasının aynı renkte olduğunu.",
+          "Yolun uzun ve şerit biçiminde göründüğünü.",
+          "Yolun üzerinde şerit adı verilen bir araç olduğunu."
         ],
         "correctAnswer": 1,
-        "explanation": "Belirli bir sayı/tarih olmadığı için \"nisan\" küçük harfle başlamalıdır.",
+        "explanation": "“Şerit gibi” sözleri yolun görünüşünü anlatan bir benzetme. Yola gerçek bir şerit konduğunu veya rengiyle ilgili bir ayrıntıyı söylemiyor.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_turkce_konu3_yazim_noktalama_9",
@@ -5097,44 +5101,46 @@
       },
       {
         "id": "T2-G2-TÜRK-DOĞADA-07",
-        "question": "Sıra bildiren sayıların sonuna nokta (.) konur. Aşağıdakilerin hangisinde noktanın bu görevine (ıncı, inci) uygun bir kullanım vardır?",
+        "question": "Baran, “Yağmur yağarsa anlatım iptal olur” diye düşündü. Afişteki hangi bilgi düşüncesini düzeltir?",
         "choices": [
-          "Dr. Ayşe Hanım hastaları muayene etti.",
-          "Ali, koşu yarışında 1. oldu.",
-          "Marketten 2. kg elma aldım."
+          "Etkinlik Perşembe günü.",
+          "Anlatım kütüphanede yapılacak.",
+          "Yağmur yağsa da anlatım yapılacak."
         ],
-        "correctAnswer": 1,
-        "explanation": "‘1. oldu’ ifadesi ‘birinci oldu’ diye okunur. Doktor kısaltmasındaki nokta sıra bildirmez; 2 kg miktarına sıra noktası konmaz.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Afişte yağmur yağsa da anlatımın yapılacağı açıkça yazıyor. Yer ve gün bilgisi tek başına iptal konusunda bir şey söylemez.",
+        "image": "images/tests/g2-nature-seedling-talk-details-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_turkce_konu3_yazim_noktalama_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Fidan anlatımı. Gün: Perşembe Yer: Kütüphane Yağmur yağsa da yapılacak.."
       },
       {
         "id": "T2-G2-TÜRK-DOĞADA-08",
-        "question": "“Rüzgâr esince kuru yapraklar savruldu.” cümlesinde yapraklar neden savrulmuştur?",
+        "question": "İki ses notu için hangisi yazılana en uygun sonuç?",
         "choices": [
-          "Rüzgâr estiği için",
-          "Yağmur yağdığı için",
-          "Güneş battığı için"
+          "Çocuk kuş sesini her iki yerden de duymuş.",
+          "Çocuk sesi kapıya yaklaşınca duymuş, koridorun sonunda duymamış.",
+          "Çocuk kuşun nerede durduğunu iki yerden de görmüş."
         ],
-        "correctAnswer": 0,
-        "explanation": "“Esince” sözü yaprakların savrulmasının nedenini verir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "A’da kapıya yaklaşınca ses duyuluyor. B’de koridorun sonunda ses gelmediği yazıyor. Notlarda çocuğun kuşu gördüğü bilgisi yok.",
+        "image": "images/tests/g2-nature-use-of-near-and-far-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Sesin duyulduğu iki yer. A: Kapıya yaklaşınca kuş sesini duydum. B: Koridorun sonunda kuş sesi gelmiyordu."
       },
       {
         "id": "T2-G2-TÜRK-DOĞADA-09",
-        "question": "“Yağmur dindi, çocuklar bahçeye çıktı.” Olayların doğru sırası hangisidir?",
+        "question": "“Bilge tabelaya ‘Patikayı temiz tutalım’ yazdı. Bora ise ‘Daha açık bir örnek verelim’ dedi.” Tabelaya eklenebilecek, aynı amaca uygun en açık cümle hangisi?",
         "choices": [
-          "İki olay aynı anda oldu.",
-          "Önce yağmur dindi, sonra çocuklar çıktı.",
-          "Önce çocuklar çıktı, sonra yağmur dindi."
+          "“Sandviç kâğıtlarını çıkıştaki kutuya atalım.”",
+          "“Yolun iki yanında ne var?”",
+          "“Patika sabah gölgede kaldı.”"
         ],
-        "correctAnswer": 1,
-        "explanation": "Cümlede virgülden önce yağmurun dinmesi, sonra çocukların çıkması anlatılır.",
+        "correctAnswer": 0,
+        "explanation": "Bilge’nin sözü yolu temiz bırakmaya çağırıyor. Kâğıtları nereye atacağını söylemek bu çağrıyı somut bir davranışa dönüştürüyor.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -5142,18 +5148,19 @@
       },
       {
         "id": "T2-G2-TÜRK-DOĞADA-10",
-        "question": "“Toprak ıslandı, ardından küçük bir filiz göründü.” Cümlede görülen değişim hangisidir?",
+        "question": "Öğrenci, “Bugün dünkünden daha fazla türde kuş gördüm” yazıyor. Defter bu cümleyi nasıl destekliyor?",
         "choices": [
-          "Toprağın kuruması",
-          "Yaprakların dökülmesi",
-          "Filizin ortaya çıkması"
+          "Her iki günde yalnızca serçe görülmüş.",
+          "Bugün kuş sayısı üçe çıkmış.",
+          "Sayı aynı kalmış ama bugün hem serçe hem güvercin görülmüş."
         ],
         "correctAnswer": 2,
-        "explanation": "“Ardından” sözü ikinci olayı tanıtır; ikinci olay filizin görünmesidir.",
-        "image": null,
+        "explanation": "Dün iki serçe, bugün bir serçe ve bir güvercin var. Toplam kuş sayısı iki; kayıtta adı geçen kuş türü bugün daha fazla.",
+        "image": "images/tests/g2-nature-review-clues-table-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Gözlem defterinden. A: Dün: Sınıf penceresine iki serçe kondu. B: Bugün: Bir serçe ile bir güvercin kondu."
       }
     ]
   },
