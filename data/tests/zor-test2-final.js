@@ -5517,44 +5517,46 @@
     "questions": [
       {
         "id": "T2-G2-TÜRK-MUCITÇ-01",
-        "question": "Eren, yağmurda ıslanan çantasını görünce su geçirmeyen bir kılıf tasarladı. Bu cümlede tasarımın yapılma nedeni nedir?",
+        "question": "Gizem iki parçayı birbirine tutturmak istiyor. Amacına uygun çekmece hangisi?",
         "choices": [
-          "Çantanın yağmurda ıslanması",
-          "Kılıfın renginin beğenilmesi",
-          "Çantanın çok ağır olması"
+          "A; içinde yalnızca tutturmaya yarayan ip var.",
+          "B; ip ve bant bağlayan malzemeler olarak burada.",
+          "A ve B; ikisinde de yalnızca kâğıt örneği var."
         ],
-        "correctAnswer": 0,
-        "explanation": "Çantanın ıslanması sorunu, kılıf tasarlamasına neden olmuştur.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "B etiketi bağlayan malzemeler arasında ip ve bandı sayıyor. A, karton ile kâğıdı düz parçalar olarak gruplandırıyor.",
+        "image": "images/tests/g2-invent-choose-labeled-parts-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "İki malzeme çekmecesi. A: Düz parçalar: karton ve kâğıt. B: Bağlayanlar: ip ve bant."
       },
       {
         "id": "T2-G2-TÜRK-MUCITÇ-02",
-        "question": "Ece oyuncak arabasının tekerleği dönmeyince nedenini anlamak için önce ne yapmalıdır?",
+        "question": "Sınıfta ses olmadan okunabilen bir uyarı göstermek istiyoruz. Hangi çizim bu amaca uyar?",
         "choices": [
-          "Tekerleği dikkatlice incelemek",
-          "Arabayı hemen atmak",
-          "Sorunu görmezden gelmek"
+          "A; çizimde ses çıkarmayan bir zil gösteriliyor.",
+          "A; zil çalınca uyarının yazısı okunuyor.",
+          "B; ekran yazılı uyarıyı gösterebilir."
         ],
-        "correctAnswer": 0,
-        "explanation": "Sorunu çözmek için önce tekerleğin nasıl takıldığını gözlemek gerekir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "B’de üzerinde yazı satırları olan bir ekran var. A’daki zilde ise ses çizgileri bulunuyor; o araç duyarak fark edilir.",
+        "image": "images/tests/g2-invent-bell-or-screen-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Masadaki iki araç. A · Sesli uyarı: yanında ses çizgileri olan bir zil. B · Yazılı uyarı: üzerinde çizgi satırları bulunan bir ekran."
       },
       {
         "id": "T2-G2-TÜRK-MUCITÇ-03",
-        "question": "“Mert denedi, hata yaptı, yeniden denedi.” Bu olayın ana düşüncesi hangisidir?",
+        "question": "“Dökülen suyu bir bezle sildim. Bez ıslandı ama masa kurudu.” Bu cümlede karşıt durumları söyleyen sözcükler hangileridir?",
         "choices": [
-          "Denemek gereksizdir.",
-          "Hatalardan öğrenip tekrar deneyebiliriz.",
-          "Hata yapan asla başaramaz."
+          "Islanmak ve kurumak.",
+          "Dökülmek ve silmek.",
+          "Bez ve masa."
         ],
-        "correctAnswer": 1,
-        "explanation": "Mert hatadan sonra vazgeçmeyip yeni deneme yapmıştır.",
+        "correctAnswer": 0,
+        "explanation": "Bez suyu alınca ıslanıyor, masa ise sudan kurtulup kuruyor. Islanmak ile kurumak karşıt değişimleri anlatıyor.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -5562,44 +5564,46 @@
       },
       {
         "id": "T2-G2-TÜRK-MUCITÇ-04",
-        "question": "Bir çocuk kağıt uçağının neden kısa uçtuğunu merak ediyor. Hangi soru araştırmaya uygundur?",
+        "question": "İki not birlikte okunduğunda kulakçığın niçin eklendiği nasıl anlaşılır?",
         "choices": [
-          "Uçağın adı en güzel mi?",
-          "Herkes beni seviyor mu?",
-          "Kanatları değiştirirsem uçuş değişir mi?"
+          "Birinci not açma sorununu, ikinci not bu soruna yapılan düzeltmeyi anlatıyor.",
+          "İkinci not kutunun rengini, birinci not da rengin nedenini anlatıyor.",
+          "İki not da kapağın ilk andan beri kolayca açıldığını söylüyor."
         ],
-        "correctAnswer": 2,
-        "explanation": "Kanat biçimi değiştirilip uçuş gözlenebilir; bu araştırılabilir bir sorudur.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Birinci notta kutu açılmıyor. İkinci notta kulakçık ekleniyor ve kapak açılıyor. Bu sıra, yeni parçanın açmayı kolaylaştırmak için eklendiğini gösteriyor.",
+        "image": "images/tests/g2-invent-revision-tells-purpose-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "İki tasarım notu. 1: Kutu açılmıyordu.  2: Köşeye bir kulakçık ekledim; kapağı açtım."
       },
       {
         "id": "T2-G2-TÜRK-MUCITÇ-05",
-        "question": "“Ali önce çizim yaptı, sonra modelini kurdu.” Ali modeli kurmadan önce ne yaptı?",
+        "question": "Görevliye sorulacak hangi not hem büyük harfle başlıyor hem soru işaretiyle bitiyor?",
         "choices": [
-          "Çizim yaptı.",
-          "Modeli kırdı.",
-          "Sonucu yazdı."
+          "A notu.",
+          "C notu.",
+          "B notu."
         ],
-        "correctAnswer": 0,
-        "explanation": "“Önce” sözü çizimin model kurmadan önce yapıldığını gösterir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "B’de “Bu” büyük harfle başlıyor ve sonda soru işareti var. A noktayla bitiyor, C küçük harfle başlıyor. Bu yüzden ikisi de iki kuralı birlikte sağlamıyor.",
+        "image": "images/tests/g2-invent-correct-question-to-builder-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Üç soru notu. A: Bu model nasıl açılır.  B: Bu model nasıl açılır?  C: bu model nasıl açılır? "
       },
       {
         "id": "T2-G2-TÜRK-MUCITÇ-06",
-        "question": "Deneyde yalnız kâğıt türünü değiştiren öğrencinin amacı ne olabilir?",
+        "question": "“İlk taslakta ölçüler yoktu. Kerim raftaki boşluğu ölçtü ve çizimin yanına sayıları yazdı.” Kerim’in sayıları ekleme amacı ne olabilir?",
         "choices": [
-          "Sonucu saklamak",
-          "Kâğıt türünün etkisini görmek",
-          "Bütün koşulları karıştırmak"
+          "Çizimdeki bütün renkleri silmek.",
+          "Parçanın ne büyüklükte olması gerektiğini göstermek.",
+          "Rafın ilk kez hangi gün yapıldığını anlatmak."
         ],
         "correctAnswer": 1,
-        "explanation": "Tek bir koşulu değiştirmek farkın nedenini anlamayı kolaylaştırır.",
+        "explanation": "Raf boşluğunun ölçüleri, yapılacak parçanın oraya sığması için gerekli boyutu gösterir. Kerim bu yüzden çizimi sayılarla tamamlamış olabilir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -5607,44 +5611,46 @@
       },
       {
         "id": "T2-G2-TÜRK-MUCITÇ-07",
-        "question": "“Yeni bir fikir buldum.” cümlesindeki “yeni” sözcüğü neyi anlatır?",
+        "question": "Etikete bakarak Ekin’in modeli için hangi soruyu yanıtlayamayız?",
         "choices": [
-          "Çok eski olanı",
-          "Kaybolanı",
-          "Daha önce olmayanı"
+          "Model hangi malzemeden yapılmış?",
+          "Modelin görevi nedir?",
+          "Modeli kim hazırlamış?"
         ],
-        "correctAnswer": 2,
-        "explanation": "Yeni, daha önce kullanılmamış veya görülmemiş olanı niteler.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Etiket adı, görevi ve hazırlayan kişiyi veriyor. Modelin kartondan, tahtadan veya başka bir malzemeden olduğuna ilişkin bir satır yok.",
+        "image": "images/tests/g2-invent-description-without-material-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Deneme masası etiketi. Model: Kitap Rafı Görev: Kitapları dik tutar. Hazırlayan: Ekin."
       },
       {
         "id": "T2-G2-TÜRK-MUCITÇ-08",
-        "question": "Bir model ilk denemede devrildi. Güvenli bir sonraki adım hangisidir?",
+        "question": "Kutu rafa bütünüyle sığmalı. İki deneme kaydı hangi çözümü destekliyor?",
         "choices": [
-          "Denge sorununu inceleyip düzeltmek",
-          "Başka çocukları suçlamak",
-          "Malzemeleri fırlatmak"
+          "A; dışarı taşması tam olarak sığdığını gösteriyor.",
+          "B; dar kutunun tamamının rafa sığdığı yazıyor.",
+          "İkisi de; ikisinin de dışarı taştığı yazıyor."
         ],
-        "correctAnswer": 0,
-        "explanation": "Modelin neden devrildiğini gözlemek yeni deneme için bilgi verir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "A fazla geniş ve rafın dışına taşıyor. B’de dar kutunun tamamının raf içinde kaldığı belirtiliyor.",
+        "image": "images/tests/g2-invent-small-and-large-fit-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Aynı raf, iki düzen. A: Geniş kutu: Rafın dışına taşıyor. B: Dar kutu: Tamamı rafa sığıyor."
       },
       {
         "id": "T2-G2-TÜRK-MUCITÇ-09",
-        "question": "“Su akmasın diye kapağı sıkıca kapattı.” Kapak niçin kapatıldı?",
+        "question": "“Nil kartona büyük bir çember çizdi. Çemberi kesti ve teker olarak kullandı.” “Çemberi” sözcüğü sonraki cümlede neyi hatırlatıyor?",
         "choices": [
-          "Kabı boyamak için",
-          "Suyun akmasını önlemek için",
-          "Suyu ısıtmak için"
+          "Kesilen masayı.",
+          "Çizilmeyen kutuyu.",
+          "Kartona az önce çizilen yuvarlak biçimi."
         ],
-        "correctAnswer": 1,
-        "explanation": "“Akmasın diye” ifadesi yapılan işin amacını belirtir.",
+        "correctAnswer": 2,
+        "explanation": "İlk cümlede kartona çizilen şekil çember. Sonraki cümlede kesilip teker yapılan şey aynı şekil.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -5652,18 +5658,19 @@
       },
       {
         "id": "T2-G2-TÜRK-MUCITÇ-10",
-        "question": "Yeni bir oyuncak tasarlarken ilk çizim ne işe yarar?",
+        "question": "Notlara bakarak çekmece etiketlerini doğru takan öğrenci hangisini yapar?",
         "choices": [
-          "Oyuncağı hemen çalıştırır.",
-          "Malzemeyi yok eder.",
-          "Fikri görünür hâle getirir."
+          "Üste kâğıt, alta kalem etiketi yapıştırır.",
+          "Üste kalem, alta kâğıt etiketi yapıştırır.",
+          "İki çekmeceye de kalem etiketi yapıştırır."
         ],
-        "correctAnswer": 2,
-        "explanation": "Çizim, parçaların nasıl birleşeceğini önceden düşünmeyi sağlar.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Birinci not üst çekmece için “kâğıt”, ikinci not alt çekmece için “kalem” diyor. İkisini yer değiştirmeden uygulamak gerekiyor.",
+        "image": "images/tests/g2-invent-left-right-sticker-plan-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Etiket yerleştirme notları. 1: Üst çekmeceye kâğıt yaz. 2: Alt çekmeceye kalem yaz."
       }
     ]
   },
