@@ -4667,44 +4667,46 @@
     "questions": [
       {
         "id": "T2-G2-TÜRK-DEĞERL-01",
-        "question": "\"Bilgisayar\" kelimesi hecelerine ayrılırken hangi seçenekte doğru bir ayırma yapılmıştır?",
+        "question": "İki cümlelik metni oku. Boşluğu olayların akışına hangisi uydurur?",
         "choices": [
-          "Bil - gi - say - ar",
-          "Bi - lgi - sa - yar",
-          "Bil - gi - sa - yar"
+          "“Ece resmin kuruması için kâğıdı düz bir yere koydu.”",
+          "“Ece ıslanan resme bakıp arkadaşına kızdı.”",
+          "“Ece bütün boyaları bahçede unuttu.”"
         ],
-        "correctAnswer": 2,
-        "explanation": "Bilgisayar dört hecedir: bil-gi-sa-yar. Her hecede bir ünlü bulunur; ‘say-ar’ biçimindeki ayırma doğru değildir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Önce resmin kenarı ıslanıyor, sonunda resim kuruyor. Islak kâğıdı kuruması için düz yere koymak bu iki olayın arasına uyar.",
+        "image": "images/tests/g2-values-drawing-drying-gap-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_turkce_konu1_sozcukte_anlam_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Eksik cümle. 1: Ece’nin resminin kenarı ıslandı. 2: …  3: Bir süre sonra resim kurudu."
       },
       {
         "id": "T2-G2-TÜRK-DEĞERL-02",
-        "question": "Hangi ikilideki sözcükler birbirine karşıt anlam taşımaz?",
+        "question": "İki teşekkür notundan hangi kişi, yardım eden arkadaşının tam olarak ne yaptığını belirtmiş?",
         "choices": [
-          "Yaşlı - İhtiyar",
-          "Ağır - Hafif",
-          "Taze - Bayat"
+          "Duru; kitabındaki yırtık sayfayı birlikte düzelttiklerini söylemiş.",
+          "İpek; teşekkür etmiş ama ne için olduğunu yazmamış.",
+          "İkisi de aynı ayrıntıyı söylemiş."
         ],
         "correctAnswer": 0,
-        "explanation": "Yaşlı ve ihtiyar aynı kişiyi anlatabilir. Ağır ile hafif, taze ile bayat ise zıt anlamlıdır.",
-        "image": null,
+        "explanation": "Duru yırtık sayfayı birlikte düzeltme işini anıyor. İpek’in notunda yardımın ne olduğu belirtilmemiş.",
+        "image": "images/tests/g2-values-two-thank-you-details-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_turkce_konu1_sozcukte_anlam_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "İki teşekkür notu. 1: Duru: Yırtık sayfamı düzeltmeme yardım ettin. 2: İpek: Teşekkür ederim. Yarın görüşürüz."
       },
       {
         "id": "T2-G2-TÜRK-DEĞERL-03",
-        "question": "Alfabemizde 29 harf vardır. \"Öğrenci\" kelimesindeki sesli (ünlü) harflerin tamamı hangi seçenekte verilmiştir?",
+        "question": "Bir büyüğün okusun: “Arda, spor salonunun önünde öğretmenini ‘Buyurun’ diyerek içeri aldı. Arkadaşına ise ‘Gel, yanında yer var’ dedi.” Arda’nın sözleri niçin değişmiş olabilir?",
         "choices": [
-          "ö - r - i",
-          "ğ - r - n - c",
-          "ö - e - i"
+          "İki yerde de birine bağırmak istemiş.",
+          "İki kişiye aynı kelimeyi söylemek istemiş.",
+          "Farklı kişilere, duruma uygun biçimde seslenmiş."
         ],
         "correctAnswer": 2,
-        "explanation": "Öğrenci sözcüğündeki ünlüler sırasıyla ö, e ve i'dir. Ğ, r, n ve c ünsüzdür.",
+        "explanation": "Arda öğretmenine “Buyurun” derken arkadaşına “Gel” diyor. Kiminle konuştuğuna göre sözcükleri değişse de ikisinde de birini davet ediyor.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_turkce_konu1_sozcukte_anlam_3",
@@ -4712,44 +4714,46 @@
       },
       {
         "id": "T2-G2-TÜRK-DEĞERL-04",
-        "question": "\"Yaz\" kelimesi aşağıdaki cümlelerin hangisinde \"mevsim\" anlamı dışında kullanılmıştır?",
+        "question": "Karttaki çizim ve başlığa bak. Bu metnin konusu için hangi tahmin gözleme dayanıyor?",
         "choices": [
-          "Bu yaz ailemle birlikte köyümüze gideceğiz.",
-          "Öğretmenimin tahtaya yazdığı notları defterime yazıyorum.",
-          "En sevdiğim meyveler yazın yetişir."
+          "Bir öğrenci yeni bir saat alacak.",
+          "Bir öğrenci düşen eşyayı sahibine verebilir.",
+          "Bir öğrenci kitabı kesin bir hafta ödünç alacak."
         ],
         "correctAnswer": 1,
-        "explanation": "‘Defterime yazıyorum’ ifadesindeki yaz- bir eylemdir. Diğer cümlelerde yaz sözcüğü mevsim adıdır.",
-        "image": null,
+        "explanation": "Başlık bulunan eşya ile ilgili. Çizimde yerde bir eldiven, ona bakan bir çocuk var. Eşyayı sahibine vermek bir tahmindir, kesin sonuç değildir.",
+        "image": "images/tests/g2-values-lost-glove-cover-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_turkce_konu1_sozcukte_anlam_4",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bulunan Eldiven. Kapak çizimi: yerde bir eldiven ve ona bakan çocuk."
       },
       {
         "id": "T2-G2-TÜRK-DEĞERL-05",
-        "question": "\"Kırmızı\" kelimesinin eş anlamlısı (anlamdaşı) aşağıdakilerden hangisidir?",
+        "question": "Yazı kartlarından hangisi iki kişiye seslenirken virgülü doğru kullanıyor?",
         "choices": [
-          "Al",
-          "Beyaz",
-          "Siyah"
+          "“Ege, ve Ezgi sizi bekliyoruz.”",
+          "“Ege ve Ezgi, sizi bekliyoruz.”",
+          "“Ege ve Ezgi sizi, bekliyoruz.”"
         ],
-        "correctAnswer": 0,
-        "explanation": "Sözcüğün aynı anlama gelen eş anlamlısı (anlamdaşı) 'Al' olarak kabul edilir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Virgül, seslenilen iki adın ardından gelir. Ege ile Ezgi’nin arasına ya da sizi sözcüğünden sonra konmaz.",
+        "image": "images/tests/g2-values-comma-in-address-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_turkce_konu1_sozcukte_anlam_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Üç seslenme kartı. A: Ege, ve Ezgi sizi bekliyoruz. B: Ege ve Ezgi, sizi bekliyoruz. C: Ege ve Ezgi sizi, bekliyoruz."
       },
       {
         "id": "T2-G2-TÜRK-DEĞERL-06",
-        "question": "Zeynep, kütüphanedeki kitapları sözlük sırasına göre dizecektir. Elinde \"Masal\", \"Hikaye\" ve \"Şiir\" adlı üç kitap vardır.\nZeynep bu kitapları sözlük sırasına göre dizerse baştan ikinci kitap hangisi olur?",
+        "question": "Bir büyüğün okusun: “Nil uzun el işi yönergesini bir kez okuyunca karıştırdı. Sonraki denemede her adımı yapınca yanına bir işaret koydu.” Nil neyi değiştirmiştir?",
         "choices": [
-          "Hikaye",
-          "Masal",
-          "Şiir"
+          "Yönergeyi parçalara ayırıp yaptığı işi takip etmeyi denedi.",
+          "Yönergeyi okumadan rastgele denedi.",
+          "Yaptığı işi başkasına bırakıp çıktı."
         ],
-        "correctAnswer": 1,
-        "explanation": "Alfabetik sıra: Hikaye, Masal, Şiir",
+        "correctAnswer": 0,
+        "explanation": "Nil bu kez her adımı yaptıkça işaretliyor. İşaretler hangi adımı bitirdiğini görmesine yardım eder.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_turkce_konu1_sozcukte_anlam_6",
@@ -4757,44 +4761,46 @@
       },
       {
         "id": "T2-G2-TÜRK-DEĞERL-07",
-        "question": "Aşağıdaki kelimelerden hangisi sözlükte en sonda yer alır?",
+        "question": "Görev kartına göre hangi bilgi kesin olarak yok?",
         "choices": [
-          "Çiçek",
-          "Çimen",
-          "Çilek"
+          "Paketi kimin teslim edeceği.",
+          "Paketin nereye gideceği.",
+          "Paketin içinde ne olduğu."
         ],
-        "correctAnswer": 1,
-        "explanation": "İlk harfler (Ç) ve ikinci harfler (i) aynı. Üçüncü harflere bakılır: ç, l, m. Sözlükte \"m\" en sondadır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Kartta görevli ve teslim yeri yazılı. Paketin içindekiler hakkında bilgi verilmiyor.",
+        "image": "images/tests/g2-values-delivery-note-limit-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_turkce_konu1_sozcukte_anlam_7",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Görev kartı. Paketi teslim eden: Defne Teslim yeri: Sınıf kapısı."
       },
       {
         "id": "T2-G2-TÜRK-DEĞERL-08",
-        "question": "Hangi cümlenin sonundaki kelimenin eş anlamlısı \"yanıt\"tır?",
+        "question": "Görselde A ve B’de farklı sonuçlar var. Hangi söz, B’de görülen değişikliği doğru anlatıyor?",
         "choices": [
-          "Sınavdaki tüm sorulara doğru cevap verdim.",
-          "Öğretmenin sorduğu soru çok zordu.",
-          "Okula giderken yolda arkadaşımı gördüm."
+          "“İkinci çizimde kutu ortadan kalkmış.”",
+          "“İkinci çizimde tek resim var.”",
+          "“İkinci çizimde iki resme de aynı panoda yer açılmış.”"
         ],
-        "correctAnswer": 0,
-        "explanation": "\"Cevap\" kelimesinin eş anlamlısı yanıttır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "A’da bir resim asılı. B’de ilk resim duruyor ve yanına ikinci resim asılmış. Böylece iki çalışma aynı panoda yer bulmuş.",
+        "image": "images/tests/g2-values-room-for-two-pictures-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_turkce_konu1_sozcukte_anlam_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Pano değişikliği. A: bir resim asılı. B: ilk resim duruyor; yanına bir resim eklenmiş."
       },
       {
         "id": "T2-G2-TÜRK-DEĞERL-09",
-        "question": "Aşağıdaki sözcüklerden hangisinin hece sayısı diğerlerinden fazladır?",
+        "question": "Sınıf toplantısında konuşma sırası Ece’deydi. “Ece bir adım geri çekilip arkadaşına söz verdi.” cümlesi ne anlatıyor?",
         "choices": [
-          "Kalemlik",
-          "Oyuncak",
-          "Kaplumbağa"
+          "Arkadaşına bir işi yapacağına dair söz verdiği.",
+          "Arkadaşına konuşma sırası ayırdığı.",
+          "Arkadaşıyla birlikte bir sözlük açtığı."
         ],
-        "correctAnswer": 2,
-        "explanation": "Kap-lum-ba-ğa (4 hece), O-yun-cak (3 hece), Ka-lem-lik (3 hece)",
+        "correctAnswer": 1,
+        "explanation": "Burada arkadaşına söz vermek, onun konuşmasına izin vermek demek. Bir adım geri çekilme de ona alan açtığını gösteriyor.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_turkce_konu1_sozcukte_anlam_9",
@@ -4802,18 +4808,19 @@
       },
       {
         "id": "T2-G2-TÜRK-DEĞERL-10",
-        "question": "“Yüz lira” sözündeki “yüz” ile aynı yazılan ama başka anlama gelen sözcük hangi cümlede vardır?",
+        "question": "Okuma saati duyurusunda eksik olan bölüm hangi soruyu yanıtsız bırakıyor?",
         "choices": [
-          "Elif kıyıda oturdu.",
-          "Suda bir balık gördüm.",
-          "Havuza gir ve bana doğru yüz."
+          "Okuma nerede yapılacak?",
+          "Okuma hangi gün yapılacak?",
+          "Etkinliğin adı ne?"
         ],
-        "correctAnswer": 2,
-        "explanation": "Yüz lira derken sayı söyleriz. “Yüz” sözcüğü suda ilerleme komutu olarak kullanıldığında anlam değişir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Duyuruda etkinliğin adı ve çarşamba günü yapılacağı söyleniyor. Yer satırı doldurulmadığı için nerede yapılacağını bilmiyoruz.",
+        "image": "images/tests/g2-values-missing-reading-place-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_turkce_konu1_sozcukte_anlam_10",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Okuma Saati duyurusu. Gün: Çarşamba. Yer satırı boş bırakılmış."
       }
     ]
   },
