@@ -4837,44 +4837,46 @@
     "questions": [
       {
         "id": "T2-G2-TÜRK-ATATÜR-01",
-        "question": "\"Tavşan çok hızlı koştuğu için kaplumbağayı küçümsemişti. Yarış başladığında tavşan ağaç gölgesinde uyuyakaldı, kaplumbağa ise hiç durmadan yürüyerek yarışı kazandı.\"\nBu masaldan çıkarmamız gereken en önemli ders nedir?",
+        "question": "Metindeki boş kartın yerine hangi cümle gelebilir?",
         "choices": [
-          "Tavşanlar kaplumbağalardan her zaman daha yavaştır.",
-          "Kibirlenmek ve başkalarını küçümsemek bize kaybettirir; azimli olan her zaman kazanır.",
-          "Yarış yaparken mutlaka ağaç gölgesinde dinlenmeliyiz."
+          "“Koro o gün hiç şarkı söylemedi.”",
+          "“Pano için yeni bir resim çizmeye başladılar.”",
+          "“Öğrenciler yerlerini bulunca koro birlikte şarkıya başladı.”"
         ],
-        "correctAnswer": 1,
-        "explanation": "Metnin geneli değerlendirildiğinde yazarın okuyucuya vermek istediği asıl mesaj 'Kibirlenmek ve başkalarını küçümsemek bize kaybettirir; azimli olan her zaman kazanır.' yargısıdır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "İlk kartta koro salona geliyor. İkinci kartta öğretmen sıralarını gösteriyor; ardından öğrenciler yerlerini bulup şarkıya başlayabilir.",
+        "image": "images/tests/g2-april-choir-story-gap-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_turkce_konu2_cumlede_anlam_1",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bir koro, üç an. 1: Koro salona geldi.  2: Öğretmen koroya duracağı sırayı gösterdi. 3: … "
       },
       {
         "id": "T2-G2-TÜRK-ATATÜR-02",
-        "question": "\"Kerem, kış geldiği için kalın montunu giydi.\" cümlesinde \"Kerem neden kalın montunu giydi?\" sorusunun cevabı aşağıdakilerden hangisidir?",
+        "question": "Bir çocuğun sunduğu iki bilgiden hangisi yalnızca fotoğraf etiketinde yazıyor?",
         "choices": [
-          "Dışarı çıkmak istediği için",
-          "Montunu çok sevdiği için",
-          "Kış geldiği için"
+          "Fotoğrafın bir törene ait olduğu.",
+          "Fotoğrafın sergide hangi panoda bulunduğu.",
+          "Toplantıda kimin konuşma yaptığı."
         ],
-        "correctAnswer": 2,
-        "explanation": "\"Kerem, kış geldiği için kalın montunu giydi.\" cümlesinde \"Kerem neden kalın montunu giydi?\" sorusunun cevabı aşağıdakilerden 'Kış geldiği için' olarak bilinir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Açıklama kartı okulda bir tören yapıldığından söz ediyor. İkinci kart bunun fotoğrafını Pano 4’te bulabileceğimizi söylüyor. Konuşmacı adı yok.",
+        "image": "images/tests/g2-april-locate-school-photo-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_turkce_konu2_cumlede_anlam_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bir törene ait iki kart. 1: Açıklama: Okulda bayram töreni yapıldı. 2: Fotoğraf: Bayram töreni Sergideki yeri: Pano 4"
       },
       {
         "id": "T2-G2-TÜRK-ATATÜR-03",
-        "question": "(1) Sonra annesiyle mutfağa gidip kek çırptılar. (2) Ayşe sabah erkenden uyandı. (3) Ellerini ve yüzünü güzelce yıkadı.\nBu olayların mantıklı bir şekilde sıralanışı nasıl olmalıdır?",
+        "question": "Bir büyüğün okusun: “Yelda, törende arkadaşının elindeki kâğıdı yere düşürdüğünü gördü. Sahneye çıkmadan kâğıdı kaldırıp ona verdi. Sonra kendi yerine geçti.” Yelda bu davranışıyla neyi göstermiştir?",
         "choices": [
-          "1 - 2 - 3",
-          "2 - 3 - 1",
-          "3 - 2 - 1"
+          "Arkadaşının işini fark edip gösteriden önce ona yardım edebildiğini.",
+          "Arkadaşının yerine şiiri kendisi okuduğunu.",
+          "Hazırlıkları yarım bırakıp evine gittiğini."
         ],
-        "correctAnswer": 1,
-        "explanation": "Ayşe önce uyanır (2), ardından yıkanır (3), sonra mutfakta kek çırpar (1). Doğru sıra 2-3-1'dir.",
+        "correctAnswer": 0,
+        "explanation": "Yelda kâğıdı sahibine veriyor, sonra kendi yerine dönüyor. Arkadaşının görevini üstlenmeden ona yardımcı oluyor.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_turkce_konu2_cumlede_anlam_3",
@@ -4882,44 +4884,46 @@
       },
       {
         "id": "T2-G2-TÜRK-ATATÜR-04",
-        "question": "\"Güneş bugün o kadar yorulmuştu ki, dağların arkasına erkenden saklandı ve uykuya daldı.\"\nBu cümlede aşağıdaki özelliklerden hangisi bulunmaktadır?",
+        "question": "“Bayram Panosuna Bir Resim” başlığı ve kapak çizimi birlikte ne düşündürüyor?",
         "choices": [
-          "Kurgusal (Hayal ürünü) bir ifade",
-          "Gerçek bir doğa olayı",
-          "5N 1K sorusunun cevabı"
+          "Çocuklar metinde bir gösteri bileti alacak.",
+          "Bir çocuk yaptığı resmi bayram panosuna ekleyebilir.",
+          "Çocukların asacağı resmin adı kesin olarak biliniyor."
         ],
-        "correctAnswer": 0,
-        "explanation": "Yorulmak ve uykuya dalmak canlılara ait özelliklerdir. Güneşe bu özelliklerin verilmesi anlatımı hayal ürünü yapar.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Başlık bir bayram panosuna resim eklemekten söz ediyor. Kapakta bir çocuk resim kâğıdı taşıyor ve yanında bir pano var. Resmin adı henüz verilmemiş.",
+        "image": "images/tests/g2-april-bayram-art-cover-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_turkce_konu2_cumlede_anlam_5",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Bayram Panosuna Bir Resim. Kapak: çocuk resim kâğıdı taşıyor, yanında bir pano var."
       },
       {
         "id": "T2-G2-TÜRK-ATATÜR-05",
-        "question": "\"Sincap, cevizlerini ağacın kovuğuna taşıdı.\" cümlesinde hangi sorunun cevabı **yoktur**?",
+        "question": "Üç davet notundan hangisinde 23 Nisan özel gün adı doğru yazılmış ve cümle noktayla bitmiş?",
         "choices": [
-          "Kim (Ne)?",
-          "Nereye?",
-          "Ne zaman?"
+          "A notu.",
+          "B notu.",
+          "C notu."
         ],
         "correctAnswer": 2,
-        "explanation": "Sincap (Kim/Ne), cevizlerini (Neyi), ağacın kovuğuna (Nereye) taşıdı. Zaman bildiren bir ifade yoktur.",
-        "image": null,
+        "explanation": "C’de Nisan büyük harfle yazılmış, cümle de noktayla bitiyor. A’daki nisan küçük harfle başlamış, B’de son nokta eksik.",
+        "image": "images/tests/g2-april-specific-date-capitalization-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_turkce_konu2_cumlede_anlam_6",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Üç not. A: 23 nisan’da gösterimiz var. B: 23 Nisan’da gösterimiz var C: 23 Nisan’da gösterimiz var."
       },
       {
         "id": "T2-G2-TÜRK-ATATÜR-06",
-        "question": "\"Karanlık\" kelimesi hangi cümlede gerçek anlamından uzaklaşarak kullanılmıştır?",
+        "question": "“Salon, törenden önce sessizdi. Koro başlayınca birden canlandı.” Burada “canlandı” sözcüğü ne demektir?",
         "choices": [
-          "Elektrikler kesilince her yer karanlık oldu.",
-          "O karanlık düşünceleri yüzünden hiç arkadaşı yoktu.",
-          "Gece ormanın içi çok karanlık görünüyordu."
+          "Salonun resmi değişti.",
+          "Salon yıkılmaya başladı.",
+          "Salon hareketli ve sesli hâle geldi."
         ],
-        "correctAnswer": 1,
-        "explanation": "Sözcüğün akla gelen ilk anlamıyla (gerçek anlam) kullanıldığı seçenek 'O karanlık düşünceleri yüzünden hiç arkadaşı yoktu.' dir.",
+        "correctAnswer": 2,
+        "explanation": "Önce sessizlik, sonra koronun başlaması anlatılıyor. Bu bağlamda salonun canlanması ses ve hareketle dolması anlamındadır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_turkce_konu2_cumlede_anlam_7",
@@ -4927,44 +4931,46 @@
       },
       {
         "id": "T2-G2-TÜRK-ATATÜR-07",
-        "question": "Aşağıdaki cümlelerin hangisi bir hikayenin (masalın) **giriş** cümlesi olabilir?",
+        "question": "Davet kartının sonunda hangi bilgi yok?",
         "choices": [
-          "Sonunda prenses sarayına kavuşmuş ve çok mutlu olmuş.",
-          "Bundan böyle kimseye yalan söylememeye söz vermiş.",
-          "Bir varmış bir yokmuş, uzak diyarlarda küçük bir köy varmış."
+          "Konuklardan nereye gelmeleri istendiği.",
+          "Davetin hangi etkinliğe olduğu.",
+          "Etkinliğin hangi saatte olduğu."
         ],
         "correctAnswer": 2,
-        "explanation": "‘Bir varmış bir yokmuş’ anlatının başlangıcıdır ve köyü tanıtır. ‘Sonunda’ ve ‘bundan böyle’ sonuç bölümünü düşündürür.",
-        "image": null,
+        "explanation": "Kart, şiir dinletisine ve okul salonuna çağırıyor. Başlama saati yazılmadığı için ne zaman başlamasını bekleyeceğimizi bilemiyoruz.",
+        "image": "images/tests/g2-april-invitation-without-time-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_turkce_konu2_cumlede_anlam_8",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Şiir dinletisine davet. Yer: Okul salonu Başlama saati: …."
       },
       {
         "id": "T2-G2-TÜRK-ATATÜR-08",
-        "question": "Metin: \"Köpek Karabaş bütün gece havladı. Çünkü bahçeye giren yabancı bir kediyi uzaklaştırmak istiyordu.\"\nKarabaş'ın havlamasının **nedeni** nedir?",
+        "question": "Okulun açtığı sergi için iki çizim var. Resimlerin asılı olduğu çizime yalnızca görülebilen bilgiyi yazmak isteyen çocuk hangisini seçmeli?",
         "choices": [
-          "Bahçeye giren kediyi uzaklaştırmak için",
-          "Çok acıktığı için",
-          "Sahibiyle oyun oynamak için"
+          "“Çocuklar resimleri üç günde bitirdi.”",
+          "“Panoda üç resim asılı.”",
+          "“İlk resmi kesin Ada çizdi.”"
         ],
-        "correctAnswer": 0,
-        "explanation": "Karabaş'ın havlamasının **nedeni** 'Bahçeye giren kediyi uzaklaştırmak için' olarak bilinir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Çizimde panoda üç resim görülüyor. Çizim resimleri kimin yaptığını ya da ne kadar sürede bitirdiğini göstermiyor.",
+        "image": "images/tests/g2-april-three-pictures-only-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_turkce_konu2_cumlede_anlam_9",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Okul sergisinden bir çizim. Panoda yan yana üç resim asılı; hiçbirine isim veya tarih yazılmamış."
       },
       {
         "id": "T2-G2-TÜRK-ATATÜR-09",
-        "question": "(1) Oyuncaklarını topladı. (2) Ödevlerini bitirdi. (3) Arkadaşlarıyla parka gitti.\n\"Zeynep önce ödevlerini bitirdi, sonra oyuncaklarını topladı ve en sonunda arkadaşlarıyla parka gitti.\" diyen biri yukarıdaki olayları hangi sırayla dizmiştir?",
+        "question": "“Bir arkadaşım gösteride sözünü unuttu. Ben de nerede kaldığını sessizce hatırlattım.” diyen çocuk hangi düşünceyi bir örnekle anlatıyor?",
         "choices": [
-          "2 - 1 - 3",
-          "1 - 2 - 3",
-          "3 - 2 - 1"
+          "Her öğrenci kendi işini bırakıp başkasının yerine geçmelidir.",
+          "Arkadaşımıza küçük bir yardımla işini sürdürmesinde destek olabiliriz.",
+          "Birlikte hazırlanan her gösteri yarım kalır."
         ],
-        "correctAnswer": 0,
-        "explanation": "Ödevleri bitirmek 2, oyuncakları toplamak 1, parka gitmek 3 numaralı olaydır. Önce-sonra-en sonunda sırası 2-1-3 olur.",
+        "correctAnswer": 1,
+        "explanation": "Çocuk arkadaşının yerine konuşmuyor; küçük bir hatırlatmayla onun devam etmesine yardım ediyor. Bu, destek olmanın bir örneği.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_turkce_konu2_cumlede_anlam_10",
@@ -4972,18 +4978,19 @@
       },
       {
         "id": "T2-G2-TÜRK-ATATÜR-10",
-        "question": "\"mi, mı, mu, mü\" soru eki kendinden önceki kelimeden ayrı yazılır. Buna göre hangi cümlede yazım yanlışı vardır?",
+        "question": "Kartlara göre sunucu neden ikinci kez konuşmaya başlamış?",
         "choices": [
-          "Sen de bizimle parka gelecek misin?",
-          "Bu kitabı daha önce okudun mu?",
-          "Yarın hava çok soğuk olacakmı?"
+          "Arka sıradakiler ilk duyuruyu duyamadığı için.",
+          "Öğrenciler salonu terk ettiğinden.",
+          "Sunucu şiirin adını değiştirmek istediğinden."
         ],
-        "correctAnswer": 2,
-        "explanation": "\"olacak mı\" şeklinde ayrı yazılmalıdır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "İlk kartta arka sıra duyuruyu duyamıyor. İkinci kartta sunucu daha yavaş ve duyulabilecek biçimde duyuruyu yeniden okuyor.",
+        "image": "images/tests/g2-april-repeat-to-be-heard-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": "Q_2_sinif_turkce_konu3_yazim_noktalama_2",
-        "sourceType": "EXISTING_V4B"
+        "sourceType": "EXISTING_V4B",
+        "imageAlt": "Duyurunun iki anı. 1: Arka sıradakiler duyuruyu duyamadı. 2: Sunucu duyuruyu yeniden, yavaşça okudu."
       }
     ]
   },
