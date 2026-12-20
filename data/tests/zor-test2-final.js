@@ -1203,44 +1203,46 @@
     "questions": [
       {
         "id": "T2-G1-TÜRK-SORUML-01",
-        "question": "Sınıf kitaplığından alınan kitabın sayfası katlanmış. Sonraki okuyucu için nasıl bırakılmalıdır?",
+        "question": "Karttaki ilk işi bitiren öğrenci sırada ne yapmalı?",
         "choices": [
-          "Sayfaları düzeltilip yerine konmalıdır.",
-          "Daha çok katlanmalıdır.",
-          "Sıranın altına saklanmalıdır."
+          "Tabağını tepsiye koymalı.",
+          "Tepsiyi bırakıp oyuna geçmeli.",
+          "Kendi bardağını tepsiye koymalı."
         ],
-        "correctAnswer": 0,
-        "explanation": "Kitabı düzeltip yerine koymak sonraki okuyucunun da kitaptan yararlanmasını sağlar.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "İlk kartta tabağı tepsiye koyması, ikinci kartta bardağını aynı tepsiye koyması isteniyor.",
+        "image": "images/tests/g1-duty-tray-order-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Yemekten sonra. 1: Tabağını tepsiye koy.  2: Bardağını da aynı tepsiye koy."
       },
       {
         "id": "T2-G1-TÜRK-SORUML-02",
-        "question": "Öğretmen “Herkes kullandığı boya kalemlerini kutuya koysun.” dedi. Bu yönergeyi kim uygulamalıdır?",
+        "question": "Öğretmen “Yere dökülen suyu gördüğünde önce beni çağır” dedi. Kartlardan hangisi bu yönergeyi izliyor?",
         "choices": [
-          "Yalnız nöbetçi öğrenci",
-          "Kalem kullanan herkes",
-          "Yalnız öğretmen"
+          "A kartı.",
+          "B kartı.",
+          "İki kart da."
         ],
         "correctAnswer": 1,
-        "explanation": "“Herkes” sözü bütün kalem kullananları kapsar; görevi tek kişiye bırakmaz.",
-        "image": null,
+        "explanation": "B’de çocuk suyu görünce öğretmeni çağırıyor. A’da ise kimseye haber vermeden koşarak yanından geçiyor.",
+        "image": "images/tests/g1-duty-wet-floor-choices-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Koridorda iki an. A: Arda suyu gördü. Haber vermeden koştu. B: Beren suyu gördü. Öğretmenini çağırdı."
       },
       {
         "id": "T2-G1-TÜRK-SORUML-03",
-        "question": "Can arkadaşından ödünç aldığı silgiyi kaybetti. Hangi cümle sorumluluk alır?",
+        "question": "Bir büyüğün okusun: “Mert kalemini bulamadı. Sıra arkadaşına ‘Kalemimi sen aldın’ dedi. Sonra kalemi kendi çantasında gördü.” Mert şimdi ne söylerse yanlışını düzeltir?",
         "choices": [
-          "“Silgiyi hiç almadım.”",
-          "“Bu senin sorunun.”",
-          "“Silgini kaybettim, birlikte arayalım.”"
+          "“Kalemi çantamda buldum. Seni suçladığım için özür dilerim.”",
+          "“Kalemi çantamda buldum ama yine de sen almışsın.”",
+          "“Kalemin nereye gittiğini hiç kimse bilmez.”"
         ],
-        "correctAnswer": 2,
-        "explanation": "Doğruyu söyleyip çözüm aramak ödünç alınan eşyaya karşı sorumluluk göstermektir.",
+        "correctAnswer": 0,
+        "explanation": "Mert kalemi kendi çantasında buldu. Bunu söyleyip kanıtsız suçlama için özür dilemesi yanlışını düzeltir.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -1248,44 +1250,46 @@
       },
       {
         "id": "T2-G1-TÜRK-SORUML-04",
-        "question": "Sınıfta sıranın yanında bir kâğıt gördük. Ortak alanı temiz tutmak için ne yapabiliriz?",
+        "question": "Görev kartına göre hangi bilgi elimizde yok?",
         "choices": [
-          "Kâğıdı uygun kutuya atabiliriz.",
-          "Üstüne yeni kâğıt bırakabiliriz.",
-          "Başkasının bulmasını bekleyebiliriz."
+          "İşin ne olduğu.",
+          "Kaç dakikada biteceği.",
+          "İşi kimin yapacağı."
         ],
-        "correctAnswer": 0,
-        "explanation": "Kâğıdı uygun kutuya atmak sınıfı herkes için temiz tutar.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Kartta görevin adı ve yapan kişi yazıyor. Göreve ayrılan süre belirtilmemiş.",
+        "image": "images/tests/g1-duty-task-card-missing-time-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Görev kartı. Görev: Kalemleri dağıt. Görevli: Mine."
       },
       {
         "id": "T2-G1-TÜRK-SORUML-05",
-        "question": "Ali, sınıf kitaplığından aldığı kitabın sayfasını yanlışlıkla yırttı. Hangisi hem doğruyu söyleyen hem çözüm öneren bir cümledir?",
+        "question": "Duyuruya uygun bir hatırlatma yazısı hangisi?",
         "choices": [
-          "Kitabı saklarsam sorun kalmaz.",
-          "Sayfayı ben yırttım; onarmak için yardım isteyeceğim.",
-          "Kitap zaten böyleydi; kimseye söylemeyelim."
+          "“Perşembe resim saati için bahçeye çık.”",
+          "“Perşembe günkü okuma saati salonda.”",
+          "“Perşembe günkü resim saati salonda.”"
         ],
-        "correctAnswer": 1,
-        "explanation": "İlk cümle sorumluluğu üstlenir ve onarım önerir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Duyuru resim saatinin Perşembe günü salonda olacağını söylüyor. Diğer notlar günü, işi veya yeri değiştiriyor.",
+        "image": "images/tests/g1-duty-painting-event-note-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Resim Saati duyurusu. Gün: Perşembe. Yer: Salon."
       },
       {
         "id": "T2-G1-TÜRK-SORUML-06",
-        "question": "“Kitabı cuma günü geri vereceğim.” diyen Elif, kitabı pazartesiye kadar evde tuttu. Hangi sözü vermişti?",
+        "question": "Bir büyüğün okusun: “Bora arkadaşının çalışma sandalyelerinden birini kullanmak istedi. Masada bir sandalye boş görünüyordu.” Bora önce ne derse isteğini uygun biçimde söyler?",
         "choices": [
-          "Pazartesi ödünç alacağını",
-          "Kitabı hiç okumayacağını",
-          "Cuma günü geri vereceğini"
+          "“Boş görünüyor, yine de izin istemem.”",
+          "“Bu sandalyeyi kullanabilir miyim?”",
+          "“Söylemeden sandalyeyi alırım.”"
         ],
-        "correctAnswer": 2,
-        "explanation": "Cümlede verilen söz cuma günü iadedir. Pazartesi günü tutması sözden ayrı bir olaydır.",
+        "correctAnswer": 1,
+        "explanation": "Bora’nın ihtiyacı bir sandalye. Kullanabilir miyim sözü, boş görünse bile önce izin istemesini sağlar.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -1293,44 +1297,46 @@
       },
       {
         "id": "T2-G1-TÜRK-SORUML-07",
-        "question": "Bir grup posteri hazırlarken Eren başlığı yazacak, Ela resimleri çizecek. Eren’in görevi nedir?",
+        "question": "İki kutuya dair yazılanları karşılaştır. Hangisi hem içinde kalem olan hem de başka sınıfa götürülmesi gereken kutu?",
         "choices": [
-          "Başlığı yazmak",
-          "Resimleri çizmek",
-          "Posteri saklamak"
+          "A.",
+          "B.",
+          "C."
         ],
-        "correctAnswer": 0,
-        "explanation": "Görev dağılımında başlığı yazacak kişi Eren olarak belirtilmiştir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "C’de kalem var ve 1-B’ye götürülecek. A’da da kalem var ama aynı sınıfta kalacak. B’de silgi var.",
+        "image": "images/tests/g1-duty-which-box-moves-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Üç taşıma kutusu. A: Kalem: Burada kalacak.  B: Silgi: 1-B’ye götür.  C: Kalem: 1-B’ye götür. "
       },
       {
         "id": "T2-G1-TÜRK-SORUML-08",
-        "question": "Ödev için iki gün zamanı olan Ada ilk gün bir kısmını, ikinci gün kalanını yaptı. Ada’nın davranışı hangisini gösterir?",
+        "question": "“Oyun alanının giriş yolunu açık bırakalım.” sözü hangi iki çocuk çizimine daha iyi uyar?",
         "choices": [
-          "Arkadaşının ödevini gizlemeyi",
-          "İşini zamana yayarak tamamlamayı",
-          "Ödevi hiç yapmamayı"
+          "A; çünkü girişteki kutu yolu açık bırakıyor.",
+          "B; çünkü girişin ortasında kutu yok.",
+          "A; çünkü girişin ortasında eşya yok."
         ],
         "correctAnswer": 1,
-        "explanation": "İki güne bölerek çalışması işi son güne bırakmadan bitirmesine yardımcı olur.",
-        "image": null,
+        "explanation": "B’de giriş yolunun ortasında eşya yok; iki çocuk açık giriş yolunda. A’da kutu giriş yolunun üstünde.",
+        "image": "images/tests/g1-duty-play-area-access-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Oyun alanının girişi. A: kapı yolunda kutu, iki yanında iki çocuk. B: giriş yolunda kutu yok, iki çocuk girişte."
       },
       {
         "id": "T2-G1-TÜRK-SORUML-09",
-        "question": "“Sınıf bitkisini bugün ben sulayacağım.” diyen çocuk bunu unutursa ne yapabilir?",
+        "question": "Bir arkadaşın senin yerine görevini yapmayı önerdi. “Önce kendim denemek istiyorum.” cevabının anlamı nedir?",
         "choices": [
-          "Bitkiye su verildiğini uydurabilir.",
-          "Bitkiyi saklayabilir.",
-          "Durumu söyleyip bitkinin su gereksinimini kontrol edebilir."
+          "Bu işi asla yapmayacağım.",
+          "Önce işi bir başkası yapsın.",
+          "İlk denemede işi kendi başıma yapmayı seçiyorum."
         ],
         "correctAnswer": 2,
-        "explanation": "Unutulan görevi dürüstçe bildirmek ve bitkinin durumunu kontrol etmek sorunu çözmeye yöneliktir.",
+        "explanation": "Önce kendim sözleri, işi bir başkası başlamadan kendisinin denemek istediğini anlatır.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -1338,18 +1344,19 @@
       },
       {
         "id": "T2-G1-TÜRK-SORUML-10",
-        "question": "Arkadaşı kalemini isteyen Ece kendi kalemini ödünç verdi. Ders bitince kalemin geri gelmesi için ne söyleyebilir?",
+        "question": "Afişteki iki öneriyi de uygulayan çocuk hangisi?",
         "choices": [
-          "“Ders bitince kalemimi geri verir misin?”",
-          "“Kalem sende kalsın, bana hiç söyleme.”",
-          "“Kalemi başkasının çantasına koy.”"
+          "Ortak boya kutusunu kapatıp rafa koyan.",
+          "Kutuyu açık bırakıp rafa koyan.",
+          "Kutuyu kapatıp masadan ayrılan."
         ],
         "correctAnswer": 0,
-        "explanation": "Ne istediğini nazikçe söylemek ödünç eşyanın geri alınmasını kolaylaştırır.",
-        "image": null,
+        "explanation": "Öneriler kutuyu kapatmak ve rafa koymak. Yalnız ilk çocuk ikisini de yapıyor.",
+        "image": "images/tests/g1-duty-common-paint-care-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Ortak boya kutusu. Boya kutusunu kapat. Kutuyu rafa koy.."
       }
     ]
   },
