@@ -130,7 +130,7 @@ function pageHtml(test) {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${test.classLevel}. Sınıf ${esc(test.subjectName)} ${esc(test.topicName)} ${label} Test ${test.testNumber} | testcoz.pro</title>
-  <meta name="description" content="${test.classLevel}. sınıf ${esc(test.subjectName)} ${esc(test.topicName)} konusu için 10 soruluk ${lower} seviye açıklamalı test${test.testNumber > 1 ? ` (${test.testNumber}. test)` : ""} ve çalışma açıklaması.">
+  <meta name="description" content="${test.classLevel}. sınıf ${esc(test.subjectName)} ${esc(test.topicName)} – ${lower} test ${test.testNumber}. ${test.testNumber === 2 ? "Yeni 10 soruyla kendini sına, yanlışlarının çözümünü incele." : lower === "kolay" ? "Örnek soruyla başla, 10 soruda temel bilgilerini kontrol et." : lower === "orta" ? "10 soruyla pratik yap, açıklamalı çözümlerle eksiklerini bul." : "10 soruyu çöz veya çalışma kâğıdı olarak yazdır. Çözümleri incele."}">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://testcoz.pro/${test.pageUrl}">
   <link rel="stylesheet" href="../css/style.css">
