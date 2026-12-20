@@ -5347,44 +5347,46 @@
     "questions": [
       {
         "id": "T2-G2-TÜRK-YETENE-01",
-        "question": "Ece ritim tutmayı, Bora resim çizmeyi seviyor. Ortak gösteride hangisi ikisinin ilgisini kullanır?",
+        "question": "Bir öğrenci sahneye çıkmadan önce başkalarıyla şiir okumayı denemek istiyor. Hangi karttan yararlanabilir?",
         "choices": [
-          "Ece müzik yapar, Bora afiş çizer.",
-          "İkisi de yalnız afiş çizer.",
-          "Hiçbiri görev almaz."
+          "B; biletlerin kapıda olduğunu söylüyor.",
+          "A; birlikte şiir okuma provası yapmaya çağırıyor.",
+          "B; perşembe günü birlikte şiir provası yapılacağını söylüyor."
         ],
-        "correctAnswer": 0,
-        "explanation": "Görevler çocukların ayrı ilgilerine uygun paylaştırılmıştır.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "A bir prova çağrısı ve birlikte şiir okumayı öneriyor. B yalnızca gösterinin günü ve biletlerle ilgili.",
+        "image": "images/tests/g2-skills-call-for-a-partner-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "İki çağrı kartı. A: Yavaş okuma provası. Birlikte şiir okuyalım. B: Gösteri perşembe. Biletler kapıda."
       },
       {
         "id": "T2-G2-TÜRK-YETENE-02",
-        "question": "“İlk denememde yapamadım; çalışınca öğrendim.” Bu sözden hangi sonuç çıkar?",
+        "question": "Başlık ile çizim birlikte en çok hangi konuyu düşündürüyor?",
         "choices": [
-          "Öğrenmek imkânsızdır.",
-          "Çalışmak beceriyi geliştirebilir.",
-          "İlk deneme son karardır."
+          "Dağların yüksekliğini bir cetvelle ölçmeyi.",
+          "Perdeyi boyamak için renk almayı.",
+          "Perdede gölgelerle bir gösteri yapmayı."
         ],
-        "correctAnswer": 1,
-        "explanation": "Tekrar deneme ve çalışma, sonradan başarmayı sağlamıştır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "“Sahne” sözcüğü gösteriyi düşündürüyor. Perdede görülen koyu şekiller de başlıktaki “gölgeler” sözcüğünü destekliyor.",
+        "image": "images/tests/g2-skills-shadow-stage-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Gölgeler Sahnesi. Aydınlık bir perde üzerinde dağlara benzeyen koyu gölgeler görülüyor."
       },
       {
         "id": "T2-G2-TÜRK-YETENE-03",
-        "question": "Bir arkadaşın şiir okumaya çekiniyor. Hangisi onu destekler?",
+        "question": "“Zehra makasla ikinci yaprağı da kesti. Bu kez çizginin dışına çıkmadı.” “Bu kez” sözü hangi işi anlatıyor?",
         "choices": [
-          "Sen asla okuyamazsın.",
-          "Kitabını saklayalım.",
-          "Birlikte kısa bir şiir deneyebiliriz."
+          "İkinci yaprağı kesişini.",
+          "İlk yaprağı eline alışını.",
+          "Çizgiyi kalemle çizmesini."
         ],
-        "correctAnswer": 2,
-        "explanation": "Birlikte deneme önerisi cesaret verir; küçümseme desteklemez.",
+        "correctAnswer": 0,
+        "explanation": "Hemen önce ikinci yaprağın kesildiği söylenmiş. “Bu kez” ikinci kesmede çizginin dışına çıkmadığını belirtmek için kullanılıyor.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -5392,44 +5394,46 @@
       },
       {
         "id": "T2-G2-TÜRK-YETENE-04",
-        "question": "Deniz top sürmeyi seviyor ama henüz iyi başaramıyor. Ne yaparsa gelişebilir?",
+        "question": "İki notu yazan çocuk anlatıcıya hangi soruyu sorsa eksik bilgisini tamamlar?",
         "choices": [
-          "Uygun alanda düzenli çalışarak",
-          "Topu hiç kullanmayarak",
-          "Arkadaşlarını suçlayarak"
+          "Bu aracı nasıl kullandın?",
+          "Kullandığın aracın sesini duydun mu?",
+          "Anlatımımız nerede yapıldı?"
         ],
         "correctAnswer": 0,
-        "explanation": "Becerinin gelişmesi için güvenli biçimde tekrar yapmak yararlıdır.",
-        "image": null,
+        "explanation": "A’da aracın ne olduğunu duyduğu belli. B’de eksik kalan, aracın nasıl kullanıldığı. İlk soru doğrudan bunu soruyor.",
+        "image": "images/tests/g2-skills-two-listening-notes-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Anlatımdan sonra. A: Hangi aracı kullandığını duydum. B: Nasıl kullandığını henüz anlamadım."
       },
       {
         "id": "T2-G2-TÜRK-YETENE-05",
-        "question": "Mina yaptığı resmi arkadaşınınkinden farklı buldu. Hangi söz saygılıdır?",
+        "question": "Günlüğü okuyan biri hangi sonuca güvenle ulaşabilir?",
         "choices": [
-          "Resmini göstermemelisin.",
-          "Farklı fikirler çizmişiz.",
-          "Seninki kötü."
+          "İkinci gün daha çok top atılmış.",
+          "İlk gün atılan bütün toplar tutulmuş.",
+          "Atılan top sayısı aynı, ikinci gün tutulan top sayısı artmış."
         ],
-        "correctAnswer": 1,
-        "explanation": "Farklı resimler farklı hayal gücünü yansıtır; kötü oldukları anlamına gelmez.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "İki günde de beş top atılmış. İlk gün iki, ikinci gün dört top tutulmuş. Değişen şey atılan değil, tutulan top sayısı.",
+        "image": "images/tests/g2-skills-practice-results-two-days-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "İki top tutma denemesi. 1: İlk gün: Atılan beş topun ikisini tuttum. 2: İkinci gün: Atılan beş topun dördünü tuttum."
       },
       {
         "id": "T2-G2-TÜRK-YETENE-06",
-        "question": "Arda oyuncak yapımının adımlarını unutuyor. Ona yardım etmek için ne yapılabilir?",
+        "question": "“Bora, ‘Pandomimde hiç konuşmadık; neler olduğunu el ve yüz hareketleriyle anlattık’ dedi.” Bora’nın açıklamasına göre “pandomim” nedir?",
         "choices": [
-          "Oyuncağı saklamak",
-          "Çabasını küçümsemek",
-          "Adımları sırayla göstermek"
+          "Konuşmadan, hareketlerle canlandırılan bir anlatım.",
+          "Yüksek sesle okunan bir şiir.",
+          "Kelimeleri deftere yazma yarışı."
         ],
-        "correctAnswer": 2,
-        "explanation": "Sırayla gösterilen adımlar Arda’nın yeniden deneyebilmesini sağlar.",
+        "correctAnswer": 0,
+        "explanation": "Bora konuşmadıklarını ama olanları hareketlerle anlattıklarını söylüyor. Bu iki ipucu ilk seçeneği destekliyor.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -5437,44 +5441,46 @@
       },
       {
         "id": "T2-G2-TÜRK-YETENE-07",
-        "question": "“Bu hafta bir sayfa okuyacağım.” diyen çocuğun hedefi nedir?",
+        "question": "Hangi tanıtım kartı ve hangi ayrıntı yapılacak işi daha anlaşılır kılıyor?",
         "choices": [
-          "Bir sayfa okumak",
-          "Kitabı kaybetmek",
-          "Okumayı bırakmak"
+          "A; “bir şey” sözü çalışmanın adını veriyor.",
+          "B; “ritim tutacağız” sözü yapılacak işi belirtiyor.",
+          "A; cümle gösterinin gününü söylüyor."
         ],
-        "correctAnswer": 0,
-        "explanation": "Cümlede ulaşılmak istenen iş açıkça bir sayfa okumaktır.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "A’da iş “bir şey” diye geçiyor, bu belirsiz. B doğrudan ritim tutulacağını söylediği için izleyici ne bekleyeceğini anlıyor.",
+        "image": "images/tests/g2-skills-shorter-span-revision-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "İki tanıtım kartı. A: Gösteride bir şey yapacağız. B: Gösteride ritim tutacağız."
       },
       {
         "id": "T2-G2-TÜRK-YETENE-08",
-        "question": "Eylül şarkı söylemeyi, kardeşi koşmayı seviyor. Bu durum neyi gösterir?",
+        "question": "Afişe bakarak hazırlanacak biri evden ne getirmeli?",
         "choices": [
-          "Koşmak şarkıdan değersizdir.",
-          "İlgi alanları farklı olabilir.",
-          "Herkes aynı etkinliği sevmeli."
+          "Renkli kâğıt; okul bunu istemiş.",
+          "Saat; çalışma saatini kontrol etmek için.",
+          "Eski bir gazete; renkli kâğıdı okul verecek."
         ],
-        "correctAnswer": 1,
-        "explanation": "İki kişi farklı etkinliklerden hoşlanabilir; bu normal bir farklılıktır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "“Sen eski bir gazete getir” sözü öğrencinin görevini belirtiyor. Renkli kâğıt okuldan sağlanıyor.",
+        "image": "images/tests/g2-skills-bring-or-provided-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Kâğıt katlama çalışması. Okul renkli kâğıt verecek. Sen eski bir gazete getir. Başlama: 13.00."
       },
       {
         "id": "T2-G2-TÜRK-YETENE-09",
-        "question": "Arkadaşın yeni bir oyunu öğrenirken hata yaptı. Hangisi yardımcı olur?",
+        "question": "“İlk denemede Can rolündeki sözleri unuttu. Bu kez küçük bir hatırlatma kartı hazırladı.” Metinden hangi çıkarım yapılabilir?",
         "choices": [
-          "Onu oyundan çıkarmak",
-          "Hatasıyla alay etmek",
-          "Kuralları yeniden açıklamak"
+          "Can ikinci denemeyi kesinlikle hatasız bitirmiştir.",
+          "Can rolünü bırakıp resim çizmeye başlamıştır.",
+          "Can sözlerini hatırlamaya yardımcı olacak bir araç hazırlamıştır."
         ],
         "correctAnswer": 2,
-        "explanation": "Kuralı yeniden anlatmak öğrenmeye fırsat verir; alay etmek vermez.",
+        "explanation": "Hatırlatma kartı unutulan sözleri anımsatabilir. Metin kartın hazırlandığını söylüyor, ikinci denemenin nasıl bittiğini söylemiyor.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -5482,18 +5488,19 @@
       },
       {
         "id": "T2-G2-TÜRK-YETENE-10",
-        "question": "Bir beceriyi öğrenmek için küçük adımlarla çalışmak neden yararlıdır?",
+        "question": "Hazırlık günlüğünü özetlerken iki çocuğun katkısını da doğru anlatan cümle hangisi?",
         "choices": [
-          "Her adımda ilerlemeyi görürüz.",
-          "Hemen vazgeçmeyi sağlar.",
-          "Çalışmayı gereksiz kılar."
+          "Can sözlerini çalıştı; Ada perdeyi çizgilerle süsledi.",
+          "Ada sözlerini okudu; Can perdeyi çizdi.",
+          "İkisi de yalnızca perdeyi boyadı."
         ],
         "correctAnswer": 0,
-        "explanation": "Küçük adımlar zor işi parçalara ayırır ve ilerlemeyi izlemeyi kolaylaştırır.",
-        "image": null,
+        "explanation": "Birinci notta Can sözlerini sesli söylüyor. İkinci notta Ada perdeye mavi çizgiler çiziyor. İlk seçenek bu iki ayrı işi doğru kişiye bağlıyor.",
+        "image": "images/tests/g2-skills-actor-voice-or-paint-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Hazırlık günlüğü. 1: Can, sözlerini sesli söyledi. 2: Ada, perdeye mavi çizgiler çizdi."
       }
     ]
   },
