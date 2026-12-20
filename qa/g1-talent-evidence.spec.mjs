@@ -144,9 +144,9 @@ const sets = {
     ],
     "1": [
       "g1-talent-two-event-notices-zor-test-2.svg",
-      "Aynı oyunun duyuruları. 1: Bahçede: Cuma Minik Kuklalar Oyunu 2: Salonda: Cuma Minik Kuklalar · Salon",
-      "Kukla oyununun nerede olduğunu.",
-      "Bahçedeki duyuru oyunu ve günü söylüyor ama yer boş"
+      "Aynı oyunun duyuruları. 1: Minik Kuklalar Oyunu. Gün: Cuma. 2: Minik Kuklalar Oyunu. Gün: Cuma. Oyun yeri: Salon.",
+      "Oyunun yerini.",
+      "1 numaralı duyuruda oyunun adı ve günü var"
     ],
     "3": [
       "g1-talent-vapur-added-bird-zor-test-2.svg",
@@ -194,6 +194,15 @@ for (const [level, selected] of Object.entries(sets)) {
       if (clue) {
         const [name,alt,key]=clue;
         expect(q.choices[q.correctAnswer]).toBe(key);
+        if (name === 'g1-talent-two-event-notices-zor-test-2.svg') {
+          expect(q.id).toBe('T2-G1-TÜRK-YETENE-02');
+          expect(q.choices).toEqual(['Oyunun adını.','Oyunun yerini.','Oyunun gününü.']);
+          expect(q.correctAnswer).toBe(1);
+          const art = await (await page.request.get('/images/tests/'+name)).text();
+          const labels = [...art.matchAll(/<text[^>]*>([^<]+)<\/text>/g)].map(match=>match[1]);
+          expect(labels).toEqual(['Aynı oyunun duyuruları','1','Minik Kuklalar Oyunu','Gün: Cuma','2','Minik Kuklalar Oyunu','Gün: Cuma · Oyun yeri: Salon']);
+        }
+
         const pic=page.locator('#questionArea img.question-image');
         await expect(pic).toHaveAttribute('src','images/tests/'+name);
         await expect(pic).toHaveAttribute('alt',alt);
@@ -201,7 +210,7 @@ for (const [level, selected] of Object.entries(sets)) {
         const box=await pic.boundingBox();
         expect(box.width).toBeGreaterThan(225);
         expect(box.x + box.width).toBeLessThanOrEqual(321);
-        if (['g1-talent-photo-bird-boat.svg','g1-talent-two-workshop-signs.svg','g1-talent-paint-words.svg','g1-talent-print-missing-step-zor-test-2.svg'].includes(name)) {
+        if (['g1-talent-photo-bird-boat.svg','g1-talent-two-workshop-signs.svg','g1-talent-paint-words.svg','g1-talent-print-missing-step-zor-test-2.svg','g1-talent-two-event-notices-zor-test-2.svg'].includes(name)) {
           const a=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze();
           expect(a.violations).toEqual([]);
         }
