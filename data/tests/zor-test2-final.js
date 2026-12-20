@@ -1033,44 +1033,46 @@
     "questions": [
       {
         "id": "T2-G1-TÜRK-ATALAR-01",
-        "question": "Atalarımızdan kalan eski bir masalı dinleyen Ece, bilmediği bir sözcüğü büyükannesine sordu. Ece masalı daha iyi anlamak için ne yapmıştır?",
+        "question": "Etiketteki sözlere göre bu eşya hakkında hangi bilgiyi söyleyemeyiz?",
         "choices": [
-          "Bilmediği sözcüğün anlamını öğrenmiştir.",
-          "Masalın sonunu değiştirmiştir.",
-          "Masalı dinlemeyi bırakmıştır."
+          "Eşyanın ne olduğunu.",
+          "Eşyanın hangi malzemeden yapıldığını.",
+          "Eşyanın yapıldığı yılı."
         ],
-        "correctAnswer": 0,
-        "explanation": "Sözcüğün anlamını sorması, masalda anlatılanları anlamasına yardımcı olur.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Etiket hem eşyanın adını hem malzemesini veriyor. Üretim yılı için bir sayı veya tarih bulunmuyor.",
+        "image": "images/tests/g1-heritage-museum-missing-date-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Sergi etiketi. Eşya: Örgü sepet Malzeme: Hasır."
       },
       {
         "id": "T2-G1-TÜRK-ATALAR-02",
-        "question": "Büyükannesi Ece’ye eski bir oyunu anlattı: “Önce taşları dizdik, sonra sırayla topladık.” Oyunda ilk ne yapılmıştır?",
+        "question": "Program kartlarına göre atölye bitince öğrencilerin nereye gitmesi gerekiyor?",
         "choices": [
-          "Oyun bitirilmiştir.",
-          "Taşlar dizilmiştir.",
-          "Taşlar toplanmıştır."
+          "Öykü köşesine.",
+          "Dokuma masasına.",
+          "Kayıt masasına."
         ],
-        "correctAnswer": 1,
-        "explanation": "“Önce” sözcüğü birinci adımı gösterir. Taşları toplama ikinci adımdır.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "İlk kartta çalışma dokuma masasında. Sonraki kart, çalışma bitince öykü köşesine geçileceğini söylüyor.",
+        "image": "images/tests/g1-heritage-workshop-then-story-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Ziyaret sırası. 1: Dokuma masasında çalışmayı bitir. 2: Sonra öykü köşesine geç."
       },
       {
         "id": "T2-G1-TÜRK-ATALAR-03",
-        "question": "Dedesi “Ben çocukken arkadaşlarımla dışarıda oyun oynardım.” dedi. Bu cümle hangi zamanı anlatır?",
+        "question": "Bir büyüğün okusun: “Aslı, ninesinin masalında bir tencerenin konuştuğunu duydu. Mutfaktaki tencereye baktı.” Aslı masalla gerçek yaşamı nasıl ayırabilir?",
         "choices": [
-          "Yarını",
-          "Şu anı",
-          "Geçmiş zamanı"
+          "Mutfağa sessizce girerse tencere konuşur.",
+          "Gerçekte tencere konuşmaz; bu olay masala aittir.",
+          "Her tencere masaldaki gibi konuşur."
         ],
-        "correctAnswer": 2,
-        "explanation": "“Ben çocukken” ifadesi dedenin geçmiş yaşantısını anlatır.",
+        "correctAnswer": 1,
+        "explanation": "Masallarda hayalî olaylar olabilir. Mutfağımızdaki eşya ise bir insan gibi konuşamaz.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -1078,29 +1080,30 @@
       },
       {
         "id": "T2-G1-TÜRK-ATALAR-04",
-        "question": "Ece eski bir fotoğrafta kendisinden küçük yaştaki dedesini gördü. Fotoğraf ona neyi gösterir?",
+        "question": "İki kutu çiziminden hangisinin yazısı, çizimdeki özelliklerle uyuşmuyor?",
         "choices": [
-          "Dedesinin geçmişteki bir anını",
-          "Dedesinin yarın ne yapacağını",
-          "Fotoğrafın konuşabildiğini"
+          "A’nın yazısı.",
+          "B’nin yazısı.",
+          "İkisinin de yazısı yanlış."
         ],
-        "correctAnswer": 0,
-        "explanation": "Eski fotoğraf geçmişte çekilen bir anı saklar; gelecek olayları göstermez.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "A’nın yazısında kapak açık, çizimde de açık. B’nin çiziminde kapak kapalı olduğu hâlde yazısı açık diyor.",
+        "image": "images/tests/g1-heritage-lid-caption-check-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Çizim ve yazı. A · Kapak açık: kutunun kapağı kaldırılmış. B · Kapak açık: kutunun kapağı kapalı."
       },
       {
         "id": "T2-G1-TÜRK-ATALAR-05",
-        "question": "“Ninem bana çocukken dinlediği bir ninniyi öğretti.” Bu cümlede ninni kimden öğrenilmiştir?",
+        "question": "Çocuk konuğu karşılayıp sergiyi gezmeye çağıracak. Hangi söz bu iki işi de yapar?",
         "choices": [
-          "Komşunun kedisinden",
-          "Nineden",
-          "Kitapçıdan"
+          "“Bu sergiyi ne zaman kapatacağız?”",
+          "“Merhaba, buyurun sergimizi gezelim.”",
+          "“Hoşça kalın, eve dönüyoruz.”"
         ],
         "correctAnswer": 1,
-        "explanation": "Cümlede ninniyi öğreten kişi ninedir. Başka bir kişi belirtilmez.",
+        "explanation": "Merhaba karşılamak için söylenir. Buyurun sergimizi gezelim sözü de açıkça davet eder.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -1108,59 +1111,62 @@
       },
       {
         "id": "T2-G1-TÜRK-ATALAR-06",
-        "question": "Büyükbabası Ali’ye “Bu oyuncak benim çocukluğumdan kaldı.” dedi. Oyuncak ne hakkında ipucu taşır?",
+        "question": "Mektupta boş kalan satır, hem anlatılan masalı anmalı hem teşekkür etmeli. Hangi cümle uygun?",
         "choices": [
-          "Ali’nin yarınki sınavı hakkında",
-          "Bugünkü hava sıcaklığı hakkında",
-          "Geçmişte oynanan oyunlar hakkında"
+          "“Bana anlattığın kuş masalı için teşekkür ederim.”",
+          "“Geçen gün bana bir şey anlattın.”",
+          "“Teşekkür ederim; defterimi buldum.”"
         ],
-        "correctAnswer": 2,
-        "explanation": "Çocukluktan kalan oyuncak eskiden kullanılan oyun eşyasını tanıtır. Diğer iki bilgiyle ilgisi yoktur.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "İlk seçenek hem mektupta sözü edilen kuş masalını anıyor hem doğrudan teşekkür ediyor.",
+        "image": "images/tests/g1-heritage-note-for-folktale-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Bir teşekkür notu. Sevgili Ninem, Kuş masalını hatırlıyorum. …."
       },
       {
         "id": "T2-G1-TÜRK-ATALAR-07",
-        "question": "Öğretmen bir masal anlattı. Masalda “Bir varmış bir yokmuş” diye başlıyor. Bu söz bize hangi metin türünü düşündürür?",
+        "question": "Karttaki yönergeleri izleyen çocuk ambleminin neresine yaprak çizer?",
         "choices": [
-          "Masal",
-          "Alışveriş listesi",
-          "Hava raporu"
+          "Dairenin sağına.",
+          "Dairenin içine.",
+          "Dairenin altına."
         ],
-        "correctAnswer": 0,
-        "explanation": "“Bir varmış bir yokmuş” masallarda kullanılan bir başlangıç kalıbıdır.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Yönergede büyük bir daire çizip yaprağı altına eklememiz isteniyor. Alt, içten ve sağdan farklı bir yerdir.",
+        "image": "images/tests/g1-heritage-round-emblem-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Amblem yönergesi. Büyük bir daire çiz. Altına bir yaprak ekle.."
       },
       {
         "id": "T2-G1-TÜRK-ATALAR-08",
-        "question": "Sınıfta herkes ailesinden duyduğu eski bir sözü paylaştı. Bir sözün anlamını bilmiyorsak ne yapmalıyız?",
+        "question": "Bu not hem Cem’e yazılıyor hem soru soruyor. Cümleyi nasıl tamamlarız?",
         "choices": [
-          "Bir daha hiç dinlemeyebiliriz.",
-          "Söyleyen kişiye anlamını sorabiliriz.",
-          "Anlamadan yanlış olduğunu söyleyebiliriz."
+          "Cem, kuklayı senmi yaptın?",
+          "Cem, kuklayı sen mi yaptın.",
+          "Cem, kuklayı sen mi yaptın?"
         ],
-        "correctAnswer": 1,
-        "explanation": "Anlamını sormak sözü doğru yorumlamaya yardımcı olur. Anlamadığımız bir sözü hemen yargılamak doğru değildir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Cem’e seslenildikten sonra virgül geliyor. Soru eki mi ayrı yazılır ve cümle soru işaretiyle biter.",
+        "image": "images/tests/g1-heritage-question-for-cem-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Cem’e not. Kartta “Cem, kuklayı” yazıyor, ardından tamamlanacak bir boşluk var."
       },
       {
         "id": "T2-G1-TÜRK-ATALAR-09",
-        "question": "“Dedem bana çocukken yaşadığı köyü anlattı. Orada dere kenarında oynarmış.” Dede nerede oynamıştır?",
+        "question": "Bir büyüğün okusun: “Teyzemin 'Bardakları taşırken dikkat et' dediğini hatırladım. Tepsiyi iki elimle tuttum ve yavaşça yürüdüm.” Çocuk verilen öğüdü nasıl uyguladı?",
         "choices": [
-          "Sınıfın içinde",
-          "Denizde",
-          "Dere kenarında"
+          "Tepsiyi iki eliyle taşıyıp yavaş yürüyerek.",
+          "Bardakları rafa geri koyup yürümeyerek.",
+          "Tepsiyi tek elle kaldırıp hızlanarak."
         ],
-        "correctAnswer": 2,
-        "explanation": "Metin oyun yerini “dere kenarında” diye açıkça belirtir.",
+        "correctAnswer": 0,
+        "explanation": "Öğüt taşırken dikkat etmektir. Çocuk tepsiyi sağlam tutup yavaş yürüyerek bunu yaptığını gösteriyor.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -1168,18 +1174,19 @@
       },
       {
         "id": "T2-G1-TÜRK-ATALAR-10",
-        "question": "Bir aile hikâyesini dinledikten sonra Ece “Olay nerede olmuş?” diye sordu. Hangi bilgiye ulaşmak ister?",
+        "question": "Sergideki iki çizimden hangisine “saplı ama kapaksız” etiketi takılabilir?",
         "choices": [
-          "Olayın geçtiği yere",
-          "Hikâyedeki kişi sayısına",
-          "Yazarın kaleminin rengine"
+          "B kartı.",
+          "İkisi de.",
+          "A kartı."
         ],
         "correctAnswer": 0,
-        "explanation": "“Nerede” sorusu yer bilgisini ister. Kişi sayısı veya kalem rengi sorulmamıştır.",
-        "image": null,
+        "explanation": "B’de sap var ve üstü açık. A’nın kapağı var, sapı yok. Etiketin iki özelliği B’de birlikte görülüyor.",
+        "image": "images/tests/g1-heritage-handle-without-cover-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "İki kap. A: kapak var, sap yok. B: sağda sap var, ağız açık, kapak yok."
       }
     ]
   },
