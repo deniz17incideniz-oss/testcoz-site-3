@@ -709,19 +709,19 @@
       },
       {
         "id": "T2-G1-TÜRK-YETENE-02",
-        "question": "Kukla oyununu izlemek isteyen öğrenci yalnız bahçedeki duyuruya bakarsa hangi bilgiyi öğrenemez?",
+        "question": "Öğrenci yalnızca 1 numaralı duyurudan hangi bilgiyi öğrenemez?",
         "choices": [
-          "Kukla oyununun adını.",
-          "Kukla oyununun nerede olduğunu.",
-          "Şenliğin gününü."
+          "Oyunun adını.",
+          "Oyunun yerini.",
+          "Oyunun gününü."
         ],
         "correctAnswer": 1,
-        "explanation": "Bahçedeki duyuru oyunu ve günü söylüyor ama yer boş. Salon kartı bu eksik yeri tamamlıyor.",
+        "explanation": "1 numaralı duyuruda oyunun adı ve günü var. Oyunun salonda oynanacağı yalnızca 2 numaralı duyuruda yazıyor.",
         "image": "images/tests/g1-talent-two-event-notices-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
         "sourceType": "NEW_GENERATED",
-        "imageAlt": "Aynı oyunun duyuruları. 1: Bahçede: Cuma Minik Kuklalar Oyunu 2: Salonda: Cuma Minik Kuklalar · Salon"
+        "imageAlt": "Aynı oyunun duyuruları. 1: Minik Kuklalar Oyunu. Gün: Cuma. 2: Minik Kuklalar Oyunu. Gün: Cuma. Oyun yeri: Salon."
       },
       {
         "id": "T2-G1-TÜRK-YETENE-03",
@@ -5177,44 +5177,46 @@
     "questions": [
       {
         "id": "T2-G2-TÜRK-OKUMAS-01",
-        "question": "Ada kitaplıktan ödünç aldığı öyküyü bitirdi. Kitabı ne yapması gerekir?",
+        "question": "Şiir okumak isteyen Bilge, kitap adı ve raf numarasını nasıl not almalı?",
         "choices": [
-          "Zamanında kitaplığa geri vermesi",
-          "Sayfalarını yırtması",
-          "Kitabı izinsiz saklaması"
+          "Uçurtmam, raf 4.",
+          "Kıyıda, raf 4.",
+          "Kıyıda, raf 2."
         ],
-        "correctAnswer": 0,
-        "explanation": "Ödünç alınan kitap ortak kullanım içindir; bitince geri verilmelidir.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "B etiketi Kıyıda kitabının şiir olduğunu ve 4 numaralı rafta bulunduğunu gösteriyor. İki bilgi aynı etiketten alınmalı.",
+        "image": "images/tests/g2-reading-library-book-tags-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "İki raf etiketi. A · Uçurtmam: Öykü. Raf 2. B · Kıyıda: Şiir. Raf 4."
       },
       {
         "id": "T2-G2-TÜRK-OKUMAS-02",
-        "question": "“Mert öykünün sonunu merak ettiği için okumayı sürdürdü.” Mert neden okumayı sürdürdü?",
+        "question": "Duru’nun notlarından hangisi gördüğü bir ipucundan yola çıkarak olay hakkında önceden tahmin yaptığını gösteriyor?",
         "choices": [
-          "Uyumak istediği için",
-          "Sonunu merak ettiği için",
-          "Kitabı kaybettiği için"
+          "3 numaralı not; arkadaşının beklediğini okuyor.",
+          "2 numaralı not; mağaraya giriş olayını aktarıyor.",
+          "1 numaralı not; kapaktan yola çıkarak öykünün dağda geçebileceğini düşünüyor."
         ],
-        "correctAnswer": 1,
-        "explanation": "Cümlede “merak ettiği için” okuma davranışının nedenini belirtir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "Birinci notta kapaktaki dağdan bir tahmin yapılıyor. İkinci ve üçüncü notlar ise öyküden öğrenilmiş olayları aktarıyor.",
+        "image": "images/tests/g2-reading-reading-stops-notes-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Duru’nun üç okuma notu. 1: Kapakta karlı bir dağ var. Dağda geçebilir. 2: Kahraman bir mağaraya girdi. 3: Kahraman dışarı çıkınca arkadaşı onu bekliyordu."
       },
       {
         "id": "T2-G2-TÜRK-OKUMAS-03",
-        "question": "Bir kitabın kapağında “Ormandaki İz” yazıyor. Bu yazı kitabın hangi bölümüdür?",
+        "question": "“Selin dolabın her gözüne baktı. En alttaki gözden bir kart çıkardı.” Bu cümlelerde “göz” sözcüğü hangi anlamda kullanılıyor?",
         "choices": [
-          "Sayfa numarası",
-          "Yazarın adresi",
-          "Başlığı"
+          "Dolabın bölmesi.",
+          "Görmemizi sağlayan organ.",
+          "Kartın üstündeki bir çizim."
         ],
-        "correctAnswer": 2,
-        "explanation": "Kapakta öyküyü adlandıran söz, kitabın başlığıdır.",
+        "correctAnswer": 0,
+        "explanation": "“Dolabın” ve “en alttaki” sözcükleri eşyanın bir yerine işaret ediyor. Kartın içinden çıktığı göz bir dolap bölmesi.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -5222,44 +5224,46 @@
       },
       {
         "id": "T2-G2-TÜRK-OKUMAS-04",
-        "question": "“Elif önce resimlere baktı, sonra metni okudu.” Elif okumadan önce ne yaptı?",
+        "question": "İki okuyucunun notlarına göre A’daki sorunun cevabını hangi cümle verir?",
         "choices": [
-          "Resimlere baktı.",
-          "Kitabı kapattı.",
-          "Özet yazdı."
+          "İlk sayfada görevli yolu tarif etmiş.",
+          "Tarifi A’daki okur kendi yapmış.",
+          "Yolun sonunda bir kitap varmış."
         ],
         "correctAnswer": 0,
-        "explanation": "“Önce” resimlere bakmayı, “sonra” metni okumayı sıralar.",
-        "image": null,
+        "explanation": "A’daki çocuk yolu kimin tarif ettiğini hatırlamıyor. B’deki not “görevli” diyerek kişiyi belirtiyor. Yolun sonunda ne olduğu söylenmiyor.",
+        "image": "images/tests/g2-reading-find-reading-detail-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "İki okuyucu. A: Yolu kimin tarif ettiğini unuttum. B: İlk sayfada görevli yolu tarif etmişti."
       },
       {
         "id": "T2-G2-TÜRK-OKUMAS-05",
-        "question": "Öyküde “Kuş yuvaya döndü çünkü hava karardı.” yazıyor. Kuş niçin döndü?",
+        "question": "Okuma grubuna gönderilecek hangi mesaj hem büyük harfle başlıyor hem soru işaretiyle bitiyor?",
         "choices": [
-          "Yemek bulduğu için",
-          "Hava karardığı için",
-          "Yuva yıkıldığı için"
+          "B mesajı.",
+          "C mesajı.",
+          "A mesajı."
         ],
-        "correctAnswer": 1,
-        "explanation": "“Çünkü” sözcüğü dönüşün gerekçesini, havanın kararmasını gösterir.",
-        "image": null,
+        "correctAnswer": 2,
+        "explanation": "“Bu” A’da büyük harfle başlıyor ve cümle soru işaretiyle bitiyor. B noktayla bitiyor. C’nin ilk sözcüğü küçük harfle başlıyor.",
+        "image": "images/tests/g2-reading-message-two-drafts-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Okuma grubuna mesaj. A: Bu bölümde ne oldu?  B: Bu bölümde ne oldu.  C: bu bölümde ne oldu? "
       },
       {
         "id": "T2-G2-TÜRK-OKUMAS-06",
-        "question": "Bir okur anlamını bilmediği “patika” sözcüğünün yanında “dar orman yolu” açıklamasını gördü. Patika ne demektir?",
+        "question": "“Bir öyküde kız bahçede bir anahtar buluyor. Sonra etraftaki kapıları deniyor ama hiçbirini açamıyor.” Son cümleye kadar kesinlikle bildiğimiz ne?",
         "choices": [
-          "Geniş meydan",
-          "Büyük göl",
-          "Dar yol"
+          "Anahtarın bir sandığa ait olduğu.",
+          "Kızın denediği kapılardan hiçbirinin açılmadığı.",
+          "Anahtarı bahçeye kimin bıraktığı."
         ],
-        "correctAnswer": 2,
-        "explanation": "Yanındaki “dar orman yolu” açıklaması patikanın anlamını verir.",
+        "correctAnswer": 1,
+        "explanation": "Metin kapıların denenip açılmadığını söylüyor. Anahtarın aslında neye ait olduğunu veya kimin bıraktığını söylemiyor.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -5267,44 +5271,46 @@
       },
       {
         "id": "T2-G2-TÜRK-OKUMAS-07",
-        "question": "Duru kitabını bitirince önce kahramanları tanıttı, sonra olayları oluş sırasıyla anlattı. Duru aşağıdakilerden hangisini yapmıştır?",
+        "question": "Okuduğu kitabı getirmek isteyen Tuna, afişe bakarak hangi bilgiyi henüz öğrenemez?",
         "choices": [
-          "Okuduğu kitabı özetlemiştir.",
-          "Kitabın yalnız kapağını betimlemiştir.",
-          "Kitaptaki bütün cümleleri ezberlemiştir."
+          "Buluşmanın nerede yapılacağını.",
+          "Buluşmanın hangi gün olduğunu.",
+          "Buluşmaya yanında ne getireceğini."
         ],
         "correctAnswer": 0,
-        "explanation": "Kahramanları ve temel olayları kısaca anlatmak özetlemedir.",
-        "image": null,
+        "explanation": "Afişte Çarşamba günü, saat ve getirilecek kitap yazıyor. Yer bilgisi olmadığı için Tuna etkinliğin nerede yapılacağını ayrıca sormalı.",
+        "image": "images/tests/g2-reading-reading-hour-when-not-where-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "Kitap değişim saati. Gün: Çarşamba Saat: 14.00 Getir: Okuduğun bir kitap."
       },
       {
         "id": "T2-G2-TÜRK-OKUMAS-08",
-        "question": "“Zeynep kitabı arkadaşına uzattı. Arkadaşı teşekkür etti.” Zeynep hangi davranışı gösterdi?",
+        "question": "Kitabın olaylarını izlemekte zorlanan kim? Notlardaki hangi söz bunu gösteriyor?",
         "choices": [
-          "Paylaşma",
-          "Saklama",
-          "Yırtma"
+          "Ekin; köyü gözünde canlandırdığını söylüyor.",
+          "Can; olaylar çok hızlı olduğu için karıştırdığını söylüyor.",
+          "Her ikisi; aynı kitabı bıraktıklarını söylüyorlar."
         ],
-        "correctAnswer": 0,
-        "explanation": "Kitabı arkadaşına uzatması onu paylaşmasıdır; metinde saklama veya yırtma yoktur.",
-        "image": null,
+        "correctAnswer": 1,
+        "explanation": "Can olayların hızından dolayı karıştırdığını belirtiyor. Ekin ise kitabın yer betimlemesini anlayıp gözünde canlandırmış.",
+        "image": "images/tests/g2-reading-two-speech-fragments-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "İki kitap yorumu. A: Can: Olaylar çok hızlıydı. Bu yüzden karıştırdım. B: Ekin: Yer iyi anlatılmış. Köy gözümde canlandı."
       },
       {
         "id": "T2-G2-TÜRK-OKUMAS-09",
-        "question": "“Can yeni bir kitabın ilk sayfasını açtı.” Can hangi eyleme başlamak üzeredir?",
+        "question": "“Şiiri sesli okuduğunda son kelimeyi çok hızlı geçti. Arkadaşı ‘Son dizeyi bir daha, biraz yavaş okur musun?’ dedi.” Arkadaşı hangi değişikliği istiyor?",
         "choices": [
-          "Koşmaya",
-          "Okumaya",
-          "Uyumaya"
+          "Şiirin son dizesini silmesini.",
+          "Başka bir şiir seçmesini.",
+          "Son dizeyi tekrar ve daha yavaş okumasını."
         ],
-        "correctAnswer": 1,
-        "explanation": "Kitabın ilk sayfasını açmak okumaya başlamaya hazırlıktır.",
+        "correctAnswer": 2,
+        "explanation": "“Bir daha” tekrar etmeyi, “biraz yavaş” ise hızını düşürmeyi istiyor. Şiirin metninde değişiklik istenmiyor.",
         "image": null,
         "source": "zor-test2-final",
         "sourceId": null,
@@ -5312,18 +5318,19 @@
       },
       {
         "id": "T2-G2-TÜRK-OKUMAS-10",
-        "question": "“Kitabı bitirince kahramanın cesaretini düşündüm.” Okur kitabı ne zaman düşündü?",
+        "question": "İki notu birleştirip başkasına anlatmak için hangi cümleyi seçersin?",
         "choices": [
-          "Başlamadan önce",
-          "Kapağı görmeden önce",
-          "Bitirdikten sonra"
+          "Mira kapının önünde zarfta bir davet buldu; önce zarfı gördü, sonra açtı.",
+          "Mira daveti okuduktan sonra kapının önüne bir zarf bıraktı.",
+          "Mira zarfı hiç açmadığı için içindekini öğrenemedi."
         ],
-        "correctAnswer": 2,
-        "explanation": "“Bitirince” sözü düşünmenin okuma tamamlandıktan sonra gerçekleştiğini bildirir.",
-        "image": null,
+        "correctAnswer": 0,
+        "explanation": "Birinci not zarfın nasıl görüldüğünü, ikinci not açılınca bir davet çıktığını anlatıyor. Doğru cümle sırayı koruyup iki notu da kullanıyor.",
+        "image": "images/tests/g2-reading-sequence-from-notes-zor-test-2.svg",
         "source": "zor-test2-final",
         "sourceId": null,
-        "sourceType": "NEW_GENERATED"
+        "sourceType": "NEW_GENERATED",
+        "imageAlt": "İki sayfadan notlar. 1: Mira kapının önünde bir zarf gördü. 2: Zarfı açtı. İçinden bir davet çıktı."
       }
     ]
   },
