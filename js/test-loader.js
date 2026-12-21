@@ -9,5 +9,13 @@
   if(files.length) files.unshift('data/runtime/image-dimensions.js');
   function load(src){return new Promise((resolve,reject)=>{const script=document.createElement('script');script.src=src;script.onload=resolve;script.onerror=reject;document.body.appendChild(script);});}
   const runner=document.currentScript.dataset.worksheet==='true'?'js/worksheet.js':'js/test-runner.js';
+  // Download independent assets together, retaining the execution order below.
+  for (const src of [...files, runner]) {
+    const hint = document.createElement('link');
+    hint.rel = 'preload';
+    hint.as = 'script';
+    hint.href = src;
+    document.head.appendChild(hint);
+  }
   (async()=>{try{for(const file of files)await load(file);await load(runner);}catch{document.getElementById('testPending')?.remove();document.getElementById('testTitle').textContent='Test yüklenemedi';document.getElementById('testSubtitle').textContent='Bağlantını kontrol edip sayfayı yeniden açabilirsin.';const status=document.getElementById('status');if(status)status.textContent='Test yüklenemedi. Bağlantını kontrol edip sayfayı yeniden açabilirsin.';}})();
 })();

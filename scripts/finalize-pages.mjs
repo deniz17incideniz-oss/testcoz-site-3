@@ -1,3 +1,4 @@
+import {applySearchBrand} from './search-brand.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {load} from 'cheerio';
@@ -41,6 +42,10 @@ for(const file of walk('.')) {
  $('.footer-col h4').each((_,e)=>$(e).replaceWith(`<h2>${$(e).html()}</h2>`));
  $('script[src]').each((_,e)=>{if(/(?:^|\/)js\/main\.js(?:\?|$)/.test($(e).attr('src')))$(e).attr('defer','');});
  $('.mobile-menu-btn').attr('aria-controls','mobileMenu');$('.breadcrumb').attr('aria-label','Sayfa yolu');
+ const hubNames = {'ogren/index.html':'Öğrenme Atölyesi','calisma-kagitlari.html':'Çalışma Kâğıtları','rehber/index.html':'Rehberler'};
+ if (hubNames[key] && !$('.breadcrumb').length) {
+  $('main').prepend(`<nav aria-label="Sayfa yolu" class="breadcrumb" style="max-width:1120px;margin:8px auto;padding:0 16px;font-size:0.9rem"><a href="/">Ana Sayfa</a> <span>›</span> <span>${hubNames[key]}</span></nav>`);
+ }
  const crumbs=[];$('.breadcrumb').first().find('a').each((_,e)=>crumbs.push({name:$(e).text().trim(),item:new URL($(e).attr('href'),'https://testcoz.pro/'+key).href}));
  const canonical=$('link[rel="canonical"]').attr('href');
  if(key==='kisisel-test.html' && !$('script[src="data/runtime/image-dimensions.js"]').length) $('script[src^="js/kisisel-test.js"]').before('<script src="data/runtime/image-dimensions.js"></script>');
@@ -57,7 +62,8 @@ for(const file of walk('.')) {
  if(crumbs.length&&canonical&&current)crumbs.push({name:current,item:canonical});
  $('script[data-site-schema]').remove();
  if(crumbs.length>1&&!isExcluded(key))$('head').append(`<script type="application/ld+json" data-site-schema="breadcrumb">${JSON.stringify({'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:crumbs.map((x,i)=>({'@type':'ListItem',position:i+1,...x}))}).replaceAll('<','\\u003c')}</script>`);
- if(key.startsWith('rehber/')&&key!=='rehber/index.html'&&canonical&&!isExcluded(key))$('head').append(`<script type="application/ld+json" data-site-schema="article">${JSON.stringify({'@context':'https://schema.org','@type':'Article',headline:$('h1').text(),url:canonical,inLanguage:'tr',publisher:{'@type':'Organization',name:'testcoz.pro',url:'https://testcoz.pro/'}}).replaceAll('<','\\u003c')}</script>`);
+ if(key.startsWith('rehber/')&&key!=='rehber/index.html'&&canonical&&!isExcluded(key))$('head').append(`<script type="application/ld+json" data-site-schema="article">${JSON.stringify({'@context':'https://schema.org','@type':'Article',headline:$('h1').text(),url:canonical,inLanguage:'tr',publisher:{'@type':'Organization',name:'TestÇöz',url:'https://testcoz.pro/'}}).replaceAll('<','\\u003c')}</script>`);
+ applySearchBrand($,key,canonical);
  // System fonts avoid external font requests and a blocking stylesheet.
  $('link[href*="fonts.googleapis.com"],link[href*="fonts.gstatic.com"]').remove();
  fs.writeFileSync(file,$.html().replace(/[ \t]+$/gm,'').trimEnd()+'\n');
