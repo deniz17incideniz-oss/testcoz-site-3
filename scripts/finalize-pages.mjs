@@ -1,3 +1,4 @@
+import {applySearchMetadata} from './search-metadata.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {load} from 'cheerio';
@@ -26,13 +27,14 @@ for(const file of walk('.')) {
  $('.main-nav, .mobile-nav').each((_,e)=>{if(!$(e).find('a[href$="giris.html"]').length)$(e).append('<a class="nav-account" href="/giris.html">Giriş Yap</a>');});
  // Keep the main learning destinations consistent on pages with a mobile menu.
  if ($('#mobileMenuBtn').length && $('#mobileMenu').length && $('.main-nav').length) {
-  const primary=[['/index.html#siniflar','Test Çöz'],['/ogren/index.html','Öğrenme Atölyesi'],['/calisma-kagitlari.html','Çalışma Kâğıtları'],['/panel.html','Gelişimim'],['/rehber/index.html','Rehberler'],['/giris.html','Giriş Yap']];
+  const primary=[['/#siniflar','Test Çöz'],['/ogren/index.html','Öğrenme Atölyesi'],['/calisma-kagitlari.html','Çalışma Kâğıtları'],['/panel.html','Gelişimim'],['/rehber/index.html','Rehberler'],['/giris.html','Giriş Yap']];
   const navHtml=primary.map(([href,label])=>`<a href="${href}"${href==='/giris.html'?' class="nav-account"':''}>${label}</a>`).join('');
   $('.main-nav').attr('aria-label','Ana menü').html(navHtml);
   $('#mobileMenu').find('a').each((_,e)=>{
    const href=$(e).attr('href');
    if (!href) return;
    const resolved=new URL(href,'https://testcoz.pro/'+key);
+   if (resolved.pathname==='/index.html') resolved.pathname='/';
    if (primary.some(([target])=>new URL(target,'https://testcoz.pro').href===resolved.href)) $(e).remove();
   });
   $('#mobileMenu').attr('aria-label','Mobil menü').prepend(navHtml);
@@ -41,6 +43,7 @@ for(const file of walk('.')) {
  $('.footer-col h4').each((_,e)=>$(e).replaceWith(`<h2>${$(e).html()}</h2>`));
  $('script[src]').each((_,e)=>{if(/(?:^|\/)js\/main\.js(?:\?|$)/.test($(e).attr('src')))$(e).attr('defer','');});
  $('.mobile-menu-btn').attr('aria-controls','mobileMenu');$('.breadcrumb').attr('aria-label','Sayfa yolu');
+ applySearchMetadata($, key, !isExcluded(key) && !/noindex/i.test($('meta[name="robots"]').attr('content') || ''));
  const crumbs=[];$('.breadcrumb').first().find('a').each((_,e)=>crumbs.push({name:$(e).text().trim(),item:new URL($(e).attr('href'),'https://testcoz.pro/'+key).href}));
  const canonical=$('link[rel="canonical"]').attr('href');
  if(key==='kisisel-test.html' && !$('script[src="data/runtime/image-dimensions.js"]').length) $('script[src^="js/kisisel-test.js"]').before('<script src="data/runtime/image-dimensions.js"></script>');
@@ -57,7 +60,7 @@ for(const file of walk('.')) {
  if(crumbs.length&&canonical&&current)crumbs.push({name:current,item:canonical});
  $('script[data-site-schema]').remove();
  if(crumbs.length>1&&!isExcluded(key))$('head').append(`<script type="application/ld+json" data-site-schema="breadcrumb">${JSON.stringify({'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:crumbs.map((x,i)=>({'@type':'ListItem',position:i+1,...x}))}).replaceAll('<','\\u003c')}</script>`);
- if(key.startsWith('rehber/')&&key!=='rehber/index.html'&&canonical&&!isExcluded(key))$('head').append(`<script type="application/ld+json" data-site-schema="article">${JSON.stringify({'@context':'https://schema.org','@type':'Article',headline:$('h1').text(),url:canonical,inLanguage:'tr',publisher:{'@type':'Organization',name:'testcoz.pro',url:'https://testcoz.pro/'}}).replaceAll('<','\\u003c')}</script>`);
+ if(key.startsWith('rehber/')&&key!=='rehber/index.html'&&canonical&&!isExcluded(key))$('head').append(`<script type="application/ld+json" data-site-schema="article">${JSON.stringify({'@context':'https://schema.org','@type':'Article',headline:$('h1').text(),url:canonical,inLanguage:'tr',publisher:{'@type':'Organization',name:'TestÇöz',url:'https://testcoz.pro/'}}).replaceAll('<','\\u003c')}</script>`);
  // System fonts avoid external font requests and a blocking stylesheet.
  $('link[href*="fonts.googleapis.com"],link[href*="fonts.gstatic.com"]').remove();
  fs.writeFileSync(file,$.html().replace(/[ \t]+$/gm,'').trimEnd()+'\n');
