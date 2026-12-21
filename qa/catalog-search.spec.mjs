@@ -90,7 +90,7 @@ for (const asset of ['data/catalog.js', 'data/quick-test-manifest.js', 'js/catal
     await page.goto('/arama.html');
     await expect(page.locator('#search-app')).toBeHidden();
     await expect(page.locator('#search-fallback')).toBeVisible();
-    await expect(page.locator('#search-fallback').getByRole('link', { name:'sınıfını seçerek testlere ulaşabilirsin' })).toHaveAttribute('href', 'index.html#siniflar');
+    await expect(page.locator('#search-fallback').getByRole('link', { name:'sınıfını seçerek testlere ulaşabilirsin' })).toHaveAttribute('href', '/#siniflar');
   });
 }
 
@@ -125,6 +125,6 @@ test('search is reachable from quick selection and has a JavaScript-free fallbac
   const noScriptPage = await context.newPage();
   await noScriptPage.goto(new URL('/arama.html', baseURL).href);
   await expect(noScriptPage.locator('#search-fallback')).toBeVisible();
-  await expect(noScriptPage.getByRole('link', { name:'sınıfını seçerek testlere ulaşabilirsin' })).toHaveAttribute('href','index.html#siniflar');
+  await expect(noScriptPage.getByRole('link', { name:'sınıfını seçerek testlere ulaşabilirsin' })).toHaveAttribute('href','/#siniflar');
   await context.close();
 });
