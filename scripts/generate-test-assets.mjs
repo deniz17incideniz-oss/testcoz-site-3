@@ -2,7 +2,6 @@ import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
 import { renderLearningVisual } from "./render-learning-visual.mjs";
-import { getTopicMeta } from "../data/topic-meta.mjs";
 
 const links = {window:{}};
 vm.runInNewContext(fs.readFileSync("js/learning-links.js", "utf8"), {...links, URLSearchParams});
@@ -112,8 +111,12 @@ function renderSvg(question) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${visualWidth} ${height}" role="img" aria-labelledby="title desc"><title id="title">${esc(title)}</title><desc id="desc">${esc(question.question)}</desc><style>.title{font:700 24px Arial,sans-serif;fill:#1E3A8A}.label{font:600 15px Arial,sans-serif;fill:#334155}.small{font:500 14px Arial,sans-serif;fill:#475569}.value{font:700 17px Arial,sans-serif;fill:#1E293B}.coin{font:700 18px Arial,sans-serif;fill:#92400E}.equation{font:700 36px Arial,sans-serif;fill:#1E3A8A}</style><rect width="${visualWidth}" height="${height}" rx="24" fill="#F8FAFC"/><rect x="18" y="18" width="${visualWidth-36}" height="${height-36}" rx="20" fill="#fff" stroke="#DBEAFE" stroke-width="3"/><text x="${visualWidth/2}" y="65" text-anchor="middle" class="title">${esc(title)}</text>${art}</svg>`;
 }
 
+function workedExample(question, className, summary) {
+  return `<details class="${className}"><summary>${summary}</summary><p>${esc(question.question)}</p>${question.image ? `<img src="../${esc(question.image)}" alt="${esc(question.imageAlt)}" width="720" height="320" loading="lazy" class="question-image">` : ""}<ul>${question.choices.map(c=>`<li>${esc(c)}</li>`).join("")}</ul><details><summary>Çözümü gör</summary><p><strong>Doğru cevap</strong> ${esc(question.choices[question.correctAnswer])}</p><p>${esc(question.explanation)}</p></details></details>`;
+}
+
 function pageHtml(test) {
-  const meta = getTopicMeta(test, test.questions);
+
   const related = tests.filter(t => t.classLevel === test.classLevel && t.subject === test.subject && t.topic === test.topic && t.slug !== test.slug);
   const minutes = Math.ceil(test.questions.reduce((sum,q) => sum + q.estimatedTimeSeconds, 0) / 60);
   const query = `sinif=${test.classLevel}&ders=${test.subject}&konu=${test.topic}&zorluk=${test.difficulty}&test=${test.testNumber}`;
@@ -145,16 +148,12 @@ function pageHtml(test) {
       <h1>${test.classLevel}. Sınıf ${esc(test.subjectName)} ${esc(test.topicName)} ${label} Test ${test.testNumber}</h1>
       <div class="test-landing-actions"><a class="btn btn-primary btn-lg" href="${runnerUrl}">Teste Başla</a><a class="btn btn-secondary btn-lg" href="${subjectUrl}">Konuya Geri Dön</a></div>
       <p class="study-access-links"><a href="${runnerUrl}&amp;mod=ogrenme">Öğrenme modunda çöz</a> <a href="${worksheetUrl}">Çalışma kâğıdını hazırla</a>${workshopLink}</p>
-      <p>${esc(meta.description)}</p>
+
       <h2>Bu testte neler var?</h2>
       <ul><li>Soru sayısı: ${test.questions.length}</li><li>Seviye: ${label}</li><li>Ders: ${esc(test.subjectName)}</li><li>Konu: ${esc(test.topicName)}</li><li>Yaklaşık süre: ${minutes} dakika; bu bir süre sınırı değildir.</li></ul>
-      <h2>Bu test hangi becerileri geliştirir?</h2>
-      <ul>${meta.skills.map(skill => `<li>${esc(skill)}</li>`).join("")}</ul>
-      <h2>Öğrenme hedefleri</h2><ul>${meta.learningGoals.map(goal => `<li>${esc(goal)}</li>`).join("")}</ul>
-      <h2>Sık yapılan hatalar</h2><ul>${meta.commonMistakes.map(mistake => `<li>${esc(mistake)}</li>`).join("")}</ul>
-      <h2>Teste başlamadan önce</h2><p>${esc(meta.preparationTip)}</p>
-      <details class="sample-question"><summary>Bu seviyeden örnek bir soruyu incele</summary><p>${esc(test.questions[0].question)}</p>${test.questions[0].image ? `<img src="../${esc(test.questions[0].image)}" alt="${esc(test.questions[0].imageAlt)}" width="720" height="320" loading="lazy" class="question-image">` : ""}<ul>${test.questions[0].choices.map(c=>`<li>${esc(c)}</li>`).join("")}</ul><details><summary>Çözümü gör</summary><p>${esc(test.questions[0].explanation)}</p></details></details>
-      <h2>Testi bitirdikten sonra ne yapmalısın?</h2><p>${esc(meta.afterTestTip)}</p><h3>Veliler için kısa öneri</h3><p>${esc(meta.parentTip)}</p><p>Sonuç ekranındaki Yanlışlarını Öğren bağlantısıyla boş ve yanlış sorularına dön. Açıklamayı okuduktan sonra çözüm yolunu kendi sözlerinle anlat.</p>
+      <h2>Çözümlü örnek sorular</h2>
+      ${workedExample(test.questions[0], "sample-question", "Bu seviyeden örnek bir soruyu incele")}
+      ${workedExample(test.questions[1], "practice-example", "İkinci soruyla kendini dene")}
       <nav aria-label="Aynı konunun diğer seviyeleri" class="difficulty-actions">${related.map(t=>`<a class="difficulty-link" href="../${t.pageUrl}">${esc(t.difficulty)} · Test ${t.testNumber}</a>`).join("")}</nav>
       <p class="study-note">Öğrenme alanı: ${esc(test.topicName)}. Buradaki beceriler çalışma odağını anlatır; resmî MEB öğrenme çıktısı kodları değildir. testcoz.pro, Millî Eğitim Bakanlığı’nın resmî sitesi değildir.</p>
       <p class="study-note">Testleri kayıt olmadan çözebilirsiniz. İsteğe bağlı kayıt, günlük hedef ve öğrenci paneli gibi ek özellikler için sunulur.</p>

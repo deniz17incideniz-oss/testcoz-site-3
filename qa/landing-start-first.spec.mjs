@@ -19,8 +19,11 @@ test('mobile landing offers test before study details',async({page})=>{
  await expect(start).toHaveCount(1);
  const box=await start.boundingBox();
  expect(box.y).toBeLessThan(667);
- await expect(page.getByRole('heading',{name:'Öğrenme hedefleri'})).toBeAttached();
- await expect(page.getByRole('heading',{name:'Sık yapılan hatalar'})).toBeAttached();
+ await expect(page.getByRole('heading',{name:'Çözümlü örnek sorular'})).toBeAttached();
+ const example=page.locator('.practice-example');
+ await example.locator(':scope > summary').click();
+ await example.getByText('Çözümü gör',{exact:true}).click();
+ await expect(example.getByText('Doğru cevap',{exact:true})).toBeVisible();
  await start.click(); await expect(page).toHaveURL(runner);
  await expect(page.locator('.test-counter')).toHaveText('Soru 1 / 10');
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBeTruthy();
