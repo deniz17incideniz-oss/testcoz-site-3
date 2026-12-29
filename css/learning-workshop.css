@@ -82,3 +82,5 @@ body{background:#f6f8fc;color:#17233d}
  .tool-nav button span{font-size:1rem}
 }
 @media(max-width:480px){.intro .bench{display:none}.tool-nav button small{font-size:.85rem}}
+
+.top .brand span{background:transparent}.wrap .breadcrumb{font-size:.9rem;margin:14px 0;color:#374967}.wrap .breadcrumb a{color:#204699}
