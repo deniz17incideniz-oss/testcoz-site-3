@@ -1,11 +1,14 @@
 import { chromium } from 'playwright';
 import fs from 'node:fs';
-const shapes=[
-  '<path fill="white" d="M17 19H82V35H55V79H37V35H17Z"/><path stroke="#4AF6CD" d="M52 57L62 67L83 44" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
-  '<path fill="white" d="M15 19H81V36H54V56L44 46L36 54V36H15Z"/><path stroke="white" d="M32 60L48 76L78 44" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
-  '<path fill="white" d="M16 17H80V33H51V60L39 73H33V33H16Z"/><path stroke="white" d="M51 68L60 77L82 51" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+const shapes = [
+  '<path fill="white" d="M12 31Q12 26 18 27Q35 28 48 37Q61 28 78 27Q84 26 84 31V66Q84 70 79 70Q61 71 48 80Q35 71 17 70Q12 70 12 66Z"/><path stroke="#153BC2" d="M33 51l11 10 19-21" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path fill="#FFDA4F" d="M48 6Q51 19 63 21Q51 24 48 35Q45 24 33 21Q45 19 48 6"/>',
+  '<path fill="white" d="M12 31Q12 26 18 27Q35 28 45 35V78Q35 71 17 70Q12 70 12 66ZM51 35Q61 28 78 27Q84 26 84 31V66Q84 70 79 70Q61 71 51 78Z"/><path stroke="#153BC2" d="M22 45l7 7 10-12" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path fill="#FFDA4F" d="M48 5Q51 19 63 21Q51 24 48 35Q45 24 33 21Q45 19 48 6"/>',
+  '<path fill="white" d="M13 29Q13 24 18 25Q36 25 45 34V78Q34 70 16 69Q13 69 13 65ZM51 34Q62 25 78 25Q83 24 83 29V65Q83 69 80 69Q62 70 51 78Z"/><path stroke="#1547CC" d="M23 46l6 6 10-12" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path fill="#FFCE45" d="M48 5Q51 18 64 21Q51 24 48 37Q45 24 32 21Q45 18 48 5"/>'
 ];
-const mark=i=>`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96"><rect width="96" height="96" rx="23" fill="${['#153FAD','#174FCE','#2444AB'][i]}"/>${shapes[i]}</svg>`;
+const mark = i => {
+  const [top, bottom] = [['#2277FF','#2329B7'],['#3177FF','#133DB7'],['#2871FF','#281BB1']][i];
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96"><defs><linearGradient id="blue${i}" x2=".45" y2="1"><stop stop-color="${top}"/><stop offset="1" stop-color="${bottom}"/></linearGradient></defs><rect width="96" height="96" rx="25" fill="url(#blue${i})"/>${shapes[i]}</svg>`;
+};
 const browser=await chromium.launch();
 try {
  const page=await browser.newPage();
