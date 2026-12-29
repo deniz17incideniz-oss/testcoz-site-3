@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
 import { renderLearningVisual } from "./render-learning-visual.mjs";
+import { getTopicMeta } from "../data/topic-meta.mjs";
 
 const links = {window:{}};
 vm.runInNewContext(fs.readFileSync("js/learning-links.js", "utf8"), {...links, URLSearchParams});
@@ -116,12 +117,15 @@ function workedExample(question, className, summary) {
 }
 
 function pageHtml(test) {
-
+  const meta = getTopicMeta(test, test.questions);
   const related = tests.filter(t => t.classLevel === test.classLevel && t.subject === test.subject && t.topic === test.topic && t.slug !== test.slug);
   const minutes = Math.ceil(test.questions.reduce((sum,q) => sum + q.estimatedTimeSeconds, 0) / 60);
   const query = `sinif=${test.classLevel}&ders=${test.subject}&konu=${test.topic}&zorluk=${test.difficulty}&test=${test.testNumber}`;
   const label = test.difficulty.charAt(0).toLocaleUpperCase("tr-TR") + test.difficulty.slice(1);
   const lower = label.toLocaleLowerCase("tr-TR");
+  const skills = meta.skills.slice(0, 2).map(skill => '“' + skill + '”').join(' ve ');
+  const action = test.testNumber > 1 ? 'İkinci sette farklı sorular çöz, açıklamaları karşılaştır.'
+    : { kolay: 'Temel bilgilerini kontrol et.', orta: 'İpuçlarını karşılaştır, çözümünü kontrol et.', zor: 'Zorlandığın soruların çözümünü incele.' }[test.difficulty];
   const runnerUrl = `../test.html?${query.replaceAll("&", "&amp;")}`;
   const workshop = links.window.TestCozLearningLinks.workshop(test.classLevel,test.subject,test.topic);
   const workshopLink = workshop ? ' <a href="' + workshop.replaceAll('&','&amp;') + '">Atölyede keşfet</a>' : '';
@@ -132,8 +136,8 @@ function pageHtml(test) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>${test.classLevel}. Sınıf ${esc(test.subjectName)} ${esc(test.topicName)} ${label} Test ${test.testNumber} | testcoz.pro</title>
-  <meta name="description" content="${test.classLevel}. sınıf ${esc(test.subjectName)} ${esc(test.topicName)} – ${lower} test ${test.testNumber}. ${test.testNumber === 2 ? "Yeni 10 soruyla kendini sına, yanlışlarının çözümünü incele." : lower === "kolay" ? "Örnek soruyla başla, 10 soruda temel bilgilerini kontrol et." : lower === "orta" ? "10 soruyla pratik yap, açıklamalı çözümlerle eksiklerini bul." : "10 soruyu çöz veya çalışma kâğıdı olarak yazdır. Çözümleri incele."}">
+  <title>${test.classLevel}. Sınıf ${esc(test.subjectName)} – ${esc(test.topicName)} ${label} Test ${test.testNumber} | TestÇöz</title>
+  <meta name="description" content="${test.classLevel}. sınıf ${esc(test.subjectName)} · ${esc(test.topicName)} – ${test.questions.length} soruluk ${lower} test. ${esc(skills)} üzerine çalış. ${esc(action)}">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://testcoz.pro/${test.pageUrl}">
   <link rel="stylesheet" href="../css/style.css">
@@ -142,7 +146,7 @@ function pageHtml(test) {
   <header class="site-header"><div class="header-inner"><a href="../index.html" class="logo"><span class="logo-icon">T</span><span class="logo-text">Test<span>Çöz</span></span></a><nav class="main-nav"><a href="../index.html">Ana Sayfa</a><a href="../sinif-${test.classLevel}.html">Sınıf</a><a href="${subjectUrl}">Ders</a><a href="../rehber/ilkokulda-duzenli-test-cozme.html">Rehber</a></nav><button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menüyü aç veya kapat" aria-expanded="false"><span></span><span></span><span></span></button></div></header>
   <nav class="mobile-nav" id="mobileMenu"><a href="../index.html">Ana Sayfa</a><a href="../sinif-${test.classLevel}.html">${test.classLevel}. Sınıf</a><a href="${subjectUrl}">${esc(test.subjectName)}</a><a href="../rehber/ilkokulda-duzenli-test-cozme.html">Rehber</a></nav>
   <main>
-    <div class="container"><nav class="breadcrumb"><a href="../index.html">Ana Sayfa</a><span>›</span><a href="../sinif-${test.classLevel}.html">${test.classLevel}. Sınıf</a><span>›</span><a href="${subjectUrl}">${esc(test.subjectName)}</a><span>›</span><span>${esc(test.topicName)}</span></nav></div>
+    <div class="container"><nav class="breadcrumb"><a href="../index.html">Ana Sayfa</a><span>›</span><a href="../sinif-${test.classLevel}.html">${test.classLevel}. Sınıf</a><span>›</span><a href="${subjectUrl}">${esc(test.subjectName)}</a><span>›</span><span>${esc(test.topicName)} · ${esc(label)} Test ${test.testNumber}</span></nav></div>
     <section class="section test-landing-section"><div class="container"><article class="study-content test-landing">
       <span class="eyebrow">${test.classLevel}. Sınıf ${esc(test.subjectName)} • ${label} Seviye • ${test.questions.length} Soru</span>
       <h1>${test.classLevel}. Sınıf ${esc(test.subjectName)} ${esc(test.topicName)} ${label} Test ${test.testNumber}</h1>

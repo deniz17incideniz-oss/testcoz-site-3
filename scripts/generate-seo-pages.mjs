@@ -129,17 +129,23 @@ function topicText(topic, subject) {
 }
 
 function classPage(level, grade) {
+  const descriptions = {
+    1: '1. sınıf öğrencileri için ilk okuma, sayılar, hayat bilgisi ve İngilizce testleri. Üye olmadan bir ders seç, soruları çöz ve yanlışlarının nedenini öğren.',
+    2: '2. sınıf Türkçe, matematik, hayat bilgisi ve İngilizce konu testlerini ücretsiz çöz. Okuduğunu anlama ve işlem becerilerini açıklamalı sorularla geliştir.',
+    3: '3. sınıf fen bilimleri, Türkçe ve matematik dahil beş dersten test çöz. Konunu seç, seviyeni belirle ve çözümleri adım adım incele.',
+    4: '4. sınıf matematik, fen bilimleri, sosyal bilgiler ve diğer derslerde test çöz. Yanlışlarını incele, zorlandığın konulardan çalışma kâğıdı hazırla.'
+  };
   const visibleSubjects = grade.subjects;
   const content = gradeContent[level];
   const cards = visibleSubjects.map((subject) => `<article class="subject-card static-subject-card"><div class="subject-icon" aria-hidden="true">${subject.icon}</div><div class="subject-info"><h3>${esc(subject.name)}</h3><p>${esc(subject.description)}</p><span class="subject-topic-count">${subject.topics.length} konu</span><a class="btn btn-primary btn-sm" href="ders/${level}-sinif-${subject.id}.html">Konuları İncele</a></div></article>`).join("");
   const subjectList = visibleSubjects.map((subject) => `<li><strong>${esc(subject.name)}:</strong> ${esc(subject.description)} Bu derste öğrencinin seviyesine uygun konu kartları ve varsa kolay, orta, zor test bağlantıları yer alır.</li>`).join("");
   const others = [1, 2, 3, 4].map((gradeLevel) => `<a class="class-card${gradeLevel === level ? " is-active" : ""}" href="sinif-${gradeLevel}.html"><div class="class-card-title">${gradeLevel}. Sınıf</div><div class="class-card-subtitle">Dersleri görüntüle</div></a>`).join("");
   return page({
-    title: `${grade.name} Dersleri, Konuları ve Açıklamalı Testleri | testcoz.pro`,
-    description: `${grade.name} için Türkçe, Matematik ve diğer temel derslerde konu açıklamaları, çalışma önerileri ve seviyeli testler.`,
+    title: `${grade.name} Testleri – Ücretsiz ve Açıklamalı | TestÇöz`,
+    description: descriptions[level],
     canonical: `${SITE}/sinif-${level}.html`,
     active: "classes",
-    body: `<div class="container"><nav class="breadcrumb"><a href="index.html">Ana Sayfa</a><span>›</span><span>${grade.name}</span></nav></div><section class="page-hero"><div class="container"><h1>${grade.name} Dersleri</h1><p>${esc(grade.description)}</p></div></section><section class="section"><div class="container"><h2 class="navigation-heading">Dersler</h2><div class="subject-grid static-subject-grid">${cards}</div><div class="study-content class-content"><h2>${grade.name} için düzenli çalışma rehberi</h2><p>${esc(content.intro)}</p><h3>Bu sınıfta hangi dersler var?</h3><p>${esc(content.focus)}</p><ul>${subjectList}</ul><h3>Nasıl çalışılmalı?</h3><p>${esc(content.study)}</p><ol><li>Önce konu kartındaki açıklamayı okuyun.</li><li>Kolay testle temel kavramı kontrol edin.</li><li>Orta testte bilgiyi farklı soru kalıplarında deneyin.</li><li>Zor testleri yorumlama ve dikkat çalışması olarak kullanın.</li><li>Yanlış ve boş soruların açıklamasını incelemeden yeni teste geçmeyin.</li></ol><h3>Veliler için not</h3><p>${esc(content.parent)}</p></div></div></section><section class="section-sm bg-gray"><div class="container"><h2 style="text-align:center;margin-bottom:24px">Diğer Sınıflar</h2><div class="class-grid">${others}</div></div></section>`,
+    body: `<div class="container"><nav class="breadcrumb"><a href="index.html">Ana Sayfa</a><span>›</span><span>${grade.name}</span></nav></div><section class="page-hero"><div class="container"><h1>${grade.name} Testleri</h1><p>${esc(grade.description)}</p></div></section><section class="section"><div class="container"><h2 class="navigation-heading">Dersler</h2><div class="subject-grid static-subject-grid">${cards}</div><div class="study-content class-content"><h2>${grade.name} için düzenli çalışma rehberi</h2><p>${esc(content.intro)}</p><h3>Bu sınıfta hangi dersler var?</h3><p>${esc(content.focus)}</p><ul>${subjectList}</ul><h3>Nasıl çalışılmalı?</h3><p>${esc(content.study)}</p><ol><li>Önce konu kartındaki açıklamayı okuyun.</li><li>Kolay testle temel kavramı kontrol edin.</li><li>Orta testte bilgiyi farklı soru kalıplarında deneyin.</li><li>Zor testleri yorumlama ve dikkat çalışması olarak kullanın.</li><li>Yanlış ve boş soruların açıklamasını incelemeden yeni teste geçmeyin.</li></ol><h3>Veliler için not</h3><p>${esc(content.parent)}</p></div></div></section><section class="section-sm bg-gray"><div class="container"><h2 style="text-align:center;margin-bottom:24px">Diğer Sınıflar</h2><div class="class-grid">${others}</div></div></section>`,
   });
 }
 
@@ -162,10 +168,10 @@ function subjectPage(level, grade, subject) {
   return page({
     prefix: "../",
     active: "classes",
-    title: `${grade.name} ${subject.name} Konuları ve Seviyeli Testleri | testcoz.pro`,
-    description: `${grade.name} ${subject.name} dersi için konu açıklamaları, çalışma önerileri, kolay, orta ve zor seviyeli açıklamalı testler.`,
+    title: `${grade.name} ${subject.name} Testleri – Konu Konu Test Çöz | TestÇöz`,
+    description: `${grade.name} ${subject.name} testleri ile ${subject.topics.length} konuyu çalış. Örneğin “${subject.topics[0].name}” konusundan başla, seviyeni seç ve açıklamaları oku.`,
     canonical: `${SITE}/ders/${level}-sinif-${subject.id}.html`,
-    body: `<div class="container"><nav class="breadcrumb"><a href="../index.html">Ana Sayfa</a><span>›</span><a href="../sinif-${level}.html">${grade.name}</a><span>›</span><span>${esc(subject.name)}</span></nav></div><section class="page-hero"><div class="container"><h1>${grade.name} ${esc(subject.name)} Konuları</h1><p>${esc(subject.description)}</p></div></section><section class="section"><div class="container"><h2 class="navigation-heading">Konu Testleri</h2><p class="activity-link"><a href="#activity">Kısa etkinlik · ${esc(activity)}</a></p><div class="topic-list">${topicCards}</div><div class="study-content subject-content"><h2>Dersin amacı</h2><p>${esc(gradeContent[level].intro)}</p><p>${esc(focus.purpose)} ${grade.name} seviyesinde bu amaç, kısa açıklamalar, seviyeli testler ve sonuç ekranındaki çözüm notlarıyla desteklenir.</p><h3>Öğrenme alanları</h3><p>${subject.topics.map(t=>esc(t.name)).join(" · ")}</p><h3>Bu derste gelişen beceriler</h3><p>${esc(focus.skills)} Öğrenci her testte yalnızca doğru cevabı bulmaya değil, sorunun ne istediğini anlamaya ve seçenekleri bilinçli karşılaştırmaya yönlendirilir.</p><section class="subject-activity" aria-labelledby="activity"><h3 id="activity">${esc(activity)}</h3><p>${esc(instruction)}</p><details><summary>Çalışmanı kontrol et</summary><p>${esc(check)}</p></details><h3>Veliler için öneri</h3><p>${esc(family)}</p></section><p class="study-note">${esc(focus.tip)}</p><a href="../rehber/index.html">Çalışma ve yanlış analizi rehberleri →</a></div></div></section>`,
+    body: `<div class="container"><nav class="breadcrumb"><a href="../index.html">Ana Sayfa</a><span>›</span><a href="../sinif-${level}.html">${grade.name}</a><span>›</span><span>${esc(subject.name)}</span></nav></div><section class="page-hero"><div class="container"><h1>${grade.name} ${esc(subject.name)} Testleri</h1><p>${esc(subject.description)}</p></div></section><section class="section"><div class="container"><h2 class="navigation-heading">Konu Testleri</h2><p class="activity-link"><a href="#activity">Kısa etkinlik · ${esc(activity)}</a></p><div class="topic-list">${topicCards}</div><div class="study-content subject-content"><h2>Dersin amacı</h2><p>${esc(gradeContent[level].intro)}</p><p>${esc(focus.purpose)} ${grade.name} seviyesinde bu amaç, kısa açıklamalar, seviyeli testler ve sonuç ekranındaki çözüm notlarıyla desteklenir.</p><h3>Öğrenme alanları</h3><p>${subject.topics.map(t=>esc(t.name)).join(" · ")}</p><h3>Bu derste gelişen beceriler</h3><p>${esc(focus.skills)} Öğrenci her testte yalnızca doğru cevabı bulmaya değil, sorunun ne istediğini anlamaya ve seçenekleri bilinçli karşılaştırmaya yönlendirilir.</p><section class="subject-activity" aria-labelledby="activity"><h3 id="activity">${esc(activity)}</h3><p>${esc(instruction)}</p><details><summary>Çalışmanı kontrol et</summary><p>${esc(check)}</p></details><h3>Veliler için öneri</h3><p>${esc(family)}</p></section><p class="study-note">${esc(focus.tip)}</p><a href="../rehber/index.html">Çalışma ve yanlış analizi rehberleri →</a></div></div></section>`,
   });
 }
 
@@ -299,7 +305,7 @@ function guidePage(article) {
   return page({
     prefix: "../",
     active: "guide",
-    title: `${article.title} | testcoz.pro Rehber`,
+    title: `${article.title} | TestÇöz`,
     description: article.description,
     canonical: `${SITE}/rehber/${article.slug}`,
     body: `<div class="container"><nav class="breadcrumb"><a href="../index.html">Ana Sayfa</a><span>›</span><span>Rehber</span></nav></div><article class="section guide-article"><div class="container"><header class="guide-header"><span class="eyebrow">İlkokul çalışma rehberi</span><h1>${esc(article.title)}</h1><p>${esc(article.description)}</p></header><div class="study-content guide-body">${sections}${extraSections}<div class="guide-related"><h2>İlgili sayfalar</h2><div>${related}</div></div></div></div></article>`,
